@@ -1,0 +1,6 @@
+{
+  "name": "DateGlimpse",
+  "description": "Ad-free daily stories from history, geography, science, and architecture in under 60 seconds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #faf9f7;
+    color: #141413;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+@keyframes kenBurnsZoomIn {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.09) translate3d(-1.2%, -1.5%, 0);
+  }
+}
+
+@keyframes kenBurnsPanRight {
+  0% {
+    transform: scale(1.06) translate3d(-2%, 0, 0);
+  }
+  100% {
+    transform: scale(1.1) translate3d(2%, -1%, 0);
+  }
+}
+
+@keyframes kenBurnsZoomOut {
+  0% {
+    transform: scale(1.1) translate3d(0, -1.5%, 0);
+  }
+  100% {
+    transform: scale(1.01) translate3d(0, 0, 0);
+  }
+}
+
+.kb-zoom-in {
+  animation: kenBurnsZoomIn linear forwards;
+}
+
+.kb-pan-right {
+  animation: kenBurnsPanRight linear forwards;
+}
+
+.kb-zoom-out {
+  animation: kenBurnsZoomOut linear forwards;
+}
+
+.kb-paused {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kb-zoom-in,
+  .kb-pan-right,
+  .kb-zoom-out {
+    animation: none !important;
+    transform: scale(1.02) !important;
+  }
+}
+
+/* Subtle horizontal scrollbar for month filter / lens row on narrow screens */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
