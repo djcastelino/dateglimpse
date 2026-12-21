@@ -369,13 +369,11 @@ export default function App() {
               role="group"
               aria-label="Available video clips"
             >
-              {['12-19', '07-20', ...Object.keys(remoteClips).sort().filter((k) => k !== '12-19' && k !== '07-20').slice(0, 4)].map((key) => {
+              {['12-19', ...Object.keys(remoteClips).sort().filter((k) => k !== '12-19').slice(0, 5)].map((key) => {
                 const p = parseDateKey(key);
                 const label =
                   key === '12-19'
                     ? 'Dec 19'
-                    : key === '07-20'
-                      ? 'Jul 20'
                       : p
                         ? formatReadableDate(p.month, p.day).replace(/(\w{3})\w+\s/, '$1 ')
                         : key;
@@ -509,7 +507,7 @@ export default function App() {
                       </>
                     ) : (
                       <p className="text-sm text-white/80">
-                        Select Clip 1 (Dec 19) or Clip 2 (Jul 20) to watch a full prototype reel, or browse another date below.
+                        Select Dec 19 or an uploaded day above to watch a video clip, or browse another date below.
                       </p>
                     )}
                     <p className="pt-2 border-t border-white/15 text-[11px] text-white/65">
@@ -726,8 +724,8 @@ export default function App() {
                       : leadArchiveItem
                         ? leadArchiveItem.summary
                         : eventsError
-                          ? 'Live archive lookup is unavailable right now. Jump back to Dec 19 or Jul 20 to watch either full prototype reel.'
-                          : 'Browse the moments below, or switch back to Clip 1 (Dec 19) and Clip 2 (Jul 20) to preview the vertical video format.'}
+                          ? 'Live archive lookup is unavailable right now. Jump back to Dec 19 to watch the featured clip.'
+                          : 'Browse the moments below, or switch back to Dec 19 to watch the featured vertical clip.'}
                   </p>
                   <div className="flex flex-wrap items-center gap-3 pt-1">
                     <button
@@ -736,13 +734,6 @@ export default function App() {
                       className="h-11 px-5 rounded-lg bg-[#1e3a8a] text-white text-sm font-medium hover:bg-[#172e6e] transition-colors cursor-pointer whitespace-nowrap shrink-0"
                     >
                       Watch Dec 19 clip
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => navigateToDate('07-20', true)}
-                      className="h-11 px-4 rounded-lg border border-[#d6d3cd] bg-white text-sm font-medium text-[#292524] hover:border-[#a8a29e] transition-colors cursor-pointer whitespace-nowrap shrink-0"
-                    >
-                      Watch Jul 20 clip
                     </button>
                     <button
                       type="button"
