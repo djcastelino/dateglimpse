@@ -1,0 +1,382 @@
+[
+  {
+    "slug": "titanic-marconi",
+    "title": "RMS Titanic Marconi Wireless Log",
+    "dateKey": "04-14",
+    "displayDate": "April 14–15, 1912",
+    "year": 1912,
+    "channelType": "telegraph",
+    "channelLabel": "Marconi Wireless · 500 kHz",
+    "summary": "Verbatim distress signals tapped across the freezing North Atlantic as radio operators summoned help through the night.",
+    "sourceCredit": "U.S. Senate Titanic Inquiry & British Wreck Commissioner's Report (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "tit-1",
+        "timestamp": "11:40 PM",
+        "sender": "Lookout Fleet",
+        "role": "Crow's Nest → Bridge",
+        "text": "Iceberg, right ahead!",
+        "hiddenContext": "Fleet struck the crow's-nest bell three times—the warning arrived with barely 37 seconds before impact.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "tit-2",
+        "timestamp": "12:15 AM",
+        "sender": "MGY (Titanic)",
+        "role": "Jack Phillips, Senior Operator",
+        "text": "CQD CQD SOS SOS CQD. Come at once. We have struck a berg. Position 41.46 N 50.14 W.",
+        "hiddenContext": "Titanic sent both the older British 'CQD' and the newer international 'SOS'—joking at first it might be their only chance to use the new code.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "tit-3",
+        "timestamp": "12:18 AM",
+        "sender": "DFT (Frankfurt)",
+        "role": "SS Frankfurt",
+        "text": "Okay, standby. What is the matter?",
+        "hiddenContext": "Frankfurt was over 150 miles away; its operator accidentally asked for details before realizing the urgency.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "tit-4",
+        "timestamp": "12:25 AM",
+        "sender": "MPA (Carpathia)",
+        "role": "Harold Cottam, Operator",
+        "text": "Do you know there are a lot of private messages waiting for you at Cape Race?",
+        "hiddenContext": "Carpathia's sole operator had been about to go to bed when he kept his headphones on for one last routine check.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "tit-5",
+        "timestamp": "12:26 AM",
+        "sender": "MGY (Titanic)",
+        "role": "Jack Phillips",
+        "text": "Come at once. We have struck a berg. It's a CQD, old man. Position 41.46 N 50.14 W.",
+        "hiddenContext": "Within minutes, Captain Rostron ordered Carpathia to push past safe boiler pressure straight toward the icefield.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "tit-6",
+        "timestamp": "12:34 AM",
+        "sender": "MPA (Carpathia)",
+        "role": "Harold Cottam",
+        "text": "Putting about and heading full speed. We are 58 miles away.",
+        "hiddenContext": "Even at reckless full steam, Carpathia still needed nearly four agonizing hours to reach Titanic's lifeboats.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "tit-7",
+        "timestamp": "1:25 AM",
+        "sender": "MKC (Olympic)",
+        "role": "Titanic's Sister Ship",
+        "text": "Are you steering southerly to meet us?",
+        "hiddenContext": "Olympic was 500 miles away—over 14 hours behind—showing how isolated vessels were in 1912.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "tit-8",
+        "timestamp": "1:45 AM",
+        "sender": "MGY (Titanic)",
+        "role": "Jack Phillips",
+        "text": "Engine room getting flooded. Come as quickly as possible, old man.",
+        "hiddenContext": "Power voltage was now visibly dropping, making Titanic's spark transmitter weaker and harder to hear.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "tit-9",
+        "timestamp": "2:17 AM",
+        "sender": "MGY (Titanic)",
+        "role": "Final Transmission",
+        "text": "CQ CQ — [signal drops abruptly]",
+        "hiddenContext": "Just three minutes later Titanic disappeared beneath the Atlantic; laws passed after the inquiry required 24-hour radio watches on all passenger ships.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "apollo-11-landing",
+    "title": "Apollo 11 Final Lunar Descent",
+    "dateKey": "07-20",
+    "displayDate": "July 20, 1969",
+    "year": 1969,
+    "channelType": "radio",
+    "channelLabel": "NASA Flight Loop · 2287 MHz",
+    "summary": "The final breathless minutes of the Sea of Tranquility landing—computer alarms, dwindling fuel, and the call heard worldwide.",
+    "sourceCredit": "NASA Apollo 11 Lunar Surface Journal (U.S. Government Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_11",
+    "accentColor": "#0f172a",
+    "messages": [
+      {
+        "id": "ap-1",
+        "timestamp": "102:38:22",
+        "sender": "Eagle (Armstrong)",
+        "role": "Commander",
+        "text": "Program alarm. It's a 1202.",
+        "hiddenContext": "The Apollo Guidance Computer had less memory than a modern musical greeting card and was overloading during final descent.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "ap-2",
+        "timestamp": "102:38:45",
+        "sender": "Houston (Charlie Duke)",
+        "role": "CapCom",
+        "text": "Roger. We're GO on that alarm.",
+        "hiddenContext": "26-year-old guidance officer Steve Bales instantly recognized the 1202 warning from a simulation and gave the GO that saved the landing.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "ap-3",
+        "timestamp": "102:44:10",
+        "sender": "Eagle (Aldrin)",
+        "role": "Lunar Module Pilot",
+        "text": "300 feet, down 3½... 47 forward.",
+        "hiddenContext": "Seeing the computer aiming toward a boulder-strewn crater, Armstrong had switched to semi-manual flying to skim for smooth ground.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "ap-4",
+        "timestamp": "102:44:40",
+        "sender": "Houston (Charlie Duke)",
+        "role": "CapCom",
+        "text": "60 seconds.",
+        "hiddenContext": "Just one minute of usable descent fuel remained before an automatic abort order would fire the ascent engine back into orbit.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "ap-5",
+        "timestamp": "102:45:03",
+        "sender": "Eagle (Aldrin)",
+        "role": "Lunar Module Pilot",
+        "text": "40 feet, down 2½. Kicking up some dust.",
+        "hiddenContext": "Lunar regolith blasted horizontally without atmosphere to slow it, hiding the surface directly beneath the lander.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "ap-6",
+        "timestamp": "102:45:17",
+        "sender": "Houston (Charlie Duke)",
+        "role": "CapCom",
+        "text": "30 seconds.",
+        "hiddenContext": "Flight controllers in Houston sat in dead silence; heart rates on the medical telemetry monitor topped 150 bpm.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "ap-7",
+        "timestamp": "102:45:38",
+        "sender": "Eagle (Aldrin)",
+        "role": "Lunar Module Pilot",
+        "text": "Contact light. Okay, engine stop.",
+        "hiddenContext": "A five-foot wire probe dangling below the landing pad touched the Moon first, lighting the blue 'CONTACT' bulb inside the cabin.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "ap-8",
+        "timestamp": "102:45:58",
+        "sender": "Eagle (Armstrong)",
+        "role": "Commander",
+        "text": "Houston, Tranquility Base here. The Eagle has landed.",
+        "hiddenContext": "It was the first time humans spoke to Earth from the surface of another world—with roughly 25 seconds of hover fuel left.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "ap-9",
+        "timestamp": "102:46:05",
+        "sender": "Houston (Charlie Duke)",
+        "role": "CapCom",
+        "text": "Roger, Twank—Tranquility, we copy you on the ground. You got a bunch of guys about to turn blue. We're breathing again.",
+        "hiddenContext": "Even the famously poised Charlie Duke briefly stumbled over the word 'Tranquility' out of sheer relief.",
+        "isKeyMoment": false,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "slug": "pliny-vesuvius",
+    "title": "Pliny's Mount Vesuvius Letter",
+    "dateKey": "08-24",
+    "displayDate": "August 24, 79 AD",
+    "year": 79,
+    "channelType": "letter",
+    "channelLabel": "Roman Epistula · Book VI.16",
+    "summary": "The oldest surviving eyewitness account of a volcanic eruption, written by a 17-year-old nephew watching the sky collapse over Pompeii.",
+    "sourceCredit": "Pliny the Younger, Letters to Tacitus (William Melmoth / J. B. Firth Public Domain Translation)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD",
+    "accentColor": "#9a3412",
+    "messages": [
+      {
+        "id": "pl-1",
+        "timestamp": "Hour 7 · Noon",
+        "sender": "Pliny the Younger",
+        "role": "Age 17, Misenum (across the bay)",
+        "text": "My mother pointed out a cloud of unusual size and appearance rising from a mountain we could not yet identify.",
+        "hiddenContext": "Pompeii residents did not even realize Vesuvius was a volcano—it had slept peacefully for nearly 800 years.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "pl-2",
+        "timestamp": "Hour 8 · 1:00 PM",
+        "sender": "Pliny the Younger",
+        "role": "Observation Notes",
+        "text": "Its shape resembled a pine tree more than any other tree: it shot up a great height in the form of a trunk, then spread out into branches.",
+        "hiddenContext": "Modern volcanologists still name this explosive, umbrella-shaped eruption style 'Plinian' in his honor.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "pl-3",
+        "timestamp": "Hour 10 · 3:00 PM",
+        "sender": "Pliny the Elder",
+        "role": "Admiral of the Roman Fleet",
+        "text": "Order the fast galleys launched. I will bring aid to those trapped along the shore—and fortune favors the bold.",
+        "hiddenContext": "Pliny the Elder set out as both naturalist and rescue commander, steering directly toward the ash cloud.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "pl-4",
+        "timestamp": "Sunset",
+        "sender": "Ship's Log (Stabiae)",
+        "role": "Witness Account",
+        "text": "Already ashes fell hotter and thicker on the ships, followed by pumice stones and blackened stones cracked by fire.",
+        "hiddenContext": "The volcanic column climbed roughly 20 miles high, blotting out daylight across the entire Bay of Naples.",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "pl-5",
+        "timestamp": "Nightfall",
+        "sender": "Pliny the Younger",
+        "role": "Letters to Tacitus",
+        "text": "Meanwhile, broad sheets of fire and leaping flames blazed at several points on Mount Vesuvius, glowing brighter through the darkness.",
+        "hiddenContext": "These flashes were pyroclastic surges and volcanic lightning discharging inside the dense ash plume.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "pl-6",
+        "timestamp": "Dawn · Day 2",
+        "sender": "Refugees at Misenum",
+        "role": "Eyewitnesses",
+        "text": "A dense black cloud swept behind us like a torrent. Darkness closed in—not a moonless night, but a sealed room with the lamp snuffed out.",
+        "hiddenContext": "More than 1,500 people died in Pompeii and Herculaneum as ash and superheated gas buried both cities beneath 13–20 feet of debris.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "pl-7",
+        "timestamp": "Day 3 · Morning",
+        "sender": "Pliny the Younger",
+        "role": "Closing Note to Tacitus",
+        "text": "When daylight finally returned, we found my uncle's body untouched, looking more like a man asleep than dead. I send you this truth for history.",
+        "hiddenContext": "Rediscovered in 1748, Pompeii remained frozen in time—preserving bread loaves, street graffiti, and Roman life intact.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "zimmermann-telegram",
+    "title": "The Zimmermann Telegram",
+    "dateKey": "01-16",
+    "displayDate": "January 16, 1917",
+    "year": 1917,
+    "channelType": "cipher",
+    "channelLabel": "Room 40 · Diplomatic Cipher 0075",
+    "summary": "The secret German cable offering Mexico parts of the United States—intercepted, cracked, and leaked straight into America's front pages.",
+    "sourceCredit": "U.S. National Archives & British Admiralty Room 40 Intercept (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zimmermann_Telegram",
+    "accentColor": "#334155",
+    "messages": [
+      {
+        "id": "zim-1",
+        "timestamp": "Jan 16 · Berlin",
+        "sender": "Arthur Zimmermann",
+        "role": "German Foreign Secretary",
+        "text": "We intend to begin on the first of February unrestricted submarine warfare.",
+        "hiddenContext": "Germany hoped aggressive U-boat attacks would starve Britain before American troops could ever cross the Atlantic.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "zim-2",
+        "timestamp": "Jan 16 · Coded Line",
+        "sender": "Arthur Zimmermann",
+        "role": "To Ambassador Eckardt, Mexico",
+        "text": "We make Mexico a proposal of alliance on the following basis: make war together, make peace together.",
+        "hiddenContext": "Unaware Britain had quietly severed Germany's transatlantic cables, Berlin routed the message right through a London-monitored wire.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "zim-3",
+        "timestamp": "Jan 16 · The Offer",
+        "sender": "Arthur Zimmermann",
+        "role": "Decrypted Segment",
+        "text": "Generous financial support and an understanding on our part that Mexico is to reconquer the lost territory in Texas, New Mexico, and Arizona.",
+        "hiddenContext": "Those three states had belonged to Mexico prior to the 1848 Treaty of Guadalupe Hidalgo—making the proposal explosive to American readers.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "zim-4",
+        "timestamp": "Jan 17 · London",
+        "sender": "Room 40 (Nigel de Grey)",
+        "role": "British Codebreakers",
+        "text": "We have cracked a portion of the German cipher. Wait until you read this—we must keep our codebreaking secret from Berlin.",
+        "hiddenContext": "Britain cleverly obtained a second copy transmitted from Western Union in Mexico City so Germany wouldn't know Room 40 had broken cipher 0075.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "zim-5",
+        "timestamp": "Feb 24 · Washington",
+        "sender": "Walter Hines Page",
+        "role": "U.S. Ambassador to Britain",
+        "text": "Delivered plaintext intercept to President Woodrow Wilson. He was stunned and angry.",
+        "hiddenContext": "Wilson had just won reelection under the slogan 'He kept us out of war'—this single cable shattered neutral sentiment overnight.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "zim-6",
+        "timestamp": "Mar 1 · Front Pages",
+        "role": "Associated Press Wire",
+        "sender": "U.S. Press",
+        "text": "EXPOSED: Germany seeks Mexican alliance to invade Texas, New Mexico, and Arizona.",
+        "hiddenContext": "Many skeptics initially assumed it was a British forgery—until Zimmermann openly admitted the telegram was genuine two days later.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "zim-7",
+        "timestamp": "Apr 6 · Congress",
+        "sender": "U.S. House & Senate",
+        "role": "Formal Declaration",
+        "text": "The United States declares war on the German Empire.",
+        "hiddenContext": "Mexico formally declined the alliance after its generals concluded any war against the U.S. would be unwinnable.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  }
+]

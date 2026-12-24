@@ -41,6 +41,14 @@ import {
 import {ReelPlayer} from './components/ReelPlayer';
 import {BirthdayModal} from './components/BirthdayModal';
 import {CalendarGrid} from './components/CalendarGrid';
+import {SiteHeader} from './components/SiteHeader';
+import {PlaygroundHubSection, RelatedPlaygroundStrip} from './components/RelatedPlaygroundStrip';
+import {ObjectsPage} from './pages/ObjectsPage';
+import {DispatchesPage} from './pages/DispatchesPage';
+import {RacesPage} from './pages/RacesPage';
+import {BlundersPage} from './pages/BlundersPage';
+import {DailyChallengePage} from './pages/DailyChallengePage';
+import {navigate, useRoute} from './utils/router';
 
 const BIRTHDAY_STORAGE_KEY = 'dateglimpse.birthday.v1';
 const SAVED_DATES_STORAGE_KEY = 'dateglimpse.savedDates.v1';
@@ -74,6 +82,8 @@ function loadSavedDates(): string[] {
 }
 
 export default function App() {
+  const route = useRoute();
+
   const [unlockedShareKey, setUnlockedShareKey] = useState<string | null>(() => {
     const params = new URLSearchParams(window.location.search);
     const paramDate = params.get('date');
@@ -86,6 +96,18 @@ export default function App() {
     if (paramDate && parseDateKey(paramDate)) return paramDate;
     return TODAY_KEY;
   });
+
+  // Sync ?date=MM-DD when navigating back from interactive rooms to Today
+  useEffect(() => {
+    if (route.room !== 'today') return;
+    const params = new URLSearchParams(route.search);
+    const paramDate = params.get('date');
+    if (paramDate && parseDateKey(paramDate)) {
+      setUnlockedShareKey(paramDate);
+      setSelectedDateKey(paramDate);
+      setActiveLens('All');
+    }
+  }, [route.room, route.search]);
 
   const [birthday, setBirthday] = useState<BirthdayPreference | null>(loadBirthday);
   const [savedDates, setSavedDates] = useState<string[]>(loadSavedDates);
@@ -233,7 +255,11 @@ export default function App() {
     setBirthday(pref);
     const key = formatDateKey(pref.month, pref.day);
     setUnlockedShareKey(key);
-    navigateToDate(key, Boolean(allClips[key]));
+    if (route.room !== 'today') {
+      navigate(`/?date=${key}`);
+    } else {
+      navigateToDate(key, Boolean(allClips[key]));
+    }
   };
 
   const handleUnlockAsBirthday = () => {
@@ -297,66 +323,23 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#faf9f7] text-[#141413]">
-      {/* Strict 3-zone Top Bar Contract */}
-      <header className="sticky top-0 z-40 bg-[#faf9f7]/92 backdrop-blur-md border-b border-[#e6e3dd]">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-8">
-          <a
-            href="#top"
-            onClick={(e) => {
-              e.preventDefault();
-              navigateToDate(TODAY_KEY, false);
-            }}
-            className="font-serif text-[22px] font-semibold tracking-tight text-[#141413] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e3a8a] rounded"
-          >
-            DateGlimpse
-          </a>
-
-          <nav
-            className="hidden md:flex items-center gap-7 text-sm font-medium text-[#57534e]"
-            aria-label="Primary navigation"
-          >
-            <a
-              href="#stage"
-              onClick={(e) => {
-                e.preventDefault();
-                navigateToDate(TODAY_KEY, false);
-                document.getElementById('stage')?.scrollIntoView({behavior: 'smooth'});
-              }}
-              className="hover:text-[#141413] transition-colors whitespace-nowrap shrink-0"
-            >
-              Today
-            </a>
-            <a
-              href="#explore"
-              className="hover:text-[#141413] transition-colors whitespace-nowrap shrink-0"
-            >
-              Explore
-            </a>
-            <a
-              href="#calendar"
-              className="hover:text-[#141413] transition-colors whitespace-nowrap shrink-0"
-            >
-              Calendar
-            </a>
-            <a
-              href="#about"
-              className="hover:text-[#141413] transition-colors whitespace-nowrap shrink-0"
-            >
-              About
-            </a>
-          </nav>
-
-          <button
-            type="button"
-            onClick={() => setIsBirthdayOpen(true)}
-            className="px-4 py-2 rounded-lg text-sm font-medium bg-[#1e3a8a] text-white hover:bg-[#172e6e] transition-colors cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e3a8a] focus-visible:ring-offset-2"
-          >
-            My Birthday
-          </button>
-        </div>
-      </header>
+      <SiteHeader
+        activeRoom={route.room}
+        onOpenBirthday={() => setIsBirthdayOpen(true)}
+        onLogoClick={() => {
+          navigate('/');
+          navigateToDate(TODAY_KEY, false);
+        }}
+      />
 
       <main id="top" className="flex-1">
+        {route.room === 'objects' && <ObjectsPage slug={route.slug} />}
+        {route.room === 'dispatches' && <DispatchesPage slug={route.slug} />}
+        {route.room === 'races' && <RacesPage slug={route.slug} />}
+        {route.room === 'blunders' && <BlundersPage slug={route.slug} />}
+        {route.room === 'daily' && <DailyChallengePage />}
+        {route.room === 'today' && (
+          <>
         {/* Hero Stage */}
         <section
           id="stage"
@@ -759,6 +742,9 @@ export default function App() {
           </div>
         </section>
 
+        {/* Cross-linked Interactive Rooms for this exact date */}
+        <RelatedPlaygroundStrip dateKey={selectedDateKey} readableDate={readableDate} />
+
         {/* Birth-year highlight (appears only after the visitor enters a birth year) */}
         {birthYearMilestone && (
           <section className="max-w-[1200px] mx-auto px-5 sm:px-8 pb-12">
@@ -992,6 +978,9 @@ export default function App() {
           </div>
         </section>
 
+        {/* Four Interactive Playground Rooms Hub */}
+        <PlaygroundHubSection />
+
         {/* Quiet Editorial About Section */}
         <section
           id="about"
@@ -1004,8 +993,8 @@ export default function App() {
               </h2>
               <p className="text-sm leading-relaxed text-[#57534e]">
                 DateGlimpse is 100% ad-free with no popups, no subscriptions, and no
-                account wall. Open the page, watch today’s 60-second story, and leave
-                knowing something unforgettable.
+                account wall. Open the page, watch today’s 60-second story, or explore
+                four interactive history rooms offline.
               </p>
             </div>
             <div className="space-y-2.5">
@@ -1020,16 +1009,18 @@ export default function App() {
             </div>
             <div className="space-y-2.5">
               <h3 className="font-serif text-2xl font-medium text-[#141413]">
-                Ready for full MP4 reels
+                All 366 days, zero API cost
               </h3>
               <p className="text-sm leading-relaxed text-[#57534e]">
-                This two-clip prototype plays multi-scene reels with ambient sound and
-                optional narration right in the browser, ready to swap in hosted MP4
-                clips from Backblaze B2 or Cloudflare R2 at any time.
+                All 366 daily vertical stories stream smoothly via Backblaze B2 and
+                Cloudflare, paired with static-JSON microhistory dominoes, verbatim
+                primary-source dispatches, data races, and interactive blueprints.
               </p>
             </div>
           </div>
         </section>
+          </>
+        )}
       </main>
 
       {/* Minimal Footer */}

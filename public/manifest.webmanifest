@@ -1,0 +1,19 @@
+{
+  "name": "DateGlimpse — Interactive History & Timeline Playground",
+  "short_name": "DateGlimpse",
+  "description": "Ad-free daily vertical history stories across 366 days, plus interactive Object Dominoes, Live Dispatches, Rise & Fall Races, Near-Misses & Flops, and a daily 60-second challenge.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#faf9f7",
+  "theme_color": "#1e3a8a",
+  "categories": ["education", "books", "entertainment"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -63,12 +63,70 @@
   animation-play-state: paused !important;
 }
 
+@keyframes dominoCascadeIn {
+  0% {
+    opacity: 0.4;
+    transform: perspective(600px) rotateX(-16deg) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(600px) rotateX(0deg) translateY(0);
+  }
+}
+
+.domino-active {
+  animation: dominoCascadeIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes hotspotPulse {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.85;
+  }
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.hotspot-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: hotspotPulse 2.1s ease-out infinite;
+}
+
+@keyframes msgSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.msg-enter {
+  animation: msgSlideIn 0.28s ease-out forwards;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .kb-zoom-in,
   .kb-pan-right,
   .kb-zoom-out {
     animation: none !important;
     transform: scale(1.02) !important;
+  }
+  .domino-active,
+  .hotspot-ring,
+  .msg-enter {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
 

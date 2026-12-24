@@ -1,0 +1,450 @@
+[
+  {
+    "slug": "nutmeg",
+    "name": "Nutmeg",
+    "icon": "nutmeg",
+    "era": "1512 – 1814",
+    "accentColor": "#9a3412",
+    "tagline": "How a kitchen spice traded away Manhattan Island.",
+    "summary": "Until the 19th century, nutmeg grew only on the tiny Banda Islands of Indonesia. Obsession over this single fragrant seed sparked naval blockades, colonial treaties, and the real-estate swap that created New York City.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1512,
+        "dateKey": "02-01",
+        "displayDate": "Feb 1",
+        "headline": "Portuguese ships reach the only nutmeg grove on Earth",
+        "detail": "Navigators following Asian spice routes reach the volcanic Banda Islands—a speck of land worth more per ounce than silver in Renaissance Europe.",
+        "impactTag": "Monopoly"
+      },
+      {
+        "step": 2,
+        "year": 1602,
+        "dateKey": "03-20",
+        "displayDate": "Mar 20",
+        "headline": "The Dutch East India Company forms to corner the spice",
+        "detail": "Founded as the world's first publicly traded megacorporation, the VOC deploys heavily armed fleets to seize Banda's nutmeg monopoly.",
+        "impactTag": "Finance"
+      },
+      {
+        "step": 3,
+        "year": 1621,
+        "dateKey": "05-08",
+        "displayDate": "May 8",
+        "headline": "Brutal conquest secures the Banda trade routes",
+        "detail": "After years of resistance, Dutch forces lock down nutmeg production on Banda and turn one English-held islet—Run—into a bitter geopolitical prize.",
+        "impactTag": "Conflict"
+      },
+      {
+        "step": 4,
+        "year": 1667,
+        "dateKey": "07-31",
+        "displayDate": "Jul 31",
+        "headline": "England trades Run Island for New Amsterdam",
+        "detail": "In the Treaty of Breda, the Dutch happily keep tiny nutmeg-rich Run and hand over a muddy North American fur outpost—renamed New York City.",
+        "impactTag": "Treaty"
+      },
+      {
+        "step": 5,
+        "year": 1814,
+        "dateKey": "08-13",
+        "displayDate": "Aug 13",
+        "headline": "Smuggled seedlings break the centuries-old monopoly",
+        "detail": "French and British botanists transplant nutmeg trees to Mauritius, Penang, and Grenada—turning an empire-maker into an everyday baking spice.",
+        "impactTag": "Everyday Life"
+      }
+    ]
+  },
+  {
+    "slug": "salt",
+    "name": "Salt",
+    "icon": "salt",
+    "era": "500 BCE – 1930",
+    "accentColor": "#1e3a8a",
+    "tagline": "The white mineral that funded Rome, sparked revolutions, and gave us 'salary.'",
+    "summary": "Before refrigeration, salt meant survival. Empires taxed it, armies marched for it, and nonviolent resistance toppled a colonial monopoly with a single handful lifted from the sea.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 400,
+        "dateKey": "04-21",
+        "displayDate": "Apr 21",
+        "headline": "Rome builds the Via Salaria—literally the 'Salt Road'",
+        "detail": "Salt pans at the mouth of the Tiber feed Rome's army and food supply, turning one mineral into the backbone of Mediterranean trade.",
+        "impactTag": "Infrastructure"
+      },
+      {
+        "step": 2,
+        "year": 1324,
+        "dateKey": "07-20",
+        "displayDate": "Jul 20",
+        "headline": "West African salt-for-gold caravans bankroll Mali",
+        "detail": "Sahara salt slabs traveled south to Timbuktu in exchange for gold dust, fueling Mansa Musa's legendary pilgrimage wealth.",
+        "impactTag": "Trade"
+      },
+      {
+        "step": 3,
+        "year": 1789,
+        "dateKey": "07-14",
+        "displayDate": "Jul 14",
+        "headline": "France's hated gabelle salt tax fuels revolution",
+        "detail": "Forced to buy heavily taxed salt from royal warehouses, furious French citizens make the gabelle one of the first taxes abolished after the Bastille falls.",
+        "impactTag": "Revolution"
+      },
+      {
+        "step": 4,
+        "year": 1825,
+        "dateKey": "10-26",
+        "displayDate": "Oct 26",
+        "headline": "The Erie Canal earns the nickname 'The Ditch Salt Built'",
+        "detail": "Taxes on salt mined near Syracuse, New York helped pay for the canal linking the Atlantic Ocean to the Great Lakes—supercharging American growth.",
+        "impactTag": "Engineering"
+      },
+      {
+        "step": 5,
+        "year": 1930,
+        "dateKey": "03-12",
+        "displayDate": "Mar 12",
+        "headline": "Gandhi's Salt March shakes the British Empire",
+        "detail": "Walking 240 miles to the Arabian Sea to pick up untaxed natural salt, Mahatma Gandhi ignited a global wave of civil disobedience toward Indian independence.",
+        "impactTag": "Independence"
+      }
+    ]
+  },
+  {
+    "slug": "glass",
+    "name": "Glass",
+    "icon": "glass",
+    "era": "1291 – 1991",
+    "accentColor": "#0f766e",
+    "tagline": "How melted sand unlocked telescopes, vaccines, and the global internet.",
+    "summary": "Clear glass didn't just brighten windows—it let humanity see stars and bacteria for the first time, sealed chemicals without reacting, and now carries nearly all internet traffic as hair-thin fibers of light.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1291,
+        "dateKey": "11-08",
+        "displayDate": "Nov 8",
+        "headline": "Venice isolates its glassmakers on Murano Island",
+        "detail": "Fearing both city fires and stolen secrets, Venice moves its master artisans to Murano, giving birth to ultra-clear cristallo glass and mirrors.",
+        "impactTag": "Craft"
+      },
+      {
+        "step": 2,
+        "year": 1609,
+        "dateKey": "08-25",
+        "displayDate": "Aug 25",
+        "headline": "Galileo aims polished glass lenses at the night sky",
+        "detail": "Within months, ground Venetian-style lenses reveal Moon craters and Jupiter's moons—shattering the belief that Earth sat at the center of everything.",
+        "impactTag": "Astronomy"
+      },
+      {
+        "step": 3,
+        "year": 1676,
+        "dateKey": "10-09",
+        "displayDate": "Oct 9",
+        "headline": "Tiny hand-ground beads reveal a hidden microbial world",
+        "detail": "Antonie van Leeuwenhoek peers through a single drop-sized lens and spots bacteria and blood cells—launching modern medicine and microbiology.",
+        "impactTag": "Science"
+      },
+      {
+        "step": 4,
+        "year": 1851,
+        "dateKey": "05-01",
+        "displayDate": "May 1",
+        "headline": "Plate glass builds London's soaring Crystal Palace",
+        "detail": "Industrial sheet glass and cast iron prove buildings can be sunlit, modular, and massive—paving the way for every glass skyscraper on Earth.",
+        "impactTag": "Architecture"
+      },
+      {
+        "step": 5,
+        "year": 1970,
+        "dateKey": "08-06",
+        "displayDate": "Aug 6",
+        "headline": "Ultra-pure silica fiber optics carry light across oceans",
+        "detail": "Corning engineers craft glass so pure that laser pulses travel miles inside it—forming the undersea backbone of the modern internet.",
+        "impactTag": "Internet"
+      }
+    ]
+  },
+  {
+    "slug": "shipping-container",
+    "name": "Shipping Container",
+    "icon": "container",
+    "era": "1956 – Present",
+    "accentColor": "#1d4ed8",
+    "tagline": "The unglamorous steel box that quietly built the global economy.",
+    "summary": "Before 1956, loading a cargo ship took swarms of dockworkers days of backbreaking lifting. One trucker's standardized 40-foot steel box slashed shipping costs by over 90% and reshaped every coastline on Earth.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1956,
+        "dateKey": "04-26",
+        "displayDate": "Apr 26",
+        "headline": "Fifty-eight steel boxes sail from Newark to Houston",
+        "detail": "Entrepreneur Malcom McLean launches the SS Ideal X, proving cargo can move straight from truck to ship without ever unpacking a single crate.",
+        "impactTag": "Logistics"
+      },
+      {
+        "step": 2,
+        "year": 1966,
+        "dateKey": "04-23",
+        "displayDate": "Apr 23",
+        "headline": "First transatlantic container ship docks in Europe",
+        "detail": "When the SS Fairland arrives in Rotterdam, dock times collapse from over a week to hours—making ocean freight faster than ever imagined.",
+        "impactTag": "Trade"
+      },
+      {
+        "step": 3,
+        "year": 1968,
+        "dateKey": "01-15",
+        "displayDate": "Jan 15",
+        "headline": "ISO locks in universal corner-casting dimensions",
+        "detail": "Standardized twist-locks mean the exact same box fits cranes, trains, ships, and flatbed trucks in Tokyo, Lagos, Los Angeles, and Rotterdam.",
+        "impactTag": "Standard"
+      },
+      {
+        "step": 4,
+        "year": 1978,
+        "dateKey": "12-18",
+        "displayDate": "Dec 18",
+        "headline": "China's opening connects factories to global ports",
+        "detail": "With freight costs reduced to pennies per item, manufacturing disperses across continents—fueling decades of rapid urbanization and lower consumer prices.",
+        "impactTag": "Globalization"
+      },
+      {
+        "step": 5,
+        "year": 2021,
+        "dateKey": "03-23",
+        "displayDate": "Mar 23",
+        "headline": "One stuck container ship freezes 12% of world trade",
+        "detail": "When the Ever Given wedges sideways in the Suez Canal for six days, the entire planet sees how deeply modern life depends on standardized steel boxes.",
+        "impactTag": "Modern Life"
+      }
+    ]
+  },
+  {
+    "slug": "bicycle",
+    "name": "Bicycle",
+    "icon": "bicycle",
+    "era": "1817 – 1903",
+    "accentColor": "#047857",
+    "tagline": "How a two-wheeled craze paved America's highways and built the first airplane.",
+    "summary": "The bicycle didn't just democratize personal mobility—it drove the push for smooth paved roads, propelled women's independence, and literally funded and engineered the Wright Flyer.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1815,
+        "dateKey": "04-10",
+        "displayDate": "Apr 10",
+        "headline": "A volcano's 'Year Without a Summer' starves horses",
+        "detail": "Mount Tambora erupts in Indonesia, sending ash across the globe. Crop failures kill horses—sparking Karl von Drais to invent a horseless wooden running machine.",
+        "impactTag": "Climate Trigger"
+      },
+      {
+        "step": 2,
+        "year": 1885,
+        "dateKey": "01-12",
+        "displayDate": "Jan 12",
+        "headline": "The 'safety bicycle' introduces chain drive and equal wheels",
+        "detail": "John Kemp Starley replaces towering penny-farthings with a low, stable frame—suddenly millions of everyday riders can balance safely.",
+        "impactTag": "Design"
+      },
+      {
+        "step": 3,
+        "year": 1888,
+        "dateKey": "12-07",
+        "displayDate": "Dec 7",
+        "headline": "Pneumatic rubber tires smooth the ride—and spark road paving",
+        "detail": "John Boyd Dunlop's air-filled tires turn cyclists into a political lobby demanding asphalt roads decades before the Model T arrives.",
+        "impactTag": "Infrastructure"
+      },
+      {
+        "step": 4,
+        "year": 1896,
+        "dateKey": "02-02",
+        "displayDate": "Feb 2",
+        "headline": "Susan B. Anthony hails the bike as an emancipation engine",
+        "detail": "Freedom to travel unchaperoned reshaped Victorian fashion (goodbye corsets, hello bloomers) and powered the women's suffrage movement.",
+        "impactTag": "Society"
+      },
+      {
+        "step": 5,
+        "year": 1903,
+        "dateKey": "12-17",
+        "displayDate": "Dec 17",
+        "headline": "Two bicycle mechanics launch the first powered airplane",
+        "detail": "Orville and Wilbur Wright funded their experiments from a Dayton bike shop—applying lightweight tubing, chain drives, and balancing physics at Kitty Hawk.",
+        "impactTag": "Aviation"
+      }
+    ]
+  },
+  {
+    "slug": "coffee",
+    "name": "Coffee",
+    "icon": "coffee",
+    "era": "1555 – 1773",
+    "accentColor": "#78350f",
+    "tagline": "The caffeinated brew that replaced morning ale and birthed modern finance.",
+    "summary": "When coffee arrived in Europe, people shifted from sipping weak beer at breakfast to crowding 'penny universities' fueled by caffeine—incubating newspapers, insurance markets, and political revolutions.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1555,
+        "dateKey": "01-15",
+        "displayDate": "Jan 15",
+        "headline": "First public coffeehouses open in Constantinople",
+        "detail": "Spread from Ethiopian highlands through Yemeni Sufi monasteries, Ottoman coffeehouses emerge as vibrant civic hubs for poetry, chess, and debate.",
+        "impactTag": "Culture"
+      },
+      {
+        "step": 2,
+        "year": 1652,
+        "dateKey": "05-06",
+        "displayDate": "May 6",
+        "headline": "London's 'penny universities' spark the Enlightenment",
+        "detail": "For a penny a cup, merchants, sailors, and scientists like Isaac Newton debated ideas soberly—turning coffeehouses into early newsrooms.",
+        "impactTag": "Ideas"
+      },
+      {
+        "step": 3,
+        "year": 1688,
+        "dateKey": "02-18",
+        "displayDate": "Feb 18",
+        "headline": "Lloyd's of London begins inside Edward Lloyd's coffee shop",
+        "detail": "Ship captains and underwriters traded maritime news over espresso-strong brews, creating the modern global insurance and shipping-intelligence market.",
+        "impactTag": "Finance"
+      },
+      {
+        "step": 4,
+        "year": 1773,
+        "dateKey": "12-16",
+        "displayDate": "Dec 16",
+        "headline": "The Boston Tea Party flips America toward coffee",
+        "detail": "After colonists dumped taxed British tea into Boston Harbor, drinking coffee became a badge of patriotic rebellion—a habit that never faded.",
+        "impactTag": "Politics"
+      },
+      {
+        "step": 5,
+        "year": 1971,
+        "dateKey": "03-30",
+        "displayDate": "Mar 30",
+        "headline": "Seattle's Pike Place Market opens the first Starbucks",
+        "detail": "Italian café culture returns via the Pacific Northwest, transforming coffee into a global third-place ritual worth billions daily.",
+        "impactTag": "Modern Ritual"
+      }
+    ]
+  },
+  {
+    "slug": "pizza",
+    "name": "Pizza",
+    "icon": "pizza",
+    "era": "1522 – 1945",
+    "accentColor": "#b91c1c",
+    "tagline": "How a poisoned-looking New World fruit turned street flatbread into global cuisine.",
+    "summary": "Europeans once feared tomatoes were toxic. When Naples' working poor dared to spoon them onto hot dough, they invented the ultimate migration food—which conquered the planet after World War II.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1522,
+        "dateKey": "05-12",
+        "displayDate": "May 12",
+        "headline": "Spanish galleons bring wild tomatoes from the Andes",
+        "detail": "For nearly two centuries, wealthy Europeans treated the red fruit as decorative—because pewter plates leached lead when touched by acidic tomato juice.",
+        "impactTag": "Botany"
+      },
+      {
+        "step": 2,
+        "year": 1889,
+        "dateKey": "06-11",
+        "displayDate": "Jun 11",
+        "headline": "Queen Margherita visits Naples and approves the flag pie",
+        "detail": "Baker Raffaele Esposito pairs red tomato, white mozzarella, and green basil—honoring unified Italy's tricolor and giving Pizza Margherita its name.",
+        "impactTag": "Cuisine"
+      },
+      {
+        "step": 3,
+        "year": 1905,
+        "dateKey": "10-25",
+        "displayDate": "Oct 25",
+        "headline": "Lombardi's receives America's first pizzeria license",
+        "detail": "Italian immigrants in New York's Little Italy adapt coal-fired brick ovens to serve affordable slices to factory workers across Manhattan.",
+        "impactTag": "Migration"
+      },
+      {
+        "step": 4,
+        "year": 1943,
+        "dateKey": "09-09",
+        "displayDate": "Sep 9",
+        "headline": "Allied GIs stationed in Italy fall in love with pizza",
+        "detail": "Soldiers returning home from Naples and Rome create sudden nationwide demand—pushing pizza far beyond immigrant neighborhoods.",
+        "impactTag": "Pop Culture"
+      },
+      {
+        "step": 5,
+        "year": 1960,
+        "dateKey": "12-09",
+        "displayDate": "Dec 9",
+        "headline": "Corrugated pizza boxes unlock global delivery culture",
+        "detail": "Steam-vented cardboard engineering keeps crusts crisp on the move, helping turn one Neapolitan street food into a 5-billion-pie-a-year industry.",
+        "impactTag": "Everyday Life"
+      }
+    ]
+  },
+  {
+    "slug": "denim",
+    "name": "Denim",
+    "icon": "denim",
+    "era": "1849 – 1989",
+    "accentColor": "#1e40af",
+    "tagline": "How Gold Rush rivet pants became the uniform of rebellion and the Cold War.",
+    "summary": "Invented so miners wouldn't rip their pockets hauling quartz ore, blue jeans crossed over into Hollywood rebellion, youth counterculture, and even helped signal the end of Eastern Bloc conformity.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1849,
+        "dateKey": "01-24",
+        "displayDate": "Jan 24",
+        "headline": "The California Gold Rush demands indestructible workwear",
+        "detail": "Tens of thousands of prospectors scramble into rugged mountain camps where wool trousers shred in weeks.",
+        "impactTag": "Frontier"
+      },
+      {
+        "step": 2,
+        "year": 1873,
+        "dateKey": "05-20",
+        "displayDate": "May 20",
+        "headline": "Jacob Davis and Levi Strauss patent copper-riveted jeans",
+        "detail": "Adding tiny brass-toned copper rivets at pocket corners stops seams from tearing—creating the world's most iconic garment patent (#139,121).",
+        "impactTag": "Patent"
+      },
+      {
+        "step": 3,
+        "year": 1939,
+        "dateKey": "03-03",
+        "displayDate": "Mar 3",
+        "headline": "Hollywood Westerns recast work pants as heroic fashion",
+        "detail": "John Wayne in Stagecoach turns indigo denim into an aspirational symbol of rugged American independence.",
+        "impactTag": "Cinema"
+      },
+      {
+        "step": 4,
+        "year": 1955,
+        "dateKey": "10-27",
+        "displayDate": "Oct 27",
+        "headline": "James Dean transforms jeans into teen rebellion",
+        "detail": "Rebel Without a Cause sparks school dress-code bans nationwide—instantly making blue jeans the must-have uniform of youth culture.",
+        "impactTag": "Culture"
+      },
+      {
+        "step": 5,
+        "year": 1989,
+        "dateKey": "11-09",
+        "displayDate": "Nov 9",
+        "headline": "Crowds climb the Berlin Wall wearing faded denim",
+        "detail": "Once smuggled behind the Iron Curtain at steep black-market prices, blue jeans became a quiet symbol of everyday freedom as Europe reopened.",
+        "impactTag": "Freedom"
+      }
+    ]
+  }
+]

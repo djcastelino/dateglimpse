@@ -1,0 +1,41 @@
+# DateGlimpse
+
+> Ad-free, no-login, no-paywall interactive History & Timeline Playground covering all 366 calendar days (including Feb 29), microhistory domino chains, primary-source dispatches, animated historical data races, and interactive engineering blunder diagrams.
+
+## Core Archive
+- [Today & 366-Day Calendar](https://dateglimpse.com/): Daily under-60-second vertical story videos and curated Wikipedia historical events for every date of the year (`/?date=MM-DD`).
+- [Live Video Catalog JSON](https://videos.dateglimpse.com/catalog.json): Structured metadata for 365 daily vertical MP4 stories (+ handcrafted Dec 19).
+- [Daily 60-Second Challenge](https://dateglimpse.com/daily): Rotating Mon-Sun quiz across all four interactive rooms with local streak tracking.
+
+## 1. Object Dominoes (Microhistory & Butterfly Effects)
+- [Nutmeg](https://dateglimpse.com/objects/nutmeg): How a kitchen spice traded away Manhattan Island.
+- [Salt](https://dateglimpse.com/objects/salt): The white mineral that funded Rome, sparked revolutions, and gave us 'salary.'
+- [Glass](https://dateglimpse.com/objects/glass): How melted sand unlocked telescopes, vaccines, and the global internet.
+- [Shipping Container](https://dateglimpse.com/objects/shipping-container): The unglamorous steel box that quietly built the global economy.
+- [Bicycle](https://dateglimpse.com/objects/bicycle): How a two-wheeled craze paved America's highways and built the first airplane.
+- [Coffee](https://dateglimpse.com/objects/coffee): The caffeinated brew that replaced morning ale and birthed modern finance.
+- [Pizza](https://dateglimpse.com/objects/pizza): How a poisoned-looking New World fruit turned street flatbread into global cuisine.
+- [Denim](https://dateglimpse.com/objects/denim): How Gold Rush rivet pants became the uniform of rebellion and the Cold War.
+
+## 2. Live Dispatches (Primary-Source Inbox Replay)
+- [RMS Titanic Marconi Wireless Log (April 14–15, 1912)](https://dateglimpse.com/dispatches/titanic-marconi): Verbatim distress signals tapped across the freezing North Atlantic as radio operators summoned help through the night.
+- [Apollo 11 Final Lunar Descent (July 20, 1969)](https://dateglimpse.com/dispatches/apollo-11-landing): The final breathless minutes of the Sea of Tranquility landing—computer alarms, dwindling fuel, and the call heard worldwide.
+- [Pliny's Mount Vesuvius Letter (August 24, 79 AD)](https://dateglimpse.com/dispatches/pliny-vesuvius): The oldest surviving eyewitness account of a volcanic eruption, written by a 17-year-old nephew watching the sky collapse over Pompeii.
+- [The Zimmermann Telegram (January 16, 1917)](https://dateglimpse.com/dispatches/zimmermann-telegram): The secret German cable offering Mexico parts of the United States—intercepted, cracked, and leaked straight into America's front pages.
+
+## 3. Rise & Fall Races (Interactive Historical Data Races)
+- [Largest Cities on Earth](https://dateglimpse.com/races/largest-cities): From Babylon and Rome to Tokyo and Delhi—3,000 years of urban rise and collapse.
+- [Tallest Structures Ever Built](https://dateglimpse.com/races/tallest-structures): From limestone pyramids held up by brute gravity to slender steel needles piercing the clouds.
+- [Fastest Human Travel Speeds](https://dateglimpse.com/races/fastest-travel): How humanity leaped from 5 km/h walking speed to 39,897 km/h returning from the Moon.
+- [Largest Empires by World Population Share](https://dateglimpse.com/races/largest-empires): Which empires governed the biggest slice of all living humans on Earth?
+
+## 4. Near-Misses & Flops (Spot the Fatal Flaw Museum)
+- [NASA Mars Climate Orbiter (1999)](https://dateglimpse.com/blunders/mars-climate-orbiter): A $327 million spacecraft vanished because one team wrote pounds instead of newtons.
+- [Submarine B-59 Nuclear Near-Miss (1962)](https://dateglimpse.com/blunders/vasili-arkhipov-b59): One calm naval officer vetoed a nuclear torpedo at the peak of the Cuban Missile Crisis.
+- [Swedish Warship Vasa (1628)](https://dateglimpse.com/blunders/warship-vasa): Sweden's proudest warship sank 1,300 meters from shore on its very first breeze.
+- [Kodak's Buried 1975 Digital Camera (1975)](https://dateglimpse.com/blunders/kodak-digital-camera): Kodak invented the digital camera—then locked it in a drawer to protect film.
+
+## About
+- Cost: 100% free, zero ads, zero logins, zero trackers (privacy-first analytics only).
+- Offline: Progressive Web App (PWA) with static JSON datasets and Web Audio SFX.
+- Sister project: [Glancepedia](https://glancepedia.com)

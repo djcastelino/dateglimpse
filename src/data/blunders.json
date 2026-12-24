@@ -1,0 +1,222 @@
+[
+  {
+    "slug": "mars-climate-orbiter",
+    "title": "NASA Mars Climate Orbiter",
+    "dateKey": "09-23",
+    "displayDate": "September 23, 1999",
+    "year": 1999,
+    "tagline": "A $327 million spacecraft vanished because one team wrote pounds instead of newtons.",
+    "disasterScore": 88,
+    "disasterLabel": "Catastrophic Loss · $327.6M",
+    "diagramType": "orbiter",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$327.6M lost · 0 casualties",
+    "fatalFlawSummary": "Lockheed Martin's ground software sent thruster impulse data in imperial pound-force seconds (lbf·s), while NASA's navigation team expected metric newton-seconds (N·s)—a 4.45× mismatch that pushed the probe 100 miles too low into Mars's atmosphere.",
+    "whatHappened": "After a flawless 9-month cruise to Mars, the orbiter skimmed just 57 km above the Martian surface instead of 226 km. Atmospheric friction tore the spacecraft apart and left its sister Mars Polar Lander without a relay.",
+    "whatAlmostHappened": "Had a single automated unit-check line caught the 4.45× conversion factor during its 4 trajectory-correction burns, the probe would have orbited Mars for years—mapping polar ice and relaying early rover science a decade sooner.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter",
+    "hotspots": [
+      {
+        "id": "mco-solar",
+        "x": 140,
+        "y": 175,
+        "r": 28,
+        "label": "Solar Array Wing",
+        "isFatalFlaw": false,
+        "feedback": "Good guess, but the 5.5-meter solar wing worked cleanly throughout the 9-month cruise. Look closer at how Earth calculated its tiny nudges."
+      },
+      {
+        "id": "mco-dish",
+        "x": 310,
+        "y": 95,
+        "r": 26,
+        "label": "High-Gain Antenna",
+        "isFatalFlaw": false,
+        "feedback": "The radio dish delivered crystal-clear telemetry right up until Mars blocked the signal. The bug wasn't hardware—it was a number sent from Earth."
+      },
+      {
+        "id": "mco-camera",
+        "x": 315,
+        "y": 270,
+        "r": 25,
+        "label": "Climate Sounder Optics",
+        "isFatalFlaw": false,
+        "feedback": "The science instruments were completely healthy and calibrated. Keep hunting for the mismatch between ground control and the spacecraft."
+      },
+      {
+        "id": "mco-units",
+        "x": 475,
+        "y": 236,
+        "r": 28,
+        "label": "Ground Thruster Software (lbf·s vs N·s)",
+        "isFatalFlaw": true,
+        "feedback": "Bingo! You found the 4.45× unit error. Ground software exported imperial pound-force seconds instead of metric newton-seconds—quietly nudging the probe 170 km too deep into Mars."
+      }
+    ]
+  },
+  {
+    "slug": "vasili-arkhipov-b59",
+    "title": "Submarine B-59 Nuclear Near-Miss",
+    "dateKey": "10-27",
+    "displayDate": "October 27, 1962",
+    "year": 1962,
+    "tagline": "One calm naval officer vetoed a nuclear torpedo at the peak of the Cuban Missile Crisis.",
+    "disasterScore": 100,
+    "disasterLabel": "Civilization Near-Miss · 100/100",
+    "diagramType": "submarine",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "15-kiloton warhead held back",
+    "fatalFlawSummary": "Depth-charged blindly under the Atlantic and cut off from Moscow for days, two of the submarine's three senior officers believed World War III had begun and voted to fire a nuclear torpedo. Unlike other subs, B-59 required unanimous consent from all three—and flotilla commander Vasili Arkhipov said no.",
+    "whatHappened": "In 115°F battery-room heat, running low on oxygen, Arkhipov persuaded Captain Savitsky to surface and await orders instead of firing. Both sides backed down within hours, ending the crisis peacefully.",
+    "whatAlmostHappened": "Had Arkhipov not been assigned aboard B-59 by coincidence, a two-officer launch rule would have fired a Hiroshima-sized nuclear torpedo at the U.S. destroyer USS Beale—almost certainly triggering full global nuclear escalation.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Vasili_Arkhipov",
+    "hotspots": [
+      {
+        "id": "b59-battery",
+        "x": 150,
+        "y": 215,
+        "r": 27,
+        "label": "Failing Battery Compartment",
+        "isFatalFlaw": false,
+        "feedback": "Batteries were dangerously depleted and CO₂ was rising fast, pushing tempers to the brink—but that's not the exact switch that stopped World War III."
+      },
+      {
+        "id": "b59-radio",
+        "x": 295,
+        "y": 115,
+        "r": 25,
+        "label": "Severed Radio Mast",
+        "isFatalFlaw": false,
+        "feedback": "Diving too deep cut off Moscow radio for days, fueling panic—keep looking for the decision point inside the torpedo command room."
+      },
+      {
+        "id": "b59-tube",
+        "x": 495,
+        "y": 210,
+        "r": 28,
+        "label": "T-5 Nuclear Torpedo Tube",
+        "isFatalFlaw": false,
+        "feedback": "The 15-kiloton warhead was loaded and ready—but what exact safeguard prevented it from being launched?"
+      },
+      {
+        "id": "b59-veto",
+        "x": 385,
+        "y": 205,
+        "r": 32,
+        "label": "3-Officer Unanimous Veto Console",
+        "isFatalFlaw": true,
+        "feedback": "Spot on! Because Vasili Arkhipov happened to be aboard as flotilla chief, launch required 3-of-3 agreement instead of 2-of-2. His single 'NO' likely saved hundreds of millions of lives."
+      }
+    ]
+  },
+  {
+    "slug": "warship-vasa",
+    "title": "Swedish Warship Vasa",
+    "dateKey": "08-10",
+    "displayDate": "August 10, 1628",
+    "year": 1628,
+    "tagline": "Sweden's proudest warship sank 1,300 meters from shore on its very first breeze.",
+    "disasterScore": 82,
+    "disasterLabel": "Engineering Catastrophe · 1,300m Voyage",
+    "diagramType": "warship",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "30 drowned · Sailed 20 minutes",
+    "fatalFlawSummary": "King Gustavus Adolphus demanded a second full deck of heavy bronze 24-pound cannons halfway through construction—leaving Vasa fatally top-heavy with far too little hull width or stone ballast below the waterline.",
+    "whatHappened": "Before cheering Stockholm crowds, a light gust heeled Vasa over, flooding its open lower gunports. Within minutes, the gilded flagship settled upright in icy harbor mud—where low-oxygen water preserved it intact for 333 years.",
+    "whatAlmostHappened": "Shipbuilders actually failed a stability test (30 sailors running side to side nearly capsized her at the dock), yet nobody dared tell the king. Raised in 1961, Vasa is now Scandinavia's most-visited museum.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Vasa_(ship)",
+    "hotspots": [
+      {
+        "id": "vasa-sails",
+        "x": 295,
+        "y": 78,
+        "r": 27,
+        "label": "Tall Mainmast & Sails",
+        "isFatalFlaw": false,
+        "feedback": "Only four of ten sails were even unfurled in a gentle breeze! Look lower at why the hull couldn't right itself once it tilted."
+      },
+      {
+        "id": "vasa-sculpt",
+        "x": 465,
+        "y": 155,
+        "r": 25,
+        "label": "Gilded Stern Carvings",
+        "isFatalFlaw": false,
+        "feedback": "Hundreds of carved oak statues looked extravagant, adding some weight—but the real center-of-gravity killer sat squarely inside the hull."
+      },
+      {
+        "id": "vasa-ports",
+        "x": 165,
+        "y": 215,
+        "r": 25,
+        "label": "Lower Gunports",
+        "isFatalFlaw": false,
+        "feedback": "Water did pour through the open gunports—but only because a deeper flaw made the ship heel far past its safe angle."
+      },
+      {
+        "id": "vasa-ballast",
+        "x": 300,
+        "y": 268,
+        "r": 32,
+        "label": "Shallow Ballast Under Double Gun Deck",
+        "isFatalFlaw": true,
+        "feedback": "Nailed it! King Gustavus added a second deck of massive bronze cannons without widening the hull or room for ballast stones—making Vasa mathematically doomed to capsize."
+      }
+    ]
+  },
+  {
+    "slug": "kodak-digital-camera",
+    "title": "Kodak's Buried 1975 Digital Camera",
+    "dateKey": "12-12",
+    "displayDate": "December 12, 1975",
+    "year": 1975,
+    "tagline": "Kodak invented the digital camera—then locked it in a drawer to protect film.",
+    "disasterScore": 76,
+    "disasterLabel": "Strategic Blind Spot · Bankruptcy 2012",
+    "diagramType": "camera",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$30B peak value erased",
+    "fatalFlawSummary": "Engineer Steve Sasson built the world's first portable digital camera in 1975. When he pitched a filmless future, executives famously replied: 'That's cute—but don't tell anyone about it,' refusing to cannibalize lucrative film and paper sales.",
+    "whatHappened": "Kodak held foundational digital-imaging patents worth billions, yet hesitated for decades to pivot away from chemical film. By the time smartphones made digital photos free, Kodak filed for Chapter 11 bankruptcy in January 2012.",
+    "whatAlmostHappened": "With a 15-year head start, Kodak could have invented Instagram and owned global photo sharing—turning a 130-year-old film giant into the dominant software-and-imaging titan of the 21st century.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Steven_Sasson",
+    "hotspots": [
+      {
+        "id": "kod-cassette",
+        "x": 165,
+        "y": 225,
+        "r": 27,
+        "label": "Cassette Tape Recorder",
+        "isFatalFlaw": false,
+        "feedback": "Saving one grainy black-and-white photo took 23 seconds on cassette tape—clunky, yes, yet Sasson accurately predicted memory chips would shrink by 1995."
+      },
+      {
+        "id": "kod-lens",
+        "x": 275,
+        "y": 150,
+        "r": 26,
+        "label": "Movie Camera Lens",
+        "isFatalFlaw": false,
+        "feedback": "Borrowing a spare Super 8 lens was actually brilliant prototyping—it worked immediately. The fatal flaw happened in the boardroom, not the lab."
+      },
+      {
+        "id": "kod-sensor",
+        "x": 385,
+        "y": 155,
+        "r": 25,
+        "label": "0.01 MP CCD Sensor",
+        "isFatalFlaw": false,
+        "feedback": "Tiny resolution in 1975, sure—but it proved filmless photography worked decades ahead of the market."
+      },
+      {
+        "id": "kod-memo",
+        "x": 455,
+        "y": 255,
+        "r": 32,
+        "label": "Executive 'Protect Film' Veto",
+        "isFatalFlaw": true,
+        "feedback": "Exact hit! Kodak didn't fail at engineering—it built the future first, then shelved it for fear of hurting 70%-margin film rolls. Classic innovator's dilemma."
+      }
+    ]
+  }
+]
