@@ -1,15 +1,7 @@
 import {useEffect, useState} from 'react';
-import {AppRoute, RoomId} from '../types/playground';
+import {AppRoute} from '../types/playground';
 import {trackEvent} from './analytics';
-
-const ROOM_TITLES: Record<RoomId, string> = {
-  today: 'DateGlimpse — Interactive History & Timeline Playground',
-  objects: 'Object Dominoes — Everyday Things That Changed History | DateGlimpse',
-  dispatches: 'Live Dispatches — Primary-Source Archive Replays | DateGlimpse',
-  races: 'Rise & Fall Races — Animated Historical Data | DateGlimpse',
-  blunders: 'Near-Misses & Flops — Spot the Fatal Flaw | DateGlimpse',
-  daily: 'Daily 60-Second History Challenge | DateGlimpse',
-};
+import {syncRouteSeo} from './seo';
 
 export function parseLocation(pathname: string, search: string): AppRoute {
   const clean = pathname.replace(/\/+$/, '') || '/';
@@ -43,7 +35,7 @@ export function navigate(to: string, options?: {replace?: boolean; preserveScrol
   }
 
   const parsed = parseLocation(window.location.pathname, window.location.search);
-  document.title = ROOM_TITLES[parsed.room];
+  syncRouteSeo(parsed);
   window.dispatchEvent(new Event('dateglimpse:navigate'));
   trackEvent('route_view', {room: parsed.room, slug: parsed.slug ?? 'index'});
 
@@ -62,10 +54,10 @@ export function useRoute(): AppRoute {
   useEffect(() => {
     const sync = () => {
       const next = parseLocation(window.location.pathname, window.location.search);
-      document.title = ROOM_TITLES[next.room];
+      syncRouteSeo(next);
       setRoute(next);
     };
-    document.title = ROOM_TITLES[route.room];
+    syncRouteSeo(parseLocation(window.location.pathname, window.location.search));
     window.addEventListener('popstate', sync);
     window.addEventListener('dateglimpse:navigate', sync);
     return () => {
