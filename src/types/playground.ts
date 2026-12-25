@@ -20,7 +20,8 @@ export interface DominoStep {
 export interface ObjectDominoStory {
   slug: string;
   name: string;
-  icon: 'nutmeg' | 'salt' | 'glass' | 'container' | 'bicycle' | 'coffee' | 'pizza' | 'denim';
+  icon: string;
+  theme?: string;
   era: string;
   accentColor: string;
   tagline: string;
@@ -76,6 +77,7 @@ export interface HistoricalRace {
   slug: string;
   title: string;
   subtitle: string;
+  category?: string;
   unit: string;
   unitShort: string;
   startYear: number;
@@ -86,6 +88,26 @@ export interface HistoricalRace {
 }
 
 /* ---------- Room 4: Near-Misses & Flops ---------- */
+export type BlunderDiagramType =
+  | 'orbiter'
+  | 'submarine'
+  | 'warship'
+  | 'camera'
+  | 'telescope'
+  | 'bridge'
+  | 'tower'
+  | 'spacecraft'
+  | 'radar'
+  | 'storefront'
+  | 'tank'
+  | 'shuttle'
+  | 'aircraft'
+  | 'reactor'
+  | 'ship'
+  | 'rocket'
+  | 'dam'
+  | 'server';
+
 export interface BlunderHotspot {
   id: string;
   x: number;
@@ -102,10 +124,11 @@ export interface BlunderCase {
   dateKey: string;
   displayDate: string;
   year: number;
+  category?: string;
   tagline: string;
   disasterScore: number;
   disasterLabel: string;
-  diagramType: 'orbiter' | 'submarine' | 'warship' | 'camera';
+  diagramType: BlunderDiagramType;
   blueprintViewBox: string;
   costStat: string;
   whatHappened: string;

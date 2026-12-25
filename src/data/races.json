@@ -7,128 +7,463 @@
     "unitShort": "M",
     "startYear": -1000,
     "endYear": 2026,
-    "relatedDateKeys": ["04-21", "09-01", "11-08", "06-09"],
+    "relatedDateKeys": [
+      "04-21",
+      "09-01",
+      "11-08",
+      "06-09"
+    ],
     "sourceCredit": "Chandler (1987), Modelski (2003), UN World Urbanization Prospects",
     "frames": [
       {
         "year": -1000,
         "label": "1000 BCE",
         "entries": [
-          { "id": "thebes", "label": "Thebes (Egypt)", "value": 0.12, "color": "#b45309", "note": "Capital of Egypt's New Kingdom during monumental temple building at Karnak." },
-          { "id": "babylon", "label": "Babylon", "value": 0.10, "color": "#1e3a8a", "note": "Ferried grain across the Euphrates, anchoring Mesopotamian trade." },
-          { "id": "luoyang", "label": "Luoyang (Zhou)", "value": 0.08, "color": "#991b1b", "note": "Eastern anchor of China's early Zhou dynasty court." },
-          { "id": "memphis", "label": "Memphis (Egypt)", "value": 0.07, "color": "#0f766e", "note": "Strategic Delta hub linking Upper and Lower Egypt." },
-          { "id": "nineveh", "label": "Nineveh", "value": 0.05, "color": "#57534e", "note": "Rising Assyrian stronghold along the upper Tigris." }
+          {
+            "id": "thebes",
+            "label": "Thebes (Egypt)",
+            "value": 0.12,
+            "color": "#b45309",
+            "note": "Capital of Egypt's New Kingdom during monumental temple building at Karnak."
+          },
+          {
+            "id": "babylon",
+            "label": "Babylon",
+            "value": 0.1,
+            "color": "#1e3a8a",
+            "note": "Ferried grain across the Euphrates, anchoring Mesopotamian trade."
+          },
+          {
+            "id": "luoyang",
+            "label": "Luoyang (Zhou)",
+            "value": 0.08,
+            "color": "#991b1b",
+            "note": "Eastern anchor of China's early Zhou dynasty court."
+          },
+          {
+            "id": "memphis",
+            "label": "Memphis (Egypt)",
+            "value": 0.07,
+            "color": "#0f766e",
+            "note": "Strategic Delta hub linking Upper and Lower Egypt."
+          },
+          {
+            "id": "nineveh",
+            "label": "Nineveh",
+            "value": 0.05,
+            "color": "#57534e",
+            "note": "Rising Assyrian stronghold along the upper Tigris."
+          }
         ]
       },
       {
         "year": -500,
         "label": "500 BCE",
         "entries": [
-          { "id": "babylon", "label": "Babylon", "value": 0.20, "color": "#1e3a8a", "note": "First metropolis thought to cross 200,000 residents under Persian rule." },
-          { "id": "linzi", "label": "Linzi (Qi)", "value": 0.18, "color": "#991b1b", "note": "Booming Warring States capital famed for bronze smithing and textiles." },
-          { "id": "susa", "label": "Susa (Persia)", "value": 0.15, "color": "#b45309", "note": "Connected by the Persian Royal Road across 1,600 miles." },
-          { "id": "athens", "label": "Athens", "value": 0.14, "color": "#0f766e", "note": "Silver mines and Aegean shipping powered classical Greek democracy." },
-          { "id": "memphis", "label": "Memphis (Egypt)", "value": 0.10, "color": "#57534e", "note": "Thrived as a cosmopolitan crossroad for Persian and Greek merchants." }
+          {
+            "id": "babylon",
+            "label": "Babylon",
+            "value": 0.2,
+            "color": "#1e3a8a",
+            "note": "First metropolis thought to cross 200,000 residents under Persian rule."
+          },
+          {
+            "id": "linzi",
+            "label": "Linzi (Qi)",
+            "value": 0.18,
+            "color": "#991b1b",
+            "note": "Booming Warring States capital famed for bronze smithing and textiles."
+          },
+          {
+            "id": "susa",
+            "label": "Susa (Persia)",
+            "value": 0.15,
+            "color": "#b45309",
+            "note": "Connected by the Persian Royal Road across 1,600 miles."
+          },
+          {
+            "id": "athens",
+            "label": "Athens",
+            "value": 0.14,
+            "color": "#0f766e",
+            "note": "Silver mines and Aegean shipping powered classical Greek democracy."
+          },
+          {
+            "id": "memphis",
+            "label": "Memphis (Egypt)",
+            "value": 0.1,
+            "color": "#57534e",
+            "note": "Thrived as a cosmopolitan crossroad for Persian and Greek merchants."
+          }
         ]
       },
       {
         "year": 100,
         "label": "100 CE",
         "entries": [
-          { "id": "rome", "label": "Rome", "value": 1.0, "color": "#991b1b", "note": "First city to hit 1 million people—fed by aqueducts and Egyptian grain fleets." },
-          { "id": "luoyang", "label": "Luoyang (Han)", "value": 0.42, "color": "#b45309", "note": "Eastern Han capital anchoring the thriving Silk Road." },
-          { "id": "alexandria", "label": "Alexandria", "value": 0.40, "color": "#1e3a8a", "note": "Roman Empire's second city—home to its great port and scholarly network." },
-          { "id": "seleucia", "label": "Seleucia", "value": 0.25, "color": "#0f766e", "note": "Major Parthian gateway between Rome and Central Asia." },
-          { "id": "antioch", "label": "Antioch", "value": 0.22, "color": "#57534e", "note": "Wealthy Levantine metropolis linking Mediterranean and caravan trade." }
+          {
+            "id": "rome",
+            "label": "Rome",
+            "value": 1.0,
+            "color": "#991b1b",
+            "note": "First city to hit 1 million people—fed by aqueducts and Egyptian grain fleets."
+          },
+          {
+            "id": "luoyang",
+            "label": "Luoyang (Han)",
+            "value": 0.42,
+            "color": "#b45309",
+            "note": "Eastern Han capital anchoring the thriving Silk Road."
+          },
+          {
+            "id": "alexandria",
+            "label": "Alexandria",
+            "value": 0.4,
+            "color": "#1e3a8a",
+            "note": "Roman Empire's second city—home to its great port and scholarly network."
+          },
+          {
+            "id": "seleucia",
+            "label": "Seleucia",
+            "value": 0.25,
+            "color": "#0f766e",
+            "note": "Major Parthian gateway between Rome and Central Asia."
+          },
+          {
+            "id": "antioch",
+            "label": "Antioch",
+            "value": 0.22,
+            "color": "#57534e",
+            "note": "Wealthy Levantine metropolis linking Mediterranean and caravan trade."
+          }
         ]
       },
       {
         "year": 800,
         "label": "800 CE",
         "entries": [
-          { "id": "baghdad", "label": "Baghdad", "value": 0.70, "color": "#0f766e", "note": "Abbasid Round City surged during the Islamic Golden Age and House of Wisdom." },
-          { "id": "changan", "label": "Chang'an (Xi'an)", "value": 0.65, "color": "#991b1b", "note": "Planned Tang grid city of markets, embassies, and Silk Road travelers." },
-          { "id": "constantinople", "label": "Constantinople", "value": 0.25, "color": "#1e3a8a", "note": "Fortified Byzantine capital bridging Europe and Asia." },
-          { "id": "luoyang", "label": "Luoyang", "value": 0.20, "color": "#b45309", "note": "Canal grain shipments kept it among Eurasia's largest inland hubs." },
-          { "id": "kyoto", "label": "Kyoto (Heian-kyo)", "value": 0.15, "color": "#57534e", "note": "Newly founded imperial capital of Japan (794 CE)." }
+          {
+            "id": "baghdad",
+            "label": "Baghdad",
+            "value": 0.7,
+            "color": "#0f766e",
+            "note": "Abbasid Round City surged during the Islamic Golden Age and House of Wisdom."
+          },
+          {
+            "id": "changan",
+            "label": "Chang'an (Xi'an)",
+            "value": 0.65,
+            "color": "#991b1b",
+            "note": "Planned Tang grid city of markets, embassies, and Silk Road travelers."
+          },
+          {
+            "id": "constantinople",
+            "label": "Constantinople",
+            "value": 0.25,
+            "color": "#1e3a8a",
+            "note": "Fortified Byzantine capital bridging Europe and Asia."
+          },
+          {
+            "id": "luoyang",
+            "label": "Luoyang",
+            "value": 0.2,
+            "color": "#b45309",
+            "note": "Canal grain shipments kept it among Eurasia's largest inland hubs."
+          },
+          {
+            "id": "kyoto",
+            "label": "Kyoto (Heian-kyo)",
+            "value": 0.15,
+            "color": "#57534e",
+            "note": "Newly founded imperial capital of Japan (794 CE)."
+          }
         ]
       },
       {
         "year": 1200,
         "label": "1200 CE",
         "entries": [
-          { "id": "hangzhou", "label": "Hangzhou (Song)", "value": 1.0, "color": "#991b1b", "note": "Maritime trade, paper money, and canal commerce propelled Song China's boom." },
-          { "id": "cairo", "label": "Cairo", "value": 0.25, "color": "#b45309", "note": "Replaced waning Baghdad as the hub of Mediterranean and Red Sea trade." },
-          { "id": "baghdad", "label": "Baghdad", "value": 0.20, "color": "#0f766e", "note": "Still cultured, but weakened before the 1258 Mongol siege." },
-          { "id": "paris", "label": "Paris", "value": 0.14, "color": "#1e3a8a", "note": "Cathedral building and Europe's rising university drew crowds." },
-          { "id": "constantinople", "label": "Constantinople", "value": 0.15, "color": "#57534e", "note": "Strained by Crusades and shrinking Byzantine territory." }
+          {
+            "id": "hangzhou",
+            "label": "Hangzhou (Song)",
+            "value": 1.0,
+            "color": "#991b1b",
+            "note": "Maritime trade, paper money, and canal commerce propelled Song China's boom."
+          },
+          {
+            "id": "cairo",
+            "label": "Cairo",
+            "value": 0.25,
+            "color": "#b45309",
+            "note": "Replaced waning Baghdad as the hub of Mediterranean and Red Sea trade."
+          },
+          {
+            "id": "baghdad",
+            "label": "Baghdad",
+            "value": 0.2,
+            "color": "#0f766e",
+            "note": "Still cultured, but weakened before the 1258 Mongol siege."
+          },
+          {
+            "id": "paris",
+            "label": "Paris",
+            "value": 0.14,
+            "color": "#1e3a8a",
+            "note": "Cathedral building and Europe's rising university drew crowds."
+          },
+          {
+            "id": "constantinople",
+            "label": "Constantinople",
+            "value": 0.15,
+            "color": "#57534e",
+            "note": "Strained by Crusades and shrinking Byzantine territory."
+          }
         ]
       },
       {
         "year": 1500,
         "label": "1500 CE",
         "entries": [
-          { "id": "beijing", "label": "Beijing (Ming)", "value": 0.67, "color": "#991b1b", "note": "Grand Canal grain deliveries sustained the Forbidden City's massive court." },
-          { "id": "vijayanagar", "label": "Vijayanagar", "value": 0.50, "color": "#b45309", "note": "South India's gem-trading capital dazzled visiting Portuguese merchants." },
-          { "id": "cairo", "label": "Cairo", "value": 0.40, "color": "#0f766e", "note": "Mamluk spice gateway connecting Indian Ocean dhows to Venice." },
-          { "id": "hangzhou", "label": "Hangzhou", "value": 0.25, "color": "#57534e", "note": "Remained a silk and porcelain powerhouse after the Song era." },
-          { "id": "paris", "label": "Paris", "value": 0.20, "color": "#1e3a8a", "note": "Largest city in Western Europe after recovering from the Black Death." }
+          {
+            "id": "beijing",
+            "label": "Beijing (Ming)",
+            "value": 0.67,
+            "color": "#991b1b",
+            "note": "Grand Canal grain deliveries sustained the Forbidden City's massive court."
+          },
+          {
+            "id": "vijayanagar",
+            "label": "Vijayanagar",
+            "value": 0.5,
+            "color": "#b45309",
+            "note": "South India's gem-trading capital dazzled visiting Portuguese merchants."
+          },
+          {
+            "id": "cairo",
+            "label": "Cairo",
+            "value": 0.4,
+            "color": "#0f766e",
+            "note": "Mamluk spice gateway connecting Indian Ocean dhows to Venice."
+          },
+          {
+            "id": "hangzhou",
+            "label": "Hangzhou",
+            "value": 0.25,
+            "color": "#57534e",
+            "note": "Remained a silk and porcelain powerhouse after the Song era."
+          },
+          {
+            "id": "paris",
+            "label": "Paris",
+            "value": 0.2,
+            "color": "#1e3a8a",
+            "note": "Largest city in Western Europe after recovering from the Black Death."
+          }
         ]
       },
       {
         "year": 1800,
         "label": "1800",
         "entries": [
-          { "id": "beijing", "label": "Beijing (Qing)", "value": 1.1, "color": "#991b1b", "note": "Over a million citizens anchored Qing China's peak administrative center." },
-          { "id": "london", "label": "London", "value": 0.90, "color": "#1e3a8a", "note": "Industrial steam, coal, and global shipping ignited explosive growth." },
-          { "id": "guangzhou", "label": "Guangzhou", "value": 0.80, "color": "#b45309", "note": "China's sole legal port for Western tea and silver trade." },
-          { "id": "edo", "label": "Edo (Tokyo)", "value": 0.68, "color": "#0f766e", "note": "Tokugawa shogunate peace turned Japan's capital into a publishing center." },
-          { "id": "paris", "label": "Paris", "value": 0.55, "color": "#57534e", "note": "Revolutionary Europe's cultural and political focal point." }
+          {
+            "id": "beijing",
+            "label": "Beijing (Qing)",
+            "value": 1.1,
+            "color": "#991b1b",
+            "note": "Over a million citizens anchored Qing China's peak administrative center."
+          },
+          {
+            "id": "london",
+            "label": "London",
+            "value": 0.9,
+            "color": "#1e3a8a",
+            "note": "Industrial steam, coal, and global shipping ignited explosive growth."
+          },
+          {
+            "id": "guangzhou",
+            "label": "Guangzhou",
+            "value": 0.8,
+            "color": "#b45309",
+            "note": "China's sole legal port for Western tea and silver trade."
+          },
+          {
+            "id": "edo",
+            "label": "Edo (Tokyo)",
+            "value": 0.68,
+            "color": "#0f766e",
+            "note": "Tokugawa shogunate peace turned Japan's capital into a publishing center."
+          },
+          {
+            "id": "paris",
+            "label": "Paris",
+            "value": 0.55,
+            "color": "#57534e",
+            "note": "Revolutionary Europe's cultural and political focal point."
+          }
         ]
       },
       {
         "year": 1900,
         "label": "1900",
         "entries": [
-          { "id": "london", "label": "London", "value": 6.5, "color": "#1e3a8a", "note": "Undisputed financial and imperial capital of the steam era." },
-          { "id": "nyc", "label": "New York City", "value": 4.2, "color": "#0f766e", "note": "Immigrant arrivals, subways, and skyscrapers pushed NYC past Paris." },
-          { "id": "paris", "label": "Paris", "value": 3.3, "color": "#57534e", "note": "World's Fair showcase of electricity, Métro lines, and iron towers." },
-          { "id": "berlin", "label": "Berlin", "value": 2.7, "color": "#991b1b", "note": "Rapid German industrialization tripled Berlin's footprint in 30 years." },
-          { "id": "chicago", "label": "Chicago", "value": 1.7, "color": "#b45309", "note": "Railroad hub and meatpacking capital rose from ashes of 1871 fire." }
+          {
+            "id": "london",
+            "label": "London",
+            "value": 6.5,
+            "color": "#1e3a8a",
+            "note": "Undisputed financial and imperial capital of the steam era."
+          },
+          {
+            "id": "nyc",
+            "label": "New York City",
+            "value": 4.2,
+            "color": "#0f766e",
+            "note": "Immigrant arrivals, subways, and skyscrapers pushed NYC past Paris."
+          },
+          {
+            "id": "paris",
+            "label": "Paris",
+            "value": 3.3,
+            "color": "#57534e",
+            "note": "World's Fair showcase of electricity, Métro lines, and iron towers."
+          },
+          {
+            "id": "berlin",
+            "label": "Berlin",
+            "value": 2.7,
+            "color": "#991b1b",
+            "note": "Rapid German industrialization tripled Berlin's footprint in 30 years."
+          },
+          {
+            "id": "chicago",
+            "label": "Chicago",
+            "value": 1.7,
+            "color": "#b45309",
+            "note": "Railroad hub and meatpacking capital rose from ashes of 1871 fire."
+          }
         ]
       },
       {
         "year": 1950,
         "label": "1950",
         "entries": [
-          { "id": "nyc", "label": "New York City", "value": 12.3, "color": "#0f766e", "note": "First metro region to surpass 10 million—Wall Street & UN headquarters." },
-          { "id": "tokyo", "label": "Tokyo", "value": 11.3, "color": "#991b1b", "note": "Rapid postwar reconstruction kicked off Japan's economic miracle." },
-          { "id": "london", "label": "London", "value": 8.4, "color": "#1e3a8a", "note": "Slowing growth as postwar suburbs and decolonization shifted global power." },
-          { "id": "paris", "label": "Paris", "value": 5.4, "color": "#57534e", "note": "Rebounding center of European arts and diplomacy." },
-          { "id": "shanghai", "label": "Shanghai", "value": 5.3, "color": "#b45309", "note": "Asia's premier port hub prior to late-century mega-expansion." }
+          {
+            "id": "nyc",
+            "label": "New York City",
+            "value": 12.3,
+            "color": "#0f766e",
+            "note": "First metro region to surpass 10 million—Wall Street & UN headquarters."
+          },
+          {
+            "id": "tokyo",
+            "label": "Tokyo",
+            "value": 11.3,
+            "color": "#991b1b",
+            "note": "Rapid postwar reconstruction kicked off Japan's economic miracle."
+          },
+          {
+            "id": "london",
+            "label": "London",
+            "value": 8.4,
+            "color": "#1e3a8a",
+            "note": "Slowing growth as postwar suburbs and decolonization shifted global power."
+          },
+          {
+            "id": "paris",
+            "label": "Paris",
+            "value": 5.4,
+            "color": "#57534e",
+            "note": "Rebounding center of European arts and diplomacy."
+          },
+          {
+            "id": "shanghai",
+            "label": "Shanghai",
+            "value": 5.3,
+            "color": "#b45309",
+            "note": "Asia's premier port hub prior to late-century mega-expansion."
+          }
         ]
       },
       {
         "year": 1990,
         "label": "1990",
         "entries": [
-          { "id": "tokyo", "label": "Tokyo", "value": 32.5, "color": "#991b1b", "note": "Bullet trains and high-tech exports created history's largest urban belt." },
-          { "id": "nyc", "label": "New York City", "value": 16.1, "color": "#0f766e", "note": "Global finance boom stabilized Manhattan after 1970s decline." },
-          { "id": "mexico", "label": "Mexico City", "value": 15.6, "color": "#b45309", "note": "Latin America's industrial boom drew millions to the Valley of Mexico." },
-          { "id": "saopaulo", "label": "São Paulo", "value": 14.8, "color": "#1e3a8a", "note": "Coffee wealth evolved into South America's manufacturing powerhouse." },
-          { "id": "mumbai", "label": "Mumbai", "value": 12.4, "color": "#57534e", "note": "Finance, ports, and Bollywood propelled India's urban surge." }
+          {
+            "id": "tokyo",
+            "label": "Tokyo",
+            "value": 32.5,
+            "color": "#991b1b",
+            "note": "Bullet trains and high-tech exports created history's largest urban belt."
+          },
+          {
+            "id": "nyc",
+            "label": "New York City",
+            "value": 16.1,
+            "color": "#0f766e",
+            "note": "Global finance boom stabilized Manhattan after 1970s decline."
+          },
+          {
+            "id": "mexico",
+            "label": "Mexico City",
+            "value": 15.6,
+            "color": "#b45309",
+            "note": "Latin America's industrial boom drew millions to the Valley of Mexico."
+          },
+          {
+            "id": "saopaulo",
+            "label": "São Paulo",
+            "value": 14.8,
+            "color": "#1e3a8a",
+            "note": "Coffee wealth evolved into South America's manufacturing powerhouse."
+          },
+          {
+            "id": "mumbai",
+            "label": "Mumbai",
+            "value": 12.4,
+            "color": "#57534e",
+            "note": "Finance, ports, and Bollywood propelled India's urban surge."
+          }
         ]
       },
       {
         "year": 2026,
         "label": "2026",
         "entries": [
-          { "id": "tokyo", "label": "Tokyo", "value": 37.0, "color": "#991b1b", "note": "Peaked as an unmatched rail-connected megacity facing an aging population." },
-          { "id": "delhi", "label": "Delhi", "value": 34.7, "color": "#b45309", "note": "Fast-growing National Capital Region closing in on #1 worldwide." },
-          { "id": "shanghai", "label": "Shanghai", "value": 30.5, "color": "#0f766e", "note": "Container-port superhub anchoring eastern China's tech corridor." },
-          { "id": "dhaka", "label": "Dhaka", "value": 24.6, "color": "#1e3a8a", "note": "One of Earth's fastest-growing cities driven by textiles and migration." },
-          { "id": "saopaulo", "label": "São Paulo", "value": 23.0, "color": "#57534e", "note": "Financial capital of the Southern Hemisphere." }
+          {
+            "id": "tokyo",
+            "label": "Tokyo",
+            "value": 37.0,
+            "color": "#991b1b",
+            "note": "Peaked as an unmatched rail-connected megacity facing an aging population."
+          },
+          {
+            "id": "delhi",
+            "label": "Delhi",
+            "value": 34.7,
+            "color": "#b45309",
+            "note": "Fast-growing National Capital Region closing in on #1 worldwide."
+          },
+          {
+            "id": "shanghai",
+            "label": "Shanghai",
+            "value": 30.5,
+            "color": "#0f766e",
+            "note": "Container-port superhub anchoring eastern China's tech corridor."
+          },
+          {
+            "id": "dhaka",
+            "label": "Dhaka",
+            "value": 24.6,
+            "color": "#1e3a8a",
+            "note": "One of Earth's fastest-growing cities driven by textiles and migration."
+          },
+          {
+            "id": "saopaulo",
+            "label": "São Paulo",
+            "value": 23.0,
+            "color": "#57534e",
+            "note": "Financial capital of the Southern Hemisphere."
+          }
         ]
       }
     ]
@@ -141,88 +476,309 @@
     "unitShort": "m",
     "startYear": 1311,
     "endYear": 2026,
-    "relatedDateKeys": ["03-31", "05-01", "01-04", "07-07"],
+    "relatedDateKeys": [
+      "03-31",
+      "05-01",
+      "01-04",
+      "07-07"
+    ],
     "sourceCredit": "CTBUH Skyscraper Center & Architectural History Archives",
     "frames": [
       {
         "year": 1311,
         "entries": [
-          { "id": "lincoln", "label": "Lincoln Cathedral", "value": 160, "color": "#1e3a8a", "note": "Its timber spire finally surpassed the Great Pyramid's 3,800-year record." },
-          { "id": "giza", "label": "Great Pyramid of Giza", "value": 146, "color": "#b45309", "note": "Built c. 2560 BCE—reigned nearly four millennia without a rival." },
-          { "id": "stpaul", "label": "Old St. Paul's", "value": 149, "color": "#57534e", "note": "Gothic spire towered over medieval London until struck by lightning." },
-          { "id": "strasbourg", "label": "Strasbourg Cathedral", "value": 142, "color": "#0f766e", "note": "Rose-sandstone tower climbed steadily along the Rhine." }
+          {
+            "id": "lincoln",
+            "label": "Lincoln Cathedral",
+            "value": 160,
+            "color": "#1e3a8a",
+            "note": "Its timber spire finally surpassed the Great Pyramid's 3,800-year record."
+          },
+          {
+            "id": "giza",
+            "label": "Great Pyramid of Giza",
+            "value": 146,
+            "color": "#b45309",
+            "note": "Built c. 2560 BCE—reigned nearly four millennia without a rival."
+          },
+          {
+            "id": "stpaul",
+            "label": "Old St. Paul's",
+            "value": 149,
+            "color": "#57534e",
+            "note": "Gothic spire towered over medieval London until struck by lightning."
+          },
+          {
+            "id": "strasbourg",
+            "label": "Strasbourg Cathedral",
+            "value": 142,
+            "color": "#0f766e",
+            "note": "Rose-sandstone tower climbed steadily along the Rhine."
+          }
         ]
       },
       {
         "year": 1600,
         "entries": [
-          { "id": "stmary", "label": "St. Mary's, Stralsund", "value": 151, "color": "#1e3a8a", "note": "Inherited the crown after storms felled Lincoln's wooden spire in 1549." },
-          { "id": "strasbourg", "label": "Strasbourg Cathedral", "value": 142, "color": "#0f766e", "note": "Intricate lacework stonework stood firm through wars and storms." },
-          { "id": "giza", "label": "Great Pyramid of Giza", "value": 139, "color": "#b45309", "note": "Erosion of smooth casing stones slightly trimmed its original peak." },
-          { "id": "ststephen", "label": "St. Stephen's, Vienna", "value": 136, "color": "#57534e", "note": "Habsburg landmark watching over the Danube basin." }
+          {
+            "id": "stmary",
+            "label": "St. Mary's, Stralsund",
+            "value": 151,
+            "color": "#1e3a8a",
+            "note": "Inherited the crown after storms felled Lincoln's wooden spire in 1549."
+          },
+          {
+            "id": "strasbourg",
+            "label": "Strasbourg Cathedral",
+            "value": 142,
+            "color": "#0f766e",
+            "note": "Intricate lacework stonework stood firm through wars and storms."
+          },
+          {
+            "id": "giza",
+            "label": "Great Pyramid of Giza",
+            "value": 139,
+            "color": "#b45309",
+            "note": "Erosion of smooth casing stones slightly trimmed its original peak."
+          },
+          {
+            "id": "ststephen",
+            "label": "St. Stephen's, Vienna",
+            "value": 136,
+            "color": "#57534e",
+            "note": "Habsburg landmark watching over the Danube basin."
+          }
         ]
       },
       {
         "year": 1884,
         "entries": [
-          { "id": "washington", "label": "Washington Monument", "value": 169, "color": "#991b1b", "note": "Capped with an aluminum pyramid tip, it became history's tallest stone obelisk." },
-          { "id": "cologne", "label": "Cologne Cathedral", "value": 157, "color": "#1e3a8a", "note": "Completed in 1880 after 632 years of interrupted Gothic construction." },
-          { "id": "rouen", "label": "Rouen Cathedral", "value": 151, "color": "#0f766e", "note": "Cast-iron spire signaled the arrival of industrial metallurgy." },
-          { "id": "giza", "label": "Great Pyramid of Giza", "value": 139, "color": "#b45309", "note": "Still standing proudly after more than 4,400 years." }
+          {
+            "id": "washington",
+            "label": "Washington Monument",
+            "value": 169,
+            "color": "#991b1b",
+            "note": "Capped with an aluminum pyramid tip, it became history's tallest stone obelisk."
+          },
+          {
+            "id": "cologne",
+            "label": "Cologne Cathedral",
+            "value": 157,
+            "color": "#1e3a8a",
+            "note": "Completed in 1880 after 632 years of interrupted Gothic construction."
+          },
+          {
+            "id": "rouen",
+            "label": "Rouen Cathedral",
+            "value": 151,
+            "color": "#0f766e",
+            "note": "Cast-iron spire signaled the arrival of industrial metallurgy."
+          },
+          {
+            "id": "giza",
+            "label": "Great Pyramid of Giza",
+            "value": 139,
+            "color": "#b45309",
+            "note": "Still standing proudly after more than 4,400 years."
+          }
         ]
       },
       {
         "year": 1889,
         "entries": [
-          { "id": "eiffel", "label": "Eiffel Tower", "value": 300, "color": "#1e3a8a", "note": "Nearly doubled the world record overnight—built for the Paris World's Fair." },
-          { "id": "washington", "label": "Washington Monument", "value": 169, "color": "#991b1b", "note": "Held the global height crown for barely five years." },
-          { "id": "cologne", "label": "Cologne Cathedral", "value": 157, "color": "#57534e", "note": "Represented the zenith of traditional load-bearing masonry." },
-          { "id": "ulm", "label": "Ulm Minster", "value": 161, "color": "#0f766e", "note": "Remains the tallest church spire ever built." }
+          {
+            "id": "eiffel",
+            "label": "Eiffel Tower",
+            "value": 300,
+            "color": "#1e3a8a",
+            "note": "Nearly doubled the world record overnight—built for the Paris World's Fair."
+          },
+          {
+            "id": "washington",
+            "label": "Washington Monument",
+            "value": 169,
+            "color": "#991b1b",
+            "note": "Held the global height crown for barely five years."
+          },
+          {
+            "id": "cologne",
+            "label": "Cologne Cathedral",
+            "value": 157,
+            "color": "#57534e",
+            "note": "Represented the zenith of traditional load-bearing masonry."
+          },
+          {
+            "id": "ulm",
+            "label": "Ulm Minster",
+            "value": 161,
+            "color": "#0f766e",
+            "note": "Remains the tallest church spire ever built."
+          }
         ]
       },
       {
         "year": 1931,
         "entries": [
-          { "id": "empire", "label": "Empire State Building", "value": 381, "color": "#0f766e", "note": "Completed in just 410 days, kicking off Manhattan's steel skyscraper era." },
-          { "id": "chrysler", "label": "Chrysler Building", "value": 319, "color": "#b45309", "note": "Held the title for only 11 months after secretly assembling its spire indoors." },
-          { "id": "eiffel", "label": "Eiffel Tower", "value": 300, "color": "#1e3a8a", "note": "First eclipsed by habitable steel-frame offices after 41 years." },
-          { "id": "woolworth", "label": "Woolworth Building", "value": 241, "color": "#57534e", "note": "The 'Cathedral of Commerce' pioneered skyscraper wind bracing." }
+          {
+            "id": "empire",
+            "label": "Empire State Building",
+            "value": 381,
+            "color": "#0f766e",
+            "note": "Completed in just 410 days, kicking off Manhattan's steel skyscraper era."
+          },
+          {
+            "id": "chrysler",
+            "label": "Chrysler Building",
+            "value": 319,
+            "color": "#b45309",
+            "note": "Held the title for only 11 months after secretly assembling its spire indoors."
+          },
+          {
+            "id": "eiffel",
+            "label": "Eiffel Tower",
+            "value": 300,
+            "color": "#1e3a8a",
+            "note": "First eclipsed by habitable steel-frame offices after 41 years."
+          },
+          {
+            "id": "woolworth",
+            "label": "Woolworth Building",
+            "value": 241,
+            "color": "#57534e",
+            "note": "The 'Cathedral of Commerce' pioneered skyscraper wind bracing."
+          }
         ]
       },
       {
         "year": 1974,
         "entries": [
-          { "id": "sears", "label": "Willis (Sears) Tower", "value": 442, "color": "#1e3a8a", "note": "Fazlur Khan's bundled-tube steel design unlocked supertall efficiency." },
-          { "id": "wtc", "label": "World Trade Center", "value": 417, "color": "#57534e", "note": "Paired twin towers brought tube-frame construction to Lower Manhattan." },
-          { "id": "empire", "label": "Empire State Building", "value": 381, "color": "#0f766e", "note": "Relinquished the record after an extraordinary 40-year reign." },
-          { "id": "eiffel", "label": "Eiffel Tower", "value": 324, "color": "#b45309", "note": "Broadcast antenna extensions kept it towering over Paris." }
+          {
+            "id": "sears",
+            "label": "Willis (Sears) Tower",
+            "value": 442,
+            "color": "#1e3a8a",
+            "note": "Fazlur Khan's bundled-tube steel design unlocked supertall efficiency."
+          },
+          {
+            "id": "wtc",
+            "label": "World Trade Center",
+            "value": 417,
+            "color": "#57534e",
+            "note": "Paired twin towers brought tube-frame construction to Lower Manhattan."
+          },
+          {
+            "id": "empire",
+            "label": "Empire State Building",
+            "value": 381,
+            "color": "#0f766e",
+            "note": "Relinquished the record after an extraordinary 40-year reign."
+          },
+          {
+            "id": "eiffel",
+            "label": "Eiffel Tower",
+            "value": 324,
+            "color": "#b45309",
+            "note": "Broadcast antenna extensions kept it towering over Paris."
+          }
         ]
       },
       {
         "year": 2004,
         "entries": [
-          { "id": "taipei", "label": "Taipei 101", "value": 508, "color": "#0f766e", "note": "First skyscraper past half a kilometer—stabilized by a 728-ton golden pendulum." },
-          { "id": "petronas", "label": "Petronas Towers", "value": 452, "color": "#1e3a8a", "note": "Shifted the global skyscraper race from North America to Asia in 1998." },
-          { "id": "sears", "label": "Willis (Sears) Tower", "value": 442, "color": "#57534e", "note": "Remained the tallest tower in the Americas." },
-          { "id": "jinmao", "label": "Jin Mao Tower", "value": 421, "color": "#b45309", "note": "Flagship of Shanghai's rapid Pudong skyline transformation." }
+          {
+            "id": "taipei",
+            "label": "Taipei 101",
+            "value": 508,
+            "color": "#0f766e",
+            "note": "First skyscraper past half a kilometer—stabilized by a 728-ton golden pendulum."
+          },
+          {
+            "id": "petronas",
+            "label": "Petronas Towers",
+            "value": 452,
+            "color": "#1e3a8a",
+            "note": "Shifted the global skyscraper race from North America to Asia in 1998."
+          },
+          {
+            "id": "sears",
+            "label": "Willis (Sears) Tower",
+            "value": 442,
+            "color": "#57534e",
+            "note": "Remained the tallest tower in the Americas."
+          },
+          {
+            "id": "jinmao",
+            "label": "Jin Mao Tower",
+            "value": 421,
+            "color": "#b45309",
+            "note": "Flagship of Shanghai's rapid Pudong skyline transformation."
+          }
         ]
       },
       {
         "year": 2010,
         "entries": [
-          { "id": "burj", "label": "Burj Khalifa", "value": 828, "color": "#1e3a8a", "note": "Shattered the previous record by over 300 meters using a wind-confusing Y-plan." },
-          { "id": "taipei", "label": "Taipei 101", "value": 508, "color": "#0f766e", "note": "Still an engineering icon against typhoons and earthquakes." },
-          { "id": "swfc", "label": "Shanghai WFC", "value": 492, "color": "#b45309", "note": "Featured an iconic trapezoidal wind-relief cutout near its summit." },
-          { "id": "icc", "label": "ICC Hong Kong", "value": 484, "color": "#57534e", "note": "Anchored Victoria Harbour's soaring vertical silhouette." }
+          {
+            "id": "burj",
+            "label": "Burj Khalifa",
+            "value": 828,
+            "color": "#1e3a8a",
+            "note": "Shattered the previous record by over 300 meters using a wind-confusing Y-plan."
+          },
+          {
+            "id": "taipei",
+            "label": "Taipei 101",
+            "value": 508,
+            "color": "#0f766e",
+            "note": "Still an engineering icon against typhoons and earthquakes."
+          },
+          {
+            "id": "swfc",
+            "label": "Shanghai WFC",
+            "value": 492,
+            "color": "#b45309",
+            "note": "Featured an iconic trapezoidal wind-relief cutout near its summit."
+          },
+          {
+            "id": "icc",
+            "label": "ICC Hong Kong",
+            "value": 484,
+            "color": "#57534e",
+            "note": "Anchored Victoria Harbour's soaring vertical silhouette."
+          }
         ]
       },
       {
         "year": 2026,
         "entries": [
-          { "id": "burj", "label": "Burj Khalifa", "value": 828, "color": "#1e3a8a", "note": "Still reigns supreme over 16 years after opening in Dubai." },
-          { "id": "merdeka", "label": "Merdeka 118", "value": 679, "color": "#0f766e", "note": "Completed in Kuala Lumpur as the world's second-tallest building." },
-          { "id": "shanghai", "label": "Shanghai Tower", "value": 632, "color": "#b45309", "note": "Twisting double-skin facade cuts wind loads by 24%." },
-          { "id": "abraj", "label": "Makkah Clock Tower", "value": 601, "color": "#57534e", "note": "Houses the largest clock faces ever constructed." }
+          {
+            "id": "burj",
+            "label": "Burj Khalifa",
+            "value": 828,
+            "color": "#1e3a8a",
+            "note": "Still reigns supreme over 16 years after opening in Dubai."
+          },
+          {
+            "id": "merdeka",
+            "label": "Merdeka 118",
+            "value": 679,
+            "color": "#0f766e",
+            "note": "Completed in Kuala Lumpur as the world's second-tallest building."
+          },
+          {
+            "id": "shanghai",
+            "label": "Shanghai Tower",
+            "value": 632,
+            "color": "#b45309",
+            "note": "Twisting double-skin facade cuts wind loads by 24%."
+          },
+          {
+            "id": "abraj",
+            "label": "Makkah Clock Tower",
+            "value": 601,
+            "color": "#57534e",
+            "note": "Houses the largest clock faces ever constructed."
+          }
         ]
       }
     ]
@@ -235,72 +791,227 @@
     "unitShort": " km/h",
     "startYear": 1800,
     "endYear": 2026,
-    "relatedDateKeys": ["12-17", "10-14", "04-12", "05-26"],
+    "relatedDateKeys": [
+      "12-17",
+      "10-14",
+      "04-12",
+      "05-26"
+    ],
     "sourceCredit": "NASA, FAI Aviation Records, Railway Speed Archives",
     "frames": [
       {
         "year": 1800,
         "entries": [
-          { "id": "horse", "label": "Galloping Horse / Mail Coach", "value": 45, "color": "#b45309", "note": "For 5,000 years, no human traveled faster than a strong horse." },
-          { "id": "sail", "label": "Fast Clipper Ship", "value": 25, "color": "#1e3a8a", "note": "Harnessed trade winds across oceans at steady speeds." },
-          { "id": "walk", "label": "Human Sprint / Foot", "value": 20, "color": "#57534e", "note": "Practical long-distance speed hovered around 5 km/h." }
+          {
+            "id": "horse",
+            "label": "Galloping Horse / Mail Coach",
+            "value": 45,
+            "color": "#b45309",
+            "note": "For 5,000 years, no human traveled faster than a strong horse."
+          },
+          {
+            "id": "sail",
+            "label": "Fast Clipper Ship",
+            "value": 25,
+            "color": "#1e3a8a",
+            "note": "Harnessed trade winds across oceans at steady speeds."
+          },
+          {
+            "id": "walk",
+            "label": "Human Sprint / Foot",
+            "value": 20,
+            "color": "#57534e",
+            "note": "Practical long-distance speed hovered around 5 km/h."
+          }
         ]
       },
       {
         "year": 1830,
         "entries": [
-          { "id": "rocket", "label": "Stephenson's Rocket (Rail)", "value": 48, "color": "#0f766e", "note": "Steam locomotives finally shattered the biological horse speed limit." },
-          { "id": "horse", "label": "Thoroughbred Horse", "value": 45, "color": "#b45309", "note": "Rapidly eclipsed on overland routes by iron rails." },
-          { "id": "sail", "label": "Ocean Packet Ship", "value": 26, "color": "#1e3a8a", "note": "Early paddle steamers started competing with sail." }
+          {
+            "id": "rocket",
+            "label": "Stephenson's Rocket (Rail)",
+            "value": 48,
+            "color": "#0f766e",
+            "note": "Steam locomotives finally shattered the biological horse speed limit."
+          },
+          {
+            "id": "horse",
+            "label": "Thoroughbred Horse",
+            "value": 45,
+            "color": "#b45309",
+            "note": "Rapidly eclipsed on overland routes by iron rails."
+          },
+          {
+            "id": "sail",
+            "label": "Ocean Packet Ship",
+            "value": 26,
+            "color": "#1e3a8a",
+            "note": "Early paddle steamers started competing with sail."
+          }
         ]
       },
       {
         "year": 1903,
         "entries": [
-          { "id": "rail", "label": "Electric Test Railcar (Germany)", "value": 210, "color": "#1e3a8a", "note": "Shocked the public by exceeding 200 km/h on steel tracks." },
-          { "id": "auto", "label": "Early Race Car", "value": 135, "color": "#b45309", "note": "Internal combustion rapidly overtook steam on land." },
-          { "id": "plane", "label": "Wright Flyer (Air)", "value": 48, "color": "#0f766e", "note": "Barely faster than a bike—yet opened the sky forever." }
+          {
+            "id": "rail",
+            "label": "Electric Test Railcar (Germany)",
+            "value": 210,
+            "color": "#1e3a8a",
+            "note": "Shocked the public by exceeding 200 km/h on steel tracks."
+          },
+          {
+            "id": "auto",
+            "label": "Early Race Car",
+            "value": 135,
+            "color": "#b45309",
+            "note": "Internal combustion rapidly overtook steam on land."
+          },
+          {
+            "id": "plane",
+            "label": "Wright Flyer (Air)",
+            "value": 48,
+            "color": "#0f766e",
+            "note": "Barely faster than a bike—yet opened the sky forever."
+          }
         ]
       },
       {
         "year": 1931,
         "entries": [
-          { "id": "seaplane", "label": "Supermarine S.6B (Air)", "value": 655, "color": "#0f766e", "note": "Racing seaplanes became the testbed for WWII fighter engines." },
-          { "id": "auto", "label": "Blue Bird Land Speed Car", "value": 396, "color": "#b45309", "note": "Daytona Beach sand flats turned into rocket-fast proving grounds." },
-          { "id": "rail", "label": "Schienenzeppelin Rail", "value": 230, "color": "#1e3a8a", "note": "A propeller-driven railcar set a record that lasted 24 years." }
+          {
+            "id": "seaplane",
+            "label": "Supermarine S.6B (Air)",
+            "value": 655,
+            "color": "#0f766e",
+            "note": "Racing seaplanes became the testbed for WWII fighter engines."
+          },
+          {
+            "id": "auto",
+            "label": "Blue Bird Land Speed Car",
+            "value": 396,
+            "color": "#b45309",
+            "note": "Daytona Beach sand flats turned into rocket-fast proving grounds."
+          },
+          {
+            "id": "rail",
+            "label": "Schienenzeppelin Rail",
+            "value": 230,
+            "color": "#1e3a8a",
+            "note": "A propeller-driven railcar set a record that lasted 24 years."
+          }
         ]
       },
       {
         "year": 1947,
         "entries": [
-          { "id": "x1", "label": "Bell X-1 (Sound Barrier)", "value": 1127, "color": "#991b1b", "note": "Chuck Yeager punched past Mach 1 in level flight above the Mojave Desert." },
-          { "id": "jet", "label": "Early Fighter Jets", "value": 980, "color": "#1e3a8a", "note": "Jet turbines made prop-driven speed limits obsolete overnight." },
-          { "id": "auto", "label": "Railton Mobil Special", "value": 634, "color": "#b45309", "note": "Last piston-era car to hold the land speed crown." }
+          {
+            "id": "x1",
+            "label": "Bell X-1 (Sound Barrier)",
+            "value": 1127,
+            "color": "#991b1b",
+            "note": "Chuck Yeager punched past Mach 1 in level flight above the Mojave Desert."
+          },
+          {
+            "id": "jet",
+            "label": "Early Fighter Jets",
+            "value": 980,
+            "color": "#1e3a8a",
+            "note": "Jet turbines made prop-driven speed limits obsolete overnight."
+          },
+          {
+            "id": "auto",
+            "label": "Railton Mobil Special",
+            "value": 634,
+            "color": "#b45309",
+            "note": "Last piston-era car to hold the land speed crown."
+          }
         ]
       },
       {
         "year": 1961,
         "entries": [
-          { "id": "vostok", "label": "Vostok 1 (Orbital Space)", "value": 27400, "color": "#1e3a8a", "note": "Yuri Gagarin circled the entire Earth in just 108 minutes." },
-          { "id": "x15", "label": "North American X-15", "value": 6587, "color": "#991b1b", "note": "Rocket plane skirted the edge of space at over Mach 6." },
-          { "id": "airliner", "label": "Boeing 707 (Commercial)", "value": 965, "color": "#0f766e", "note": "Shrank transatlantic crossings from days to 7 hours." }
+          {
+            "id": "vostok",
+            "label": "Vostok 1 (Orbital Space)",
+            "value": 27400,
+            "color": "#1e3a8a",
+            "note": "Yuri Gagarin circled the entire Earth in just 108 minutes."
+          },
+          {
+            "id": "x15",
+            "label": "North American X-15",
+            "value": 6587,
+            "color": "#991b1b",
+            "note": "Rocket plane skirted the edge of space at over Mach 6."
+          },
+          {
+            "id": "airliner",
+            "label": "Boeing 707 (Commercial)",
+            "value": 965,
+            "color": "#0f766e",
+            "note": "Shrank transatlantic crossings from days to 7 hours."
+          }
         ]
       },
       {
         "year": 1969,
         "entries": [
-          { "id": "apollo10", "label": "Apollo 10 (Crewed Record)", "value": 39897, "color": "#1e3a8a", "note": "All-time human speed record—screaming back into Earth's atmosphere from lunar orbit." },
-          { "id": "sr71", "label": "SR-71 Blackbird", "value": 3529, "color": "#57534e", "note": "Titanium reconnaissance jet still unmatched for air-breathing sustained speed." },
-          { "id": "concorde", "label": "Concorde (Supersonic Jet)", "value": 2179, "color": "#b45309", "note": "Passenger travel reached Mach 2—New York to London in under 3.5 hours." }
+          {
+            "id": "apollo10",
+            "label": "Apollo 10 (Crewed Record)",
+            "value": 39897,
+            "color": "#1e3a8a",
+            "note": "All-time human speed record—screaming back into Earth's atmosphere from lunar orbit."
+          },
+          {
+            "id": "sr71",
+            "label": "SR-71 Blackbird",
+            "value": 3529,
+            "color": "#57534e",
+            "note": "Titanium reconnaissance jet still unmatched for air-breathing sustained speed."
+          },
+          {
+            "id": "concorde",
+            "label": "Concorde (Supersonic Jet)",
+            "value": 2179,
+            "color": "#b45309",
+            "note": "Passenger travel reached Mach 2—New York to London in under 3.5 hours."
+          }
         ]
       },
       {
         "year": 2026,
         "entries": [
-          { "id": "apollo10", "label": "Apollo 10 (All-Time Crewed)", "value": 39897, "color": "#1e3a8a", "note": "Unbroken for 57 years—soon challenged by deep-space Artemis missions." },
-          { "id": "iss", "label": "ISS (Orbital Average)", "value": 27600, "color": "#0f766e", "note": "Humans continuously live in orbit witnessing 16 sunrises daily." },
-          { "id": "airliner", "label": "Commercial Airliner", "value": 920, "color": "#b45309", "note": "Prioritizing fuel efficiency over supersonic speed after Concorde retired." },
-          { "id": "maglev", "label": "Shanghai Maglev / High-Speed Rail", "value": 460, "color": "#991b1b", "note": "Magnetic levitation eliminated wheel friction at ground level." }
+          {
+            "id": "apollo10",
+            "label": "Apollo 10 (All-Time Crewed)",
+            "value": 39897,
+            "color": "#1e3a8a",
+            "note": "Unbroken for 57 years—soon challenged by deep-space Artemis missions."
+          },
+          {
+            "id": "iss",
+            "label": "ISS (Orbital Average)",
+            "value": 27600,
+            "color": "#0f766e",
+            "note": "Humans continuously live in orbit witnessing 16 sunrises daily."
+          },
+          {
+            "id": "airliner",
+            "label": "Commercial Airliner",
+            "value": 920,
+            "color": "#b45309",
+            "note": "Prioritizing fuel efficiency over supersonic speed after Concorde retired."
+          },
+          {
+            "id": "maglev",
+            "label": "Shanghai Maglev / High-Speed Rail",
+            "value": 460,
+            "color": "#991b1b",
+            "note": "Magnetic levitation eliminated wheel friction at ground level."
+          }
         ]
       }
     ]
@@ -313,87 +1024,1539 @@
     "unitShort": "%",
     "startYear": -480,
     "endYear": 1938,
-    "relatedDateKeys": ["05-31", "01-01", "09-28", "08-15"],
+    "relatedDateKeys": [
+      "05-31",
+      "01-01",
+      "09-28",
+      "08-15"
+    ],
     "sourceCredit": "Turchin, Adams & Hall (2006), Maddison Project Historical Estimates",
     "frames": [
       {
         "year": -480,
         "label": "480 BCE",
         "entries": [
-          { "id": "persia", "label": "Achaemenid Persia", "value": 44, "color": "#b45309", "note": "Governed nearly half of humanity from Egypt to the Indus River via royal couriers." },
-          { "id": "zhou", "label": "Eastern Zhou States", "value": 22, "color": "#991b1b", "note": "Fragmented Chinese kingdoms bustling with iron tools and philosophy." },
-          { "id": "magadha", "label": "Magadha (India)", "value": 12, "color": "#0f766e", "note": "Fertile Ganges heartland laying groundwork for the Maurya Empire." },
-          { "id": "carthage", "label": "Carthage", "value": 4, "color": "#1e3a8a", "note": "Phoenician trade network stretching across the western Mediterranean." }
+          {
+            "id": "persia",
+            "label": "Achaemenid Persia",
+            "value": 44,
+            "color": "#b45309",
+            "note": "Governed nearly half of humanity from Egypt to the Indus River via royal couriers."
+          },
+          {
+            "id": "zhou",
+            "label": "Eastern Zhou States",
+            "value": 22,
+            "color": "#991b1b",
+            "note": "Fragmented Chinese kingdoms bustling with iron tools and philosophy."
+          },
+          {
+            "id": "magadha",
+            "label": "Magadha (India)",
+            "value": 12,
+            "color": "#0f766e",
+            "note": "Fertile Ganges heartland laying groundwork for the Maurya Empire."
+          },
+          {
+            "id": "carthage",
+            "label": "Carthage",
+            "value": 4,
+            "color": "#1e3a8a",
+            "note": "Phoenician trade network stretching across the western Mediterranean."
+          }
         ]
       },
       {
         "year": -250,
         "label": "250 BCE",
         "entries": [
-          { "id": "maurya", "label": "Maurya Empire", "value": 33, "color": "#0f766e", "note": "Under Ashoka, united nearly all of South Asia along trunk roads and stone edicts." },
-          { "id": "qin", "label": "Qin / Early China", "value": 19, "color": "#991b1b", "note": "Standardized writing, currency, and axle widths reshaped East Asia." },
-          { "id": "seleucid", "label": "Seleucid Empire", "value": 11, "color": "#b45309", "note": "Largest successor state carved from Alexander the Great's conquests." },
-          { "id": "rome", "label": "Roman Republic", "value": 6, "color": "#1e3a8a", "note": "Expanding out of Italy during the Punic Wars." }
+          {
+            "id": "maurya",
+            "label": "Maurya Empire",
+            "value": 33,
+            "color": "#0f766e",
+            "note": "Under Ashoka, united nearly all of South Asia along trunk roads and stone edicts."
+          },
+          {
+            "id": "qin",
+            "label": "Qin / Early China",
+            "value": 19,
+            "color": "#991b1b",
+            "note": "Standardized writing, currency, and axle widths reshaped East Asia."
+          },
+          {
+            "id": "seleucid",
+            "label": "Seleucid Empire",
+            "value": 11,
+            "color": "#b45309",
+            "note": "Largest successor state carved from Alexander the Great's conquests."
+          },
+          {
+            "id": "rome",
+            "label": "Roman Republic",
+            "value": 6,
+            "color": "#1e3a8a",
+            "note": "Expanding out of Italy during the Punic Wars."
+          }
         ]
       },
       {
         "year": 1,
         "label": "1 CE",
         "entries": [
-          { "id": "han", "label": "Han Dynasty", "value": 26, "color": "#991b1b", "note": "Silk Road commerce and civil-service exams stabilized nearly 60 million people." },
-          { "id": "rome", "label": "Roman Empire", "value": 21, "color": "#1e3a8a", "note": "Pax Romana unified every shoreline of the Mediterranean Sea." },
-          { "id": "satavahana", "label": "Satavahana India", "value": 10, "color": "#0f766e", "note": "Prosperous Deccan trade power exporting spices and fine cotton to Rome." },
-          { "id": "parthia", "label": "Parthian Empire", "value": 7, "color": "#b45309", "note": "Controlled the crucial overland middle link between Han China and Rome." }
+          {
+            "id": "han",
+            "label": "Han Dynasty",
+            "value": 26,
+            "color": "#991b1b",
+            "note": "Silk Road commerce and civil-service exams stabilized nearly 60 million people."
+          },
+          {
+            "id": "rome",
+            "label": "Roman Empire",
+            "value": 21,
+            "color": "#1e3a8a",
+            "note": "Pax Romana unified every shoreline of the Mediterranean Sea."
+          },
+          {
+            "id": "satavahana",
+            "label": "Satavahana India",
+            "value": 10,
+            "color": "#0f766e",
+            "note": "Prosperous Deccan trade power exporting spices and fine cotton to Rome."
+          },
+          {
+            "id": "parthia",
+            "label": "Parthian Empire",
+            "value": 7,
+            "color": "#b45309",
+            "note": "Controlled the crucial overland middle link between Han China and Rome."
+          }
         ]
       },
       {
         "year": 750,
         "label": "750 CE",
         "entries": [
-          { "id": "tang", "label": "Tang Dynasty", "value": 28, "color": "#991b1b", "note": "Peak cultural openness, poetry, printing, and dense Yellow River agriculture." },
-          { "id": "umayyad", "label": "Abbasid / Umayyad Caliphate", "value": 24, "color": "#0f766e", "note": "Stretched seamlessly from Spain across North Africa to Central Asia." },
-          { "id": "rashtrakuta", "label": "Indian Kingdoms", "value": 12, "color": "#b45309", "note": "Rich monsoon trade networks sustained flourishing temple cities." },
-          { "id": "byzantine", "label": "Byzantine Empire", "value": 5, "color": "#1e3a8a", "note": "Held Anatolia and the Balkans behind Constantinople's triple walls." }
+          {
+            "id": "tang",
+            "label": "Tang Dynasty",
+            "value": 28,
+            "color": "#991b1b",
+            "note": "Peak cultural openness, poetry, printing, and dense Yellow River agriculture."
+          },
+          {
+            "id": "umayyad",
+            "label": "Abbasid / Umayyad Caliphate",
+            "value": 24,
+            "color": "#0f766e",
+            "note": "Stretched seamlessly from Spain across North Africa to Central Asia."
+          },
+          {
+            "id": "rashtrakuta",
+            "label": "Indian Kingdoms",
+            "value": 12,
+            "color": "#b45309",
+            "note": "Rich monsoon trade networks sustained flourishing temple cities."
+          },
+          {
+            "id": "byzantine",
+            "label": "Byzantine Empire",
+            "value": 5,
+            "color": "#1e3a8a",
+            "note": "Held Anatolia and the Balkans behind Constantinople's triple walls."
+          }
         ]
       },
       {
         "year": 1279,
         "label": "1279",
         "entries": [
-          { "id": "mongol", "label": "Mongol / Yuan Empire", "value": 31, "color": "#b45309", "note": "Largest contiguous land empire ever—reopening safe Pax Mongolica routes across Eurasia." },
-          { "id": "delhi", "label": "Delhi Sultanate", "value": 14, "color": "#0f766e", "note": "Fended off Mongol invasions while dominating northern India." },
-          { "id": "mamluk", "label": "Mamluk Sultanate", "value": 4, "color": "#1e3a8a", "note": "Anchored Egypt, Syria, and spice trade routes to Europe." },
-          { "id": "france", "label": "Kingdom of France", "value": 4, "color": "#57534e", "note": "Western Europe's most populous feudal kingdom before the Black Death." }
+          {
+            "id": "mongol",
+            "label": "Mongol / Yuan Empire",
+            "value": 31,
+            "color": "#b45309",
+            "note": "Largest contiguous land empire ever—reopening safe Pax Mongolica routes across Eurasia."
+          },
+          {
+            "id": "delhi",
+            "label": "Delhi Sultanate",
+            "value": 14,
+            "color": "#0f766e",
+            "note": "Fended off Mongol invasions while dominating northern India."
+          },
+          {
+            "id": "mamluk",
+            "label": "Mamluk Sultanate",
+            "value": 4,
+            "color": "#1e3a8a",
+            "note": "Anchored Egypt, Syria, and spice trade routes to Europe."
+          },
+          {
+            "id": "france",
+            "label": "Kingdom of France",
+            "value": 4,
+            "color": "#57534e",
+            "note": "Western Europe's most populous feudal kingdom before the Black Death."
+          }
         ]
       },
       {
         "year": 1700,
         "label": "1700",
         "entries": [
-          { "id": "qing", "label": "Qing Dynasty", "value": 27, "color": "#991b1b", "note": "New World crops like sweet potatoes and maize fueled a massive population boom." },
-          { "id": "mughal", "label": "Mughal Empire", "value": 24, "color": "#0f766e", "note": "Produced nearly a quarter of global manufacturing output in textiles and steel." },
-          { "id": "ottoman", "label": "Ottoman Empire", "value": 5, "color": "#b45309", "note": "Bridged southeastern Europe, the Levant, and North Africa." },
-          { "id": "spanish", "label": "Spanish Empire", "value": 4, "color": "#1e3a8a", "note": "Connected silver mines in the Americas directly to Manila and Seville." }
+          {
+            "id": "qing",
+            "label": "Qing Dynasty",
+            "value": 27,
+            "color": "#991b1b",
+            "note": "New World crops like sweet potatoes and maize fueled a massive population boom."
+          },
+          {
+            "id": "mughal",
+            "label": "Mughal Empire",
+            "value": 24,
+            "color": "#0f766e",
+            "note": "Produced nearly a quarter of global manufacturing output in textiles and steel."
+          },
+          {
+            "id": "ottoman",
+            "label": "Ottoman Empire",
+            "value": 5,
+            "color": "#b45309",
+            "note": "Bridged southeastern Europe, the Levant, and North Africa."
+          },
+          {
+            "id": "spanish",
+            "label": "Spanish Empire",
+            "value": 4,
+            "color": "#1e3a8a",
+            "note": "Connected silver mines in the Americas directly to Manila and Seville."
+          }
         ]
       },
       {
         "year": 1913,
         "label": "1913",
         "entries": [
-          { "id": "british", "label": "British Empire", "value": 23, "color": "#1e3a8a", "note": "Governed over 410 million people across a quarter of Earth's landmass." },
-          { "id": "qing", "label": "Republic of China", "value": 24, "color": "#991b1b", "note": "Emerging from imperial rule while holding nearly a quarter of humanity." },
-          { "id": "russia", "label": "Russian Empire", "value": 9, "color": "#b45309", "note": "Trans-Siberian rail bound Eastern Europe to the Pacific." },
-          { "id": "usa", "label": "United States", "value": 6, "color": "#0f766e", "note": "Already the world's largest industrial economy by output." }
+          {
+            "id": "british",
+            "label": "British Empire",
+            "value": 23,
+            "color": "#1e3a8a",
+            "note": "Governed over 410 million people across a quarter of Earth's landmass."
+          },
+          {
+            "id": "qing",
+            "label": "Republic of China",
+            "value": 24,
+            "color": "#991b1b",
+            "note": "Emerging from imperial rule while holding nearly a quarter of humanity."
+          },
+          {
+            "id": "russia",
+            "label": "Russian Empire",
+            "value": 9,
+            "color": "#b45309",
+            "note": "Trans-Siberian rail bound Eastern Europe to the Pacific."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 6,
+            "color": "#0f766e",
+            "note": "Already the world's largest industrial economy by output."
+          }
         ]
       },
       {
         "year": 1938,
         "label": "1938",
         "entries": [
-          { "id": "british", "label": "British Empire", "value": 23, "color": "#1e3a8a", "note": "Peak territorial reach before WWII accelerated global decolonization." },
-          { "id": "china", "label": "China", "value": 22, "color": "#991b1b", "note": "Enduring vast population despite severe internal and external conflict." },
-          { "id": "ussr", "label": "Soviet Union", "value": 8, "color": "#57534e", "note": "Rapid heavy industrialization across eleven time zones." },
-          { "id": "japan", "label": "Empire of Japan", "value": 6, "color": "#b45309", "note": "Expanded aggressively across East Asia prior to WWII." }
+          {
+            "id": "british",
+            "label": "British Empire",
+            "value": 23,
+            "color": "#1e3a8a",
+            "note": "Peak territorial reach before WWII accelerated global decolonization."
+          },
+          {
+            "id": "china",
+            "label": "China",
+            "value": 22,
+            "color": "#991b1b",
+            "note": "Enduring vast population despite severe internal and external conflict."
+          },
+          {
+            "id": "ussr",
+            "label": "Soviet Union",
+            "value": 8,
+            "color": "#57534e",
+            "note": "Rapid heavy industrialization across eleven time zones."
+          },
+          {
+            "id": "japan",
+            "label": "Empire of Japan",
+            "value": 6,
+            "color": "#b45309",
+            "note": "Expanded aggressively across East Asia prior to WWII."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "most-populous-countries",
+    "title": "Most Populous Countries (1800–2026)",
+    "subtitle": "How India overtook China, how Africa is surging, and two centuries of demographic shifts.",
+    "category": "People",
+    "unit": "Population (Millions)",
+    "unitShort": "M",
+    "startYear": 1800,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "08-15",
+      "10-01",
+      "07-04",
+      "11-15"
+    ],
+    "sourceCredit": "UN World Population Prospects & Maddison Project",
+    "frames": [
+      {
+        "year": 1800,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 330,
+            "color": "#991b1b",
+            "note": "Qing stability and New World crops doubled China's population."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 190,
+            "color": "#b45309",
+            "note": "Fertile river basins supported over a fifth of humanity."
+          },
+          {
+            "id": "fra",
+            "label": "France",
+            "value": 29,
+            "color": "#1e3a8a",
+            "note": "Europe's demographic heavyweight during Napoleon's era."
+          },
+          {
+            "id": "rus",
+            "label": "Russia",
+            "value": 37,
+            "color": "#57534e",
+            "note": "Expanding rapidly across fertile Eurasian steppes."
+          }
+        ]
+      },
+      {
+        "year": 1900,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 400,
+            "color": "#991b1b",
+            "note": "Still #1 worldwide despite internal rebellions."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 285,
+            "color": "#b45309",
+            "note": "Railroads began reducing localized famine isolation."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 76,
+            "color": "#1e3a8a",
+            "note": "Industrial immigration doubled the U.S. in 30 years."
+          },
+          {
+            "id": "rus",
+            "label": "Russian Empire",
+            "value": 132,
+            "color": "#57534e",
+            "note": "Fastest-growing major European power."
+          }
+        ]
+      },
+      {
+        "year": 1950,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 554,
+            "color": "#991b1b",
+            "note": "Poised for rapid postwar public-health expansion."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 376,
+            "color": "#b45309",
+            "note": "Newly independent with falling infant mortality."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 152,
+            "color": "#1e3a8a",
+            "note": "Peak of the postwar Baby Boom era."
+          },
+          {
+            "id": "ussr",
+            "label": "Soviet Union",
+            "value": 180,
+            "color": "#57534e",
+            "note": "Rebuilding after massive WWII demographic losses."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 1267,
+            "color": "#991b1b",
+            "note": "Economic boom lifted hundreds of millions into cities."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 1056,
+            "color": "#b45309",
+            "note": "Crossed the 1-billion milestone in May 2000."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 282,
+            "color": "#1e3a8a",
+            "note": "Sustained growth driven by immigration."
+          },
+          {
+            "id": "idn",
+            "label": "Indonesia",
+            "value": 214,
+            "color": "#0f766e",
+            "note": "World's largest archipelago became #4 globally."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 1465,
+            "color": "#b45309",
+            "note": "Overtook China in 2023 as Earth's most populous nation."
+          },
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 1405,
+            "color": "#991b1b",
+            "note": "Peaked and entered gradual aging decline."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 347,
+            "color": "#1e3a8a",
+            "note": "Solidly #3 with slower native birth rates."
+          },
+          {
+            "id": "idn",
+            "label": "Indonesia",
+            "value": 286,
+            "color": "#0f766e",
+            "note": "Strong young workforce driving Southeast Asian growth."
+          },
+          {
+            "id": "nga",
+            "label": "Nigeria",
+            "value": 238,
+            "color": "#047857",
+            "note": "Rapidly climbing toward top-3 globally by 2050."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "world-gdp-share",
+    "title": "Share of World GDP (1500–2026)",
+    "subtitle": "The Great Divergence and Asia's historic economic return.",
+    "category": "Economy",
+    "unit": "Global GDP Share (%)",
+    "unitShort": "%",
+    "startYear": 1500,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "07-04",
+      "05-01",
+      "12-18",
+      "04-04"
+    ],
+    "sourceCredit": "Maddison Project Database & IMF World Economic Outlook",
+    "frames": [
+      {
+        "year": 1500,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 25,
+            "color": "#991b1b",
+            "note": "Porcelain, silk, and agriculture made Ming China #1."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 24,
+            "color": "#b45309",
+            "note": "Textiles and spices powered nearly a quarter of world output."
+          },
+          {
+            "id": "eu",
+            "label": "Western Europe",
+            "value": 18,
+            "color": "#1e3a8a",
+            "note": "Maritime exploration just beginning to tilt global trade."
+          }
+        ]
+      },
+      {
+        "year": 1820,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 33,
+            "color": "#991b1b",
+            "note": "Peaked at one-third of world output before industrialization hit."
+          },
+          {
+            "id": "eu",
+            "label": "Western Europe",
+            "value": 23,
+            "color": "#1e3a8a",
+            "note": "Coal and steam engines began accelerating factory output."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 16,
+            "color": "#b45309",
+            "note": "Declining share as British textile mills scaled up."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 2,
+            "color": "#0f766e",
+            "note": "Small agrarian republic on the verge of industrial takeoff."
+          }
+        ]
+      },
+      {
+        "year": 1913,
+        "entries": [
+          {
+            "id": "eu",
+            "label": "Western Europe",
+            "value": 33,
+            "color": "#1e3a8a",
+            "note": "Peak industrial dominance prior to WWI."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 19,
+            "color": "#0f766e",
+            "note": "Steel, oil, and assembly lines made the U.S. the #1 country."
+          },
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 9,
+            "color": "#991b1b",
+            "note": "Share fell sharply without steam-era industrialization."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 7,
+            "color": "#b45309",
+            "note": "Colonial export focus suppressed domestic manufacturing."
+          }
+        ]
+      },
+      {
+        "year": 1950,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 27,
+            "color": "#0f766e",
+            "note": "Postwar industrial superpower producing over a quarter of world GDP."
+          },
+          {
+            "id": "eu",
+            "label": "Western Europe",
+            "value": 26,
+            "color": "#1e3a8a",
+            "note": "Rebuilding rapidly under Marshall Plan investment."
+          },
+          {
+            "id": "ussr",
+            "label": "Soviet Union",
+            "value": 10,
+            "color": "#57534e",
+            "note": "Heavy manufacturing surge across Eurasia."
+          },
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 5,
+            "color": "#991b1b",
+            "note": "Historical low after decades of conflict."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China (PPP)",
+            "value": 19,
+            "color": "#991b1b",
+            "note": "Container-era manufacturing restored Asia's leading share."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 15,
+            "color": "#0f766e",
+            "note": "Tech, software, and capital markets lead global innovation."
+          },
+          {
+            "id": "eu",
+            "label": "European Union",
+            "value": 14,
+            "color": "#1e3a8a",
+            "note": "High-value single market and green engineering leader."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 8,
+            "color": "#b45309",
+            "note": "Fastest-growing major economy entering a digital boom."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "longest-bridges",
+    "title": "Longest Suspension Spans Ever Built",
+    "subtitle": "How iron chains, spun steel cables, and aerodynamics stretched across oceans.",
+    "category": "Engineering",
+    "unit": "Main Span (Meters)",
+    "unitShort": "m",
+    "startYear": 1826,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "05-24",
+      "05-27",
+      "12-22",
+      "11-07"
+    ],
+    "sourceCredit": "ASCE & International Bridge Engineering Records",
+    "frames": [
+      {
+        "year": 1826,
+        "entries": [
+          {
+            "id": "menai",
+            "label": "Menai Bridge (Wales)",
+            "value": 176,
+            "color": "#1e3a8a",
+            "note": "Thomas Telford proved wrought-iron chains could leap stormy straits."
+          },
+          {
+            "id": "dryburgh",
+            "label": "Union Chain Bridge",
+            "value": 137,
+            "color": "#57534e",
+            "note": "Early Scottish–English border crossing."
+          }
+        ]
+      },
+      {
+        "year": 1883,
+        "entries": [
+          {
+            "id": "brooklyn",
+            "label": "Brooklyn Bridge (NYC)",
+            "value": 486,
+            "color": "#0f766e",
+            "note": "First steel-wire suspension bridge—called the 'Eighth Wonder of the World.'"
+          },
+          {
+            "id": "wheeling",
+            "label": "Wheeling Bridge",
+            "value": 308,
+            "color": "#b45309",
+            "note": "Spanned the Ohio River for westward rail trade."
+          }
+        ]
+      },
+      {
+        "year": 1937,
+        "entries": [
+          {
+            "id": "ggb",
+            "label": "Golden Gate Bridge",
+            "value": 1280,
+            "color": "#9a3412",
+            "note": "International Orange steel defied Pacific fog, tides, and winds."
+          },
+          {
+            "id": "gwb",
+            "label": "George Washington Bridge",
+            "value": 1067,
+            "color": "#1e3a8a",
+            "note": "Doubled the previous span record over the Hudson in 1931."
+          },
+          {
+            "id": "brooklyn",
+            "label": "Brooklyn Bridge",
+            "value": 486,
+            "color": "#57534e",
+            "note": "Still standing proudly 54 years later."
+          }
+        ]
+      },
+      {
+        "year": 1964,
+        "entries": [
+          {
+            "id": "verrazzano",
+            "label": "Verrazzano-Narrows",
+            "value": 1298,
+            "color": "#1e3a8a",
+            "note": "So wide its twin towers sit 4 cm farther apart due to Earth's curve."
+          },
+          {
+            "id": "ggb",
+            "label": "Golden Gate Bridge",
+            "value": 1280,
+            "color": "#9a3412",
+            "note": "Held the crown for 27 glorious years."
+          },
+          {
+            "id": "mackinac",
+            "label": "Mackinac Bridge",
+            "value": 1158,
+            "color": "#0f766e",
+            "note": "Linked Michigan's peninsulas after Tacoma taught wind safety."
+          }
+        ]
+      },
+      {
+        "year": 1998,
+        "entries": [
+          {
+            "id": "akashi",
+            "label": "Akashi Kaikyo (Japan)",
+            "value": 1991,
+            "color": "#991b1b",
+            "note": "Survived the 1995 Kobe earthquake mid-build, stretching nearly 1 m."
+          },
+          {
+            "id": "humber",
+            "label": "Humber Bridge (UK)",
+            "value": 1410,
+            "color": "#1e3a8a",
+            "note": "Aerodynamic box deck led European engineering for 17 years."
+          },
+          {
+            "id": "verrazzano",
+            "label": "Verrazzano-Narrows",
+            "value": 1298,
+            "color": "#57534e",
+            "note": "Iconic gateway to New York Harbor."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "canakkale",
+            "label": "1915 Çanakkale (Turkey)",
+            "value": 2023,
+            "color": "#9a3412",
+            "note": "First suspension span past 2 km—linking Europe and Asia across the Dardanelles."
+          },
+          {
+            "id": "akashi",
+            "label": "Akashi Kaikyo (Japan)",
+            "value": 1991,
+            "color": "#991b1b",
+            "note": "Held the record for 24 years across typhoon waters."
+          },
+          {
+            "id": "yangsigang",
+            "label": "Yangsigang (China)",
+            "value": 1700,
+            "color": "#0f766e",
+            "note": "Double-deck urban expressway spanning the Yangtze."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "world-energy-sources",
+    "title": "World Primary Energy Mix (1800–2026)",
+    "subtitle": "From wood fires to coal, oil, gas, and the exponential solar surge.",
+    "category": "Tech",
+    "unit": "Global Share (%)",
+    "unitShort": "%",
+    "startYear": 1800,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "04-22",
+      "11-01",
+      "08-27",
+      "03-14"
+    ],
+    "sourceCredit": "Our World in Data & Energy Institute Statistical Review",
+    "frames": [
+      {
+        "year": 1800,
+        "entries": [
+          {
+            "id": "bio",
+            "label": "Wood / Biomass",
+            "value": 98,
+            "color": "#78350f",
+            "note": "Nearly every home and furnace ran on timber and crop waste."
+          },
+          {
+            "id": "coal",
+            "label": "Coal",
+            "value": 2,
+            "color": "#334155",
+            "note": "Early steam engines in Britain began unlocking deep carbon."
+          }
+        ]
+      },
+      {
+        "year": 1900,
+        "entries": [
+          {
+            "id": "bio",
+            "label": "Wood / Biomass",
+            "value": 51,
+            "color": "#78350f",
+            "note": "Still half of global heat despite industrial growth."
+          },
+          {
+            "id": "coal",
+            "label": "Coal",
+            "value": 47,
+            "color": "#334155",
+            "note": "Powered trains, steel mills, and steamships worldwide."
+          },
+          {
+            "id": "oil",
+            "label": "Oil",
+            "value": 2,
+            "color": "#1e3a8a",
+            "note": "Mostly kerosene lamp oil before cars took over."
+          }
+        ]
+      },
+      {
+        "year": 1965,
+        "entries": [
+          {
+            "id": "oil",
+            "label": "Oil",
+            "value": 39,
+            "color": "#1e3a8a",
+            "note": "Planes, highways, and plastics pushed petroleum to #1."
+          },
+          {
+            "id": "coal",
+            "label": "Coal",
+            "value": 36,
+            "color": "#334155",
+            "note": "Anchor fuel for postwar electricity grids."
+          },
+          {
+            "id": "gas",
+            "label": "Natural Gas",
+            "value": 15,
+            "color": "#0f766e",
+            "note": "Pipelines spread cleaner home heating rapidly."
+          },
+          {
+            "id": "hydro",
+            "label": "Hydro & Bio",
+            "value": 10,
+            "color": "#b45309",
+            "note": "Mega-dams illuminated whole industrial regions."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "entries": [
+          {
+            "id": "oil",
+            "label": "Oil",
+            "value": 36,
+            "color": "#1e3a8a",
+            "note": "Unmatched dominance in transport fuels."
+          },
+          {
+            "id": "coal",
+            "label": "Coal",
+            "value": 24,
+            "color": "#334155",
+            "note": "Rising quickly with Asia's electrification boom."
+          },
+          {
+            "id": "gas",
+            "label": "Natural Gas",
+            "value": 21,
+            "color": "#0f766e",
+            "note": "Combined-cycle turbines gained efficiency."
+          },
+          {
+            "id": "nuc",
+            "label": "Nuclear & Renewables",
+            "value": 19,
+            "color": "#047857",
+            "note": "Early wind and solar still below 1%."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "oil",
+            "label": "Oil",
+            "value": 30,
+            "color": "#1e3a8a",
+            "note": "Flattening as EV adoption climbs in major markets."
+          },
+          {
+            "id": "coal",
+            "label": "Coal",
+            "value": 25,
+            "color": "#334155",
+            "note": "Slowly peaking worldwide as clean power undercuts cost."
+          },
+          {
+            "id": "gas",
+            "label": "Natural Gas",
+            "value": 23,
+            "color": "#0f766e",
+            "note": "Flexible bridge fuel balancing variable grids."
+          },
+          {
+            "id": "clean",
+            "label": "Solar, Wind & Clean",
+            "value": 22,
+            "color": "#047857",
+            "note": "Solar is now the fastest-growing electricity source in history."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fastest-supercomputers",
+    "title": "Fastest Computers (Log Scale)",
+    "subtitle": "From 5,000 calculations per second in ENIAC to exascale AI clusters.",
+    "category": "Tech",
+    "unit": "Relative Compute Score (Orders of Magnitude)",
+    "unitShort": " pts",
+    "startYear": 1946,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "02-14",
+      "11-30",
+      "12-23",
+      "11-15"
+    ],
+    "sourceCredit": "TOP500 Supercomputer Archive",
+    "frames": [
+      {
+        "year": 1946,
+        "entries": [
+          {
+            "id": "eniac",
+            "label": "ENIAC (Vacuum Tubes)",
+            "value": 4,
+            "color": "#57534e",
+            "note": "18,000 glowing glass tubes filled an entire room (5k FLOPS)."
+          },
+          {
+            "id": "z3",
+            "label": "Zuse Z3 (Relays)",
+            "value": 1,
+            "color": "#b45309",
+            "note": "Electromechanical milestone built in 1941."
+          }
+        ]
+      },
+      {
+        "year": 1976,
+        "entries": [
+          {
+            "id": "cray1",
+            "label": "Cray-1 (Vector)",
+            "value": 8,
+            "color": "#1e3a8a",
+            "note": "C-shaped bench design hit 160 megaflops—iconic Cold War speedster."
+          },
+          {
+            "id": "ibm",
+            "label": "IBM Mainframes",
+            "value": 6,
+            "color": "#0f766e",
+            "note": "Ran global airlines, banks, and Apollo telemetry."
+          }
+        ]
+      },
+      {
+        "year": 1997,
+        "entries": [
+          {
+            "id": "asci",
+            "label": "ASCI Red (Intel)",
+            "value": 12,
+            "color": "#991b1b",
+            "note": "First computer past 1 teraflop—trillion math ops every second."
+          },
+          {
+            "id": "deepblue",
+            "label": "IBM Deep Blue",
+            "value": 10,
+            "color": "#1e3a8a",
+            "note": "Defeated world chess champion Garry Kasparov in May 1997."
+          }
+        ]
+      },
+      {
+        "year": 2012,
+        "entries": [
+          {
+            "id": "titan",
+            "label": "Oak Ridge Titan",
+            "value": 16,
+            "color": "#0f766e",
+            "note": "Pioneered GPUs at supercomputer scale—setting up the AI boom."
+          },
+          {
+            "id": "kcomp",
+            "label": "RIKEN K Computer",
+            "value": 15,
+            "color": "#991b1b",
+            "note": "Japan's flagship weather and protein-folding powerhouse."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "elcap",
+            "label": "Exascale Leaders (El Capitan / Frontier)",
+            "value": 18,
+            "color": "#1e3a8a",
+            "note": "Over 1 quintillion calculations per second—100 trillion× ENIAC."
+          },
+          {
+            "id": "ai",
+            "label": "Frontier AI Clusters",
+            "value": 17,
+            "color": "#047857",
+            "note": "Trained models that read, code, and reason across languages."
+          },
+          {
+            "id": "phone",
+            "label": "Your Pocket Smartphone",
+            "value": 13,
+            "color": "#b45309",
+            "note": "Quietly outperforms 1997's room-sized world-record supercomputer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "olympic-gold-leaders",
+    "title": "Summer Olympic Gold Leaders (1896–2024)",
+    "subtitle": "All-time cumulative Summer Games gold medal totals.",
+    "category": "Culture",
+    "unit": "Cumulative Gold Medals",
+    "unitShort": "",
+    "startYear": 1896,
+    "endYear": 2024,
+    "relatedDateKeys": [
+      "04-06",
+      "07-27",
+      "08-08",
+      "07-26"
+    ],
+    "sourceCredit": "IOC Historical Medal Database",
+    "frames": [
+      {
+        "year": 1896,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 11,
+            "color": "#1e3a8a",
+            "note": "College track stars swept Athens' first modern Olympics."
+          },
+          {
+            "id": "gre",
+            "label": "Greece",
+            "value": 10,
+            "color": "#0f766e",
+            "note": "Hosted the revival—winning the inaugural marathon."
+          },
+          {
+            "id": "ger",
+            "label": "Germany",
+            "value": 6,
+            "color": "#57534e",
+            "note": "Dominated gymnastics and wrestling."
+          }
+        ]
+      },
+      {
+        "year": 1936,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 329,
+            "color": "#1e3a8a",
+            "note": "Jesse Owens won four iconic track golds in Berlin."
+          },
+          {
+            "id": "gbr",
+            "label": "Great Britain",
+            "value": 124,
+            "color": "#991b1b",
+            "note": "Strong early rowing, cycling, and athletics tradition."
+          },
+          {
+            "id": "fra",
+            "label": "France",
+            "value": 97,
+            "color": "#0f766e",
+            "note": "Fencing and cycling powerhouse."
+          }
+        ]
+      },
+      {
+        "year": 1972,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 581,
+            "color": "#1e3a8a",
+            "note": "Mark Spitz captured seven swimming golds in Munich."
+          },
+          {
+            "id": "urs",
+            "label": "Soviet Union",
+            "value": 211,
+            "color": "#991b1b",
+            "note": "Entered in 1952 and surged immediately to rival #1."
+          },
+          {
+            "id": "gbr",
+            "label": "Great Britain",
+            "value": 149,
+            "color": "#57534e",
+            "note": "Consistent multi-sport medalist."
+          }
+        ]
+      },
+      {
+        "year": 2008,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 930,
+            "color": "#1e3a8a",
+            "note": "Michael Phelps broke records with eight golds in Beijing."
+          },
+          {
+            "id": "urs",
+            "label": "Soviet Union (1952–88)",
+            "value": 395,
+            "color": "#991b1b",
+            "note": "Still #2 all-time despite dissolving in 1991."
+          },
+          {
+            "id": "gbr",
+            "label": "Great Britain",
+            "value": 207,
+            "color": "#57534e",
+            "note": "Cycling surge ignited Team GB's renaissance."
+          },
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 163,
+            "color": "#b45309",
+            "note": "Topped the single-Games gold table as Beijing host."
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 1105,
+            "color": "#1e3a8a",
+            "note": "Edged China in Paris 40–40 on final day by total medals."
+          },
+          {
+            "id": "urs",
+            "label": "Soviet Union (hist.)",
+            "value": 395,
+            "color": "#991b1b",
+            "note": "Historic powerhouse frozen at 1988 total."
+          },
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 303,
+            "color": "#b45309",
+            "note": "Passed 300 golds in just 11 Summer appearances."
+          },
+          {
+            "id": "gbr",
+            "label": "Great Britain",
+            "value": 298,
+            "color": "#0f766e",
+            "note": "Nearly tied China all-time after strong Paris haul."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "most-spoken-languages",
+    "title": "Most Spoken Languages (Total Speakers)",
+    "subtitle": "How global media, migration, and booming economies shape what humanity speaks.",
+    "category": "Culture",
+    "unit": "Speakers (Millions)",
+    "unitShort": "M",
+    "startYear": 1900,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "02-21",
+      "04-23",
+      "01-24",
+      "10-12"
+    ],
+    "sourceCredit": "Ethnologue Historical & 2025/2026 Estimates",
+    "frames": [
+      {
+        "year": 1900,
+        "entries": [
+          {
+            "id": "zh",
+            "label": "Mandarin / Chinese",
+            "value": 400,
+            "color": "#991b1b",
+            "note": "Driven by the world's largest native population."
+          },
+          {
+            "id": "en",
+            "label": "English",
+            "value": 160,
+            "color": "#1e3a8a",
+            "note": "Spread across North America, Britain, and global ports."
+          },
+          {
+            "id": "hi",
+            "label": "Hindi / Hindustani",
+            "value": 140,
+            "color": "#b45309",
+            "note": "Spoken widely across northern South Asia."
+          },
+          {
+            "id": "es",
+            "label": "Spanish",
+            "value": 70,
+            "color": "#0f766e",
+            "note": "Rapidly growing across Latin America."
+          }
+        ]
+      },
+      {
+        "year": 1950,
+        "entries": [
+          {
+            "id": "zh",
+            "label": "Mandarin Chinese",
+            "value": 540,
+            "color": "#991b1b",
+            "note": "Broadcast radio standardized Mandarin across provinces."
+          },
+          {
+            "id": "en",
+            "label": "English",
+            "value": 300,
+            "color": "#1e3a8a",
+            "note": "Aviation, science, and cinema boosted second-language learners."
+          },
+          {
+            "id": "hi",
+            "label": "Hindi",
+            "value": 240,
+            "color": "#b45309",
+            "note": "National education and Bollywood expanded reach."
+          },
+          {
+            "id": "es",
+            "label": "Spanish",
+            "value": 145,
+            "color": "#0f766e",
+            "note": "Doubled in half a century across the Americas."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "entries": [
+          {
+            "id": "zh",
+            "label": "Mandarin Chinese",
+            "value": 1000,
+            "color": "#991b1b",
+            "note": "Crossed one billion total speakers."
+          },
+          {
+            "id": "en",
+            "label": "English",
+            "value": 980,
+            "color": "#1e3a8a",
+            "note": "Early internet pages were overwhelmingly in English."
+          },
+          {
+            "id": "hi",
+            "label": "Hindi",
+            "value": 490,
+            "color": "#b45309",
+            "note": "Youth demographics propelled strong growth."
+          },
+          {
+            "id": "es",
+            "label": "Spanish",
+            "value": 420,
+            "color": "#0f766e",
+            "note": "Second-most common language across the Western Hemisphere."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "en",
+            "label": "English",
+            "value": 1528,
+            "color": "#1e3a8a",
+            "note": "Over 1.1B second-language speakers make it history's widest lingua franca."
+          },
+          {
+            "id": "zh",
+            "label": "Mandarin Chinese",
+            "value": 1185,
+            "color": "#991b1b",
+            "note": "Still #1 worldwide by native speakers."
+          },
+          {
+            "id": "hi",
+            "label": "Hindi",
+            "value": 610,
+            "color": "#b45309",
+            "note": "Digital video expanded Hindi nationwide."
+          },
+          {
+            "id": "es",
+            "label": "Spanish",
+            "value": 560,
+            "color": "#0f766e",
+            "note": "Spanning 20+ nations with vibrant global pop culture."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "human-altitude-depth",
+    "title": "Highest Human Altitude Records",
+    "subtitle": "From wooden hot-air balloons in Paris to 400,000 km behind the Moon.",
+    "category": "Science",
+    "unit": "Altitude Above Earth (km)",
+    "unitShort": " km",
+    "startYear": 1783,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "11-21",
+      "04-12",
+      "12-24",
+      "07-20"
+    ],
+    "sourceCredit": "NASA, FAI & Aviation History Archives",
+    "frames": [
+      {
+        "year": 1783,
+        "entries": [
+          {
+            "id": "balloon",
+            "label": "Montgolfier Balloon",
+            "value": 0.9,
+            "color": "#b45309",
+            "note": "First untethered human flight floated gently over Paris roofs."
+          },
+          {
+            "id": "peak",
+            "label": "Highest Climbed Peak",
+            "value": 4.8,
+            "color": "#57534e",
+            "note": "Alpine pioneers soon summited Mont Blanc (1786)."
+          }
+        ]
+      },
+      {
+        "year": 1935,
+        "entries": [
+          {
+            "id": "explorer2",
+            "label": "Explorer II Balloon",
+            "value": 22.1,
+            "color": "#0f766e",
+            "note": "Pressurized sphere reached the stratosphere, photographing Earth's curve."
+          },
+          {
+            "id": "everest",
+            "label": "Mount Everest Summit",
+            "value": 8.85,
+            "color": "#57534e",
+            "note": "Unclimbed until Hillary and Tenzing in 1953."
+          }
+        ]
+      },
+      {
+        "year": 1961,
+        "entries": [
+          {
+            "id": "vostok",
+            "label": "Vostok 1 (Gagarin)",
+            "value": 327,
+            "color": "#991b1b",
+            "note": "Crossed the 100 km Kármán line into true outer space."
+          },
+          {
+            "id": "x15",
+            "label": "X-15 Rocket Plane",
+            "value": 66,
+            "color": "#b45309",
+            "note": "Winged edge-of-space flights bridged aircraft and spacecraft."
+          }
+        ]
+      },
+      {
+        "year": 1970,
+        "entries": [
+          {
+            "id": "apollo13",
+            "label": "Apollo 13 (Far Side)",
+            "value": 400171,
+            "color": "#1e3a8a",
+            "note": "All-time record distance a human has ever traveled from Earth."
+          },
+          {
+            "id": "apollo11",
+            "label": "Apollo 11 (Moon)",
+            "value": 384400,
+            "color": "#0f766e",
+            "note": "First footsteps beyond Earth's gravity well."
+          },
+          {
+            "id": "skylab",
+            "label": "Low Earth Orbit",
+            "value": 435,
+            "color": "#57534e",
+            "note": "Soon became humanity's permanent orbital neighborhood."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "apollo13",
+            "label": "Apollo 13 (Record)",
+            "value": 400171,
+            "color": "#1e3a8a",
+            "note": "Unbroken for 56 years—targeted next by NASA Artemis crews."
+          },
+          {
+            "id": "polaris",
+            "label": "High Elliptical Orbit (2024)",
+            "value": 1400,
+            "color": "#9a3412",
+            "note": "Highest crewed Earth orbit since Apollo 17."
+          },
+          {
+            "id": "iss",
+            "label": "ISS Orbit",
+            "value": 408,
+            "color": "#0f766e",
+            "note": "Continuously inhabited since November 2000."
+          }
         ]
       }
     ]

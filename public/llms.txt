@@ -16,24 +16,60 @@
 - [Coffee](https://dateglimpse.com/objects/coffee): The caffeinated brew that replaced morning ale and birthed modern finance.
 - [Pizza](https://dateglimpse.com/objects/pizza): How a poisoned-looking New World fruit turned street flatbread into global cuisine.
 - [Denim](https://dateglimpse.com/objects/denim): How Gold Rush rivet pants became the uniform of rebellion and the Cold War.
+- [Paper](https://dateglimpse.com/objects/paper): How pounded tree bark carried science across the Silk Road and ended the monopoly on knowledge.
+- [Printing Press](https://dateglimpse.com/objects/printing-press): How metal letters turned a wine press into the original viral network.
+- [Tea](https://dateglimpse.com/objects/tea): The steeped leaf that flipped global silver flows and sparked the American Revolution.
+- [Silk](https://dateglimpse.com/objects/silk): How a caterpillar's cocoon spun the Silk Road—and inspired early computing.
+- [Potato](https://dateglimpse.com/objects/potato): The lumpy Andean tuber that doubled Europe's population and reshaped history.
+- [Rubber](https://dateglimpse.com/objects/rubber): How milky Amazon tree sap became tires, electrical insulation, and modern industry.
+- [Compass](https://dateglimpse.com/objects/compass): The tiny magnetized needle that ended coastal guesswork and united the oceans.
+- [Gunpowder](https://dateglimpse.com/objects/gunpowder): An accidental Taoist immortality elixir that ended castles and birthed physics.
+- [Chocolate](https://dateglimpse.com/objects/chocolate): From sacred Aztec currency to a $100 billion global comfort ritual.
+- [Penicillin](https://dateglimpse.com/objects/penicillin): How a messy petri dish saved 200 million lives and doubled our safety.
+- [Transistor](https://dateglimpse.com/objects/transistor): The speck of silicon smaller than a virus that powers every phone and AI on Earth.
+- [Plastic](https://dateglimpse.com/objects/plastic): Originally invented to save elephants—it replaced ivory, then reshaped the planet.
 
 ## 2. Live Dispatches (Primary-Source Inbox Replay)
 - [RMS Titanic Marconi Wireless Log (April 14–15, 1912)](https://dateglimpse.com/dispatches/titanic-marconi): Verbatim distress signals tapped across the freezing North Atlantic as radio operators summoned help through the night.
 - [Apollo 11 Final Lunar Descent (July 20, 1969)](https://dateglimpse.com/dispatches/apollo-11-landing): The final breathless minutes of the Sea of Tranquility landing—computer alarms, dwindling fuel, and the call heard worldwide.
 - [Pliny's Mount Vesuvius Letter (August 24, 79 AD)](https://dateglimpse.com/dispatches/pliny-vesuvius): The oldest surviving eyewitness account of a volcanic eruption, written by a 17-year-old nephew watching the sky collapse over Pompeii.
 - [The Zimmermann Telegram (January 16, 1917)](https://dateglimpse.com/dispatches/zimmermann-telegram): The secret German cable offering Mexico parts of the United States—intercepted, cracked, and leaked straight into America's front pages.
+- [Wright Brothers First Flight Telegram (December 17, 1903)](https://dateglimpse.com/dispatches/wright-brothers-1903): The famously understated 38-word telegram sent home to Dayton, Ohio announcing humanity had finally conquered powered flight.
+- [Morse's First Telegraph Message (May 24, 1844)](https://dateglimpse.com/dispatches/morse-first-telegraph-1844): The exact four words that shattered the speed of horseback mail and launched instant global communication.
+- [Apollo 13: 'Houston, We've Had a Problem' (April 13, 1970)](https://dateglimpse.com/dispatches/apollo-13-problem): The calm voice transmissions after an oxygen tank exploded 200,000 miles from Earth—sparking history's greatest rescue.
+- [D-Day Eisenhower Dispatch & Draft (June 6, 1944)](https://dateglimpse.com/dispatches/dday-eisenhower-1944): Both the inspiring Order of the Day sent to 156,000 troops and the secret handwritten failure note Eisenhower tucked in his wallet.
+- [Shackleton's Endurance Log (October 27, 1915)](https://dateglimpse.com/dispatches/shackleton-endurance-1915): Crushed by Antarctic pack ice with zero radio link, 28 men abandoned ship—and Shackleton vowed not a single soul would be lost.
+- [Sputnik 1 Radio Bulletin (October 4, 1957)](https://dateglimpse.com/dispatches/sputnik-1957): The haunting steady 'beep-beep-beep' from a beach-ball-sized aluminum sphere that officially opened the Space Age.
+- [Gettysburg Field Telegrams (July 1–3, 1863)](https://dateglimpse.com/dispatches/gettysburg-1863): Tense battlefield wires speeding to Abraham Lincoln during the three decisive days that turned the American Civil War.
+- [Pigafetta's Circumnavigation Log (September 6, 1522)](https://dateglimpse.com/dispatches/magellan-pigafetta-1521): Eyewitness entries from the scholar who sailed off the edge of known maps—and noticed they had mysteriously lost a whole calendar day.
 
 ## 3. Rise & Fall Races (Interactive Historical Data Races)
 - [Largest Cities on Earth](https://dateglimpse.com/races/largest-cities): From Babylon and Rome to Tokyo and Delhi—3,000 years of urban rise and collapse.
 - [Tallest Structures Ever Built](https://dateglimpse.com/races/tallest-structures): From limestone pyramids held up by brute gravity to slender steel needles piercing the clouds.
 - [Fastest Human Travel Speeds](https://dateglimpse.com/races/fastest-travel): How humanity leaped from 5 km/h walking speed to 39,897 km/h returning from the Moon.
 - [Largest Empires by World Population Share](https://dateglimpse.com/races/largest-empires): Which empires governed the biggest slice of all living humans on Earth?
+- [Most Populous Countries (1800–2026)](https://dateglimpse.com/races/most-populous-countries): How India overtook China, how Africa is surging, and two centuries of demographic shifts.
+- [Share of World GDP (1500–2026)](https://dateglimpse.com/races/world-gdp-share): The Great Divergence and Asia's historic economic return.
+- [Longest Suspension Spans Ever Built](https://dateglimpse.com/races/longest-bridges): How iron chains, spun steel cables, and aerodynamics stretched across oceans.
+- [World Primary Energy Mix (1800–2026)](https://dateglimpse.com/races/world-energy-sources): From wood fires to coal, oil, gas, and the exponential solar surge.
+- [Fastest Computers (Log Scale)](https://dateglimpse.com/races/fastest-supercomputers): From 5,000 calculations per second in ENIAC to exascale AI clusters.
+- [Summer Olympic Gold Leaders (1896–2024)](https://dateglimpse.com/races/olympic-gold-leaders): All-time cumulative Summer Games gold medal totals.
+- [Most Spoken Languages (Total Speakers)](https://dateglimpse.com/races/most-spoken-languages): How global media, migration, and booming economies shape what humanity speaks.
+- [Highest Human Altitude Records](https://dateglimpse.com/races/human-altitude-depth): From wooden hot-air balloons in Paris to 400,000 km behind the Moon.
 
 ## 4. Near-Misses & Flops (Spot the Fatal Flaw Museum)
 - [NASA Mars Climate Orbiter (1999)](https://dateglimpse.com/blunders/mars-climate-orbiter): A $327 million spacecraft vanished because one team wrote pounds instead of newtons.
 - [Submarine B-59 Nuclear Near-Miss (1962)](https://dateglimpse.com/blunders/vasili-arkhipov-b59): One calm naval officer vetoed a nuclear torpedo at the peak of the Cuban Missile Crisis.
 - [Swedish Warship Vasa (1628)](https://dateglimpse.com/blunders/warship-vasa): Sweden's proudest warship sank 1,300 meters from shore on its very first breeze.
 - [Kodak's Buried 1975 Digital Camera (1975)](https://dateglimpse.com/blunders/kodak-digital-camera): Kodak invented the digital camera—then locked it in a drawer to protect film.
+- [Hubble Telescope 2-Micron Mirror Flaw (1990)](https://dateglimpse.com/blunders/hubble-mirror-1990): A mirror 1/50th the width of a human hair too flat turned a $1.5B telescope blurry.
+- [Tacoma Narrows Bridge Collapse (1940)](https://dateglimpse.com/blunders/tacoma-narrows-1940): Nicknamed 'Galloping Gertie,' a 42 mph wind twisted a brand-new bridge like a ribbon.
+- [Leaning Tower of Pisa Foundation (1173)](https://dateglimpse.com/blunders/leaning-tower-pisa-1173): A 3-meter foundation on soft river mud turned a construction mistake into a world icon.
+- [Apollo 13 Oxygen Tank #2 (1970)](https://dateglimpse.com/blunders/apollo-13-tank2): A 28-volt switch plugged into 65-volt ground power welded shut—blowing a tank 200,000 miles out.
+- [Stanislav Petrov 1983 False Alarm (1983)](https://dateglimpse.com/blunders/stanislav-petrov-1983): When Soviet radar yelled '5 U.S. missiles incoming,' one man trusted instinct over machines.
+- [Blockbuster Passes on Netflix ($50M) (2000)](https://dateglimpse.com/blunders/blockbuster-netflix-2000): In 2000, Netflix offered to sell itself for $50 million—and Blockbuster laughed them out.
+- [Boston's Great Molasses Flood (1919)](https://dateglimpse.com/blunders/great-molasses-flood-1919): A thin, uninspected steel tank burst—sending a 25-foot sticky wave down Boston streets at 35 mph.
+- [Space Shuttle Challenger O-Ring Seal (1986)](https://dateglimpse.com/blunders/challenger-oring-1986): Engineers begged to delay launch in 36°F frost—because rubber rings lose bounce in the cold.
 
 ## About
 - Cost: 100% free, zero ads, zero logins, zero trackers (privacy-first analytics only).

@@ -218,5 +218,453 @@
         "feedback": "Exact hit! Kodak didn't fail at engineering—it built the future first, then shelved it for fear of hurting 70%-margin film rolls. Classic innovator's dilemma."
       }
     ]
+  },
+  {
+    "slug": "hubble-mirror-1990",
+    "title": "Hubble Telescope 2-Micron Mirror Flaw",
+    "dateKey": "04-24",
+    "displayDate": "April 24, 1990",
+    "year": 1990,
+    "category": "Engineering",
+    "tagline": "A mirror 1/50th the width of a human hair too flat turned a $1.5B telescope blurry.",
+    "disasterScore": 84,
+    "disasterLabel": "Near-Loss Saved in Orbit · 1993",
+    "diagramType": "telescope",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$1.5B saved by STS-61",
+    "fatalFlawSummary": "A tiny fleck of chipped paint on the calibration laser rod (reflective null corrector) fooled Perkin-Elmer's polishing gear into grinding Hubble's 2.4 m primary mirror 2.2 microns too flat at its rim.",
+    "whatHappened": "When Hubble's first images beamed down blurry in 1990, NASA became an overnight punchline. In December 1993, astronauts installed contact-lens-style COSTAR optics in space—restoring breathtaking razor-sharp cosmic views.",
+    "whatAlmostHappened": "Without the daring 5-spacewalk repair mission, humanity might never have seen the Pillars of Creation, measured the accelerating universe, or kept funding flagship space observatories.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+    "hotspots": [
+      {
+        "id": "hub-solar",
+        "x": 285,
+        "y": 95,
+        "r": 26,
+        "label": "Solar Panels",
+        "isFatalFlaw": false,
+        "feedback": "The solar wings jittered slightly in sunlight/shadow transitions, but they didn't blur the stars."
+      },
+      {
+        "id": "hub-sec",
+        "x": 425,
+        "y": 185,
+        "r": 26,
+        "label": "Secondary Mirror",
+        "isFatalFlaw": false,
+        "feedback": "The smaller mirror matched its blueprint perfectly. Look at the main mirror back end."
+      },
+      {
+        "id": "hub-comms",
+        "x": 285,
+        "y": 275,
+        "r": 25,
+        "label": "Antenna & Avionics",
+        "isFatalFlaw": false,
+        "feedback": "Telemetry worked fine—which actually made the blurry photos painfully crisp!"
+      },
+      {
+        "id": "hub-pri",
+        "x": 145,
+        "y": 185,
+        "r": 30,
+        "label": "Primary Mirror (2.2-Micron Rim Error)",
+        "isFatalFlaw": true,
+        "feedback": "Exact hit! A chipped paint fleck shifted the calibration laser by 1.3 mm—grinding the world's most precise mirror 2.2 microns too flat."
+      }
+    ]
+  },
+  {
+    "slug": "tacoma-narrows-1940",
+    "title": "Tacoma Narrows Bridge Collapse",
+    "dateKey": "11-07",
+    "displayDate": "November 7, 1940",
+    "year": 1940,
+    "category": "Engineering",
+    "tagline": "Nicknamed 'Galloping Gertie,' a 42 mph wind twisted a brand-new bridge like a ribbon.",
+    "disasterScore": 86,
+    "disasterLabel": "Iconic Collapse · 4 Months Old",
+    "diagramType": "bridge",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "0 human lives · 1 lesson forever",
+    "fatalFlawSummary": "Instead of open air-passing trusses, designers used solid 8-foot steel plate girders to save weight and cost—catching crosswinds and sparking self-feeding aeroelastic flutter that tore the deck apart.",
+    "whatHappened": "In moderate 42 mph winds, the deck twisted up to 45 degrees until cables snapped and the center span splashed into Puget Sound. All people escaped; the dramatic film became required viewing in every engineering school.",
+    "whatAlmostHappened": "Had Tacoma not failed visibly in 1940, much larger postwar ocean bridges—like Mackinac and Verrazzano—might have copied slender solid-girder decks with far deadlier consequences.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)",
+    "hotspots": [
+      {
+        "id": "tac-t1",
+        "x": 148,
+        "y": 115,
+        "r": 25,
+        "label": "West Concrete Tower",
+        "isFatalFlaw": false,
+        "feedback": "Both towers stood tall and swayed only as pulled by the twisted deck."
+      },
+      {
+        "id": "tac-t2",
+        "x": 448,
+        "y": 115,
+        "r": 25,
+        "label": "East Concrete Tower",
+        "isFatalFlaw": false,
+        "feedback": "The towers weren't weak—the wind force came directly from the shape of the roadway."
+      },
+      {
+        "id": "tac-cable",
+        "x": 298,
+        "y": 140,
+        "r": 25,
+        "label": "Suspension Cables",
+        "isFatalFlaw": false,
+        "feedback": "Steel cables snapped only after hours of violent torsional twisting below."
+      },
+      {
+        "id": "tac-deck",
+        "x": 300,
+        "y": 205,
+        "r": 30,
+        "label": "Solid Girder Deck (Aeroelastic Flutter)",
+        "isFatalFlaw": true,
+        "feedback": "Bingo! Solid 8-foot side walls acted like an airplane wing in crosswinds, pumping energy into violent twisting until failure."
+      }
+    ]
+  },
+  {
+    "slug": "leaning-tower-pisa-1173",
+    "title": "Leaning Tower of Pisa Foundation",
+    "dateKey": "08-09",
+    "displayDate": "August 9, 1173",
+    "year": 1173,
+    "category": "Engineering",
+    "tagline": "A 3-meter foundation on soft river mud turned a construction mistake into a world icon.",
+    "disasterScore": 68,
+    "disasterLabel": "Famous Mistake · Saved 2001",
+    "diagramType": "tower",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Tilted 5.5° before 1990s fix",
+    "fatalFlawSummary": "Builders laid a foundation only 3 meters deep atop dense clay, sand, and soft marine shells—leaving one side compressing faster the moment the third marble story rose.",
+    "whatHappened": "Centuries of war pauses accidentally let the soil compact and harden enough to stop an immediate collapse. Engineers removed soil from the high side in the 1990s, stabilizing the tilt safely for another 200+ years.",
+    "whatAlmostHappened": "Without the century-long war breaks halting construction in 1178, the tower would have toppled flat before reaching the fourth floor—erasing one of the world's most beloved landmarks.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+    "hotspots": [
+      {
+        "id": "pisa-bell",
+        "x": 300,
+        "y": 85,
+        "r": 25,
+        "label": "Top Belfry Chamber",
+        "isFatalFlaw": false,
+        "feedback": "Builders actually angled the upper floors slightly straighter to compensate—the root cause sits far underground."
+      },
+      {
+        "id": "pisa-mid",
+        "x": 300,
+        "y": 175,
+        "r": 25,
+        "label": "Carrara Marble Columns",
+        "isFatalFlaw": false,
+        "feedback": "The marble masonry was remarkably strong and flexible—strong enough to survive earthquakes."
+      },
+      {
+        "id": "pisa-stairs",
+        "x": 450,
+        "y": 175,
+        "r": 25,
+        "label": "Internal Spiral Staircase",
+        "isFatalFlaw": false,
+        "feedback": "Not the culprit—look down at what supports the entire 14,500-ton structure."
+      },
+      {
+        "id": "pisa-base",
+        "x": 300,
+        "y": 305,
+        "r": 30,
+        "label": "3-Meter Shallow Mud Foundation",
+        "isFatalFlaw": true,
+        "feedback": "Nailed it! Soft clay and shells compressed unevenly under just 3 meters of stone—creating an iconic 5-degree lean."
+      }
+    ]
+  },
+  {
+    "slug": "apollo-13-tank2",
+    "title": "Apollo 13 Oxygen Tank #2",
+    "dateKey": "04-13",
+    "displayDate": "April 13, 1970",
+    "year": 1970,
+    "category": "Engineering",
+    "tagline": "A 28-volt switch plugged into 65-volt ground power welded shut—blowing a tank 200,000 miles out.",
+    "disasterScore": 95,
+    "disasterLabel": "Life-or-Death Rescue · 100% Survived",
+    "diagramType": "spacecraft",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "3 lives saved · 100% teamwork",
+    "fatalFlawSummary": "Before launch, Tank #2's heaters were powered by 65V instead of 28V to boil off oxygen faster. Nobody upgraded the thermostat switch, which welded closed at 1,000°F and stripped Teflon insulation off internal fan wires.",
+    "whatHappened": "Fifty-five hours into flight, Jack Swigert flipped the routine stir switch—sparking an explosion that tore away the Service Module panel. Using the Lunar Module as a lifeboat, all three astronauts splashed down safely.",
+    "whatAlmostHappened": "If the explosion had struck 12 hours later—after separating from the Lunar Module or during lunar orbit—there would have been zero spare air, power, or engine to bring the crew home.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_13",
+    "hotspots": [
+      {
+        "id": "a13b-panel",
+        "x": 285,
+        "y": 95,
+        "r": 25,
+        "label": "Solar / Fuel Cell Bus",
+        "isFatalFlaw": false,
+        "feedback": "The fuel cells lost oxygen only after Tank #2 exploded inside Bay 4."
+      },
+      {
+        "id": "a13b-eng",
+        "x": 425,
+        "y": 185,
+        "r": 26,
+        "label": "Main Service Engine",
+        "isFatalFlaw": false,
+        "feedback": "The nozzle was likely rattled, so controllers smartly skipped firing it—look inside the storage bay."
+      },
+      {
+        "id": "a13b-dock",
+        "x": 285,
+        "y": 275,
+        "r": 25,
+        "label": "Lunar Module Hatch",
+        "isFatalFlaw": false,
+        "feedback": "The hatch seal worked flawlessly, saving all three astronauts."
+      },
+      {
+        "id": "a13b-tank",
+        "x": 145,
+        "y": 185,
+        "r": 30,
+        "label": "65V-Damaged Thermostat Switch",
+        "isFatalFlaw": true,
+        "feedback": "Exact hit! Ground testing cooked the 28V switch at 65V, silently baring live wire inside pure liquid oxygen."
+      }
+    ]
+  },
+  {
+    "slug": "stanislav-petrov-1983",
+    "title": "Stanislav Petrov 1983 False Alarm",
+    "dateKey": "09-26",
+    "displayDate": "September 26, 1983",
+    "year": 1983,
+    "category": "Engineering",
+    "tagline": "When Soviet radar yelled '5 U.S. missiles incoming,' one man trusted instinct over machines.",
+    "disasterScore": 100,
+    "disasterLabel": "Civilization Near-Miss · 100/100",
+    "diagramType": "radar",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "0 missiles fired · Earth spared",
+    "fatalFlawSummary": "High-altitude sunlight glinting off clouds lined up directly with the Oko early-warning satellite's orbit, fooling the brand-new detection software into flagging five ballistic missile launches.",
+    "whatHappened": "Reasoning that a real U.S. first strike would launch hundreds of missiles, not five—and noting ground radar saw nothing—duty officer Stanislav Petrov reported a system malfunction instead of a nuclear attack.",
+    "whatAlmostHappened": "Under tense 1983 Cold War nerves (weeks after KAL 007), passing up a confirmed launch alert could have triggered full Soviet retaliation within minutes.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1983_Soviet_nuclear_false_alarm_incident",
+    "hotspots": [
+      {
+        "id": "pet-g",
+        "x": 185,
+        "y": 195,
+        "r": 25,
+        "label": "Ground Horizon Radar",
+        "isFatalFlaw": false,
+        "feedback": "Ground radar showed blank skies—one reason Petrov doubted the alert!"
+      },
+      {
+        "id": "pet-core",
+        "x": 290,
+        "y": 195,
+        "r": 26,
+        "label": "Warning Bunker Alarm Bell",
+        "isFatalFlaw": false,
+        "feedback": "The giant red 'LAUNCH' panel blared nonstop—but what fooled it up in orbit?"
+      },
+      {
+        "id": "pet-link",
+        "x": 290,
+        "y": 105,
+        "r": 25,
+        "label": "Moscow Command Hotline",
+        "isFatalFlaw": false,
+        "feedback": "Petrov chose to tell command it was a false alarm on this line."
+      },
+      {
+        "id": "pet-sat",
+        "x": 492,
+        "y": 192,
+        "r": 30,
+        "label": "Sunlight Glare on Oko Sensor",
+        "isFatalFlaw": true,
+        "feedback": "Spot on! Rare autumn sunlight aligned perfectly with clouds and the satellite's infrared sensor—mimicking missile plumes."
+      }
+    ]
+  },
+  {
+    "slug": "blockbuster-netflix-2000",
+    "title": "Blockbuster Passes on Netflix ($50M)",
+    "dateKey": "09-14",
+    "displayDate": "September 14, 2000",
+    "year": 2000,
+    "category": "Strategy",
+    "tagline": "In 2000, Netflix offered to sell itself for $50 million—and Blockbuster laughed them out.",
+    "disasterScore": 74,
+    "disasterLabel": "Classic Blind Spot · Bankruptcy 2010",
+    "diagramType": "storefront",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$50M pass vs $300B+ peak",
+    "fatalFlawSummary": "Blockbuster generated nearly $800 million a year from annoying late fees alone—making executives fiercely reluctant to embrace Netflix's no-late-fee subscription model.",
+    "whatHappened": "Dismissed as 'a very small niche business,' Netflix kept building DVD mailers, launched streaming in 2007, and grew into a global entertainment giant—while Blockbuster filed for bankruptcy in 2010.",
+    "whatAlmostHappened": "For just $50 million (less than 1% of its peak value), Blockbuster could have owned the streaming revolution and kept its blue-and-yellow brand inside every living room on Earth.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
+    "hotspots": [
+      {
+        "id": "bb-shelf",
+        "x": 148,
+        "y": 165,
+        "r": 25,
+        "label": "Retail Store Footprints",
+        "isFatalFlaw": false,
+        "feedback": "Over 9,000 stores were actually Blockbuster's strength—until streaming erased physical errands."
+      },
+      {
+        "id": "bb-kiosk",
+        "x": 307,
+        "y": 175,
+        "r": 25,
+        "label": "DVD Mailer Idea",
+        "isFatalFlaw": false,
+        "feedback": "Blockbuster later copied mailers successfully—by then they had waited far too long."
+      },
+      {
+        "id": "bb-brand",
+        "x": 148,
+        "y": 240,
+        "r": 25,
+        "label": "Friday Night Brand Habit",
+        "isFatalFlaw": false,
+        "feedback": "Families loved the brand—what they hated was a hidden revenue habit."
+      },
+      {
+        "id": "bb-fees",
+        "x": 462,
+        "y": 192,
+        "r": 30,
+        "label": "Addiction to $800M Late Fees",
+        "isFatalFlaw": true,
+        "feedback": "Exact hit! Protecting lucrative late-fee penalties blinded leadership to the no-fee streaming model customers desperately wanted."
+      }
+    ]
+  },
+  {
+    "slug": "great-molasses-flood-1919",
+    "title": "Boston's Great Molasses Flood",
+    "dateKey": "01-15",
+    "displayDate": "January 15, 1919",
+    "year": 1919,
+    "category": "Engineering",
+    "tagline": "A thin, uninspected steel tank burst—sending a 25-foot sticky wave down Boston streets at 35 mph.",
+    "disasterScore": 83,
+    "disasterLabel": "Deadly Industrial Failure · 1919",
+    "diagramType": "tank",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "21 killed · New building codes",
+    "fatalFlawSummary": "To meet WWI ethanol deadlines, the tank was built with steel half as thick as needed and never water-tested—it leaked so badly workers painted it brown to hide the drips.",
+    "whatHappened": "When cold molasses warmed abruptly on a mild January day, rivets exploded like gunfire. The wave knocked an elevated train off its tracks and triggered strict modern engineering-stamp laws across America.",
+    "whatAlmostHappened": "A single hydrostatic water test before filling would have immediately exposed the bulging thin wall—preventing one of the strangest disasters in U.S. history.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
+    "hotspots": [
+      {
+        "id": "mol-top",
+        "x": 290,
+        "y": 100,
+        "r": 25,
+        "label": "Vent Roof Hatch",
+        "isFatalFlaw": false,
+        "feedback": "Warming fermented slightly, raising pressure—but a properly built tank could easily hold it."
+      },
+      {
+        "id": "mol-pipe",
+        "x": 180,
+        "y": 195,
+        "r": 25,
+        "label": "Harbor Transfer Pipe",
+        "isFatalFlaw": false,
+        "feedback": "Unloading ships wasn't the issue—look at the steel shell itself."
+      },
+      {
+        "id": "mol-paint",
+        "x": 290,
+        "y": 295,
+        "r": 25,
+        "label": "Brown Camouflage Paint",
+        "isFatalFlaw": false,
+        "feedback": "A chilling cover-up of leaks—yet the actual failure lay in the steel wall thickness."
+      },
+      {
+        "id": "mol-wall",
+        "x": 492,
+        "y": 192,
+        "r": 30,
+        "label": "Half-Thickness Uninspected Steel",
+        "isFatalFlaw": true,
+        "feedback": "Nailed it! Brittle, undersized steel with zero hydrostatic testing fractured catastrophically under 14,000 tons of molasses."
+      }
+    ]
+  },
+  {
+    "slug": "challenger-oring-1986",
+    "title": "Space Shuttle Challenger O-Ring Seal",
+    "dateKey": "01-28",
+    "displayDate": "January 28, 1986",
+    "year": 1986,
+    "category": "Engineering",
+    "tagline": "Engineers begged to delay launch in 36°F frost—because rubber rings lose bounce in the cold.",
+    "disasterScore": 98,
+    "disasterLabel": "Tragic Loss · 7 Astronauts",
+    "diagramType": "shuttle",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "7 astronauts lost · Changed NASA",
+    "fatalFlawSummary": "Sub-freezing Florida temperatures stiffened the synthetic rubber O-ring gaskets joining the solid rocket booster segments, preventing them from sealing hot exhaust gas at ignition.",
+    "whatHappened": "Seventy-three seconds after liftoff, a plume of flame breached the external fuel tank, breaking Challenger apart. Physicist Richard Feynman famously proved the flaw live on TV by dunking an O-ring in ice water.",
+    "whatAlmostHappened": "Morton Thiokol engineers recommended scrubbing launch until temperatures rose above 53°F—a few hours' delay that likely would have brought all seven crew members home safely.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster",
+    "hotspots": [
+      {
+        "id": "ch-nose",
+        "x": 300,
+        "y": 80,
+        "r": 25,
+        "label": "External Nose Cone",
+        "isFatalFlaw": false,
+        "feedback": "Aerodynamics were completely nominal during ascent."
+      },
+      {
+        "id": "ch-fin",
+        "x": 225,
+        "y": 280,
+        "r": 25,
+        "label": "Booster Exhaust Nozzle",
+        "isFatalFlaw": false,
+        "feedback": "The nozzles operated normally—the hot gas escaped sideways far higher up."
+      },
+      {
+        "id": "ch-wing",
+        "x": 375,
+        "y": 280,
+        "r": 25,
+        "label": "Orbiter Heat Tiles",
+        "isFatalFlaw": false,
+        "feedback": "Heat tiles were later implicated in Columbia (2003), not Challenger (1986)."
+      },
+      {
+        "id": "ch-oring",
+        "x": 445,
+        "y": 175,
+        "r": 30,
+        "label": "Frozen Rubber O-Ring Joint",
+        "isFatalFlaw": true,
+        "feedback": "Exact hit! Cold hardened the rubber seal so it couldn't snap shut—letting blowtorch gas melt straight through the side of the booster."
+      }
+    ]
   }
 ]

@@ -378,5 +378,535 @@
         "align": "system"
       }
     ]
+  },
+  {
+    "slug": "wright-brothers-1903",
+    "title": "Wright Brothers First Flight Telegram",
+    "dateKey": "12-17",
+    "displayDate": "December 17, 1903",
+    "year": 1903,
+    "channelType": "telegraph",
+    "channelLabel": "Western Union Wire · Kitty Hawk",
+    "summary": "The famously understated 38-word telegram sent home to Dayton, Ohio announcing humanity had finally conquered powered flight.",
+    "sourceCredit": "Library of Congress, Wright Brothers Papers (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wright_brothers",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "wb-1",
+        "timestamp": "10:35 AM",
+        "sender": "Orville Wright",
+        "role": "Field Notebook",
+        "text": "Trial 1: 120 feet in 12 seconds against a 27 mph headwind.",
+        "hiddenContext": "Less than the wingspan of a modern Boeing 747—yet it was controlled, sustained, powered flight.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "wb-2",
+        "timestamp": "12:00 PM",
+        "sender": "Wilbur Wright",
+        "role": "Trial 4 Record",
+        "text": "Stayed aloft 59 seconds covering 852 feet over the sand dunes.",
+        "hiddenContext": "A sudden gust rolled the Flyer right after landing, damaging the frame so no fifth flight happened that day.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "wb-3",
+        "timestamp": "4:00 PM",
+        "sender": "Orville Wright",
+        "role": "To Milton Wright, Dayton OH",
+        "text": "Success four flights thursday morning all against twenty one mile wind started from level with engine power alone average speed through air thirty one miles longest 57 seconds inform press home Christmas. Orevelle Wright",
+        "hiddenContext": "The telegraph operator misspelled 'Orville' as 'Orevelle' and recorded '57' instead of '59' seconds—a typo immortalized on the original slip.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "wb-4",
+        "timestamp": "Dec 18 · AM",
+        "sender": "Local Editor",
+        "role": "Dayton Daily News",
+        "text": "59 seconds? If it had been 59 minutes, it might be news.",
+        "hiddenContext": "Major newspapers largely ignored the story for months—assuming two bicycle mechanics couldn't beat government-funded rivals.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "wb-5",
+        "timestamp": "Dec 18 · PM",
+        "sender": "Milton Wright",
+        "role": "Father, Dayton",
+        "text": "Keep the telegram safe. The world will soon believe.",
+        "hiddenContext": "Four years later, Orville's flights over Fort Myer stunned crowds and changed warfare, mail, and global travel forever.",
+        "isKeyMoment": false,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "slug": "morse-first-telegraph-1844",
+    "title": "Morse's First Telegraph Message",
+    "dateKey": "05-24",
+    "displayDate": "May 24, 1844",
+    "year": 1844,
+    "channelType": "telegraph",
+    "channelLabel": "Baltimore–Washington Wire",
+    "summary": "The exact four words that shattered the speed of horseback mail and launched instant global communication.",
+    "sourceCredit": "Library of Congress, Samuel F. B. Morse Papers (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/What_hath_God_wrought",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "ms-1",
+        "timestamp": "8:45 AM",
+        "sender": "U.S. Capitol",
+        "role": "Supreme Court Chamber",
+        "text": "Line tested clear along 40 miles of copper wire to Baltimore.",
+        "hiddenContext": "Congress had narrowly funded the $30,000 experimental line after dismissing it as 'mesmerism and moonshine.'",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "ms-2",
+        "timestamp": "8:45 AM",
+        "sender": "Samuel Morse",
+        "role": "Washington, D.C.",
+        "text": "What hath God wrought?",
+        "hiddenContext": "Chosen by Annie Ellsworth—daughter of the U.S. Patent Commissioner—from Numbers 23:23 for its awe and restraint.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "ms-3",
+        "timestamp": "8:46 AM",
+        "sender": "Alfred Vail",
+        "role": "Mt. Clare Depot, Baltimore",
+        "text": "What hath God wrought?",
+        "hiddenContext": "Vail immediately tapped the exact phrase back to verify transmission—a 40-mile round trip in seconds instead of hours.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "ms-4",
+        "timestamp": "May 29",
+        "sender": "Baltimore Convention",
+        "role": "First Breaking News",
+        "text": "James K. Polk nominated! Line beats express train by 64 minutes.",
+        "hiddenContext": "Instant reporting of the Democratic convention silenced skeptics overnight.",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "ms-5",
+        "timestamp": "1858",
+        "sender": "Global Network",
+        "role": "Transatlantic Cable",
+        "text": "Message travels London to New York beneath the Atlantic Ocean.",
+        "hiddenContext": "By 1866, the telegraph shrank international communication from weeks by ship to minutes by wire—the 'Victorian Internet.'",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "apollo-13-problem",
+    "title": "Apollo 13: 'Houston, We've Had a Problem'",
+    "dateKey": "04-13",
+    "displayDate": "April 13, 1970",
+    "year": 1970,
+    "channelType": "radio",
+    "channelLabel": "NASA Flight Loop · 200,000 mi",
+    "summary": "The calm voice transmissions after an oxygen tank exploded 200,000 miles from Earth—sparking history's greatest rescue.",
+    "sourceCredit": "NASA Apollo 13 Air-to-Ground Transcript (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_13",
+    "accentColor": "#9a3412",
+    "messages": [
+      {
+        "id": "a13-1",
+        "timestamp": "55:54:53",
+        "sender": "Service Module",
+        "role": "Telemetry Event",
+        "text": "[LOUD BANG — Oxygen Tank #2 ruptures]",
+        "hiddenContext": "A damaged thermostat switch had welded shut during a ground test, overheating wiring inside the tank to 1,000°F.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "a13-2",
+        "timestamp": "55:55:20",
+        "sender": "Jack Swigert",
+        "role": "Command Module Pilot",
+        "text": "Okay, Houston, we've had a problem here.",
+        "hiddenContext": "The movie popularized 'Houston, we have a problem'—Swigert actually used past tense first, followed by Lovell repeating it.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "a13-3",
+        "timestamp": "55:55:28",
+        "sender": "Houston (Jack Lousma)",
+        "role": "CapCom",
+        "text": "This is Houston. Say again, please.",
+        "hiddenContext": "Initially controllers suspected an instrumentation glitch—until they saw voltages collapsing across the spacecraft.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "a13-4",
+        "timestamp": "55:55:35",
+        "sender": "Jim Lovell",
+        "role": "Commander",
+        "text": "Ah, Houston, we've had a problem. We've had a Main B Bus undervolt.",
+        "hiddenContext": "Seconds later Lovell looked out the hatch and calmly reported: 'We are venting something out into the—into space.'",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "a13-5",
+        "timestamp": "56:15:00",
+        "sender": "Gene Kranz",
+        "role": "Flight Director",
+        "text": "Okay, let's work the problem. We're not losing anybody tonight.",
+        "hiddenContext": "Kranz redirected the crew to power down Odyssey and turn the Lunar Module Aquarius into an improvised space lifeboat.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "a13-6",
+        "timestamp": "Apr 17 · 142:54",
+        "sender": "Odyssey",
+        "role": "Splashdown, Pacific",
+        "text": "Chutes open! All three astronauts safely recovered.",
+        "hiddenContext": "Engineers even used duct tape, cardboard flight-plan covers, and socks to adapt CO₂ scrubbers—saving all three lives.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "dday-eisenhower-1944",
+    "title": "D-Day Eisenhower Dispatch & Draft",
+    "dateKey": "06-06",
+    "displayDate": "June 6, 1944",
+    "year": 1944,
+    "channelType": "telegraph",
+    "channelLabel": "SHAEF Communiqué · London",
+    "summary": "Both the inspiring Order of the Day sent to 156,000 troops and the secret handwritten failure note Eisenhower tucked in his wallet.",
+    "sourceCredit": "U.S. National Archives & Eisenhower Presidential Library (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Normandy_landings",
+    "accentColor": "#334155",
+    "messages": [
+      {
+        "id": "dd-1",
+        "timestamp": "Jun 5 · 4:15 AM",
+        "sender": "Dwight Eisenhower",
+        "role": "Supreme Commander",
+        "text": "Okay, let's go.",
+        "hiddenContext": "With storms raging over the English Channel, a tiny weather break forecast by Group Captain Stagg sealed the launch date.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "dd-2",
+        "timestamp": "Jun 5 · Secret Note",
+        "role": "Wallet Draft (If Invasion Failed)",
+        "sender": "Dwight Eisenhower",
+        "text": "If any blame or fault attaches to the attempt it is mine alone.",
+        "hiddenContext": "Thankfully never released—an extraordinary document of leadership accountability found by an aide days later.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "dd-3",
+        "timestamp": "Jun 6 · 00:01 AM",
+        "sender": "Order of the Day",
+        "role": "To Allied Expeditionary Force",
+        "text": "You are about to embark upon the Great Crusade, toward which we have striven these many months. The eyes of the world are upon you.",
+        "hiddenContext": "Read aloud to shivering soldiers on pitching landing craft across 5,000 ships crossing the dark Channel.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "dd-4",
+        "timestamp": "Jun 6 · 9:32 AM",
+        "sender": "SHAEF HQ",
+        "role": "Communiqué No. 1",
+        "text": "Under the command of General Eisenhower, Allied naval forces began landing armies this morning on the northern coast of France.",
+        "hiddenContext": "That single terse sentence flashed around the globe as families crowded anxiously around living-room radios.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "dd-5",
+        "timestamp": "Jun 6 · Dusk",
+        "sender": "Normandy Beaches",
+        "role": "Field Signal",
+        "text": "Lodgment established across all five beaches. Supply build-up underway.",
+        "hiddenContext": "Paris was liberated just 11 weeks later, turning the tide of World War II in Western Europe.",
+        "isKeyMoment": true,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "slug": "shackleton-endurance-1915",
+    "title": "Shackleton's Endurance Log",
+    "dateKey": "10-27",
+    "displayDate": "October 27, 1915",
+    "year": 1915,
+    "channelType": "letter",
+    "channelLabel": "Expedition Diary · Weddell Sea",
+    "summary": "Crushed by Antarctic pack ice with zero radio link, 28 men abandoned ship—and Shackleton vowed not a single soul would be lost.",
+    "sourceCredit": "Ernest Shackleton, South (1919 Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "sh-1",
+        "timestamp": "Oct 27 · 5:00 PM",
+        "sender": "Ernest Shackleton",
+        "role": "Ship's Log",
+        "text": "The ship is doomed. Give the order to abandon ship—we camp on the floe tonight.",
+        "hiddenContext": "Trapped in drifting sea ice for nine months, Endurance groaned like a living creature as millions of tons closed in.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "sh-2",
+        "timestamp": "Nov 21 · Dusk",
+        "sender": "Frank Worsley",
+        "role": "Captain's Journal",
+        "text": "She's going, boys! Her stern rose straight up and slid under the ice.",
+        "hiddenContext": "Remarkably, Endurance sank upright and rested 3,008 m down—rediscovered in breathtaking intact condition in March 2022.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "sh-3",
+        "timestamp": "Apr 24, 1916",
+        "sender": "Shackleton",
+        "role": "James Caird Open Boat",
+        "text": "Five companions set sail across 800 miles of the stormiest ocean on Earth for South Georgia.",
+        "hiddenContext": "Captain Worsley navigated purely with a sextant and four brief glimpses of the Sun through howling sleet.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "sh-4",
+        "timestamp": "May 20, 1916",
+        "sender": "Stromness Station",
+        "role": "Whaling Manager",
+        "text": "Who the devil are you? 'My name is Shackleton.'",
+        "hiddenContext": "After trekking 36 hours across unmapped glaciers with 50 feet of rope and a carpenter's adze, they walked into civilization.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "sh-5",
+        "timestamp": "Aug 30, 1916",
+        "sender": "Elephant Island",
+        "role": "Rescue Signal",
+        "text": "Are you all well? — All safe! All well!",
+        "hiddenContext": "After 22 brutal months stranded at the bottom of the world, all 28 men came home alive.",
+        "isKeyMoment": true,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "slug": "sputnik-1957",
+    "title": "Sputnik 1 Radio Bulletin",
+    "dateKey": "10-04",
+    "displayDate": "October 4, 1957",
+    "year": 1957,
+    "channelType": "radio",
+    "channelLabel": "20.005 MHz · Orbital Beacon",
+    "summary": "The haunting steady 'beep-beep-beep' from a beach-ball-sized aluminum sphere that officially opened the Space Age.",
+    "sourceCredit": "TASS Official Release & NASA History Archive (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "accentColor": "#0f172a",
+    "messages": [
+      {
+        "id": "sp-1",
+        "timestamp": "19:28 UTC",
+        "sender": "Baikonur Pad 1",
+        "role": "Launch Telemetry",
+        "text": "R-7 booster liftoff. First artificial satellite heading toward orbit.",
+        "hiddenContext": "Sputnik weighed only 83.6 kg (184 lb)—smaller than a large suitcase yet visible reflecting sunlight above every continent.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "sp-2",
+        "timestamp": "21:05 UTC",
+        "sender": "Sputnik 1",
+        "role": "20.005 MHz Pulse",
+        "text": "Beep... Beep... Beep... Beep...",
+        "hiddenContext": "Any backyard ham radio operator on Earth could hear its pulse—making the dawn of space visceral and unforgettable.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "sp-3",
+        "timestamp": "Oct 5 · AM",
+        "sender": "TASS Wire",
+        "role": "Moscow Bulletin",
+        "text": "The first artificial Earth satellite has been successfully launched in the USSR.",
+        "hiddenContext": "Its steady orbital period of 96 minutes shocked Western leaders and ignited the Space Race.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "sp-4",
+        "timestamp": "Oct 5 · PM",
+        "sender": "Jodrell Bank",
+        "role": "UK Radio Telescope",
+        "text": "Tracking confirmed. Velocity roughly 18,000 miles per hour.",
+        "hiddenContext": "Scientists tracked Doppler shifts in Sputnik's beep—a discovery that led directly to modern GPS.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "sp-5",
+        "timestamp": "Jul 29, 1958",
+        "sender": "Washington, D.C.",
+        "role": "National Aeronautics Act",
+        "text": "NASA officially established in response to Sputnik.",
+        "hiddenContext": "Just 11 years and 9 months after Sputnik's first beep, humans walked on the Moon.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "gettysburg-1863",
+    "title": "Gettysburg Field Telegrams",
+    "dateKey": "07-01",
+    "displayDate": "July 1–3, 1863",
+    "year": 1863,
+    "channelType": "telegraph",
+    "channelLabel": "War Dept. Telegraph · DC",
+    "summary": "Tense battlefield wires speeding to Abraham Lincoln during the three decisive days that turned the American Civil War.",
+    "sourceCredit": "Official Records of the War of the Rebellion (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Gettysburg",
+    "accentColor": "#57534e",
+    "messages": [
+      {
+        "id": "gt-1",
+        "timestamp": "Jul 1 · 10:30 AM",
+        "sender": "Gen. John Buford",
+        "role": "Cavalry Dispatch",
+        "text": "Enemy advancing in force along Chambersburg Pike. Holding the ridges.",
+        "hiddenContext": "Choosing the high ground on Cemetery Hill gave Union defenders a decisive tactical advantage for all three days.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "gt-2",
+        "timestamp": "Jul 2 · 6:00 PM",
+        "sender": "Signal Flag",
+        "role": "Little Round Top",
+        "text": "Left flank nearly outflanked! Hold at all hazards.",
+        "hiddenContext": "Joshua Chamberlain's 20th Maine fixed bayonets after running out of ammunition—holding the extreme Union flank.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "gt-3",
+        "timestamp": "Jul 3 · 3:15 PM",
+        "sender": "War Dept. Wire",
+        "role": "Hanover Junction → DC",
+        "text": "Heavy cannonade followed by massed infantry assault repulsed on Cemetery Ridge.",
+        "hiddenContext": "Pickett's Charge marked the 'High Water Mark of the Confederacy'—the furthest push north into Union lines.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "gt-4",
+        "timestamp": "Jul 4 · AM",
+        "sender": "Gen. George Meade",
+        "role": "To Gen. Halleck",
+        "text": "The enemy has withdrawn. Our army holds the field.",
+        "hiddenContext": "On that exact same day—July 4, 1863—Vicksburg surrendered to Ulysses S. Grant, sealing both decisive turning points.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "gt-5",
+        "timestamp": "Nov 19, 1863",
+        "sender": "Abraham Lincoln",
+        "role": "272-Word Dedication",
+        "text": "That government of the people, by the people, for the people, shall not perish from the earth.",
+        "hiddenContext": "Delivered in barely two minutes, the Gettysburg Address redefined the nation's purpose forever.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "magellan-pigafetta-1521",
+    "title": "Pigafetta's Circumnavigation Log",
+    "dateKey": "09-06",
+    "displayDate": "September 6, 1522",
+    "year": 1522,
+    "channelType": "letter",
+    "channelLabel": "Shipboard Journal · Victoria",
+    "summary": "Eyewitness entries from the scholar who sailed off the edge of known maps—and noticed they had mysteriously lost a whole calendar day.",
+    "sourceCredit": "Antonio Pigafetta, Magellan's Voyage Around the World (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Magellan_expedition",
+    "accentColor": "#9a3412",
+    "messages": [
+      {
+        "id": "mg-1",
+        "timestamp": "Nov 28, 1520",
+        "sender": "Antonio Pigafetta",
+        "role": "Entering the Pacific",
+        "text": "We emerged from the strait into a sea so peaceful we named it the Pacific Ocean.",
+        "hiddenContext": "They had no clue the Pacific covered a third of the globe—sailing 98 agonizing days before spotting major land.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "mg-2",
+        "timestamp": "Feb 1521",
+        "sender": "Antonio Pigafetta",
+        "role": "Mid-Ocean Log",
+        "text": "We ate biscuit powdered with worms, drank yellow water, and chewed leather rigging softened in the sea.",
+        "hiddenContext": "Scurvy silently devastated the crew—years before vitamin C was understood.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "mg-3",
+        "timestamp": "Apr 27, 1521",
+        "sender": "Expedition Note",
+        "role": "Mactan Island",
+        "text": "Captain Magellan fell in shallow surf defending the retreat. Command transfers onward.",
+        "hiddenContext": "Juan Sebastián Elcano took the helm of the lone remaining ship, Victoria, sailing west across the Indian Ocean.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "mg-4",
+        "timestamp": "Jul 9, 1522",
+        "sender": "Cape Verde",
+        "role": "Shore Check",
+        "text": "Our log says Wednesday—yet the town insists it is Thursday!",
+        "hiddenContext": "Sailing continuously westward around a spinning globe had quietly dropped 24 hours—proving the need for an International Date Line.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "mg-5",
+        "timestamp": "Sep 6, 1522",
+        "sender": "Sanlúcar, Spain",
+        "role": "Final Entry",
+        "text": "Eighteen men of 270 return aboard Victoria, having sailed 42,000 miles around the Earth.",
+        "hiddenContext": "Cloves aboard Victoria alone paid the entire voyage's cost and left a profit—launching the first true global era.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
   }
 ]

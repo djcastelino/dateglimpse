@@ -446,5 +446,689 @@
         "impactTag": "Freedom"
       }
     ]
+  },
+  {
+    "slug": "paper",
+    "name": "Paper",
+    "icon": "paper",
+    "theme": "Culture & Ideas",
+    "era": "105 CE – 1450",
+    "accentColor": "#78350f",
+    "tagline": "How pounded tree bark carried science across the Silk Road and ended the monopoly on knowledge.",
+    "summary": "Before paper, writing required heavy clay tablets, fragile papyrus, or expensive animal skins. Lightweight sheets from China multiplied human memory and fueled libraries, banking, and print.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 105,
+        "dateKey": "02-12",
+        "displayDate": "Feb 12",
+        "headline": "Cai Lun refines true paper from mulberry bark and hemp",
+        "detail": "In China's Han court, cheap fibrous pulp sheets replace bulky bamboo slips, slashing the cost of government records.",
+        "impactTag": "Invention"
+      },
+      {
+        "step": 2,
+        "year": 751,
+        "dateKey": "07-01",
+        "displayDate": "Jul 1",
+        "headline": "Paper-making spreads west after the Battle of Talas",
+        "detail": "Craftsmen reach Samarkand, turning Central Asia into a gleaming paper-milling hub feeding the Islamic Golden Age.",
+        "impactTag": "Diffusion"
+      },
+      {
+        "step": 3,
+        "year": 794,
+        "dateKey": "08-18",
+        "displayDate": "Aug 18",
+        "headline": "Baghdad builds paper mills for the House of Wisdom",
+        "detail": "Scholars translate Greek astronomy, algebra, and medicine onto affordable sheets—preserving centuries of science.",
+        "impactTag": "Scholarship"
+      },
+      {
+        "step": 4,
+        "year": 1150,
+        "dateKey": "04-15",
+        "displayDate": "Apr 15",
+        "headline": "Paper mills open in Xàtiva, Spain and Fabriano, Italy",
+        "detail": "Water-powered hammers beat linen rags into crisp rag paper—essential fuel for Renaissance ledgers and banking.",
+        "impactTag": "Commerce"
+      },
+      {
+        "step": 5,
+        "year": 1455,
+        "dateKey": "02-23",
+        "displayDate": "Feb 23",
+        "headline": "Gutenberg prints the Bible on rag paper",
+        "detail": "Movable type only worked cheaply because paper existed—sparking mass literacy and the modern world.",
+        "impactTag": "Literacy"
+      }
+    ]
+  },
+  {
+    "slug": "printing-press",
+    "name": "Printing Press",
+    "icon": "printing-press",
+    "theme": "Tech & Tools",
+    "era": "1440 – 1789",
+    "accentColor": "#1e3a8a",
+    "tagline": "How metal letters turned a wine press into the original viral network.",
+    "summary": "Before movable metal type, copying one book took a monk a year. Within fifty years of Gutenberg's workshop, Europe printed 20 million books—reshaping religion, science, and democracy.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1440,
+        "dateKey": "02-23",
+        "displayDate": "Feb 23",
+        "headline": "Gutenberg combines oil-based ink, alloy type, and screw press",
+        "detail": "Borrowing wine-press mechanics and goldsmith molds, Mainz produced crisp, reusable letters at unprecedented speed.",
+        "impactTag": "Invention"
+      },
+      {
+        "step": 2,
+        "year": 1500,
+        "dateKey": "09-28",
+        "displayDate": "Sep 28",
+        "headline": "Over 250 European cities run printing workshops",
+        "detail": "Prices drop by 80% as pamphlets, maps, and pocket classics flood university towns like Venice and Basel.",
+        "impactTag": "Scale"
+      },
+      {
+        "step": 3,
+        "year": 1517,
+        "dateKey": "10-31",
+        "displayDate": "Oct 31",
+        "headline": "Martin Luther's 95 Theses go viral in two weeks",
+        "detail": "Reprinting turned a local academic debate into the Protestant Reformation, splintering European politics.",
+        "impactTag": "Reformation"
+      },
+      {
+        "step": 4,
+        "year": 1543,
+        "dateKey": "05-24",
+        "displayDate": "May 24",
+        "headline": "Copernicus and Vesalius publish printed scientific proofs",
+        "detail": "Identical diagrams let distant scientists spot errors together, powering the Scientific Revolution.",
+        "impactTag": "Science"
+      },
+      {
+        "step": 5,
+        "year": 1776,
+        "dateKey": "01-10",
+        "displayDate": "Jan 10",
+        "headline": "Cheap pamphlets like Common Sense spark democratic revolutions",
+        "detail": "Thomas Paine sold over 120,000 copies in three months—proving print could topple monarchies.",
+        "impactTag": "Democracy"
+      }
+    ]
+  },
+  {
+    "slug": "tea",
+    "name": "Tea",
+    "icon": "tea",
+    "theme": "Food & Spice",
+    "era": "1610 – 1848",
+    "accentColor": "#0f766e",
+    "tagline": "The steeped leaf that flipped global silver flows and sparked the American Revolution.",
+    "summary": "A calming Chinese leaf triggered Britain's silver crisis, inspired sleek clipper ships racing across oceans, prompted an audacious heist in Boston Harbor, and reshaped India and Sri Lanka forever.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1610,
+        "dateKey": "06-15",
+        "displayDate": "Jun 15",
+        "headline": "Dutch merchants bring green tea chests to Europe",
+        "detail": "Initially sold as a pricey apothecary tonic, tea quickly becomes Europe's signature luxury drink.",
+        "impactTag": "Trade"
+      },
+      {
+        "step": 2,
+        "year": 1662,
+        "dateKey": "05-21",
+        "displayDate": "May 21",
+        "headline": "Catherine of Braganza popularizes tea at the English court",
+        "detail": "When the Portuguese princess marries King Charles II, her dowry sparks Britain's lifelong afternoon tea obsession.",
+        "impactTag": "Culture"
+      },
+      {
+        "step": 3,
+        "year": 1773,
+        "dateKey": "12-16",
+        "displayDate": "Dec 16",
+        "headline": "Colonists dump 342 chests of taxed tea into Boston Harbor",
+        "detail": "Outraged by 'taxation without representation,' protesters spark the chain of events leading directly to American independence.",
+        "impactTag": "Revolution"
+      },
+      {
+        "step": 4,
+        "year": 1848,
+        "dateKey": "09-12",
+        "displayDate": "Sep 12",
+        "headline": "Scottish botanist smuggles tea plants out of China",
+        "detail": "Robert Fortune uses Wardian glass cases to transplant living tea bushes to Assam and Darjeeling, ending China's monopoly.",
+        "impactTag": "Botany"
+      },
+      {
+        "step": 5,
+        "year": 1908,
+        "dateKey": "04-04",
+        "displayDate": "Apr 4",
+        "headline": "Thomas Sullivan accidentally invents the modern tea bag",
+        "detail": "When customers dunked his silk sample pouches straight into hot water, convenience brewing went global.",
+        "impactTag": "Everyday Life"
+      }
+    ]
+  },
+  {
+    "slug": "silk",
+    "name": "Silk",
+    "icon": "silk",
+    "theme": "Culture & Ideas",
+    "era": "138 BCE – 1837",
+    "accentColor": "#9a3412",
+    "tagline": "How a caterpillar's cocoon spun the Silk Road—and inspired early computing.",
+    "summary": "Coveted from Chang'an to Rome, silk created Eurasia's greatest trade corridor. Centuries later, punch cards built to weave silk patterns directly inspired the first programmable computers.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -138,
+        "dateKey": "03-15",
+        "displayDate": "Mar 15",
+        "headline": "Zhang Qian opens Han China's overland route west",
+        "detail": "Imperial diplomats trade bolts of shimmering silk for Fergana horses, laying the core spine of the Silk Road.",
+        "impactTag": "Trade"
+      },
+      {
+        "step": 2,
+        "year": 552,
+        "dateKey": "04-12",
+        "displayDate": "Apr 12",
+        "headline": "Two monks smuggle silkworm eggs to Constantinople",
+        "detail": "Hidden inside hollow bamboo staffs, live eggs let the Byzantine Empire weave royal silk within Europe's walls.",
+        "impactTag": "Espionage"
+      },
+      {
+        "step": 3,
+        "year": 1271,
+        "dateKey": "05-10",
+        "displayDate": "May 10",
+        "headline": "Marco Polo follows silk routes into Yuan China",
+        "detail": "His travel account dazzled Europeans with tales of paper money, coal, and Hangzhou's thriving silk markets.",
+        "impactTag": "Exploration"
+      },
+      {
+        "step": 4,
+        "year": 1804,
+        "dateKey": "04-12",
+        "displayDate": "Apr 12",
+        "headline": "Jacquard's punch-card loom automates complex silk brocade",
+        "detail": "Holes punched in cardboard told hooks whether to lift each silk thread—the world's first practical binary program.",
+        "impactTag": "Automation"
+      },
+      {
+        "step": 5,
+        "year": 1837,
+        "dateKey": "08-21",
+        "displayDate": "Aug 21",
+        "headline": "Babbage adapts silk-loom punch cards for his Analytical Engine",
+        "detail": "Ada Lovelace writes the first algorithm for a machine modeled directly on the textile loom.",
+        "impactTag": "Computing"
+      }
+    ]
+  },
+  {
+    "slug": "potato",
+    "name": "Potato",
+    "icon": "potato",
+    "theme": "Food & Spice",
+    "era": "1536 – 1845",
+    "accentColor": "#78350f",
+    "tagline": "The lumpy Andean tuber that doubled Europe's population and reshaped history.",
+    "summary": "Packed with calories and vitamin C, the humble potato ended chronic European famines and fueled the Industrial Revolution—until one fungus exposed the peril of planting a single variety.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1536,
+        "dateKey": "11-16",
+        "displayDate": "Nov 16",
+        "headline": "Spanish explorers bring Inca potatoes across the Atlantic",
+        "detail": "Cultivated for 7,000 years in the high Andes, potatoes produce up to four times more calories per acre than wheat.",
+        "impactTag": "Botany"
+      },
+      {
+        "step": 2,
+        "year": 1756,
+        "dateKey": "03-24",
+        "displayDate": "Mar 24",
+        "headline": "Frederick the Great issues Prussia's famous 'Potato Decree'",
+        "detail": "Soldiers guard royal potato fields by day—so curious peasants sneak in at night to steal and plant them.",
+        "impactTag": "Agriculture"
+      },
+      {
+        "step": 3,
+        "year": 1800,
+        "dateKey": "06-05",
+        "displayDate": "Jun 5",
+        "headline": "Potatoes help Europe's population surge past 180 million",
+        "detail": "Fewer harvest failures freed millions of workers to move into industrial cities, powering steam and steel.",
+        "impactTag": "Demographics"
+      },
+      {
+        "step": 4,
+        "year": 1845,
+        "dateKey": "09-09",
+        "displayDate": "Sep 9",
+        "headline": "Late blight strikes Ireland's monoculture Lumper crop",
+        "detail": "Over-reliance on one vulnerable potato variety triggered the devastating Great Famine and mass emigration to America.",
+        "impactTag": "Migration"
+      },
+      {
+        "step": 5,
+        "year": 1955,
+        "dateKey": "04-15",
+        "displayDate": "Apr 15",
+        "headline": "Uniform frozen fries turn potatoes into global fast food",
+        "detail": "Consistent russet sizing launched modern drive-through supply chains feeding billions worldwide.",
+        "impactTag": "Everyday Life"
+      }
+    ]
+  },
+  {
+    "slug": "rubber",
+    "name": "Rubber",
+    "icon": "rubber",
+    "theme": "Trade & Travel",
+    "era": "1839 – 1929",
+    "accentColor": "#334155",
+    "tagline": "How milky Amazon tree sap became tires, electrical insulation, and modern industry.",
+    "summary": "Natural rubber melted in summer and cracked in winter—until a bankrupt inventor accidentally dropped sulfur-coated sap on a hot stove, unlocking the age of bicycles, cars, and power grids.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1839,
+        "dateKey": "01-15",
+        "displayDate": "Jan 15",
+        "headline": "Charles Goodyear accidentally vulcanizes rubber on a stove",
+        "detail": "Heat plus sulfur cross-links floppy sap into tough, weatherproof elastic that won't melt in July or shatter in January.",
+        "impactTag": "Chemistry"
+      },
+      {
+        "step": 2,
+        "year": 1876,
+        "dateKey": "06-14",
+        "displayDate": "Jun 14",
+        "headline": "70,000 rubber seeds leave Brazil for London's Kew Gardens",
+        "detail": "Seedlings transplanted to British Malaya shifted global rubber dominance from the Amazon to Southeast Asia.",
+        "impactTag": "Global Trade"
+      },
+      {
+        "step": 3,
+        "year": 1888,
+        "dateKey": "12-07",
+        "displayDate": "Dec 7",
+        "headline": "Air-filled rubber tires launch the cycling and auto booms",
+        "detail": "Smooth grip made high-speed road travel possible—sending rubber demand skyrocketing.",
+        "impactTag": "Mobility"
+      },
+      {
+        "step": 4,
+        "year": 1908,
+        "dateKey": "10-01",
+        "displayDate": "Oct 1",
+        "headline": "Ford's Model T puts four rubber tires on every street",
+        "detail": "Mass automobile production transforms Akron, Ohio into the 'Rubber Capital of the World.'",
+        "impactTag": "Industry"
+      },
+      {
+        "step": 5,
+        "year": 1942,
+        "dateKey": "05-01",
+        "displayDate": "May 1",
+        "headline": "Wartime shortages spark the synthetic rubber breakthrough",
+        "detail": "Cut off from Asian plantations, chemists scale petroleum-based rubbers still used in planes and sneakers today.",
+        "impactTag": "Materials"
+      }
+    ]
+  },
+  {
+    "slug": "compass",
+    "name": "Compass",
+    "icon": "compass",
+    "theme": "Trade & Travel",
+    "era": "1088 – 1522",
+    "accentColor": "#1e3a8a",
+    "tagline": "The tiny magnetized needle that ended coastal guesswork and united the oceans.",
+    "summary": "Before the compass, fog or cloudy skies trapped ships near familiar shorelines. One quivering iron needle opened the open sea, mapping every continent on Earth.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1088,
+        "dateKey": "07-12",
+        "displayDate": "Jul 12",
+        "headline": "Shen Kuo documents the magnetic needle compass in China",
+        "detail": "Song dynasty engineers adapt lodestone divination spoons into precise floating needles for maritime navigation.",
+        "impactTag": "Navigation"
+      },
+      {
+        "step": 2,
+        "year": 1190,
+        "dateKey": "03-04",
+        "displayDate": "Mar 4",
+        "headline": "Mediterranean sailors navigate safely under winter clouds",
+        "detail": "The compass doubles the sailing season across Europe, multiplying port wealth from Genoa to Venice.",
+        "impactTag": "Trade"
+      },
+      {
+        "step": 3,
+        "year": 1405,
+        "dateKey": "07-11",
+        "displayDate": "Jul 11",
+        "headline": "Zheng He leads 300-ship treasure fleets across the Indian Ocean",
+        "detail": "Compass bearings carry Chinese armadas all the way to Arabia and East Africa decades before Columbus.",
+        "impactTag": "Exploration"
+      },
+      {
+        "step": 4,
+        "year": 1492,
+        "dateKey": "10-12",
+        "displayDate": "Oct 12",
+        "headline": "Atlantic ships cross 3,000 miles out of sight of land",
+        "detail": "Pairing the compass with astrolabes connects the Eastern and Western Hemispheres permanently.",
+        "impactTag": "Global Map"
+      },
+      {
+        "step": 5,
+        "year": 1978,
+        "dateKey": "02-22",
+        "displayDate": "Feb 22",
+        "headline": "First GPS satellite launches—turning magnetism into atomic time",
+        "detail": "Every smartphone still keeps a tiny digital magnetometer alongside GPS to orient your blue dot instantly.",
+        "impactTag": "Modern Tech"
+      }
+    ]
+  },
+  {
+    "slug": "gunpowder",
+    "name": "Gunpowder",
+    "icon": "gunpowder",
+    "theme": "Tech & Tools",
+    "era": "850 CE – 1687",
+    "accentColor": "#57534e",
+    "tagline": "An accidental Taoist immortality elixir that ended castles and birthed physics.",
+    "summary": "Chinese alchemists searching for eternal life mixed saltpeter, sulfur, and charcoal—and watched it explode. That single formula leveled medieval castles and pushed scholars to invent ballistics and rocketry.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 850,
+        "dateKey": "01-19",
+        "displayDate": "Jan 19",
+        "headline": "Taoist alchemists warn against mixing saltpeter and sulfur",
+        "detail": "An early text cautions that heating the mixture burned down workshops and singed eyebrows—creating black powder.",
+        "impactTag": "Alchemy"
+      },
+      {
+        "step": 2,
+        "year": 1280,
+        "dateKey": "06-20",
+        "displayDate": "Jun 20",
+        "headline": "Gunpowder recipes cross Eurasia along Mongol trade routes",
+        "detail": "Soon Arab, Persian, and European engineers cast bronze cannons capable of toppling thick stone walls.",
+        "impactTag": "Diffusion"
+      },
+      {
+        "step": 3,
+        "year": 1453,
+        "dateKey": "05-29",
+        "displayDate": "May 29",
+        "headline": "Giant cannons breach Constantinople's 1,000-year walls",
+        "detail": "A single siege ended the Byzantine Empire, proving medieval castles were obsolete overnight.",
+        "impactTag": "Turning Point"
+      },
+      {
+        "step": 4,
+        "year": 1687,
+        "dateKey": "07-05",
+        "displayDate": "Jul 5",
+        "headline": "Cannonball arcs inspire Newton's universal laws of motion",
+        "detail": "Asking why projectiles curve back to Earth helped unlock the mathematics of orbital flight.",
+        "impactTag": "Physics"
+      },
+      {
+        "step": 5,
+        "year": 1926,
+        "dateKey": "03-16",
+        "displayDate": "Mar 16",
+        "headline": "Robert Goddard launches the first liquid-fueled rocket",
+        "detail": "Descended from Chinese fireworks, controlled rocket propulsion eventually carried humans to the Moon.",
+        "impactTag": "Spaceflight"
+      }
+    ]
+  },
+  {
+    "slug": "chocolate",
+    "name": "Chocolate",
+    "icon": "chocolate",
+    "theme": "Food & Spice",
+    "era": "1519 – 1945",
+    "accentColor": "#78350f",
+    "tagline": "From sacred Aztec currency to a $100 billion global comfort ritual.",
+    "summary": "Before chocolate was sweet, Mesoamerican empires drank it bitter with chili—and used cacao beans like dollar bills. Industrial presses turned it solid, affordable, and irresistible.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1519,
+        "dateKey": "11-08",
+        "displayDate": "Nov 8",
+        "headline": "Spanish conquistadors taste royal Aztec xocolātl",
+        "detail": "Emperor Moctezuma served frothy, spiced cacao in golden goblets while markets priced goods in cacao beans.",
+        "impactTag": "Currency"
+      },
+      {
+        "step": 2,
+        "year": 1828,
+        "dateKey": "03-04",
+        "displayDate": "Mar 4",
+        "headline": "Coenraad van Houten invents the cocoa press",
+        "detail": "Separating cocoa butter from powder made chocolate smooth, mixable, and dramatically cheaper.",
+        "impactTag": "Invention"
+      },
+      {
+        "step": 3,
+        "year": 1847,
+        "dateKey": "05-12",
+        "displayDate": "May 12",
+        "headline": "Fry & Sons molds the first solid eating chocolate bar",
+        "detail": "Blending cocoa butter, powder, and sugar launched a brand-new edible treat across Victorian Britain.",
+        "impactTag": "Confection"
+      },
+      {
+        "step": 4,
+        "year": 1875,
+        "dateKey": "10-14",
+        "displayDate": "Oct 14",
+        "headline": "Daniel Peter pairs cacao with Henri Nestlé's condensed milk",
+        "detail": "Swiss milk chocolate softens bitterness into the creamy texture loved around the world.",
+        "impactTag": "Food Science"
+      },
+      {
+        "step": 5,
+        "year": 1938,
+        "dateKey": "07-04",
+        "displayDate": "Jul 4",
+        "headline": "Ruth Wakefield invents the chocolate chip cookie",
+        "detail": "Chopping a semi-sweet bar into butter dough at the Toll House Inn created America's favorite bake.",
+        "impactTag": "Everyday Life"
+      }
+    ]
+  },
+  {
+    "slug": "penicillin",
+    "name": "Penicillin",
+    "icon": "penicillin",
+    "theme": "Tech & Tools",
+    "era": "1928 – 1945",
+    "accentColor": "#0f766e",
+    "tagline": "How a messy petri dish saved 200 million lives and doubled our safety.",
+    "summary": "Before antibiotics, a scratched finger or sore throat could turn fatal. Alexander Fleming's forgotten moldy dish kicked off modern medicine's greatest miracle.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1928,
+        "dateKey": "09-03",
+        "displayDate": "Sep 3",
+        "headline": "Fleming returns from vacation to a moldy petri dish",
+        "detail": "A clear halo around a stray Penicillium spore revealed bacteria could not grow near it.",
+        "impactTag": "Discovery"
+      },
+      {
+        "step": 2,
+        "year": 1940,
+        "dateKey": "05-25",
+        "displayDate": "May 25",
+        "headline": "Oxford team proves penicillin cures lethal infections in mice",
+        "detail": "Howard Florey and Ernst Chain solved purification hurdles Fleming couldn't overcome alone.",
+        "impactTag": "Lab Breakthrough"
+      },
+      {
+        "step": 3,
+        "year": 1943,
+        "dateKey": "06-22",
+        "displayDate": "Jun 22",
+        "headline": "A moldy Illinois cantaloupe supercharges mass production",
+        "detail": "Peoria lab technician Mary Hunt found a strain producing 200× more penicillin—just in time for D-Day.",
+        "impactTag": "Scale"
+      },
+      {
+        "step": 4,
+        "year": 1944,
+        "dateKey": "06-06",
+        "displayDate": "Jun 6",
+        "headline": "D-Day troops carry 2.3 million doses into Normandy",
+        "detail": "Battlefield infection deaths plunge, turning previously fatal wounds into survivable injuries.",
+        "impactTag": "Medicine"
+      },
+      {
+        "step": 5,
+        "year": 1945,
+        "dateKey": "12-10",
+        "displayDate": "Dec 10",
+        "headline": "Fleming warns about antibiotic resistance in Nobel speech",
+        "detail": "His foresight reminds modern medicine to protect life-saving antibiotics for future generations.",
+        "impactTag": "Legacy"
+      }
+    ]
+  },
+  {
+    "slug": "transistor",
+    "name": "Transistor",
+    "icon": "transistor",
+    "theme": "Tech & Tools",
+    "era": "1947 – 2026",
+    "accentColor": "#1e3a8a",
+    "tagline": "The speck of silicon smaller than a virus that powers every phone and AI on Earth.",
+    "summary": "Replacing hot, fragile glass vacuum tubes with a microscopic solid-state switch kicked off the digital revolution—shrinking room-sized computers into your pocket.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1947,
+        "dateKey": "12-23",
+        "displayDate": "Dec 23",
+        "headline": "Bell Labs demos the first point-contact transistor",
+        "detail": "Bardeen, Brattain, and Shockley amplify electrical signals with a tiny slab of germanium crystal.",
+        "impactTag": "Invention"
+      },
+      {
+        "step": 2,
+        "year": 1954,
+        "dateKey": "10-18",
+        "displayDate": "Oct 18",
+        "headline": "The pocket TR-1 transistor radio transforms youth culture",
+        "detail": "Music leaves the living room cabinet and travels straight to beaches, cars, and teenagers' pockets.",
+        "impactTag": "Consumer Tech"
+      },
+      {
+        "step": 3,
+        "year": 1958,
+        "dateKey": "09-12",
+        "displayDate": "Sep 12",
+        "headline": "Jack Kilby and Robert Noyce etch the integrated circuit",
+        "detail": "Putting multiple transistors on one silicon wafer birthed 'Silicon Valley' and Moore's Law.",
+        "impactTag": "Chips"
+      },
+      {
+        "step": 4,
+        "year": 1971,
+        "dateKey": "11-15",
+        "displayDate": "Nov 15",
+        "headline": "Intel 4004 packs 2,300 transistors onto a fingernail",
+        "detail": "The world's first commercial microprocessor launched personal computing and smart machines.",
+        "impactTag": "Microprocessor"
+      },
+      {
+        "step": 5,
+        "year": 2026,
+        "dateKey": "01-09",
+        "displayDate": "Jan 9",
+        "headline": "Trillions of transistors power smartphones and modern AI",
+        "detail": "From hearing aids to James Webb telescopes, nearly every modern device runs on Bell Labs' tiny switch.",
+        "impactTag": "AI Era"
+      }
+    ]
+  },
+  {
+    "slug": "plastic",
+    "name": "Plastic",
+    "icon": "plastic",
+    "theme": "Tech & Tools",
+    "era": "1869 – 2026",
+    "accentColor": "#0f766e",
+    "tagline": "Originally invented to save elephants—it replaced ivory, then reshaped the planet.",
+    "summary": "Plastic began as a wildlife-saving miracle substitute for elephant ivory billiard balls. Cheap moldability made sterile syringes and light jets possible—and left a centuries-long waste challenge.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1869,
+        "dateKey": "06-15",
+        "displayDate": "Jun 15",
+        "headline": "John Wesley Hyatt creates celluloid for billiard balls",
+        "detail": "Seeking a $10,000 prize to replace elephant ivory, he crafts the first semi-synthetic moldable plastic.",
+        "impactTag": "Conservation"
+      },
+      {
+        "step": 2,
+        "year": 1907,
+        "dateKey": "07-11",
+        "displayDate": "Jul 11",
+        "headline": "Leo Baekeland invents Bakelite, the first fully synthetic plastic",
+        "detail": "Heat-resistant and non-conductive, it safely insulated radios, telephones, and early electrical grids.",
+        "impactTag": "Chemistry"
+      },
+      {
+        "step": 3,
+        "year": 1938,
+        "dateKey": "04-06",
+        "displayDate": "Apr 6",
+        "headline": "DuPont launches nylon toothbrushes and parachutes",
+        "detail": "Synthetic fibers freed textiles from silk shortages during World War II.",
+        "impactTag": "Materials"
+      },
+      {
+        "step": 4,
+        "year": 1957,
+        "dateKey": "03-19",
+        "displayDate": "Mar 19",
+        "headline": "Lightweight plastics cut hospital infection and aircraft weight",
+        "detail": "Single-use sterile IV bags and syringes revolutionized safe modern healthcare worldwide.",
+        "impactTag": "Medicine"
+      },
+      {
+        "step": 5,
+        "year": 2022,
+        "dateKey": "03-02",
+        "displayDate": "Mar 2",
+        "headline": "175 nations agree to draft a global plastic pollution treaty",
+        "detail": "Society now works to keep plastic's medical miracles while solving its persistence in oceans.",
+        "impactTag": "Sustainability"
+      }
+    ]
   }
 ]

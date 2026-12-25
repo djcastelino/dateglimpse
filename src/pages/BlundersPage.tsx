@@ -1,4 +1,4 @@
-import {useEffect, useState} from 'react';
+import {useEffect, useMemo, useState} from 'react';
 import {
   AlertTriangle,
   ArrowLeft,
@@ -7,6 +7,7 @@ import {
   CheckCircle2,
   ExternalLink,
   RotateCcw,
+  Search,
 } from 'lucide-react';
 import {BLUNDERS} from '../data/crosslinks';
 import {BlunderCase} from '../types/playground';
@@ -18,21 +19,16 @@ function BlueprintVector({type}: {type: BlunderCase['diagramType']}) {
   if (type === 'orbiter') {
     return (
       <g stroke="#1e3a8a" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round">
-        {/* Solar Array Wing */}
         <rect x="65" y="135" width="150" height="80" rx="4" fill="#1e3a8a" fillOpacity="0.08" />
         <line x1="115" y1="135" x2="115" y2="215" strokeOpacity="0.4" />
         <line x1="165" y1="135" x2="165" y2="215" strokeOpacity="0.4" />
         <line x1="65" y1="175" x2="215" y2="175" strokeOpacity="0.4" />
-        {/* Bus */}
         <rect x="245" y="135" width="130" height="100" rx="8" fill="#ffffff" />
         <line x1="215" y1="175" x2="245" y2="175" strokeWidth="4" />
-        {/* High-Gain Dish */}
         <path d="M265 110 Q310 60 355 110" fill="#1e3a8a" fillOpacity="0.1" />
         <line x1="310" y1="135" x2="310" y2="95" />
-        {/* Climate Sounder Optics */}
         <rect x="285" y="235" width="60" height="58" rx="4" fill="#daaf4c" fillOpacity="0.18" />
         <circle cx="315" cy="270" r="14" fill="#ffffff" />
-        {/* Ground Thruster Unit Console */}
         <line x1="375" y1="205" x2="410" y2="205" strokeDasharray="5 4" />
         <rect x="410" y="155" width="130" height="100" rx="10" fill="#faf9f7" stroke="#9a3412" />
         <text x="475" y="185" textAnchor="middle" fill="#9a3412" stroke="none" fontSize="12" fontFamily="IBM Plex Mono, monospace">CMD INPUT</text>
@@ -44,91 +40,138 @@ function BlueprintVector({type}: {type: BlunderCase['diagramType']}) {
       </g>
     );
   }
-
   if (type === 'submarine') {
     return (
       <g stroke="#1e3a8a" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round">
-        {/* Water surface line */}
         <path d="M20 75 Q90 60 160 75 T300 75 T440 75 T580 75" stroke="#1e3a8a" strokeOpacity="0.3" strokeDasharray="6 5" />
-        {/* Hull */}
         <path d="M75 215 C75 165 130 165 170 165 H485 C530 165 545 190 545 215 C545 240 530 265 485 265 H170 C130 265 75 265 75 215 Z" fill="#1e3a8a" fillOpacity="0.06" />
-        {/* Sail / Conning tower */}
         <path d="M265 165 L278 122 H330 L342 165" fill="#ffffff" />
         <line x1="295" y1="122" x2="295" y2="92" />
-        {/* Battery room */}
         <rect x="115" y="190" width="76" height="50" rx="4" fill="#daaf4c" fillOpacity="0.18" />
-        {/* 3-Officer Veto Console */}
         <rect x="342" y="182" width="88" height="62" rx="6" fill="#ffffff" stroke="#9a3412" />
-        <circle cx="364" cy="205" r="7" />
-        <circle cx="386" cy="205" r="7" />
-        <circle cx="408" cy="205" r="7" fill="#9a3412" fillOpacity="0.35" />
-        <text x="386" y="232" textAnchor="middle" fill="#9a3412" stroke="none" fontSize="10" fontFamily="IBM Plex Mono, monospace">3-KEY VETO</text>
-        {/* Torpedo tube */}
         <rect x="462" y="196" width="66" height="28" rx="14" fill="#9a3412" fillOpacity="0.15" />
         <text x="152" y="288" textAnchor="middle" fill="#57534e" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">BATTERY</text>
         <text x="295" y="84" textAnchor="middle" fill="#57534e" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">RADIO MAST</text>
-        <text x="495" y="288" textAnchor="middle" fill="#57534e" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">TORPEDO TUBE</text>
+        <text x="386" y="288" textAnchor="middle" fill="#9a3412" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">3-KEY VETO</text>
+        <text x="495" y="288" textAnchor="middle" fill="#57534e" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">TORPEDO</text>
       </g>
     );
   }
-
-  if (type === 'warship') {
+  if (type === 'warship' || type === 'ship') {
     return (
       <g stroke="#1e3a8a" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round">
-        {/* Waterline */}
         <line x1="25" y1="252" x2="575" y2="252" stroke="#1e3a8a" strokeOpacity="0.4" strokeDasharray="7 5" />
-        {/* Hull */}
-        <path d="M95 190 H425 L495 140 V215 L440 295 H150 L95 235 Z" fill="#1e3a8a" fillOpacity="0.06" />
-        {/* Double gun decks */}
-        <line x1="120" y1="215" x2="455" y2="215" strokeOpacity="0.55" />
-        <line x1="140" y1="238" x2="445" y2="238" strokeOpacity="0.55" />
-        {/* Gunports */}
-        {[165, 205, 245, 285, 325, 365].map((gx) => (
-          <rect key={gx} x={gx} y="205" width="12" height="10" fill="#141413" fillOpacity="0.7" />
-        ))}
-        {/* Ballast zone */}
-        <path d="M180 260 H410 L392 288 H198 Z" fill="#9a3412" fillOpacity="0.18" stroke="#9a3412" />
-        {/* Masts & sails */}
-        <line x1="295" y1="190" x2="295" y2="42" strokeWidth="3" />
-        <path d="M235 66 H355 Q340 105 355 135 H235 Q250 105 235 66 Z" fill="#ffffff" />
-        <line x1="185" y1="190" x2="185" y2="92" strokeWidth="2.5" />
-        {/* Stern carvings */}
-        <rect x="442" y="138" width="46" height="42" rx="4" fill="#daaf4c" fillOpacity="0.28" stroke="#b45309" />
-        <text x="295" y="34" textAnchor="middle" fill="#57534e" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">MAINMAST &amp; SAILS</text>
-        <text x="480" y="128" textAnchor="middle" fill="#57534e" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">STERN</text>
-        <text x="300" y="320" textAnchor="middle" fill="#9a3412" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">SHALLOW BALLAST</text>
+        <path d="M85 190 H445 L510 148 V222 L455 292 H140 L85 232 Z" fill="#1e3a8a" fillOpacity="0.06" />
+        <line x1="120" y1="215" x2="465" y2="215" strokeOpacity="0.55" />
+        <line x1="140" y1="238" x2="455" y2="238" strokeOpacity="0.55" />
+        <path d="M180 260 H410 L392 288 H198 Z" fill="#9a3412" fillOpacity="0.16" stroke="#9a3412" />
+        <line x1="295" y1="190" x2="295" y2="52" strokeWidth="3" />
+        <path d="M235 74 H355 Q340 108 355 138 H235 Q250 108 235 74 Z" fill="#ffffff" />
+        <line x1="190" y1="190" x2="190" y2="96" strokeWidth="2.5" />
+        <rect x="448" y="138" width="52" height="46" rx="4" fill="#daaf4c" fillOpacity="0.22" stroke="#b45309" />
       </g>
     );
   }
-
-  // Kodak 1975 prototype
+  if (type === 'camera' || type === 'storefront' || type === 'server') {
+    return (
+      <g stroke="#1e3a8a" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="75" y="105" width="145" height="175" rx="10" fill="#1e3a8a" fillOpacity="0.06" />
+        {[135, 170, 205, 240].map((y) => (
+          <line key={y} x1="95" y1={y} x2="200" y2={y} strokeOpacity="0.4" strokeWidth="2" />
+        ))}
+        <rect x="250" y="120" width="115" height="145" rx="10" fill="#ffffff" />
+        <circle cx="307" cy="175" r="28" fill="#1e3a8a" fillOpacity="0.12" />
+        <rect x="395" y="125" width="135" height="135" rx="10" fill="#faf9f7" stroke="#9a3412" />
+        <line x1="220" y1="192" x2="250" y2="192" strokeDasharray="4 3" />
+        <line x1="365" y1="192" x2="395" y2="192" strokeDasharray="4 3" />
+        <text x="148" y="308" textAnchor="middle" fill="#57534e" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">SYSTEM CORE</text>
+        <text x="307" y="294" textAnchor="middle" fill="#57534e" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">INTERFACE</text>
+        <text x="462" y="290" textAnchor="middle" fill="#9a3412" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">DECISION NODE</text>
+      </g>
+    );
+  }
+  if (type === 'bridge' || type === 'dam') {
+    return (
+      <g stroke="#1e3a8a" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round">
+        <line x1="25" y1="285" x2="575" y2="285" stroke="#1e3a8a" strokeOpacity="0.35" strokeDasharray="6 5" />
+        <rect x="135" y="85" width="26" height="200" fill="#ffffff" />
+        <rect x="435" y="85" width="26" height="200" fill="#ffffff" />
+        <line x1="30" y1="205" x2="570" y2="205" strokeWidth="8" stroke="#141413" />
+        <path d="M30 198 Q85 170 148 88 Q298 202 448 88 Q510 170 570 198" stroke="#9a3412" strokeWidth="2.5" />
+        {[200, 240, 280, 320, 360, 400].map((x) => (
+          <line key={x} x1={x} y1="145" x2={x} y2="205" strokeOpacity="0.45" />
+        ))}
+        <rect x="245" y="188" width="110" height="34" rx="4" fill="#daaf4c" fillOpacity="0.2" stroke="#9a3412" />
+      </g>
+    );
+  }
+  if (type === 'tower' || type === 'rocket' || type === 'shuttle') {
+    return (
+      <g stroke="#1e3a8a" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round">
+        <line x1="40" y1="315" x2="560" y2="315" stroke="#141413" strokeWidth="3" />
+        <path d="M250 315 L268 100 L300 50 L332 100 L350 315 Z" fill="#1e3a8a" fillOpacity="0.07" />
+        <line x1="258" y1="255" x2="342" y2="255" stroke="#9a3412" strokeWidth="3" strokeDasharray="5 3" />
+        <line x1="264" y1="185" x2="336" y2="185" strokeOpacity="0.5" />
+        <line x1="268" y1="125" x2="332" y2="125" strokeOpacity="0.5" />
+        <path d="M250 315 L205 290 L248 250" fill="#daaf4c" fillOpacity="0.18" />
+        <path d="M350 315 L395 290 L352 250" fill="#daaf4c" fillOpacity="0.18" />
+        <rect x="385" y="135" width="130" height="80" rx="8" fill="#ffffff" stroke="#9a3412" />
+        <line x1="335" y1="175" x2="385" y2="175" strokeDasharray="4 3" />
+      </g>
+    );
+  }
+  if (type === 'telescope' || type === 'spacecraft') {
+    return (
+      <g stroke="#1e3a8a" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="115" y="125" width="335" height="120" rx="18" fill="#1e3a8a" fillOpacity="0.07" />
+        <ellipse cx="145" cy="185" rx="22" ry="52" fill="#ffffff" stroke="#9a3412" strokeWidth="2.5" />
+        <ellipse cx="425" cy="185" rx="18" ry="48" fill="#daaf4c" fillOpacity="0.2" />
+        <rect x="240" y="65" width="90" height="60" rx="4" fill="#1e3a8a" fillOpacity="0.12" />
+        <rect x="240" y="245" width="90" height="60" rx="4" fill="#1e3a8a" fillOpacity="0.12" />
+        <line x1="170" y1="185" x2="405" y2="185" stroke="#9a3412" strokeDasharray="6 4" />
+      </g>
+    );
+  }
+  if (type === 'radar' || type === 'reactor' || type === 'tank') {
+    return (
+      <g stroke="#1e3a8a" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round">
+        <circle cx="290" cy="195" r="115" fill="#1e3a8a" fillOpacity="0.05" />
+        <circle cx="290" cy="195" r="78" strokeOpacity="0.45" strokeDasharray="5 4" />
+        <circle cx="290" cy="195" r="40" fill="#daaf4c" fillOpacity="0.18" stroke="#9a3412" />
+        <line x1="160" y1="195" x2="420" y2="195" strokeOpacity="0.35" />
+        <line x1="290" y1="65" x2="290" y2="325" strokeOpacity="0.35" />
+        <rect x="435" y="145" width="115" height="95" rx="8" fill="#ffffff" stroke="#9a3412" />
+      </g>
+    );
+  }
+  // aircraft default
   return (
     <g stroke="#1e3a8a" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round">
-      {/* Prototype chassis */}
-      <rect x="105" y="110" width="230" height="175" rx="14" fill="#1e3a8a" fillOpacity="0.06" />
-      {/* Cassette recorder */}
-      <rect x="128" y="190" width="88" height="68" rx="6" fill="#daaf4c" fillOpacity="0.2" />
-      <circle cx="154" cy="224" r="10" fill="#ffffff" />
-      <circle cx="190" cy="224" r="10" fill="#ffffff" />
-      {/* Lens */}
-      <circle cx="275" cy="158" r="32" fill="#ffffff" />
-      <circle cx="275" cy="158" r="18" fill="#1e3a8a" fillOpacity="0.16" />
-      {/* CCD sensor callout */}
-      <rect x="355" y="128" width="66" height="54" rx="5" fill="#ffffff" />
-      <rect x="369" y="142" width="38" height="26" fill="#0f766e" fillOpacity="0.2" stroke="#0f766e" />
-      <line x1="307" y1="158" x2="355" y2="155" strokeDasharray="4 3" />
-      {/* Executive veto memo */}
-      <rect x="380" y="212" width="150" height="90" rx="8" fill="#faf9f7" stroke="#9a3412" />
-      <text x="455" y="246" textAnchor="middle" fill="#9a3412" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">BOARDROOM MEMO</text>
-      <text x="455" y="270" textAnchor="middle" fill="#141413" stroke="none" fontSize="11" fontFamily="Plus Jakarta Sans, sans-serif">&ldquo;Don&apos;t tell anyone&rdquo;</text>
-      <text x="172" y="308" textAnchor="middle" fill="#57534e" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">CASSETTE DRIVE</text>
-      <text x="388" y="114" textAnchor="middle" fill="#57534e" stroke="none" fontSize="11" fontFamily="IBM Plex Mono, monospace">0.01 MP CCD</text>
+      <path d="M65 190 C90 140 480 140 535 190 C480 240 90 240 65 190 Z" fill="#1e3a8a" fillOpacity="0.07" />
+      <path d="M235 162 L290 85 L345 162" fill="#ffffff" />
+      <path d="M235 218 L290 295 L345 218" fill="#ffffff" />
+      <rect x="425" y="168" width="60" height="44" rx="6" fill="#daaf4c" fillOpacity="0.22" stroke="#9a3412" />
+      <rect x="135" y="170" width="75" height="40" rx="6" fill="#ffffff" />
     </g>
   );
 }
 
 export function BlundersPage({slug}: {slug: string | null}) {
+  const [query, setQuery] = useState('');
+  const [filter, setFilter] = useState<'all' | 'nearmiss' | 'engineering' | 'strategy'>('all');
+
   const active = slug ? BLUNDERS.find((b) => b.slug === slug) ?? null : null;
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return BLUNDERS.filter((b) => {
+      if (filter === 'nearmiss' && b.disasterScore < 90) return false;
+      if (filter === 'strategy' && (b.category || '').toLowerCase() !== 'strategy') return false;
+      if (filter === 'engineering' && (b.category || '').toLowerCase() === 'strategy') return false;
+      if (!q) return true;
+      return b.title.toLowerCase().includes(q) || b.tagline.toLowerCase().includes(q);
+    });
+  }, [query, filter]);
 
   if (active) {
     return <BlunderDetailView item={active} />;
@@ -136,45 +179,82 @@ export function BlundersPage({slug}: {slug: string | null}) {
 
   return (
     <section className="max-w-[1200px] mx-auto px-5 sm:px-8 py-12 lg:py-16">
-      <div className="max-w-2xl space-y-3 mb-12">
-        <p className="text-xs font-mono uppercase tracking-wider text-[#9a3412]">
-          Room 04 · Spot the Fatal Flaw Museum
-        </p>
-        <h1 className="font-serif text-[clamp(2.2rem,4.5vw,3.4rem)] font-medium tracking-[-0.02em] leading-[1.06] text-[#141413]">
-          Near-Misses &amp; Flops
-        </h1>
-        <p className="text-[16px] leading-relaxed text-[#57534e]">
-          Inspect interactive schematics of history&apos;s costliest blind spots and
-          closest calls. Tap directly on the blueprint to find the one-inch mistake that
-          changed everything.
-        </p>
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div className="max-w-2xl space-y-3">
+          <p className="text-xs font-mono uppercase tracking-wider text-[#9a3412]">
+            Room 04 · Spot the Fatal Flaw Museum · {BLUNDERS.length} Cases
+          </p>
+          <h1 className="font-serif text-[clamp(2.2rem,4.5vw,3.4rem)] font-medium tracking-[-0.02em] leading-[1.06] text-[#141413]">
+            Near-Misses &amp; Flops
+          </h1>
+          <p className="text-[16px] leading-relaxed text-[#57534e]">
+            Inspect interactive schematics of history&apos;s costliest blind spots and
+            closest calls. Tap directly on the blueprint to find the one-inch mistake that
+            changed everything.
+          </p>
+        </div>
+
+        <label className="relative w-full lg:w-[290px] shrink-0">
+          <Search className="w-4 h-4 text-[#78716c] absolute left-3.5 top-1/2 -translate-y-1/2" />
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Search blueprints..."
+            className="w-full h-11 pl-10 pr-4 rounded-xl border border-[#d6d3cd] bg-white text-sm text-[#141413] placeholder:text-[#78716c] focus:outline-none focus:ring-2 focus:ring-[#9a3412]"
+          />
+        </label>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {BLUNDERS.map((b) => (
+      <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-6 mb-4 border-b border-[#e6e3dd]">
+        {[
+          {id: 'all', label: 'All Cases'},
+          {id: 'nearmiss', label: 'Severe / Near-Miss (90+)'},
+          {id: 'engineering', label: 'Engineering'},
+          {id: 'strategy', label: 'Strategy'},
+        ].map((f) => (
+          <button
+            key={f.id}
+            type="button"
+            onClick={() => setFilter(f.id as typeof filter)}
+            className={`px-3.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
+              filter === f.id
+                ? 'bg-[#9a3412] text-white'
+                : 'bg-[#efece6] text-[#57534e] hover:text-[#141413]'
+            }`}
+          >
+            {f.label}
+          </button>
+        ))}
+        <span className="ml-auto text-xs font-mono text-[#78716c] whitespace-nowrap pl-2">
+          {filtered.length} shown
+        </span>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {filtered.map((b) => (
           <button
             key={b.slug}
             type="button"
             onClick={() => navigate(`/blunders/${b.slug}`)}
-            className="group text-left bg-white border border-[#e6e3dd] rounded-2xl p-7 hover:border-[#9a3412] hover:shadow-[0_16px_32px_-22px_rgba(154,52,18,0.28)] transition-all cursor-pointer flex flex-col h-full"
+            className="group text-left bg-white border border-[#e6e3dd] rounded-2xl p-6 hover:border-[#9a3412] hover:shadow-[0_16px_32px_-22px_rgba(154,52,18,0.28)] transition-all cursor-pointer flex flex-col h-full"
           >
-            <div className="flex items-center justify-between gap-3 mb-4">
+            <div className="flex items-center justify-between gap-2 mb-4">
               <span className="font-mono text-xs text-[#9a3412] bg-[#9a3412]/8 px-2.5 py-1 rounded-md font-medium">
                 {b.displayDate}
               </span>
               <span className="font-mono text-xs text-[#57534e]">
-                Disaster Meter: <strong className="text-[#9a3412]">{b.disasterScore}</strong>/100
+                <strong className="text-[#9a3412]">{b.disasterScore}</strong>/100
               </span>
             </div>
 
-            <h2 className="font-serif text-2xl sm:text-[26px] font-medium text-[#141413] group-hover:text-[#9a3412] transition-colors">
+            <h2 className="font-serif text-xl sm:text-2xl font-medium text-[#141413] group-hover:text-[#9a3412] transition-colors">
               {b.title}
             </h2>
-            <p className="mt-2.5 text-sm leading-relaxed text-[#57534e] flex-1">
+            <p className="mt-2 text-sm leading-relaxed text-[#57534e] flex-1">
               {b.tagline}
             </p>
 
-            {/* Mini Disaster Bar */}
             <div className="mt-5 w-full h-2.5 rounded-full bg-[#f6f5f2] overflow-hidden border border-[#efece6]">
               <div
                 className="h-full rounded-full bg-gradient-to-r from-[#daaf4c] via-[#c2410c] to-[#991b1b]"
@@ -182,10 +262,10 @@ export function BlundersPage({slug}: {slug: string | null}) {
               />
             </div>
 
-            <div className="mt-5 pt-4 border-t border-[#efece6] flex items-center justify-between text-xs">
-              <span className="text-[#78716c]">{b.costStat}</span>
-              <span className="font-medium text-[#9a3412] inline-flex items-center gap-1">
-                Inspect blueprint
+            <div className="mt-4 pt-3.5 border-t border-[#efece6] flex items-center justify-between text-xs">
+              <span className="text-[#78716c] truncate pr-2">{b.costStat}</span>
+              <span className="font-medium text-[#9a3412] inline-flex items-center gap-1 shrink-0">
+                Inspect
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
               </span>
             </div>
@@ -236,7 +316,6 @@ function BlunderDetailView({item}: {item: BlunderCase}) {
         Back to Near-Misses &amp; Flops
       </button>
 
-      {/* Header & Disaster Meter */}
       <div className="bg-white border border-[#e6e3dd] rounded-2xl p-6 sm:p-8 mb-6 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
         <div className="space-y-2 max-w-2xl">
           <p className="font-mono text-xs uppercase tracking-wider text-[#9a3412]">
@@ -265,9 +344,7 @@ function BlunderDetailView({item}: {item: BlunderCase}) {
         </div>
       </div>
 
-      {/* Interactive SVG Blueprint Card */}
       <div className="bg-[#f4f6fa] border-2 border-[#1e3a8a]/20 rounded-2xl p-4 sm:p-7 relative overflow-hidden">
-        {/* Drafting Grid Background */}
         <div
           className="absolute inset-0 pointer-events-none opacity-35"
           style={{
@@ -311,11 +388,6 @@ function BlunderDetailView({item}: {item: BlunderCase}) {
             const isSelected = selectedId === hs.id;
             const isWrong = wrongAttempts.includes(hs.id);
             const showCorrect = foundFlaw && hs.isFatalFlaw;
-            const strokeColor = showCorrect
-              ? '#047857'
-              : isWrong
-                ? '#78716c'
-                : '#9a3412';
 
             return (
               <g
@@ -348,7 +420,7 @@ function BlunderDetailView({item}: {item: BlunderCase}) {
                   cy={hs.y}
                   r={isSelected ? hs.r * 0.65 : hs.r * 0.56}
                   fill={showCorrect ? '#047857' : isWrong ? '#d6d3cd' : '#9a3412'}
-                  fillOpacity={showCorrect ? 0.92 : isWrong ? 0.85 : 0.85}
+                  fillOpacity={showCorrect ? 0.92 : isWrong ? 0.85 : 0.88}
                   stroke="#ffffff"
                   strokeWidth="2.5"
                 />
@@ -368,7 +440,6 @@ function BlunderDetailView({item}: {item: BlunderCase}) {
           })}
         </svg>
 
-        {/* Hotspot feedback row */}
         {activeHotspot && (
           <div
             className={`relative mt-4 rounded-xl p-5 border flex items-start gap-3 ${
@@ -390,9 +461,28 @@ function BlunderDetailView({item}: {item: BlunderCase}) {
             </div>
           </div>
         )}
+
+        {/* Accessible quick-tap pin buttons */}
+        <div className="relative mt-4 flex flex-wrap gap-2">
+          {item.hotspots.map((hs, idx) => (
+            <button
+              key={hs.id}
+              type="button"
+              onClick={() => handleTapHotspot(hs.id, hs.isFatalFlaw)}
+              className={`px-3 py-1.5 rounded-lg text-xs font-medium border cursor-pointer transition-colors ${
+                foundFlaw && hs.isFatalFlaw
+                  ? 'bg-[#047857] text-white border-[#047857]'
+                  : wrongAttempts.includes(hs.id)
+                    ? 'bg-[#efece6] text-[#78716c] border-[#d6d3cd]'
+                    : 'bg-white text-[#292524] border-[#d6d3cd] hover:border-[#9a3412]'
+              }`}
+            >
+              {idx + 1}. {hs.label}
+            </button>
+          ))}
+        </div>
       </div>
 
-      {/* What Happened vs What Almost Happened Toggle */}
       <div className="mt-6 bg-white border border-[#e6e3dd] rounded-2xl p-6 sm:p-8 space-y-5">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="inline-flex rounded-xl bg-[#efece6] p-1">

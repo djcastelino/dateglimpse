@@ -7,6 +7,7 @@ import {
   Pause,
   Play,
   RotateCcw,
+  Search,
 } from 'lucide-react';
 import {RACES} from '../data/crosslinks';
 import {HistoricalRace, RaceEntry} from '../types/playground';
@@ -27,7 +28,25 @@ function formatValue(val: number, unitShort: string): string {
 }
 
 export function RacesPage({slug}: {slug: string | null}) {
+  const [query, setQuery] = useState('');
+  const [cat, setCat] = useState('All');
+
   const active = slug ? RACES.find((r) => r.slug === slug) ?? null : null;
+
+  const categories = useMemo(
+    () => ['All', ...Array.from(new Set(RACES.map((r) => r.category || 'World')))],
+    []
+  );
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return RACES.filter((r) => {
+      const c = r.category || 'World';
+      if (cat !== 'All' && c !== cat) return false;
+      if (!q) return true;
+      return r.title.toLowerCase().includes(q) || r.subtitle.toLowerCase().includes(q);
+    });
+  }, [query, cat]);
 
   if (active) {
     return <RacePlayerView race={active} />;
@@ -35,22 +54,55 @@ export function RacesPage({slug}: {slug: string | null}) {
 
   return (
     <section className="max-w-[1200px] mx-auto px-5 sm:px-8 py-12 lg:py-16">
-      <div className="max-w-2xl space-y-3 mb-12">
-        <p className="text-xs font-mono uppercase tracking-wider text-[#1e3a8a]">
-          Room 03 · Playable 60fps Historical Data Races
-        </p>
-        <h1 className="font-serif text-[clamp(2.2rem,4.5vw,3.4rem)] font-medium tracking-[-0.02em] leading-[1.06] text-[#141413]">
-          Rise &amp; Fall Races
-        </h1>
-        <p className="text-[16px] leading-relaxed text-[#57534e]">
-          Scrub across millennia to watch cities, towers, empires, and human speed
-          overtake one another. Tap any bar at any year to pause and uncover why it
-          surged—or collapsed.
-        </p>
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div className="max-w-2xl space-y-3">
+          <p className="text-xs font-mono uppercase tracking-wider text-[#1e3a8a]">
+            Room 03 · Playable 60fps Historical Data Races · {RACES.length} Races
+          </p>
+          <h1 className="font-serif text-[clamp(2.2rem,4.5vw,3.4rem)] font-medium tracking-[-0.02em] leading-[1.06] text-[#141413]">
+            Rise &amp; Fall Races
+          </h1>
+          <p className="text-[16px] leading-relaxed text-[#57534e]">
+            Scrub across millennia to watch cities, towers, empires, and human speed
+            overtake one another. Tap any bar at any year to pause and uncover why it
+            surged—or collapsed.
+          </p>
+        </div>
+
+        <label className="relative w-full lg:w-[290px] shrink-0">
+          <Search className="w-4 h-4 text-[#78716c] absolute left-3.5 top-1/2 -translate-y-1/2" />
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Search races..."
+            className="w-full h-11 pl-10 pr-4 rounded-xl border border-[#d6d3cd] bg-white text-sm text-[#141413] placeholder:text-[#78716c] focus:outline-none focus:ring-2 focus:ring-[#1e3a8a]"
+          />
+        </label>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {RACES.map((race) => {
+      <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-6 mb-4 border-b border-[#e6e3dd]">
+        {categories.map((c) => (
+          <button
+            key={c}
+            type="button"
+            onClick={() => setCat(c)}
+            className={`px-3.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
+              cat === c
+                ? 'bg-[#141413] text-white'
+                : 'bg-[#efece6] text-[#57534e] hover:text-[#141413]'
+            }`}
+          >
+            {c}
+          </button>
+        ))}
+        <span className="ml-auto text-xs font-mono text-[#78716c] whitespace-nowrap pl-2">
+          {filtered.length} shown
+        </span>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {filtered.map((race) => {
           const last = race.frames[race.frames.length - 1];
           const leader = [...last.entries].sort((a, b) => b.value - a.value)[0];
           return (

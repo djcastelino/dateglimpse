@@ -1,4 +1,4 @@
-import {useEffect, useRef, useState} from 'react';
+import {useEffect, useMemo, useRef, useState} from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -11,6 +11,7 @@ import {
   Radio,
   RotateCcw,
   ScrollText,
+  Search,
   ShieldAlert,
   Volume2,
   VolumeX,
@@ -29,8 +30,32 @@ function ChannelIcon({type}: {type: LiveDispatch['channelType']}) {
   return <Radio className="w-4 h-4" />;
 }
 
+const CHANNEL_FILTERS: {id: 'all' | LiveDispatch['channelType']; label: string}[] = [
+  {id: 'all', label: 'All'},
+  {id: 'telegraph', label: 'Telegraph'},
+  {id: 'radio', label: 'Radio'},
+  {id: 'letter', label: 'Letter'},
+  {id: 'cipher', label: 'Cipher'},
+];
+
 export function DispatchesPage({slug}: {slug: string | null}) {
+  const [query, setQuery] = useState('');
+  const [channel, setChannel] = useState<'all' | LiveDispatch['channelType']>('all');
+
   const active = slug ? DISPATCHES.find((d) => d.slug === slug) ?? null : null;
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return DISPATCHES.filter((d) => {
+      if (channel !== 'all' && d.channelType !== channel) return false;
+      if (!q) return true;
+      return (
+        d.title.toLowerCase().includes(q) ||
+        d.summary.toLowerCase().includes(q) ||
+        d.displayDate.toLowerCase().includes(q)
+      );
+    });
+  }, [query, channel]);
 
   if (active) {
     return <DispatchReplayView dispatch={active} />;
@@ -38,22 +63,55 @@ export function DispatchesPage({slug}: {slug: string | null}) {
 
   return (
     <section className="max-w-[1200px] mx-auto px-5 sm:px-8 py-12 lg:py-16">
-      <div className="max-w-2xl space-y-3 mb-12">
-        <p className="text-xs font-mono uppercase tracking-wider text-[#1e3a8a]">
-          Room 02 · Primary-Source Inbox Replay
-        </p>
-        <h1 className="font-serif text-[clamp(2.2rem,4.5vw,3.4rem)] font-medium tracking-[-0.02em] leading-[1.06] text-[#141413]">
-          Live Dispatches
-        </h1>
-        <p className="text-[16px] leading-relaxed text-[#57534e]">
-          Read history word-for-word as it hit the wire. Replay authentic public-domain
-          wireless logs, lunar radio transcripts, and eyewitness letters—tap any line for
-          hidden context or download a 9:16 vintage telegram card.
-        </p>
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div className="max-w-2xl space-y-3">
+          <p className="text-xs font-mono uppercase tracking-wider text-[#1e3a8a]">
+            Room 02 · Primary-Source Inbox Replay · {DISPATCHES.length} Archives
+          </p>
+          <h1 className="font-serif text-[clamp(2.2rem,4.5vw,3.4rem)] font-medium tracking-[-0.02em] leading-[1.06] text-[#141413]">
+            Live Dispatches
+          </h1>
+          <p className="text-[16px] leading-relaxed text-[#57534e]">
+            Read history word-for-word as it hit the wire. Replay authentic public-domain
+            wireless logs, lunar radio transcripts, and eyewitness letters—tap any line for
+            hidden context or download a 9:16 vintage telegram card.
+          </p>
+        </div>
+
+        <label className="relative w-full lg:w-[290px] shrink-0">
+          <Search className="w-4 h-4 text-[#78716c] absolute left-3.5 top-1/2 -translate-y-1/2" />
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Search archives..."
+            className="w-full h-11 pl-10 pr-4 rounded-xl border border-[#d6d3cd] bg-white text-sm text-[#141413] placeholder:text-[#78716c] focus:outline-none focus:ring-2 focus:ring-[#1e3a8a]"
+          />
+        </label>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {DISPATCHES.map((d) => (
+      <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-6 mb-4 border-b border-[#e6e3dd]">
+        {CHANNEL_FILTERS.map((cf) => (
+          <button
+            key={cf.id}
+            type="button"
+            onClick={() => setChannel(cf.id)}
+            className={`px-3.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
+              channel === cf.id
+                ? 'bg-[#141413] text-white'
+                : 'bg-[#efece6] text-[#57534e] hover:text-[#141413]'
+            }`}
+          >
+            {cf.label}
+          </button>
+        ))}
+        <span className="ml-auto text-xs font-mono text-[#78716c] whitespace-nowrap pl-2">
+          {filtered.length} shown
+        </span>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {filtered.map((d) => (
           <button
             key={d.slug}
             type="button"
