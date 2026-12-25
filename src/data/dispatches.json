@@ -908,5 +908,660 @@
         "align": "right"
       }
     ]
+  },
+  {
+    "slug": "armistice-1918",
+    "title": "The 1918 Armistice Signal",
+    "dateKey": "11-11",
+    "displayDate": "November 11, 1918",
+    "year": 1918,
+    "channelType": "telegraph",
+    "channelLabel": "Eiffel Tower Wireless · Paris",
+    "summary": "The famous 11th-hour order broadcast across Europe's trenches finally silencing World War I.",
+    "sourceCredit": "Allied Expeditionary Force General Orders (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Armistice_of_11_November_1918",
+    "accentColor": "#334155",
+    "messages": [
+      {
+        "id": "arm-1",
+        "timestamp": "5:10 AM",
+        "sender": "Compiègne Railcar",
+        "role": "Marshal Foch",
+        "text": "Armistice signed. Ceasefire effective 11:00 AM Paris time.",
+        "hiddenContext": "Signed inside a quiet wooden railway carriage deep in Compiègne Forest.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "arm-2",
+        "timestamp": "5:45 AM",
+        "sender": "Marshal Foch",
+        "role": "To All Allied Commanders",
+        "text": "Hostilities will cease on the whole front as from 11 November at 11 o'clock French time.",
+        "hiddenContext": "Eiffel Tower radio flashed the message instantly across Europe, yet fighting continued painfully for five more hours.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "arm-3",
+        "timestamp": "10:59 AM",
+        "sender": "Frontline Acoustic Log",
+        "role": "Western Front",
+        "text": "Last artillery shells thunder out before abrupt, eerie silence.",
+        "hiddenContext": "Acoustic ranging strips recorded the final terrifying barrage dropping to bird song within sixty seconds.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "arm-4",
+        "timestamp": "11:00 AM",
+        "sender": "Allied Nations",
+        "role": "Bells Ring Worldwide",
+        "text": "The Great War is over.",
+        "hiddenContext": "Now commemorated globally each November 11 as Armistice Day, Remembrance Day, and Veterans Day.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "pearl-harbor-1941",
+    "title": "Pearl Harbor: 'Air Raid, This Is No Drill'",
+    "dateKey": "12-07",
+    "displayDate": "December 7, 1941",
+    "year": 1941,
+    "channelType": "radio",
+    "channelLabel": "CINCPAC Radio · Oahu",
+    "summary": "The urgent uncoded naval warning transmitted from Pearl Harbor during the surprise Sunday attack.",
+    "sourceCredit": "U.S. Naval History & Heritage Command (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+    "accentColor": "#9a3412",
+    "messages": [
+      {
+        "id": "ph-1",
+        "timestamp": "7:02 AM",
+        "sender": "Opana Radar",
+        "role": "Oahu North Shore",
+        "text": "Large formation detected 136 miles north—likely incoming B-17s.",
+        "hiddenContext": "An inexperienced duty officer dismissed the massive radar blip as expected friendly bombers from California.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "ph-2",
+        "timestamp": "7:58 AM",
+        "sender": "Adm. Bellinger",
+        "role": "Ford Island Dispatch",
+        "text": "AIR RAID, PEARL HARBOR. THIS IS NO DRILL.",
+        "hiddenContext": "Broadcast in plain English so every ship and base in the Pacific knew immediately this was no training exercise.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "ph-3",
+        "timestamp": "8:00 AM",
+        "sender": "CINCPAC Wire",
+        "role": "To Washington, D.C.",
+        "text": "Hostilities with Japan commenced with air raid on Pearl Harbor.",
+        "hiddenContext": "Naval commanders confirmed U.S. aircraft carriers happened to be away at sea—preserving them for Midway six months later.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "ph-4",
+        "timestamp": "Dec 8 · 12:30 PM",
+        "sender": "Franklin D. Roosevelt",
+        "role": "Joint Session of Congress",
+        "text": "December 7, 1941—a date which will live in infamy.",
+        "hiddenContext": "Congress declared war within 33 minutes, ending American isolationism permanently.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "ve-day-1945",
+    "title": "VE Day: 'Mission Fulfilled'",
+    "dateKey": "05-07",
+    "displayDate": "May 7, 1945",
+    "year": 1945,
+    "channelType": "telegraph",
+    "channelLabel": "SHAEF Cable · Reims",
+    "summary": "Eisenhower's remarkably brief 12-word telegram reporting the unconditional surrender of Nazi Germany.",
+    "sourceCredit": "Eisenhower Presidential Library & U.S. National Archives (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Victory_in_Europe_Day",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "ve-1",
+        "timestamp": "May 7 · 2:41 AM",
+        "sender": "Reims Schoolhouse",
+        "role": "Instrument of Surrender",
+        "text": "Unconditional surrender signed, effective May 8 at 23:01 CET.",
+        "hiddenContext": "Signed inside a modest red-brick technical school in Reims, France that served as Eisenhower's headquarters.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "ve-2",
+        "timestamp": "May 7 · 3:00 AM",
+        "sender": "Dwight Eisenhower",
+        "role": "Cable to Combined Chiefs",
+        "text": "The mission of this Allied Force was fulfilled at 0241, local time, May 7th, 1945.",
+        "hiddenContext": "Aides drafted flowery victor speeches—Eisenhower discarded them all for one spare, dignified sentence.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "ve-3",
+        "timestamp": "May 8 · 3:00 PM",
+        "sender": "Winston Churchill",
+        "role": "BBC Broadcast, London",
+        "text": "We may allow ourselves a brief period of rejoicing.",
+        "hiddenContext": "Over a million people packed Trafalgar Square and The Mall while King George VI waved from Buckingham Palace.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "ve-4",
+        "timestamp": "May 8 · 9:00 PM",
+        "sender": "New York Times Square",
+        "role": "Street Dispatch",
+        "text": "Half a million fill Times Square in confetti and tears of relief.",
+        "hiddenContext": "Celebrations remained tempered by the ongoing war in the Pacific, which ended three months later.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "berlin-wall-1989",
+    "title": "Berlin Wall Press Slip (Nov 9, 1989)",
+    "dateKey": "11-09",
+    "displayDate": "November 9, 1989",
+    "year": 1989,
+    "channelType": "radio",
+    "channelLabel": "Live TV Press Briefing · East Berlin",
+    "summary": "How a confused, improvised five-word answer at a boring press conference accidentally toppled the Berlin Wall that very night.",
+    "sourceCredit": "Historical Press Briefing Transcript (Nov 9, 1989)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "bw-1",
+        "timestamp": "6:53 PM",
+        "sender": "Günter Schabowski",
+        "role": "East German Spokesman",
+        "text": "Citizens may apply for private travel abroad without special preconditions.",
+        "hiddenContext": "Schabowski had missed the morning Politburo meeting and hadn't even read the travel memo before walking on live TV.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "bw-2",
+        "timestamp": "6:57 PM",
+        "sender": "Riccardo Ehrman",
+        "role": "Italian Reporter",
+        "text": "When does this take effect?",
+        "hiddenContext": "The memo actually said 'tomorrow morning'—intended as an orderly permit process, not an open border.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "bw-3",
+        "timestamp": "6:58 PM",
+        "sender": "Günter Schabowski",
+        "role": "Shuffling Papers Live",
+        "text": "As far as I know... immediately, without delay.",
+        "hiddenContext": "Those five unscripted words echoed straight into West German TV broadcasts watched by East Berliners.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "bw-4",
+        "timestamp": "10:45 PM",
+        "sender": "Harald Jäger",
+        "role": "Bornholmer St. Guard",
+        "text": "Open the gate—let everyone through!",
+        "hiddenContext": "Outnumbered by thousands of peaceful citizens and given zero clear orders, one border officer chose not to fire.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "bw-5",
+        "timestamp": "Midnight",
+        "sender": "Brandenburg Gate",
+        "role": "Crowds Atop the Wall",
+        "text": "Strangers embrace with hammers and champagne as 28 years of division crumble.",
+        "hiddenContext": "East and West Germany formally reunified less than 11 months later on October 3, 1990.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "lindbergh-paris-1927",
+    "title": "Lindbergh Lands in Paris (1927)",
+    "dateKey": "05-21",
+    "displayDate": "May 21, 1927",
+    "year": 1927,
+    "channelType": "telegraph",
+    "channelLabel": "Transatlantic Cable · Le Bourget",
+    "summary": "After 33.5 sleepless hours alone over the Atlantic, Charles Lindbergh's first words stunned 150,000 cheering Parisians.",
+    "sourceCredit": "New York Times & Le Bourget Field Reports (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Lindbergh",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "ln-1",
+        "timestamp": "May 20 · 7:52 AM",
+        "sender": "Roosevelt Field, NY",
+        "role": "Takeoff Log",
+        "text": "Spirit of St. Louis clears telephone wires by 20 feet, heavy with 450 gallons of fuel.",
+        "hiddenContext": "Lindbergh removed his radio, parachute, and front window—flying purely by periscope and compass to save weight.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "ln-2",
+        "timestamp": "May 21 · 12:00 PM",
+        "sender": "Irish Coast Spotter",
+        "role": "Valentia Island",
+        "text": "Silver monoplane sighted passing right on course over Dingle Bay.",
+        "hiddenContext": "He was only 3 miles off his dead-reckoning course after 2,000 miles of open ocean fog!",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "ln-3",
+        "timestamp": "May 21 · 10:22 PM",
+        "sender": "Charles Lindbergh",
+        "role": "To Swarming Crowd",
+        "text": "Well, I made it.",
+        "hiddenContext": "150,000 ecstatic spectators breached the fences, lifting him on their shoulders for half an hour.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "ln-4",
+        "timestamp": "May 22 · AM",
+        "sender": "Global Wire",
+        "role": "Aviation Turning Point",
+        "text": "U.S. airline passenger traffic triples within 18 months.",
+        "hiddenContext": "Winning the $25,000 Orteig Prize launched commercial global aviation overnight.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "amundsen-south-pole-1911",
+    "title": "Amundsen Reaches the South Pole",
+    "dateKey": "12-14",
+    "displayDate": "December 14, 1911",
+    "year": 1911,
+    "channelType": "letter",
+    "channelLabel": "Polar Tent Note · 90° South",
+    "summary": "The quiet note Roald Amundsen left inside a canvas tent at the bottom of the Earth—33 days before Robert Falcon Scott arrived.",
+    "sourceCredit": "Roald Amundsen, The South Pole (1912 Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition",
+    "accentColor": "#1d4ed8",
+    "messages": [
+      {
+        "id": "am-1",
+        "timestamp": "Dec 14 · 3:00 PM",
+        "sender": "Roald Amundsen",
+        "role": "Sledge Log",
+        "text": "Halt! All five men place their hands simultaneously on the Norwegian flag pole.",
+        "hiddenContext": "He wanted every teammate to share equal credit for reaching 90° South first.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "am-2",
+        "timestamp": "Dec 16 · Note",
+        "sender": "Roald Amundsen",
+        "role": "To Capt. R. F. Scott",
+        "text": "Dear Captain Scott, as you probably are the first to reach this area after us, I will ask you kindly to forward this letter to King Haakon VII.",
+        "hiddenContext": "Left in a tent called Polheim with spare gear—Scott tragically found it 33 days later and died on the return march.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "am-3",
+        "timestamp": "Mar 7, 1912",
+        "sender": "Hobart, Tasmania",
+        "role": "First Telegram",
+        "text": "Pole reached 14–17 December. All well.",
+        "hiddenContext": "Meticulous preparation—skis, sled dogs, and spare food depots—brought all five explorers home healthy.",
+        "isKeyMoment": true,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "slug": "everest-1953",
+    "title": "Mount Everest Summit Code Message",
+    "dateKey": "05-29",
+    "displayDate": "May 29, 1953",
+    "year": 1953,
+    "channelType": "cipher",
+    "channelLabel": "Coded Dispatch · Namche Bazaar",
+    "summary": "The secret floral code word sent down the Himalayas so Queen Elizabeth II heard the news right on Coronation morning.",
+    "sourceCredit": "The Times of London Dispatch Archive (1953)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "ev-1",
+        "timestamp": "May 29 · 11:30 AM",
+        "sender": "Hillary & Tenzing",
+        "role": "29,032 ft Summit",
+        "text": "We knocked the bastard off!",
+        "hiddenContext": "Edmund Hillary's famously blunt greeting to teammate George Lowe upon returning to Camp IV.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "ev-2",
+        "timestamp": "May 30 · Code",
+        "sender": "James Morris",
+        "role": "The Times Courier",
+        "text": "Snow conditions bad STOP Advanced base abandoned yesterday STOP Awaiting improvement.",
+        "hiddenContext": "'Snow conditions bad' meant SUMMIT REACHED! 'Advanced base abandoned' meant Hillary; 'Awaiting improvement' meant Tenzing.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "ev-3",
+        "timestamp": "Jun 2 · Dawn",
+        "sender": "London Press",
+        "role": "Coronation Day Headline",
+        "text": "Everest Conquered! Crowning gift to the new Queen.",
+        "hiddenContext": "Runners carried the coded note through monsoons to reach the telegraph wire just in time for the Coronation.",
+        "isKeyMoment": true,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "slug": "gagarin-vostok1-1961",
+    "title": "Yuri Gagarin's Vostok 1 Transcript",
+    "dateKey": "04-12",
+    "displayDate": "April 12, 1961",
+    "year": 1961,
+    "channelType": "radio",
+    "channelLabel": "Callsign Kedr (Cedar) · Orbit",
+    "summary": "The cheerful two-word liftoff call—'Poyekhali!' ('Let's go!')—and the very first human words describing Earth from space.",
+    "sourceCredit": "Vostok 1 Flight Transcript (Historical Public Record)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Vostok_1",
+    "accentColor": "#991b1b",
+    "messages": [
+      {
+        "id": "gg-1",
+        "timestamp": "06:07 UTC",
+        "sender": "Yuri Gagarin",
+        "role": "Liftoff Call",
+        "text": "Poyekhali! (Let's go!)",
+        "hiddenContext": "That joyful single word instantly became Russia's most famous space-age catchphrase.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "gg-2",
+        "timestamp": "06:22 UTC",
+        "sender": "Yuri Gagarin",
+        "role": "First Orbit View",
+        "text": "The Earth is blue. How wonderful it is, and how delicate!",
+        "hiddenContext": "Gagarin became the first human ever to witness our whole planet hanging against pitch-black space.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "gg-3",
+        "timestamp": "07:55 UTC",
+        "sender": "Saratov Field",
+        "role": "Touchdown Log",
+        "text": "Safe parachute landing! A farmer and her granddaughter greet him first.",
+        "hiddenContext": "The entire flight lasted just 108 minutes—yet forever turned humanity into a spacefaring species.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "voyager1-pale-blue-dot-1990",
+    "title": "Voyager 1's Pale Blue Dot Command",
+    "dateKey": "02-14",
+    "displayDate": "February 14, 1990",
+    "year": 1990,
+    "channelType": "radio",
+    "channelLabel": "Deep Space Network · 3.7B mi",
+    "summary": "Why NASA briefly turned Voyager 1 around 3.7 billion miles from home to snap Earth as a single 0.12-pixel speck.",
+    "sourceCredit": "NASA / JPL Voyager Mission Archive (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pale_Blue_Dot",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "vy-1",
+        "timestamp": "04:48 UTC",
+        "sender": "JPL Pasadena",
+        "role": "Uplink Command",
+        "text": "Rotate scan platform toward inner solar system. Snap final family portrait.",
+        "hiddenContext": "Engineers worried pointing near the bright Sun could blind Voyager's camera—Carl Sagan persisted for a decade.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "vy-2",
+        "timestamp": "05:30 UTC",
+        "sender": "Voyager 1",
+        "role": "5.5-Hour Light Travel",
+        "text": "[60 narrow-angle frames captured at 3.7 billion miles]",
+        "hiddenContext": "In one beam of scattered sunlight, Earth occupied just 0.12 of a single pixel.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "vy-3",
+        "timestamp": "May 1, 1990",
+        "sender": "Carl Sagan",
+        "role": "Reflection",
+        "text": "Look again at that dot. That's here. That's home. That's us.",
+        "hiddenContext": "Still flying past 15 billion miles away, Voyager 1 remains humanity's farthest ambassador.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "enigma-bletchley-1941",
+    "title": "Bletchley Park Cracks U-110 Enigma",
+    "dateKey": "05-09",
+    "displayDate": "May 9, 1941",
+    "year": 1941,
+    "channelType": "cipher",
+    "channelLabel": "Station X · Hut 8",
+    "summary": "The daring naval boarding that pulled intact Enigma codebooks off a sinking German U-boat—turning the Battle of the Atlantic.",
+    "sourceCredit": "UK National Archives & Bletchley Park Record (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/German_submarine_U-110_(1940)",
+    "accentColor": "#334155",
+    "messages": [
+      {
+        "id": "en-1",
+        "timestamp": "May 9 · Noon",
+        "sender": "HMS Bulldog",
+        "role": "North Atlantic",
+        "text": "U-110 forced to surface! Boarding party leaping aboard before she sinks.",
+        "hiddenContext": "20-year-old Sub-Lieutenant David Balme slipped inside the flooded hull under strict secrecy.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "en-2",
+        "timestamp": "May 9 · 2:00 PM",
+        "sender": "HMS Bulldog",
+        "role": "Codebook Recovery",
+        "text": "Intact naval Enigma machine and current cipher tables secured. Zero enemy witnesses.",
+        "hiddenContext": "U-110 sank quietly afterward, convincing Germany its codes remained completely unbreakable.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "en-3",
+        "timestamp": "June 1941",
+        "sender": "Alan Turing",
+        "role": "Hut 8, Bletchley Park",
+        "text": "Naval Enigma broken daily. Allied convoys rerouted clear of wolf packs.",
+        "hiddenContext": "Historians estimate Bletchley's Ultra intelligence shortened World War II by two full years.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "first-arpanet-lo-1969",
+    "title": "First Internet Message: 'LO'",
+    "dateKey": "10-29",
+    "displayDate": "October 29, 1969",
+    "year": 1969,
+    "channelType": "telegraph",
+    "channelLabel": "ARPANET · UCLA → Stanford",
+    "summary": "The world's very first host-to-host internet message tried to spell 'LOGIN'—and crashed right after two letters.",
+    "sourceCredit": "UCLA Leonard Kleinrock IMP Logbook (1969)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/ARPANET",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "ar-1",
+        "timestamp": "10:30 PM",
+        "sender": "Charley Kline (UCLA)",
+        "role": "On Telephone Check",
+        "text": "Typed 'L' — do you see the L? 'Yes, we see the L!'",
+        "hiddenContext": "The entire message was verified by voice on a regular telephone sitting beside the teletype.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "ar-2",
+        "timestamp": "10:30 PM",
+        "sender": "Charley Kline (UCLA)",
+        "role": "Keystroke 2",
+        "text": "Typed 'O' — do you see the O? 'Yes, we see the O!'",
+        "hiddenContext": "One second later, typing 'G' overflowed the Stanford receiver buffer and crashed the system.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "ar-3",
+        "timestamp": "10:31 PM",
+        "sender": "IMP Logbook",
+        "role": "First Message Ever",
+        "text": "LO",
+        "hiddenContext": "Prophetically, the accidental first internet message read like the biblical greeting: 'Lo and behold!'",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "ar-4",
+        "timestamp": "11:30 PM",
+        "sender": "UCLA → SRI",
+        "role": "After Quick Patch",
+        "text": "LOGIN succeeded cleanly across 350 miles.",
+        "hiddenContext": "From two connected rooms in California, the global web now connects over 5.5 billion humans.",
+        "isKeyMoment": false,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "slug": "san-francisco-1906",
+    "title": "1906 San Francisco Quake Telegram",
+    "dateKey": "04-18",
+    "displayDate": "April 18, 1906",
+    "year": 1906,
+    "channelType": "telegraph",
+    "channelLabel": "Postal Telegraph · Market St.",
+    "summary": "Heroic telegraph operators stayed at their keys surrounded by rising flames to tell a stunned world the city was burning.",
+    "sourceCredit": "U.S. Geological Survey & Telegraph History Archive (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1906_San_Francisco_earthquake",
+    "accentColor": "#9a3412",
+    "messages": [
+      {
+        "id": "sf-1",
+        "timestamp": "5:12 AM",
+        "sender": "San Andreas Fault",
+        "role": "Seismic Event",
+        "text": "Magnitude 7.9 rupture strikes for 45 seconds. Gas mains burst across the city.",
+        "hiddenContext": "Fires sparked by broken pipes actually caused roughly 90% of the total devastation.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "sf-2",
+        "timestamp": "5:17 AM",
+        "sender": "Operator",
+        "role": "To New York Bureau",
+        "text": "There was a terrible earthquake at 5:15. Everything is down. I must leave—fire closing in.",
+        "hiddenContext": "Operators relayed urgent dispatches from ferries and Oakland piers even after Market Street collapsed.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "sf-3",
+        "timestamp": "Apr 20",
+        "sender": "Relief Wires",
+        "role": "Across America",
+        "text": "Over $20 million in emergency food and tents rolling west by rail.",
+        "hiddenContext": "The 1906 quake revolutionized modern seismology and steel earthquake building codes.",
+        "isKeyMoment": true,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "slug": "scott-antarctic-diary-1912",
+    "title": "Scott's Final Antarctic Journal",
+    "dateKey": "01-17",
+    "displayDate": "January 17, 1912",
+    "year": 1912,
+    "channelType": "letter",
+    "channelLabel": "Expedition Diary · Ross Ice Shelf",
+    "summary": "Heartbreaking final entries from Robert Falcon Scott—who reached the South Pole second and died just 11 miles from rescue food.",
+    "sourceCredit": "Scott's Last Expedition (1913 Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+    "accentColor": "#334155",
+    "messages": [
+      {
+        "id": "sc-1",
+        "timestamp": "Jan 17, 1912",
+        "sender": "Robert F. Scott",
+        "role": "90° South",
+        "text": "Great God! This is an awful place and terrible enough for us to have laboured to it without the reward of priority.",
+        "hiddenContext": "Spotting Amundsen's black flag already fluttering in the snow crushed the exhausted team's morale.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "sc-2",
+        "timestamp": "Mar 17, 1912",
+        "sender": "Lawrence Oates",
+        "role": "Blizzard Tent",
+        "text": "I am just going outside and may be some time.",
+        "hiddenContext": "Frostbitten and slowing his friends down, Oates famously walked out into the storm to give them a chance.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "sc-3",
+        "timestamp": "Mar 29, 1912",
+        "sender": "Robert F. Scott",
+        "role": "11 Miles from One Ton Depot",
+        "text": "We shall stick it out to the end. For God's sake look after our people.",
+        "hiddenContext": "A nine-day blizzard trapped the last three men just 11 miles shy of fuel and rations—their diaries survived as timeless literature.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
   }
 ]

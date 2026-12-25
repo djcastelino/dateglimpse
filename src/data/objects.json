@@ -1130,5 +1130,290 @@
         "impactTag": "Sustainability"
       }
     ]
+  },
+  {
+    "slug": "clock",
+    "name": "Clock",
+    "icon": "clock",
+    "theme": "Tech & Tools",
+    "era": "1300 – 1967",
+    "accentColor": "#1e3a8a",
+    "tagline": "How spinning brass gears chopped sunlight into hours, longitude, and GPS.",
+    "summary": "Until mechanical clocks rang from town squares, humans lived by sun and seasons. Splitting the day into crisp seconds synchronized trains, mapped oceans, and enabled global GPS.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1300,
+        "dateKey": "03-14",
+        "displayDate": "Mar 14",
+        "headline": "Mechanical tower clocks chime across European squares",
+        "detail": "Equal-length iron hours replace shifting seasonal sundials, reshaping work, trade, and prayer.",
+        "impactTag": "Timekeeping"
+      },
+      {
+        "step": 2,
+        "year": 1656,
+        "dateKey": "12-25",
+        "displayDate": "Dec 25",
+        "headline": "Christiaan Huygens builds the first pendulum clock",
+        "detail": "Daily error plummets from 15 minutes to under 15 seconds, turning time into precision physics.",
+        "impactTag": "Science"
+      },
+      {
+        "step": 3,
+        "year": 1761,
+        "dateKey": "11-18",
+        "displayDate": "Nov 18",
+        "headline": "John Harrison's H4 marine chronometer solves longitude",
+        "detail": "Keeping home time accurately on pitching ships finally let sailors calculate east-west position safely.",
+        "impactTag": "Navigation"
+      },
+      {
+        "step": 4,
+        "year": 1883,
+        "dateKey": "11-18",
+        "displayDate": "Nov 18",
+        "headline": "Railroads invent standard time zones across North America",
+        "detail": "Eliminating hundreds of conflicting local 'noon' times prevented head-on collisions and unified commerce.",
+        "impactTag": "Infrastructure"
+      },
+      {
+        "step": 5,
+        "year": 1967,
+        "dateKey": "10-13",
+        "displayDate": "Oct 13",
+        "headline": "Cesium atomic clocks redefine the second to nanoseconds",
+        "detail": "Atomic ticks orbiting inside GPS satellites measure timing so precisely that light travels one foot per nanosecond.",
+        "impactTag": "GPS Era"
+      }
+    ]
+  },
+  {
+    "slug": "soap",
+    "name": "Soap",
+    "icon": "soap",
+    "theme": "Culture & Ideas",
+    "era": "1847 – 2020",
+    "accentColor": "#0f766e",
+    "tagline": "How bubbles and handwashing quietly out-saved almost every drug in history.",
+    "summary": "Doctors once laughed at the idea of washing invisible germs off their hands. Once soap met germ theory, childhood survival soared and modern hospitals became safe.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1847,
+        "dateKey": "05-15",
+        "displayDate": "May 15",
+        "headline": "Ignaz Semmelweis mandates handwashing in Vienna wards",
+        "detail": "Maternal deaths drop from 18% to under 2%—yet skeptical peers initially mock his simple chlorine-and-soap rule.",
+        "impactTag": "Medicine"
+      },
+      {
+        "step": 2,
+        "year": 1854,
+        "dateKey": "09-08",
+        "displayDate": "Sep 8",
+        "headline": "John Snow maps cholera to London's Broad Street pump",
+        "detail": "Linking invisible waterborne microbes to hygiene turned clean water and soap into civic necessities.",
+        "impactTag": "Public Health"
+      },
+      {
+        "step": 3,
+        "year": 1861,
+        "dateKey": "04-20",
+        "displayDate": "Apr 20",
+        "headline": "Louis Pasteur proves germ theory beyond doubt",
+        "detail": "Soap molecules physically rip open lipid shells around bacteria and viruses—lifting them right off skin.",
+        "impactTag": "Science"
+      },
+      {
+        "step": 4,
+        "year": 1879,
+        "dateKey": "06-15",
+        "displayDate": "Jun 15",
+        "headline": "Procter & Gamble launches affordable floating Ivory soap",
+        "detail": "Mass-milled bars bring reliable daily hygiene into ordinary working-class homes.",
+        "impactTag": "Everyday Life"
+      },
+      {
+        "step": 5,
+        "year": 2020,
+        "dateKey": "03-11",
+        "displayDate": "Mar 11",
+        "headline": "Twenty seconds of soap becomes humanity's frontline shield",
+        "detail": "During COVID-19, ancient chemistry—fat plus lye plus water—stood beside mRNA vaccines in saving millions.",
+        "impactTag": "Global Health"
+      }
+    ]
+  },
+  {
+    "slug": "concrete",
+    "name": "Concrete",
+    "icon": "concrete",
+    "theme": "Tech & Tools",
+    "era": "125 CE – 2026",
+    "accentColor": "#57534e",
+    "tagline": "Liquid rock that built the Pantheon, skyscrapers, dams, and modern cities.",
+    "summary": "From Roman volcanic ash that grows stronger in seawater to steel-reinforced skyscrapers, concrete is the single most used man-made material on planet Earth.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 125,
+        "dateKey": "04-21",
+        "displayDate": "Apr 21",
+        "headline": "Rome caps the Pantheon with an unreinforced concrete dome",
+        "detail": "Nearly 2,000 years later, it remains the world's largest unreinforced concrete dome—held intact by volcanic pozzolana.",
+        "impactTag": "Architecture"
+      },
+      {
+        "step": 2,
+        "year": 1824,
+        "dateKey": "10-21",
+        "displayDate": "Oct 21",
+        "headline": "Joseph Aspdin patents Portland cement in England",
+        "detail": "Kiln-fired limestone and clay let builders pour rock-hard structures anywhere on Earth.",
+        "impactTag": "Patent"
+      },
+      {
+        "step": 3,
+        "year": 1867,
+        "dateKey": "07-16",
+        "displayDate": "Jul 16",
+        "headline": "French gardener embeds iron mesh to make reinforced concrete",
+        "detail": "Joseph Monier's strong garden tubs combined concrete's squeeze strength with steel's stretch strength.",
+        "impactTag": "Engineering"
+      },
+      {
+        "step": 4,
+        "year": 1936,
+        "dateKey": "03-01",
+        "displayDate": "Mar 1",
+        "headline": "Hoover Dam pours enough concrete to pave coast-to-coast",
+        "detail": "4.36 million cubic yards tamed the Colorado River—electrifying Los Angeles, Las Vegas, and Phoenix.",
+        "impactTag": "Mega-Project"
+      },
+      {
+        "step": 5,
+        "year": 2026,
+        "dateKey": "01-04",
+        "displayDate": "Jan 4",
+        "headline": "Self-healing and low-carbon concretes reshape city skylines",
+        "detail": "Engineers now mix bacteria and recycled slag to build durable towers with a fraction of traditional CO₂.",
+        "impactTag": "Future Tech"
+      }
+    ]
+  },
+  {
+    "slug": "refrigerator",
+    "name": "Refrigerator",
+    "icon": "refrigerator",
+    "theme": "Tech & Tools",
+    "era": "1806 – 1950",
+    "accentColor": "#1d4ed8",
+    "tagline": "How bottled winter reshaped groceries, vaccines, and where humans can live.",
+    "summary": "Before cold chains, food spoiled within hours and cities depended on nearby farms. Artificial cooling ended seasonal diets, eliminated mass food poisoning, and made Sunbelt metropolises possible.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1806,
+        "dateKey": "02-13",
+        "displayDate": "Feb 13",
+        "headline": "Frederic Tudor ships New England lake ice to the Caribbean",
+        "detail": "Mocked as crazy at first, the 'Ice King' built a sawdust-insulated cold empire spanning Boston to Calcutta.",
+        "impactTag": "Trade"
+      },
+      {
+        "step": 2,
+        "year": 1876,
+        "dateKey": "12-20",
+        "displayDate": "Dec 20",
+        "headline": "First refrigerated ship hauls fresh meat across the equator",
+        "detail": "Argentina and Australia suddenly feed booming European cities year-round.",
+        "impactTag": "Global Food"
+      },
+      {
+        "step": 3,
+        "year": 1927,
+        "dateKey": "06-08",
+        "displayDate": "Jun 8",
+        "headline": "GE's Monitor Top puts electric fridges in family kitchens",
+        "detail": "Weekly grocery runs replaced daily ice-box deliveries—transforming urban architecture and home life.",
+        "impactTag": "Appliances"
+      },
+      {
+        "step": 4,
+        "year": 1930,
+        "dateKey": "09-12",
+        "displayDate": "Sep 12",
+        "headline": "Clarence Birdseye launches flash-frozen supermarket food",
+        "detail": "Inspired by Inuit ice fishing, quick freezing locked in vitamins and freshness across seasons.",
+        "impactTag": "Supply Chain"
+      },
+      {
+        "step": 5,
+        "year": 1955,
+        "dateKey": "04-12",
+        "displayDate": "Apr 12",
+        "headline": "Cold-chain cooling carries vaccines to every continent",
+        "detail": "From insulin to polio and mRNA doses, precise refrigeration quietly saves millions of lives every year.",
+        "impactTag": "Medicine"
+      }
+    ]
+  },
+  {
+    "slug": "barbed-wire",
+    "name": "Barbed Wire",
+    "icon": "barbed-wire",
+    "theme": "Trade & Travel",
+    "era": "1874 – 1918",
+    "accentColor": "#57534e",
+    "tagline": "The $2 twisted fence that closed the Wild West and defined World War I.",
+    "summary": "Treeless plains lacked wood for fences until an Illinois farmer twisted sharp barbs onto cheap steel wire. In a single decade, it ended the open cattle frontier—and later turned trenches impassable.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1874,
+        "dateKey": "11-24",
+        "displayDate": "Nov 24",
+        "headline": "Joseph Glidden patents 'The Winner' twisted barbed wire",
+        "detail": "Two strands locked sharp spurs firmly in place—cheap enough to fence thousands of treeless prairie acres.",
+        "impactTag": "Patent"
+      },
+      {
+        "step": 2,
+        "year": 1883,
+        "dateKey": "05-12",
+        "displayDate": "May 12",
+        "headline": "Fence-cutting wars erupt across the Texas plains",
+        "detail": "Open-range cowboys clashed with homesteaders until laws protected property lines—ending the classic cattle drive.",
+        "impactTag": "Frontier"
+      },
+      {
+        "step": 3,
+        "year": 1890,
+        "dateKey": "07-10",
+        "displayDate": "Jul 10",
+        "headline": "The U.S. Census declares the open frontier officially closed",
+        "detail": "Railroads, windmills, and barbed wire carved wild grasslands into mapped ranches and wheat belts.",
+        "impactTag": "Geography"
+      },
+      {
+        "step": 4,
+        "year": 1914,
+        "dateKey": "09-15",
+        "displayDate": "Sep 15",
+        "headline": "Miles of razor coils lock WWI into brutal trench stalemate",
+        "detail": "Agricultural fencing stopped cavalry and infantry cold across Europe's Western Front.",
+        "impactTag": "Conflict"
+      },
+      {
+        "step": 5,
+        "year": 1916,
+        "dateKey": "09-15",
+        "displayDate": "Sep 15",
+        "headline": "The British tank debuts specifically to crush barbed wire",
+        "detail": "Armored caterpillar tracks evolved directly to cross wire-filled fields—forever changing modern warfare.",
+        "impactTag": "Military Tech"
+      }
+    ]
   }
 ]

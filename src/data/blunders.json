@@ -666,5 +666,733 @@
         "feedback": "Exact hit! Cold hardened the rubber seal so it couldn't snap shut—letting blowtorch gas melt straight through the side of the booster."
       }
     ]
+  },
+  {
+    "slug": "titanic-bulkheads-1912",
+    "title": "RMS Titanic Bulkhead Design",
+    "dateKey": "04-15",
+    "displayDate": "April 15, 1912",
+    "year": 1912,
+    "category": "Engineering",
+    "tagline": "Called 'unsinkable'—yet its watertight walls stopped short of the ceiling like an ice tray.",
+    "disasterScore": 96,
+    "disasterLabel": "Historic Maritime Loss · 1,500+",
+    "diagramType": "ship",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "1,500+ lives · Changed sea law",
+    "fatalFlawSummary": "Titanic's 16 watertight compartments weren't capped at the top. As water spilled past compartment #5, it poured over each short wall in sequence—dragging the bow down.",
+    "whatHappened": "Sinking in 2 hours 40 minutes, Titanic also carried lifeboats for only half its passengers, prompting mandatory 24-hour radio watches and boats for all.",
+    "whatAlmostHappened": "Had just two bulkheads extended one deck higher—or had the ship hit head-on instead of scraping five compartments—Titanic likely would have stayed afloat until rescue arrived.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+    "hotspots": [
+      {
+        "id": "t-prop",
+        "x": 130,
+        "y": 220,
+        "r": 25,
+        "label": "Triple Propellers",
+        "isFatalFlaw": false,
+        "feedback": "The giant bronze propellers pushed efficiently—they weren't why she flooded."
+      },
+      {
+        "id": "t-mast",
+        "x": 295,
+        "y": 95,
+        "r": 25,
+        "label": "Marconi Wireless Mast",
+        "isFatalFlaw": false,
+        "feedback": "Jack Phillips sent nonstop SOS signals right until power died."
+      },
+      {
+        "id": "t-stern",
+        "x": 465,
+        "y": 175,
+        "r": 25,
+        "label": "Grand Staircase & Stern",
+        "isFatalFlaw": false,
+        "feedback": "Actually stayed buoyant longest before snapping in half."
+      },
+      {
+        "id": "t-wall",
+        "x": 300,
+        "y": 260,
+        "r": 28,
+        "label": "Short Uncapped Bulkhead Walls",
+        "isFatalFlaw": true,
+        "feedback": "Exact hit! Open-topped walls let seawater spill sequentially from bay to bay like tipping an ice cube tray."
+      }
+    ]
+  },
+  {
+    "slug": "chernobyl-rbmk-1986",
+    "title": "Chernobyl Reactor #4 Test",
+    "dateKey": "04-26",
+    "displayDate": "April 26, 1986",
+    "year": 1986,
+    "category": "Engineering",
+    "tagline": "Pressing the emergency 'STOP' button actually caused a deadly graphite power spike.",
+    "disasterScore": 100,
+    "disasterLabel": "Worst Nuclear Disaster · Level 7",
+    "diagramType": "reactor",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "30 km zone · INES Level 7",
+    "fatalFlawSummary": "To save cost, RBMK control rods had graphite tips—which briefly accelerated the nuclear reaction before slowing it. Pushing the AZ-5 shutdown button triggered a massive fatal surge.",
+    "whatHappened": "The core ruptured and burned graphite for ten days, forcing evacuation of Pripyat and reshaping global nuclear safety oversight permanently.",
+    "whatAlmostHappened": "Modern containment domes (missing at Chernobyl) and non-graphite tips would have trapped or prevented the spike completely.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+    "hotspots": [
+      {
+        "id": "ch-turb",
+        "x": 185,
+        "y": 195,
+        "r": 25,
+        "label": "Steam Turbine Test",
+        "isFatalFlaw": false,
+        "feedback": "Operators ran a risky rundown test, yet the design flaw turned shutdown into ignition."
+      },
+      {
+        "id": "ch-pipe",
+        "x": 290,
+        "y": 100,
+        "r": 25,
+        "label": "Missing Containment Dome",
+        "isFatalFlaw": false,
+        "feedback": "A dome would have trapped fallout, though it wasn't the trigger of the blast."
+      },
+      {
+        "id": "ch-cool",
+        "x": 290,
+        "y": 295,
+        "r": 25,
+        "label": "Cooling Water Pumps",
+        "isFatalFlaw": false,
+        "feedback": "Low coolant worsened steam voids—keep hunting for the fatal button flaw."
+      },
+      {
+        "id": "ch-rod",
+        "x": 492,
+        "y": 192,
+        "r": 28,
+        "label": "Graphite-Tipped AZ-5 Control Rods",
+        "isFatalFlaw": true,
+        "feedback": "Spot on! Hitting the emergency stop pushed graphite tips into the hot core first, momentarily multiplying power instead of stopping it."
+      }
+    ]
+  },
+  {
+    "slug": "hindenburg-hydrogen-1937",
+    "title": "Hindenburg Hydrogen Airship",
+    "dateKey": "05-06",
+    "displayDate": "May 6, 1937",
+    "year": 1937,
+    "category": "Engineering",
+    "tagline": "Helium was safe—but politics forced a giant fabric ship to float on explosive hydrogen.",
+    "disasterScore": 89,
+    "disasterLabel": "End of Airships · 36 Lives",
+    "diagramType": "aircraft",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "36 killed · Ended passenger blimps",
+    "fatalFlawSummary": "Because U.S. laws banned helium exports to Nazi Germany, engineers filled the 245-meter zeppelin with 7 million cubic feet of flammable hydrogen gas—coated in spark-prone doped fabric.",
+    "whatHappened": "Arriving in Lakehurst, New Jersey in stormy humidity, a static spark ignited leaking gas. Cameras filmed the 34-second inferno, ending the zeppelin era on live radio.",
+    "whatAlmostHappened": "With safe non-flammable helium, giant quiet luxury airships might have remained a scenic ocean crossing for decades longer.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+    "hotspots": [
+      {
+        "id": "hn-fin",
+        "x": 145,
+        "y": 190,
+        "r": 25,
+        "label": "Tail Fins & Rudder",
+        "isFatalFlaw": false,
+        "feedback": "Steered cleanly right up to landing approach."
+      },
+      {
+        "id": "hn-cab",
+        "x": 290,
+        "y": 260,
+        "r": 25,
+        "label": "Passenger Gondola",
+        "isFatalFlaw": false,
+        "feedback": "Remarkably, 62 of 97 people aboard actually survived the landing!"
+      },
+      {
+        "id": "hn-eng",
+        "x": 290,
+        "y": 120,
+        "r": 25,
+        "label": "Diesel Engine Nacelles",
+        "isFatalFlaw": false,
+        "feedback": "Positioned well outside the hull away from the gas cells."
+      },
+      {
+        "id": "hn-gas",
+        "x": 455,
+        "y": 190,
+        "r": 28,
+        "label": "Hydrogen Gas + Static Spark",
+        "isFatalFlaw": true,
+        "feedback": "Exact hit! Embargoed helium forced explosive hydrogen into cells painted with flammable static-building varnish."
+      }
+    ]
+  },
+  {
+    "slug": "ariane5-overflow-1996",
+    "title": "Ariane 5 64-to-16 Bit Bug",
+    "dateKey": "06-04",
+    "displayDate": "June 4, 1996",
+    "year": 1996,
+    "category": "Engineering",
+    "tagline": "Reusing old rocket software blew up a $370M flight in 37 seconds flat.",
+    "disasterScore": 85,
+    "disasterLabel": "Costliest Software Bug · 37s",
+    "diagramType": "rocket",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$370M lost · 1 line of code",
+    "fatalFlawSummary": "Engineers copied Ariane 4's inertial-reference code verbatim. Ariane 5 accelerated faster horizontally, overflowing a 64-bit float shoved into a 16-bit signed integer—crashing both computers.",
+    "whatHappened": "Thirty-seven seconds after launch, the rocket veered violently sideways and self-destructed above French Guiana.",
+    "whatAlmostHappened": "One simple overflow check—or running a full-speed hardware simulation—would have caught the bug before launch.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ariane_flight_V88",
+    "hotspots": [
+      {
+        "id": "ar-eng",
+        "x": 295,
+        "y": 295,
+        "r": 25,
+        "label": "Vulcain Main Engine",
+        "isFatalFlaw": false,
+        "feedback": "Thrusters performed brilliantly—until software commanded a hard 20° turn."
+      },
+      {
+        "id": "ar-pay",
+        "x": 300,
+        "y": 95,
+        "r": 25,
+        "label": "Cluster Satellites",
+        "isFatalFlaw": false,
+        "feedback": "Four innocent scientific satellites were destroyed in the blast."
+      },
+      {
+        "id": "ar-tank",
+        "x": 300,
+        "y": 195,
+        "r": 25,
+        "label": "Cryogenic Fuel Tanks",
+        "isFatalFlaw": false,
+        "feedback": "Built rock-solid; ruptured only by aerodynamic breakup."
+      },
+      {
+        "id": "ar-code",
+        "x": 445,
+        "y": 175,
+        "r": 28,
+        "label": "Reused 64→16 Bit Integer Cast",
+        "isFatalFlaw": true,
+        "feedback": "Bingo! Faster horizontal speed overflowed the legacy integer variable, disabling both primary and backup guidance instantly."
+      }
+    ]
+  },
+  {
+    "slug": "knight-capital-2012",
+    "title": "Knight Capital $440M Glitch",
+    "dateKey": "08-01",
+    "displayDate": "August 1, 2012",
+    "year": 2012,
+    "category": "Strategy",
+    "tagline": "One forgotten server left running old dead code lost $440 million in 45 minutes.",
+    "disasterScore": 79,
+    "disasterLabel": "Wall Street Glitch · $10M/min",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$440M lost in 45 minutes",
+    "fatalFlawSummary": "During a deployment to 8 servers, an engineer forgot to update server #8—repurposing an old flag to wake up retired test code named 'Power Peg' that traded wildly at market price.",
+    "whatHappened": "Between 9:30 and 10:15 AM, Knight fired millions of accidental trades across NYSE, wiping out $440M and forcing an emergency buyout.",
+    "whatAlmostHappened": "Automated deployment scripts and a single kill-switch alert would have stopped the $10M-per-minute hemorrhage inside 5 seconds.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Knight_Capital_Group",
+    "hotspots": [
+      {
+        "id": "kn-ui",
+        "x": 307,
+        "y": 175,
+        "r": 25,
+        "label": "NYSE Market Gateway",
+        "isFatalFlaw": false,
+        "feedback": "Exchanges filled the valid incoming orders right as Knight sent them."
+      },
+      {
+        "id": "kn-db",
+        "x": 148,
+        "y": 165,
+        "r": 25,
+        "label": "Servers 1–7 (Updated)",
+        "isFatalFlaw": false,
+        "feedback": "Seven servers received the fresh code cleanly—spot the odd one out."
+      },
+      {
+        "id": "kn-net",
+        "x": 148,
+        "y": 240,
+        "r": 25,
+        "label": "Fiber Optic Links",
+        "isFatalFlaw": false,
+        "feedback": "Network speed wasn't broken—it just spread bad orders faster!"
+      },
+      {
+        "id": "kn-s8",
+        "x": 462,
+        "y": 192,
+        "r": 28,
+        "label": "Server #8 Running Dead 'Power Peg' Code",
+        "isFatalFlaw": true,
+        "feedback": "Nailed it! One missed manual update reactivated obsolete test logic with zero automated kill-switch."
+      }
+    ]
+  },
+  {
+    "slug": "hyatt-regency-walkway-1981",
+    "title": "Hyatt Regency Walkway Change",
+    "dateKey": "07-17",
+    "displayDate": "July 17, 1981",
+    "year": 1981,
+    "category": "Engineering",
+    "tagline": "A 'simple' steel-rod drawing change secretly doubled the weight on a single bolt.",
+    "disasterScore": 97,
+    "disasterLabel": "Deadliest Structural Collapse · 1981",
+    "diagramType": "bridge",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "114 killed · Tightened PE rules",
+    "fatalFlawSummary": "To avoid threading nuts up a long continuous rod, the fabricator split it into two short rods—accidentally hanging BOTH the 4th-floor AND 2nd-floor walkways from the 4th-floor nut alone.",
+    "whatHappened": "At a crowded Friday tea dance in Kansas City, both concrete skybridges crashed onto the atrium floor—triggering strict engineering change-approval laws nationwide.",
+    "whatAlmostHappened": "Keeping the original single continuous steel rod would have split loads safely as calculated.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse",
+    "hotspots": [
+      {
+        "id": "hy-t1",
+        "x": 148,
+        "y": 115,
+        "r": 25,
+        "label": "Atrium Support Columns",
+        "isFatalFlaw": false,
+        "feedback": "Outer concrete columns stood firm throughout."
+      },
+      {
+        "id": "hy-t2",
+        "x": 448,
+        "y": 115,
+        "r": 25,
+        "label": "Ceiling Roof Trusses",
+        "isFatalFlaw": false,
+        "feedback": "Held the total load fine—failure struck lower at the hanger joint."
+      },
+      {
+        "id": "hy-deck",
+        "x": 200,
+        "y": 205,
+        "r": 25,
+        "label": "Precast Concrete Slab",
+        "isFatalFlaw": false,
+        "feedback": "Slabs were heavy but properly sized for the original design."
+      },
+      {
+        "id": "hy-rod",
+        "x": 300,
+        "y": 205,
+        "r": 28,
+        "label": "Split Double-Load Hanger Nut",
+        "isFatalFlaw": true,
+        "feedback": "Exact hit! Changing one rod into two doubled shear stress on the upper beam flange—causing instant pull-through."
+      }
+    ]
+  },
+  {
+    "slug": "vajont-dam-1963",
+    "title": "Vajont Dam Landslide Wave",
+    "dateKey": "10-09",
+    "displayDate": "October 9, 1963",
+    "year": 1963,
+    "category": "Engineering",
+    "tagline": "The concrete dam itself barely cracked—yet a whole mountain plunged into its lake.",
+    "disasterScore": 99,
+    "disasterLabel": "Catastrophic Megawave · 1963",
+    "diagramType": "dam",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "1,910 killed · Dam still stands",
+    "fatalFlawSummary": "Geologists warned the limestone reservoir slope was creeping fast. Ignoring alarms, operators raised the water level—lubricating an ancient clay slip plane under Mount Toc.",
+    "whatHappened": "260 million m³ of rock roared into the lake in 45 seconds, flinging a 250-meter wave straight over the dam onto towns below.",
+    "whatAlmostHappened": "Draining the reservoir permanently when slope cracks tripled would have saved every village in the valley.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Vajont_Dam",
+    "hotspots": [
+      {
+        "id": "vj-wall",
+        "x": 148,
+        "y": 180,
+        "r": 25,
+        "label": "Thin Arch Concrete Wall",
+        "isFatalFlaw": false,
+        "feedback": "Incredibly, the dam wall survived the colossal wave nearly intact!"
+      },
+      {
+        "id": "vj-spill",
+        "x": 448,
+        "y": 180,
+        "r": 25,
+        "label": "Spillway Gate",
+        "isFatalFlaw": false,
+        "feedback": "Way too small to vent an entire sliding mountain in 45 seconds."
+      },
+      {
+        "id": "vj-base",
+        "x": 300,
+        "y": 280,
+        "r": 25,
+        "label": "Valley Riverbed",
+        "isFatalFlaw": false,
+        "feedback": "Downstream towns received zero evacuation warning."
+      },
+      {
+        "id": "vj-slope",
+        "x": 300,
+        "y": 195,
+        "r": 28,
+        "label": "Water-Lubricated Clay Slope",
+        "isFatalFlaw": true,
+        "feedback": "Spot on! Rising reservoir water triggered an entire mountainside collapse into the narrow gorge."
+      }
+    ]
+  },
+  {
+    "slug": "xerox-parc-gui-1979",
+    "title": "Xerox Lets Apple Tour PARC",
+    "dateKey": "12-01",
+    "displayDate": "December 1, 1979",
+    "year": 1979,
+    "category": "Strategy",
+    "tagline": "Xerox invented the mouse, icons, windows, and laser printer—then gave them away.",
+    "disasterScore": 75,
+    "disasterLabel": "Billion-Dollar Missed Wave",
+    "diagramType": "camera",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Trillions in missed tech value",
+    "fatalFlawSummary": "Xerox PARC built the modern PC interface years before anyone else. Uninterested in leaving copiers, executives traded Steve Jobs a private lab tour for $1M of pre-IPO Apple stock.",
+    "whatHappened": "Within minutes Jobs saw the future—shipping Macintosh in 1984 and launching the graphical desktop revolution Microsoft and Apple ruled for decades.",
+    "whatAlmostHappened": "Had Xerox commercialized Alto internally, Xerox—not Apple or Microsoft—could have become the defining computer brand of the 1980s.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Xerox_PARC",
+    "hotspots": [
+      {
+        "id": "xp-scr",
+        "x": 148,
+        "y": 165,
+        "r": 25,
+        "label": "Bitmapped Alto Display",
+        "isFatalFlaw": false,
+        "feedback": "The crisp pixel screen worked brilliantly in 1973—far ahead of its time."
+      },
+      {
+        "id": "xp-m",
+        "x": 307,
+        "y": 175,
+        "r": 25,
+        "label": "Optical Mouse & GUI",
+        "isFatalFlaw": false,
+        "feedback": "Steve Jobs immediately realized every human would click icons with this!"
+      },
+      {
+        "id": "xp-net",
+        "x": 388,
+        "y": 155,
+        "r": 25,
+        "label": "Ethernet Local Networking",
+        "isFatalFlaw": false,
+        "feedback": "PARC even invented Ethernet—still connecting offices worldwide."
+      },
+      {
+        "id": "xp-exec",
+        "x": 455,
+        "y": 255,
+        "r": 28,
+        "label": "Stamford HQ 'Just Copiers' Mindset",
+        "isFatalFlaw": true,
+        "feedback": "Exact hit! Corporate leaders prioritized toner profits over commercializing the personal computer they already owned."
+      }
+    ]
+  },
+  {
+    "slug": "yahoo-google-1998",
+    "title": "Yahoo Rejects Buying Google ($1M)",
+    "dateKey": "09-04",
+    "displayDate": "September 4, 1998",
+    "year": 1998,
+    "category": "Strategy",
+    "tagline": "Yahoo turned down buying Google for $1M—then turned down $5B in 2002 too.",
+    "disasterScore": 80,
+    "disasterLabel": "Costliest Tech Pass · Twice!",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$1M pass vs $2T+ Alphabet",
+    "fatalFlawSummary": "Larry Page and Sergey Brin offered their PageRank search engine to Yahoo for $1M so they could finish grad school. Yahoo preferred keeping visitors clicking inside its own portal directory.",
+    "whatHappened": "Later Yahoo rejected buying Google for $5B and turned down Microsoft's $44.6B buyout offer—eventually selling its core business for just $4.5B in 2017.",
+    "whatAlmostHappened": "Acquiring Google in 1998 for pocket change would have made Yahoo the unchallenged king of the modern internet.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yahoo!",
+    "hotspots": [
+      {
+        "id": "yh-dir",
+        "x": 148,
+        "y": 165,
+        "r": 25,
+        "label": "Hand-Curated Link Directory",
+        "isFatalFlaw": false,
+        "feedback": "Built Yahoo's early fame—yet couldn't scale to billions of web pages."
+      },
+      {
+        "id": "yh-mail",
+        "x": 307,
+        "y": 175,
+        "r": 25,
+        "label": "Yahoo Mail & News Portal",
+        "isFatalFlaw": false,
+        "feedback": "Massive audience stuck around precisely because of sticky portal ads."
+      },
+      {
+        "id": "yh-ad",
+        "x": 148,
+        "y": 240,
+        "r": 25,
+        "label": "Banner Display Ads",
+        "isFatalFlaw": false,
+        "feedback": "Steady cash—which made executives fear faster search would kick users off-site!"
+      },
+      {
+        "id": "yh-pass",
+        "x": 462,
+        "y": 192,
+        "r": 28,
+        "label": "'Keep Users on Portal' Veto",
+        "isFatalFlaw": true,
+        "feedback": "Nailed it! Twice refusing Google because quick accurate search 'sent users away too fast.'"
+      }
+    ]
+  },
+  {
+    "slug": "citicorp-wind-bracing-1978",
+    "title": "Citicorp Center Secret Weld Fix",
+    "dateKey": "06-15",
+    "displayDate": "June 15, 1978",
+    "year": 1978,
+    "category": "Engineering",
+    "tagline": "A curious college student caught a deadly flaw in a brand-new 59-story Manhattan skyscraper.",
+    "disasterScore": 92,
+    "disasterLabel": "Saved Before Hurricane · 1978",
+    "diagramType": "tower",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "0 killed · Fixed secretly at night",
+    "fatalFlawSummary": "Builder substituted cheaper bolts for welded joints on Citicorp's diagonal wind braces. A Princeton student's phone call led engineer William LeMessurier to discover quartering winds could topple the tower in a 16-year storm.",
+    "whatHappened": "LeMessurier confessed immediately; ironworkers secretly welded steel plates over 200 joints every night for three months while Hurricane Ella approached—saving Midtown Manhattan.",
+    "whatAlmostHappened": "Had that student never asked a simple homework question, a major hurricane could have toppled a 915-foot skyscraper onto dozens of city blocks.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Citicorp_Center_engineering_crisis",
+    "hotspots": [
+      {
+        "id": "ci-top",
+        "x": 300,
+        "y": 85,
+        "r": 25,
+        "label": "45° Slanted Roof",
+        "isFatalFlaw": false,
+        "feedback": "Initially designed for solar panels—iconic silhouette wasn't the flaw."
+      },
+      {
+        "id": "ci-stilt",
+        "x": 300,
+        "y": 300,
+        "r": 25,
+        "label": "Stilt Columns on Corners",
+        "isFatalFlaw": false,
+        "feedback": "Wait—actually mid-side stilts required extra strength, making the bolted joint substitution deadly!"
+      },
+      {
+        "id": "ci-damp",
+        "x": 300,
+        "y": 175,
+        "r": 25,
+        "label": "400-Ton Tuned Mass Damper",
+        "isFatalFlaw": false,
+        "feedback": "Worked brilliantly, cutting wind sway by 50%."
+      },
+      {
+        "id": "ci-bolt",
+        "x": 445,
+        "y": 175,
+        "r": 28,
+        "label": "Bolted vs Welded Chevron Braces",
+        "isFatalFlaw": true,
+        "feedback": "Exact hit! Switching from welds to bolts left diagonal braces vulnerable to 45° corner winds—caught just in time."
+      }
+    ]
+  },
+  {
+    "slug": "de-havilland-comet-1954",
+    "title": "Comet Square Window Fatigue",
+    "dateKey": "01-10",
+    "displayDate": "January 10, 1954",
+    "year": 1954,
+    "category": "Engineering",
+    "tagline": "Why every single commercial airliner window on Earth is rounded today.",
+    "disasterScore": 91,
+    "disasterLabel": "Aviation Safety Milestone",
+    "diagramType": "aircraft",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "56 lives · Rounded windows born",
+    "fatalFlawSummary": "The world's first commercial jetliner climbed higher and pressurized harder than propeller planes. Sharp 90° corners on square cabin windows concentrated metal-fatigue stress until fuselages ripped open midair.",
+    "whatHappened": "Investigators submerged a whole Comet fuselage in a giant water tank, cycling pressure until cracks sprouted right from a square window corner—permanently mandating rounded windows worldwide.",
+    "whatAlmostHappened": "Rounding every corner by a few centimeters from day one would have stopped the stress fractures completely.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/De_Havilland_Comet",
+    "hotspots": [
+      {
+        "id": "cm-eng",
+        "x": 170,
+        "y": 190,
+        "r": 25,
+        "label": "Wing-Root Turbojets",
+        "isFatalFlaw": false,
+        "feedback": "Smooth, fast, and iconic—not the cause of the midair breakups."
+      },
+      {
+        "id": "cm-tail",
+        "x": 290,
+        "y": 95,
+        "r": 25,
+        "label": "Tail Fin & Rudder",
+        "isFatalFlaw": false,
+        "feedback": "Survived flight forces until cabin decompression tore the airframe apart."
+      },
+      {
+        "id": "cm-nose",
+        "x": 290,
+        "y": 285,
+        "r": 25,
+        "label": "Cockpit Nose Glass",
+        "isFatalFlaw": false,
+        "feedback": "Held up well compared to the side passenger apertures."
+      },
+      {
+        "id": "cm-win",
+        "x": 455,
+        "y": 190,
+        "r": 28,
+        "label": "Sharp Square Window Corners",
+        "isFatalFlaw": true,
+        "feedback": "Bingo! Repeated pressurization stressed 90° corners up to 3× harder than rounded ovals—birthing modern aircraft safety."
+      }
+    ]
+  },
+  {
+    "slug": "millennium-bridge-wobble-2000",
+    "title": "London's 'Wobbly' Millennium Bridge",
+    "dateKey": "06-10",
+    "displayDate": "June 10, 2000",
+    "year": 2000,
+    "category": "Engineering",
+    "tagline": "On opening day, 90,000 normal walkers accidentally synced footsteps and swayed a bridge sideways.",
+    "disasterScore": 62,
+    "disasterLabel": "Famous Embarrassment · Fixed 2002",
+    "diagramType": "bridge",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Closed 2 days · £5M retrofit",
+    "fatalFlawSummary": "When crowds stepped onto the ultra-slender footbridge, tiny side-to-side sway caused pedestrians to instinctively widen their stance in unison—amplifying the horizontal wobble via synchronous lateral excitation.",
+    "whatHappened": "Closed two days after opening, engineers fitted 37 fluid-viscous dampers and tuned mass dampers beneath the deck, reopening rock-steady in 2002.",
+    "whatAlmostHappened": "Nobody had ever modeled pedestrian feedback sway on sleek sideways-flexible bridges—now checked on every footbridge worldwide.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Millennium_Bridge,_London",
+    "hotspots": [
+      {
+        "id": "mb-t1",
+        "x": 148,
+        "y": 115,
+        "r": 25,
+        "label": "River Piers",
+        "isFatalFlaw": false,
+        "feedback": "Solid concrete piers stayed firmly planted in the Thames bed."
+      },
+      {
+        "id": "mb-t2",
+        "x": 448,
+        "y": 115,
+        "r": 25,
+        "label": "Outrigger Arms",
+        "isFatalFlaw": false,
+        "feedback": "Sleek sculpted steel arms held vertical loads comfortably."
+      },
+      {
+        "id": "mb-cbl",
+        "x": 298,
+        "y": 140,
+        "r": 25,
+        "label": "Low-Profile Side Cables",
+        "isFatalFlaw": false,
+        "feedback": "Extremely elegant visually—just lacked lateral stiffness dampers."
+      },
+      {
+        "id": "mb-dck",
+        "x": 300,
+        "y": 205,
+        "r": 28,
+        "label": "Missing Sideways Sway Dampers",
+        "isFatalFlaw": true,
+        "feedback": "Exact hit! Pedestrians naturally synced footsteps to micro-sway, multiplying sideways oscillation until tuned dampers stopped it."
+      }
+    ]
+  },
+  {
+    "slug": "mariner1-hyphen-1962",
+    "title": "Mariner 1 Missing Overbar ($18M)",
+    "dateKey": "07-22",
+    "displayDate": "July 22, 1962",
+    "year": 1962,
+    "category": "Engineering",
+    "tagline": "Called 'the most expensive hyphen in history'—one omitted symbol doomed a Venus probe.",
+    "disasterScore": 77,
+    "disasterLabel": "Lost 293 Seconds After Launch",
+    "diagramType": "rocket",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$18.5M lost · 1 missing symbol",
+    "fatalFlawSummary": "A single missing mathematical overbar ('R-dot-bar' smoothed velocity) in a hand-transcribed guidance equation caused Mariner 1 to treat ordinary noise as wild rocket swerves.",
+    "whatHappened": "Four minutes and fifty-three seconds after launch, Range Safety blew up the wildly steering Atlas-Agena rocket above the Atlantic.",
+    "whatAlmostHappened": "Its twin Mariner 2 launched five weeks later with the corrected symbol—becoming humanity's first spacecraft to successfully visit another planet!",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mariner_1",
+    "hotspots": [
+      {
+        "id": "mr-eng",
+        "x": 295,
+        "y": 295,
+        "r": 25,
+        "label": "Atlas Booster Engines",
+        "isFatalFlaw": false,
+        "feedback": "Fired steadily—only obeying bad steering orders from guidance."
+      },
+      {
+        "id": "mr-pay",
+        "x": 300,
+        "y": 95,
+        "r": 25,
+        "label": "Venus Flyby Probe",
+        "isFatalFlaw": false,
+        "feedback": "Healthy payload lost purely due to the ground guidance bug."
+      },
+      {
+        "id": "mr-tank",
+        "x": 300,
+        "y": 195,
+        "r": 25,
+        "label": "Balloon Fuel Tank",
+        "isFatalFlaw": false,
+        "feedback": "Structural walls stayed completely intact during ascent."
+      },
+      {
+        "id": "mr-bar",
+        "x": 445,
+        "y": 175,
+        "r": 28,
+        "label": "Missing Smoothing Overbar Symbol",
+        "isFatalFlaw": true,
+        "feedback": "Nailed it! Transcribing raw velocity instead of averaged velocity fed wild corrections straight into the rocket fins."
+      }
+    ]
   }
 ]

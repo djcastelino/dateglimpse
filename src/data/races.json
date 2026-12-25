@@ -2560,5 +2560,1653 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "largest-companies-value",
+    "title": "World's Most Valuable Companies",
+    "subtitle": "From spice monopolies and oil titans to trillion-dollar chipmakers.",
+    "category": "Economy",
+    "unit": "Peak Value (Billions USD, approx. real/nominal era)",
+    "unitShort": "B",
+    "startYear": 1602,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "03-20",
+      "04-01",
+      "02-14",
+      "10-01"
+    ],
+    "sourceCredit": "Historical Market Cap Archives & Public Filings",
+    "frames": [
+      {
+        "year": 1602,
+        "entries": [
+          {
+            "id": "voc",
+            "label": "Dutch East India Co.",
+            "value": 7900,
+            "color": "#9a3412",
+            "note": "Historical tulip-era peak valuation adjusted across centuries of global GDP share."
+          },
+          {
+            "id": "eic",
+            "label": "British East India Co.",
+            "value": 600,
+            "color": "#1e3a8a",
+            "note": "Early charter company scaling across India and Asia."
+          }
+        ]
+      },
+      {
+        "year": 1911,
+        "entries": [
+          {
+            "id": "so",
+            "label": "Standard Oil",
+            "value": 1000,
+            "color": "#1e3a8a",
+            "note": "Dominated 90% of U.S. oil refining before antitrust breakup."
+          },
+          {
+            "id": "ussteel",
+            "label": "U.S. Steel",
+            "value": 140,
+            "color": "#57534e",
+            "note": "World's first billion-dollar nominal corporation at 1901 founding."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "entries": [
+          {
+            "id": "msft",
+            "label": "Microsoft",
+            "value": 600,
+            "color": "#1e3a8a",
+            "note": "Windows powered virtually every office PC on Earth."
+          },
+          {
+            "id": "ge",
+            "label": "General Electric",
+            "value": 590,
+            "color": "#0f766e",
+            "note": "Industrial conglomerate peaked at the turn of the millennium."
+          },
+          {
+            "id": "cisco",
+            "label": "Cisco",
+            "value": 550,
+            "color": "#b45309",
+            "note": "Briefly became #1 building the dot-com internet backbone."
+          }
+        ]
+      },
+      {
+        "year": 2018,
+        "entries": [
+          {
+            "id": "aapl",
+            "label": "Apple",
+            "value": 1000,
+            "color": "#141413",
+            "note": "First modern company to cross $1 trillion market value."
+          },
+          {
+            "id": "amzn",
+            "label": "Amazon",
+            "value": 950,
+            "color": "#b45309",
+            "note": "E-commerce and AWS cloud reshaped global retail and IT."
+          },
+          {
+            "id": "msft",
+            "label": "Microsoft",
+            "value": 850,
+            "color": "#1e3a8a",
+            "note": "Cloud pivot under Satya Nadella sparked a major comeback."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "nvda",
+            "label": "NVIDIA",
+            "value": 3800,
+            "color": "#047857",
+            "note": "AI accelerator chips vaulted a gaming-GPU firm past $3.5 trillion."
+          },
+          {
+            "id": "aapl",
+            "label": "Apple",
+            "value": 3600,
+            "color": "#141413",
+            "note": "Ecosystem of over 2 billion active devices worldwide."
+          },
+          {
+            "id": "msft",
+            "label": "Microsoft",
+            "value": 3300,
+            "color": "#1e3a8a",
+            "note": "Enterprise cloud and AI software powerhouse."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "life-expectancy-regions",
+    "title": "Global Life Expectancy by Region",
+    "subtitle": "How clean water, soap, vaccines, and antibiotics doubled human lifespans.",
+    "category": "People",
+    "unit": "Average Years at Birth",
+    "unitShort": " yrs",
+    "startYear": 1800,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "09-03",
+      "04-12",
+      "05-15",
+      "03-11"
+    ],
+    "sourceCredit": "Our World in Data & UN Demographic Estimates",
+    "frames": [
+      {
+        "year": 1800,
+        "entries": [
+          {
+            "id": "eu",
+            "label": "Europe",
+            "value": 36,
+            "color": "#1e3a8a",
+            "note": "High infant mortality capped lifespans worldwide."
+          },
+          {
+            "id": "na",
+            "label": "Americas",
+            "value": 35,
+            "color": "#0f766e",
+            "note": "Pre-antibiotic life meant minor wounds could be fatal."
+          },
+          {
+            "id": "as",
+            "label": "Asia",
+            "value": 28,
+            "color": "#b45309",
+            "note": "Recurrent famines and epidemics kept averages low."
+          }
+        ]
+      },
+      {
+        "year": 1900,
+        "entries": [
+          {
+            "id": "na",
+            "label": "North America",
+            "value": 48,
+            "color": "#0f766e",
+            "note": "Early urban sewers and milk pasteurization sparked gains."
+          },
+          {
+            "id": "eu",
+            "label": "Europe",
+            "value": 43,
+            "color": "#1e3a8a",
+            "note": "Germ theory and public hygiene began slashing child deaths."
+          },
+          {
+            "id": "as",
+            "label": "Asia",
+            "value": 28,
+            "color": "#b45309",
+            "note": "Gains lagged until mid-century sanitation and vaccines."
+          }
+        ]
+      },
+      {
+        "year": 1950,
+        "entries": [
+          {
+            "id": "na",
+            "label": "North America",
+            "value": 68,
+            "color": "#0f766e",
+            "note": "Penicillin and childhood vaccines delivered massive leaps."
+          },
+          {
+            "id": "eu",
+            "label": "Europe",
+            "value": 63,
+            "color": "#1e3a8a",
+            "note": "Postwar healthcare systems spread rapidly."
+          },
+          {
+            "id": "as",
+            "label": "Asia",
+            "value": 42,
+            "color": "#b45309",
+            "note": "Fastest climb in human history was just beginning."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "entries": [
+          {
+            "id": "na",
+            "label": "North America",
+            "value": 77,
+            "color": "#0f766e",
+            "note": "Heart care and smoke-free laws kept pushing lifespans up."
+          },
+          {
+            "id": "eu",
+            "label": "Europe",
+            "value": 74,
+            "color": "#1e3a8a",
+            "note": "Strong gains in longevity across Western and Southern Europe."
+          },
+          {
+            "id": "as",
+            "label": "Asia",
+            "value": 67,
+            "color": "#b45309",
+            "note": "Remarkable +25-year jump in just half a century."
+          },
+          {
+            "id": "af",
+            "label": "Africa",
+            "value": 53,
+            "color": "#9a3412",
+            "note": "Rising steadily after overcoming major infectious-disease peaks."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "eu",
+            "label": "Europe",
+            "value": 81,
+            "color": "#1e3a8a",
+            "note": "Universal care and low traffic deaths sustain top longevity."
+          },
+          {
+            "id": "na",
+            "label": "North America",
+            "value": 79,
+            "color": "#0f766e",
+            "note": "Modern medicine continues advancing cancer and heart survival."
+          },
+          {
+            "id": "as",
+            "label": "Asia",
+            "value": 75,
+            "color": "#b45309",
+            "note": "Japan, Singapore, and South Korea lead global life expectancy."
+          },
+          {
+            "id": "af",
+            "label": "Africa",
+            "value": 65,
+            "color": "#9a3412",
+            "note": "Malaria vaccines and maternal care power major improvements."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "internet-users-countries",
+    "title": "Internet Users by Country",
+    "subtitle": "From dial-up modems to over 5.5 billion connected humans.",
+    "category": "Tech",
+    "unit": "Users (Millions)",
+    "unitShort": "M",
+    "startYear": 1995,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "10-29",
+      "08-06",
+      "02-14",
+      "04-30"
+    ],
+    "sourceCredit": "ITU, World Bank & DataReportal",
+    "frames": [
+      {
+        "year": 1995,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 25,
+            "color": "#1e3a8a",
+            "note": "Early dial-up AOL and college networks drove 60% of global web."
+          },
+          {
+            "id": "ger",
+            "label": "Germany",
+            "value": 2.5,
+            "color": "#57534e",
+            "note": "Leading European adoption."
+          },
+          {
+            "id": "gbr",
+            "label": "United Kingdom",
+            "value": 2.2,
+            "color": "#991b1b",
+            "note": "Early commercial web pioneers."
+          }
+        ]
+      },
+      {
+        "year": 2005,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 200,
+            "color": "#1e3a8a",
+            "note": "Broadband and YouTube's launch sparked video culture."
+          },
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 111,
+            "color": "#991b1b",
+            "note": "Cybercafés propelled rapid youth adoption."
+          },
+          {
+            "id": "jpn",
+            "label": "Japan",
+            "value": 85,
+            "color": "#b45309",
+            "note": "Early mobile-web pioneer via i-mode phones."
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 688,
+            "color": "#991b1b",
+            "note": "Mobile-first smartphones leapfrogged desktop PCs."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 350,
+            "color": "#b45309",
+            "note": "Cheap Android handsets ignited rural connectivity."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 285,
+            "color": "#1e3a8a",
+            "note": "High penetration centered on apps and streaming."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 1110,
+            "color": "#991b1b",
+            "note": "Over a billion people living on integrated mobile super-apps."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 950,
+            "color": "#b45309",
+            "note": "World's fastest data growth fueled by ultra-cheap 4G/5G."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 322,
+            "color": "#1e3a8a",
+            "note": "High-bandwidth AI, streaming, and cloud workflows."
+          },
+          {
+            "id": "idn",
+            "label": "Indonesia",
+            "value": 224,
+            "color": "#0f766e",
+            "note": "Island nation powered by mobile e-commerce."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "space-launches-nations",
+    "title": "Annual Orbital Rocket Launches",
+    "subtitle": "From the Cold War sprint to reusable boosters launching every few days.",
+    "category": "Science",
+    "unit": "Launches per Year",
+    "unitShort": "",
+    "startYear": 1957,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "10-04",
+      "04-12",
+      "07-20",
+      "01-01"
+    ],
+    "sourceCredit": "Jonathan McDowell Space Report & NASA",
+    "frames": [
+      {
+        "year": 1957,
+        "entries": [
+          {
+            "id": "ussr",
+            "label": "Soviet Union",
+            "value": 2,
+            "color": "#991b1b",
+            "note": "Sputnik 1 and 2 shocked the world."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 1,
+            "color": "#1e3a8a",
+            "note": "Vanguard pad explosion underscored early hurdles."
+          }
+        ]
+      },
+      {
+        "year": 1966,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 77,
+            "color": "#1e3a8a",
+            "note": "Peak Apollo and reconnaissance sprint."
+          },
+          {
+            "id": "ussr",
+            "label": "Soviet Union",
+            "value": 44,
+            "color": "#991b1b",
+            "note": "Rapid satellite cadence across Baikonur."
+          }
+        ]
+      },
+      {
+        "year": 1982,
+        "entries": [
+          {
+            "id": "ussr",
+            "label": "Soviet Union",
+            "value": 101,
+            "color": "#991b1b",
+            "note": "Peak Soviet launch volume—nearly twice weekly."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 18,
+            "color": "#1e3a8a",
+            "note": "Shifting focus toward reusable Space Shuttle flights."
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "entries": [
+          {
+            "id": "rus",
+            "label": "Russia",
+            "value": 31,
+            "color": "#991b1b",
+            "note": "Soyuz carried global crews after Shuttle retirement."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 15,
+            "color": "#1e3a8a",
+            "note": "Commercial space era was quietly ramping up."
+          },
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 15,
+            "color": "#b45309",
+            "note": "Long March fleet climbed rapidly into top tier."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States (incl. SpaceX)",
+            "value": 165,
+            "color": "#1e3a8a",
+            "note": "Reusable Falcon boosters reshaped launch economics globally."
+          },
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 72,
+            "color": "#b45309",
+            "note": "State and private launchers powering Tiangong and constellations."
+          },
+          {
+            "id": "rus",
+            "label": "Russia",
+            "value": 18,
+            "color": "#991b1b",
+            "note": "Legacy Soyuz cadence."
+          },
+          {
+            "id": "eu",
+            "label": "Europe / India / Others",
+            "value": 22,
+            "color": "#0f766e",
+            "note": "Ariane 6, ISRO, and Rocket Lab expanding access."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "rail-network-length",
+    "title": "World Rail Network Leaders",
+    "subtitle": "Iron ribbons that shrank continents from months to days.",
+    "category": "Engineering",
+    "unit": "Track Length (Thousands of km)",
+    "unitShort": "k km",
+    "startYear": 1840,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "05-10",
+      "11-18",
+      "08-30",
+      "10-01"
+    ],
+    "sourceCredit": "UIC World Rail Statistics",
+    "frames": [
+      {
+        "year": 1840,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 4.5,
+            "color": "#1e3a8a",
+            "note": "Fast timber trestle construction crossed river valleys."
+          },
+          {
+            "id": "gbr",
+            "label": "Great Britain",
+            "value": 2.4,
+            "color": "#991b1b",
+            "note": "Birthplace of steam passenger railroads."
+          }
+        ]
+      },
+      {
+        "year": 1916,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 409,
+            "color": "#1e3a8a",
+            "note": "All-time global peak of rail track—still unbroken!"
+          },
+          {
+            "id": "rus",
+            "label": "Russian Empire",
+            "value": 70,
+            "color": "#57534e",
+            "note": "Trans-Siberian rail stretched across 9,200 km."
+          },
+          {
+            "id": "ger",
+            "label": "Germany",
+            "value": 64,
+            "color": "#b45309",
+            "note": "Dense industrial hub network."
+          }
+        ]
+      },
+      {
+        "year": 1970,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 330,
+            "color": "#1e3a8a",
+            "note": "Highways trimmed passenger lines while freight stayed huge."
+          },
+          {
+            "id": "ussr",
+            "label": "Soviet Union",
+            "value": 135,
+            "color": "#991b1b",
+            "note": "World's busiest electrified freight corridor."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 60,
+            "color": "#b45309",
+            "note": "Lifeline uniting a billion citizens."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 220,
+            "color": "#1e3a8a",
+            "note": "Unmatched heavy freight rail backbone."
+          },
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 162,
+            "color": "#991b1b",
+            "note": "Includes 48,000+ km of 350 km/h high-speed rail—most on Earth!"
+          },
+          {
+            "id": "rus",
+            "label": "Russia",
+            "value": 85,
+            "color": "#57534e",
+            "note": "Crucial continental link across eleven time zones."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 69,
+            "color": "#b45309",
+            "note": "Rapidly electrifying world's largest passenger system."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "world-car-production",
+    "title": "Largest Auto-Making Nations",
+    "subtitle": "How assembly lines moved from Detroit to Tokyo to Shanghai.",
+    "category": "Economy",
+    "unit": "Annual Vehicles Produced (Millions)",
+    "unitShort": "M",
+    "startYear": 1913,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "10-01",
+      "12-01",
+      "03-14",
+      "06-15"
+    ],
+    "sourceCredit": "OICA Global Auto Production",
+    "frames": [
+      {
+        "year": 1913,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 0.48,
+            "color": "#1e3a8a",
+            "note": "Ford's moving assembly line launched mass car ownership."
+          },
+          {
+            "id": "fra",
+            "label": "France",
+            "value": 0.04,
+            "color": "#0f766e",
+            "note": "Early European luxury auto pioneer."
+          }
+        ]
+      },
+      {
+        "year": 1955,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 9.2,
+            "color": "#1e3a8a",
+            "note": "Detroit built over 65% of every car made on Earth."
+          },
+          {
+            "id": "gbr",
+            "label": "United Kingdom",
+            "value": 1.2,
+            "color": "#57534e",
+            "note": "Leading postwar European exporter."
+          },
+          {
+            "id": "ger",
+            "label": "West Germany",
+            "value": 0.9,
+            "color": "#b45309",
+            "note": "VW Beetle soared globally."
+          }
+        ]
+      },
+      {
+        "year": 1980,
+        "entries": [
+          {
+            "id": "jpn",
+            "label": "Japan",
+            "value": 11.0,
+            "color": "#991b1b",
+            "note": "Fuel-sipping reliability shocked Detroit after oil shocks."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 8.0,
+            "color": "#1e3a8a",
+            "note": "Transitioning toward compact efficiency."
+          },
+          {
+            "id": "ger",
+            "label": "West Germany",
+            "value": 3.9,
+            "color": "#b45309",
+            "note": "Engineering export powerhouse."
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 18.3,
+            "color": "#991b1b",
+            "note": "Surged past both Japan and the U.S. in a single decade."
+          },
+          {
+            "id": "jpn",
+            "label": "Japan",
+            "value": 9.6,
+            "color": "#57534e",
+            "note": "Hybrid pioneers led by Toyota."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 7.8,
+            "color": "#1e3a8a",
+            "note": "Rebounded post-2009 crisis."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 31.0,
+            "color": "#991b1b",
+            "note": "Global electric-vehicle manufacturing leader."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 10.8,
+            "color": "#1e3a8a",
+            "note": "Strong trucks, SUVs, and EV startups."
+          },
+          {
+            "id": "jpn",
+            "label": "Japan",
+            "value": 8.8,
+            "color": "#57534e",
+            "note": "Trusted hybrid and global export titan."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 6.1,
+            "color": "#b45309",
+            "note": "Fastest-growing major passenger market."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "film-box-office-records",
+    "title": "Highest-Grossing Films (Nominal)",
+    "subtitle": "A century of blockbuster spectacle from silent reels to global IMAX.",
+    "category": "Culture",
+    "unit": "Worldwide Box Office (Millions USD)",
+    "unitShort": "M",
+    "startYear": 1939,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "12-15",
+      "05-25",
+      "12-19",
+      "01-25"
+    ],
+    "sourceCredit": "Box Office Mojo & Historical Cinema Records",
+    "frames": [
+      {
+        "year": 1939,
+        "entries": [
+          {
+            "id": "gwt",
+            "label": "Gone with the Wind",
+            "value": 390,
+            "color": "#9a3412",
+            "note": "Still #1 all-time when adjusted for ticket inflation!"
+          },
+          {
+            "id": "snow",
+            "label": "Snow White",
+            "value": 184,
+            "color": "#b45309",
+            "note": "Disney proved animated features could captivate adults."
+          }
+        ]
+      },
+      {
+        "year": 1977,
+        "entries": [
+          {
+            "id": "sw",
+            "label": "Star Wars",
+            "value": 775,
+            "color": "#1e3a8a",
+            "note": "Created the modern global sci-fi blockbuster franchise."
+          },
+          {
+            "id": "jaws",
+            "label": "Jaws",
+            "value": 477,
+            "color": "#0f766e",
+            "note": "Invented the 1975 summer wide-release blitz."
+          }
+        ]
+      },
+      {
+        "year": 1997,
+        "entries": [
+          {
+            "id": "tit",
+            "label": "Titanic",
+            "value": 1843,
+            "color": "#1e3a8a",
+            "note": "First movie past $1B—held #1 globally for 12 years."
+          },
+          {
+            "id": "jp",
+            "label": "Jurassic Park",
+            "value": 914,
+            "color": "#0f766e",
+            "note": "Photorealistic CGI stunned audiences worldwide."
+          }
+        ]
+      },
+      {
+        "year": 2009,
+        "entries": [
+          {
+            "id": "av",
+            "label": "Avatar",
+            "value": 2743,
+            "color": "#0f766e",
+            "note": "3D spectacle pushed cinema past $2.7 billion."
+          },
+          {
+            "id": "tit",
+            "label": "Titanic",
+            "value": 1843,
+            "color": "#1e3a8a",
+            "note": "James Cameron held both #1 and #2 simultaneously."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "av",
+            "label": "Avatar",
+            "value": 2923,
+            "color": "#0f766e",
+            "note": "Re-releases kept Pandora on top globally."
+          },
+          {
+            "id": "end",
+            "label": "Avengers: Endgame",
+            "value": 2799,
+            "color": "#1e3a8a",
+            "note": "Culmination of 22 interconnected superhero hits."
+          },
+          {
+            "id": "av2",
+            "label": "Avatar: Way of Water",
+            "value": 2320,
+            "color": "#b45309",
+            "note": "Proved theatrical awe thrives in the streaming age."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "world-literacy-rates",
+    "title": "Global Literacy Climb (1820–2026)",
+    "subtitle": "One of humanity's quietest triumphs—from 12% able to read to 87%.",
+    "category": "People",
+    "unit": "Adult Literacy Share (%)",
+    "unitShort": "%",
+    "startYear": 1820,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "02-23",
+      "09-08",
+      "10-31",
+      "01-10"
+    ],
+    "sourceCredit": "Our World in Data & UNESCO",
+    "frames": [
+      {
+        "year": 1820,
+        "entries": [
+          {
+            "id": "lit",
+            "label": "Can Read & Write",
+            "value": 12,
+            "color": "#1e3a8a",
+            "note": "Only 1 in 8 adults worldwide could read a letter."
+          },
+          {
+            "id": "ill",
+            "label": "Could Not Read",
+            "value": 88,
+            "color": "#d6d3cd",
+            "note": "Oral tradition carried almost all everyday knowledge."
+          }
+        ]
+      },
+      {
+        "year": 1900,
+        "entries": [
+          {
+            "id": "lit",
+            "label": "Can Read & Write",
+            "value": 21,
+            "color": "#1e3a8a",
+            "note": "Public schooling expanded rapidly in industrializing nations."
+          },
+          {
+            "id": "ill",
+            "label": "Could Not Read",
+            "value": 79,
+            "color": "#d6d3cd",
+            "note": "Still nearly four-fifths of humanity."
+          }
+        ]
+      },
+      {
+        "year": 1960,
+        "entries": [
+          {
+            "id": "lit",
+            "label": "Can Read & Write",
+            "value": 42,
+            "color": "#0f766e",
+            "note": "Post-colonial school campaigns doubled literacy in two generations."
+          },
+          {
+            "id": "ill",
+            "label": "Could Not Read",
+            "value": 58,
+            "color": "#d6d3cd",
+            "note": "Shrinking rapidly every single decade."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "entries": [
+          {
+            "id": "lit",
+            "label": "Can Read & Write",
+            "value": 81,
+            "color": "#0f766e",
+            "note": "Crossed 4 out of 5 humans able to read."
+          },
+          {
+            "id": "ill",
+            "label": "Could Not Read",
+            "value": 19,
+            "color": "#d6d3cd",
+            "note": "Concentrated mostly in under-funded rural regions."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "lit",
+            "label": "Can Read & Write",
+            "value": 87,
+            "color": "#047857",
+            "note": "Youth literacy globally exceeds 93%—unlocking the digital world."
+          },
+          {
+            "id": "ill",
+            "label": "Could Not Read",
+            "value": 13,
+            "color": "#d6d3cd",
+            "note": "Lowest share in all of recorded human history."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nuclear-warhead-stockpiles",
+    "title": "Global Nuclear Warhead Stockpiles",
+    "subtitle": "The terrifying Cold War buildup—and the historic 80% drawdown since 1986.",
+    "category": "Science",
+    "unit": "Estimated Warheads (Thousands)",
+    "unitShort": "k",
+    "startYear": 1945,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "08-06",
+      "10-27",
+      "09-26",
+      "12-08"
+    ],
+    "sourceCredit": "Federation of American Scientists (FAS)",
+    "frames": [
+      {
+        "year": 1945,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 0.002,
+            "color": "#1e3a8a",
+            "note": "Two operational weapons at the close of WWII."
+          },
+          {
+            "id": "ussr",
+            "label": "Soviet Union",
+            "value": 0,
+            "color": "#991b1b",
+            "note": "Tested its first device four years later (1949)."
+          }
+        ]
+      },
+      {
+        "year": 1962,
+        "entries": [
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 25.5,
+            "color": "#1e3a8a",
+            "note": "Peak tension during the Cuban Missile Crisis."
+          },
+          {
+            "id": "ussr",
+            "label": "Soviet Union",
+            "value": 3.3,
+            "color": "#991b1b",
+            "note": "Rapidly racing toward strategic parity."
+          }
+        ]
+      },
+      {
+        "year": 1986,
+        "entries": [
+          {
+            "id": "ussr",
+            "label": "Soviet Union",
+            "value": 40.2,
+            "color": "#991b1b",
+            "note": "All-time peak stockpile of any single nation."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 23.3,
+            "color": "#1e3a8a",
+            "note": "Combined global peak exceeded 70,000 warheads."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "entries": [
+          {
+            "id": "rus",
+            "label": "Russia",
+            "value": 12.1,
+            "color": "#991b1b",
+            "note": "Deep START treaty reductions dismantled tens of thousands."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 10.6,
+            "color": "#1e3a8a",
+            "note": "Over half of Cold War inventory retired."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "rus",
+            "label": "Russia",
+            "value": 5.5,
+            "color": "#991b1b",
+            "note": "Down over 86% from 1986 peak—still the world's largest total."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 5.1,
+            "color": "#1e3a8a",
+            "note": "Maintained strategic deterrence triad."
+          },
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 0.6,
+            "color": "#b45309",
+            "note": "Expanding steadily from historical minimal posture."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "renewable-electricity-leaders",
+    "title": "Solar & Wind Capacity Leaders",
+    "subtitle": "How falling panel prices turned clean power into a global race.",
+    "category": "Tech",
+    "unit": "Installed Capacity (GW)",
+    "unitShort": " GW",
+    "startYear": 2000,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "04-22",
+      "11-01",
+      "08-27",
+      "03-14"
+    ],
+    "sourceCredit": "IRENA & Ember Global Electricity Review",
+    "frames": [
+      {
+        "year": 2000,
+        "entries": [
+          {
+            "id": "ger",
+            "label": "Germany",
+            "value": 6,
+            "color": "#b45309",
+            "note": "Early wind turbines and feed-in tariffs lit the fuse."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 3,
+            "color": "#1e3a8a",
+            "note": "Modest California wind farms."
+          },
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 0.4,
+            "color": "#991b1b",
+            "note": "Virtually zero utility wind or solar."
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 45,
+            "color": "#991b1b",
+            "note": "Industrial scaling began collapsing solar prices worldwide."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 42,
+            "color": "#1e3a8a",
+            "note": "Midwest wind boom took off."
+          },
+          {
+            "id": "ger",
+            "label": "Germany",
+            "value": 44,
+            "color": "#b45309",
+            "note": "Energiewende surged rooftop solar."
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 535,
+            "color": "#991b1b",
+            "note": "Built more solar & wind than the next three nations combined."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 215,
+            "color": "#1e3a8a",
+            "note": "Texas surged as a clean-grid powerhouse."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 85,
+            "color": "#0f766e",
+            "note": "Desert solar parks scaled at record-low auction prices."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "chn",
+            "label": "China",
+            "value": 1450,
+            "color": "#991b1b",
+            "note": "Past 1.4 terawatts of installed solar & wind alone."
+          },
+          {
+            "id": "usa",
+            "label": "United States",
+            "value": 410,
+            "color": "#1e3a8a",
+            "note": "Utility-scale solar + battery storage booming."
+          },
+          {
+            "id": "ind",
+            "label": "India",
+            "value": 195,
+            "color": "#0f766e",
+            "note": "Accelerating toward 500 GW 2030 target."
+          },
+          {
+            "id": "ger",
+            "label": "Germany",
+            "value": 175,
+            "color": "#b45309",
+            "note": "Over half of national electricity now renewable."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "global-trade-ports",
+    "title": "Busiest Container Ports on Earth",
+    "subtitle": "How global trade shifted from Europe and New York to East Asia.",
+    "category": "Economy",
+    "unit": "Annual Volume (Million TEUs)",
+    "unitShort": "M TEU",
+    "startYear": 1980,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "04-26",
+      "04-23",
+      "03-23",
+      "12-18"
+    ],
+    "sourceCredit": "Lloyd's List One Hundred Ports",
+    "frames": [
+      {
+        "year": 1980,
+        "entries": [
+          {
+            "id": "rot",
+            "label": "Rotterdam",
+            "value": 1.9,
+            "color": "#1e3a8a",
+            "note": "Europe's undisputed container gateway."
+          },
+          {
+            "id": "ny",
+            "label": "New York / NJ",
+            "value": 1.9,
+            "color": "#0f766e",
+            "note": "Birthplace of Malcom McLean's 1956 steel box."
+          },
+          {
+            "id": "hkg",
+            "label": "Hong Kong",
+            "value": 1.5,
+            "color": "#991b1b",
+            "note": "Rising fast as South China opened."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "entries": [
+          {
+            "id": "hkg",
+            "label": "Hong Kong",
+            "value": 18.1,
+            "color": "#991b1b",
+            "note": "Mainland exports vaulted Hong Kong past Europe."
+          },
+          {
+            "id": "sin",
+            "label": "Singapore",
+            "value": 17.0,
+            "color": "#b45309",
+            "note": "Crossroads of Indian and Pacific Ocean trade."
+          },
+          {
+            "id": "rot",
+            "label": "Rotterdam",
+            "value": 6.3,
+            "color": "#1e3a8a",
+            "note": "Remained Europe's #1."
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "entries": [
+          {
+            "id": "sha",
+            "label": "Shanghai",
+            "value": 29.1,
+            "color": "#0f766e",
+            "note": "Overtook Singapore to claim the global #1 crown."
+          },
+          {
+            "id": "sin",
+            "label": "Singapore",
+            "value": 28.4,
+            "color": "#b45309",
+            "note": "Tight rivalry with Shanghai at nearly 30M boxes."
+          },
+          {
+            "id": "hkg",
+            "label": "Hong Kong",
+            "value": 23.7,
+            "color": "#991b1b",
+            "note": "Strong Pearl River hub."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "sha",
+            "label": "Shanghai",
+            "value": 51.5,
+            "color": "#0f766e",
+            "note": "First port on Earth past 50 million containers annually."
+          },
+          {
+            "id": "sin",
+            "label": "Singapore",
+            "value": 41.0,
+            "color": "#b45309",
+            "note": "Automated megaport anchoring Southeast Asia."
+          },
+          {
+            "id": "nin",
+            "label": "Ningbo-Zhoushan",
+            "value": 38.5,
+            "color": "#1e3a8a",
+            "note": "Rapidly growing neighbor south of Shanghai."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "deepest-boreholes-mines",
+    "title": "Deepest Holes Humans Ever Dug",
+    "subtitle": "How far we've pierced Earth's crust—still barely 0.2% to the center!",
+    "category": "Science",
+    "unit": "Depth Below Surface (km)",
+    "unitShort": " km",
+    "startYear": 1850,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "05-24",
+      "08-24",
+      "01-17",
+      "10-13"
+    ],
+    "sourceCredit": "Geological Drilling & Mining Records",
+    "frames": [
+      {
+        "year": 1850,
+        "entries": [
+          {
+            "id": "mine",
+            "label": "European Coal Mines",
+            "value": 0.7,
+            "color": "#57534e",
+            "note": "Deep shafts fueled early steam power."
+          },
+          {
+            "id": "well",
+            "label": "Salt Brine Wells",
+            "value": 0.4,
+            "color": "#b45309",
+            "note": "Hand-drilled wooden towers."
+          }
+        ]
+      },
+      {
+        "year": 1950,
+        "entries": [
+          {
+            "id": "oil",
+            "label": "Texas Oil Wells",
+            "value": 6.2,
+            "color": "#1e3a8a",
+            "note": "Rotary steel bits unlocked deep petroleum."
+          },
+          {
+            "id": "gold",
+            "label": "South African Gold Mines",
+            "value": 2.9,
+            "color": "#b45309",
+            "note": "Deepest spots humans physically walked underground."
+          }
+        ]
+      },
+      {
+        "year": 1989,
+        "entries": [
+          {
+            "id": "kola",
+            "label": "Kola Superdeep Borehole",
+            "value": 12.26,
+            "color": "#991b1b",
+            "note": "All-time deepest artificial point on Earth—180°C granite!"
+          },
+          {
+            "id": "bertha",
+            "label": "Bertha Rogers Gas Well",
+            "value": 9.58,
+            "color": "#1e3a8a",
+            "note": "Halted when molten sulfur melted the drill pipe."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "kola",
+            "label": "Kola Superdeep (1989)",
+            "value": 12.26,
+            "color": "#991b1b",
+            "note": "Unbroken vertical depth record after 37 years."
+          },
+          {
+            "id": "z44",
+            "label": "Chayvo Z-44 (Lateral)",
+            "value": 12.37,
+            "color": "#0f766e",
+            "note": "Slightly longer total pipe length via horizontal drilling."
+          },
+          {
+            "id": "mpone",
+            "label": "Mponeng Gold Mine (Crewed)",
+            "value": 4.0,
+            "color": "#b45309",
+            "note": "Deepest spot on Earth a human can stand."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-stadiums-history",
+    "title": "Largest Stadiums in History",
+    "subtitle": "Where humanity gathered—from Roman chariot races to cricket & football.",
+    "category": "Culture",
+    "unit": "Peak Capacity (Thousands)",
+    "unitShort": "k",
+    "startYear": 80,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "04-06",
+      "07-30",
+      "06-03",
+      "02-07"
+    ],
+    "sourceCredit": "Historic Architecture & Stadium Databases",
+    "frames": [
+      {
+        "year": 80,
+        "entries": [
+          {
+            "id": "circus",
+            "label": "Circus Maximus (Rome)",
+            "value": 150,
+            "color": "#9a3412",
+            "note": "Chariot races roared before up to 150,000 cheering Romans."
+          },
+          {
+            "id": "colo",
+            "label": "Colosseum (Rome)",
+            "value": 65,
+            "color": "#b45309",
+            "note": "Revolutionary arched concrete seating and sun awnings."
+          }
+        ]
+      },
+      {
+        "year": 1950,
+        "entries": [
+          {
+            "id": "mara",
+            "label": "Maracanã (Rio)",
+            "value": 199,
+            "color": "#0f766e",
+            "note": "World Cup final drew nearly 200,000 stunned fans."
+          },
+          {
+            "id": "hamp",
+            "label": "Hampden Park (Glasgow)",
+            "value": 149,
+            "color": "#1e3a8a",
+            "note": "Standing terraces packed Scottish football crowds."
+          }
+        ]
+      },
+      {
+        "year": 1989,
+        "entries": [
+          {
+            "id": "may",
+            "label": "Rungrado May Day (Pyongyang)",
+            "value": 114,
+            "color": "#991b1b",
+            "note": "Built for massive synchronized spectacles."
+          },
+          {
+            "id": "mich",
+            "label": "Michigan Stadium",
+            "value": 107,
+            "color": "#1e3a8a",
+            "note": "America's iconic 'Big House' college bowl."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "entries": [
+          {
+            "id": "narendra",
+            "label": "Narendra Modi Stadium (India)",
+            "value": 132,
+            "color": "#b45309",
+            "note": "World's largest cricket & sports stadium—opened 2020."
+          },
+          {
+            "id": "may",
+            "label": "Rungrado May Day",
+            "value": 114,
+            "color": "#991b1b",
+            "note": "Second-largest active arena on Earth."
+          },
+          {
+            "id": "mich",
+            "label": "Michigan Stadium",
+            "value": 107,
+            "color": "#1e3a8a",
+            "note": "Tops 100,000 fans every autumn Saturday."
+          }
+        ]
+      }
+    ]
   }
 ]

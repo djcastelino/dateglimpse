@@ -28,6 +28,11 @@
 - [Penicillin](https://dateglimpse.com/objects/penicillin): How a messy petri dish saved 200 million lives and doubled our safety.
 - [Transistor](https://dateglimpse.com/objects/transistor): The speck of silicon smaller than a virus that powers every phone and AI on Earth.
 - [Plastic](https://dateglimpse.com/objects/plastic): Originally invented to save elephants—it replaced ivory, then reshaped the planet.
+- [Clock](https://dateglimpse.com/objects/clock): How spinning brass gears chopped sunlight into hours, longitude, and GPS.
+- [Soap](https://dateglimpse.com/objects/soap): How bubbles and handwashing quietly out-saved almost every drug in history.
+- [Concrete](https://dateglimpse.com/objects/concrete): Liquid rock that built the Pantheon, skyscrapers, dams, and modern cities.
+- [Refrigerator](https://dateglimpse.com/objects/refrigerator): How bottled winter reshaped groceries, vaccines, and where humans can live.
+- [Barbed Wire](https://dateglimpse.com/objects/barbed-wire): The $2 twisted fence that closed the Wild West and defined World War I.
 
 ## 2. Live Dispatches (Primary-Source Inbox Replay)
 - [RMS Titanic Marconi Wireless Log (April 14–15, 1912)](https://dateglimpse.com/dispatches/titanic-marconi): Verbatim distress signals tapped across the freezing North Atlantic as radio operators summoned help through the night.
@@ -42,6 +47,19 @@
 - [Sputnik 1 Radio Bulletin (October 4, 1957)](https://dateglimpse.com/dispatches/sputnik-1957): The haunting steady 'beep-beep-beep' from a beach-ball-sized aluminum sphere that officially opened the Space Age.
 - [Gettysburg Field Telegrams (July 1–3, 1863)](https://dateglimpse.com/dispatches/gettysburg-1863): Tense battlefield wires speeding to Abraham Lincoln during the three decisive days that turned the American Civil War.
 - [Pigafetta's Circumnavigation Log (September 6, 1522)](https://dateglimpse.com/dispatches/magellan-pigafetta-1521): Eyewitness entries from the scholar who sailed off the edge of known maps—and noticed they had mysteriously lost a whole calendar day.
+- [The 1918 Armistice Signal (November 11, 1918)](https://dateglimpse.com/dispatches/armistice-1918): The famous 11th-hour order broadcast across Europe's trenches finally silencing World War I.
+- [Pearl Harbor: 'Air Raid, This Is No Drill' (December 7, 1941)](https://dateglimpse.com/dispatches/pearl-harbor-1941): The urgent uncoded naval warning transmitted from Pearl Harbor during the surprise Sunday attack.
+- [VE Day: 'Mission Fulfilled' (May 7, 1945)](https://dateglimpse.com/dispatches/ve-day-1945): Eisenhower's remarkably brief 12-word telegram reporting the unconditional surrender of Nazi Germany.
+- [Berlin Wall Press Slip (Nov 9, 1989) (November 9, 1989)](https://dateglimpse.com/dispatches/berlin-wall-1989): How a confused, improvised five-word answer at a boring press conference accidentally toppled the Berlin Wall that very night.
+- [Lindbergh Lands in Paris (1927) (May 21, 1927)](https://dateglimpse.com/dispatches/lindbergh-paris-1927): After 33.5 sleepless hours alone over the Atlantic, Charles Lindbergh's first words stunned 150,000 cheering Parisians.
+- [Amundsen Reaches the South Pole (December 14, 1911)](https://dateglimpse.com/dispatches/amundsen-south-pole-1911): The quiet note Roald Amundsen left inside a canvas tent at the bottom of the Earth—33 days before Robert Falcon Scott arrived.
+- [Mount Everest Summit Code Message (May 29, 1953)](https://dateglimpse.com/dispatches/everest-1953): The secret floral code word sent down the Himalayas so Queen Elizabeth II heard the news right on Coronation morning.
+- [Yuri Gagarin's Vostok 1 Transcript (April 12, 1961)](https://dateglimpse.com/dispatches/gagarin-vostok1-1961): The cheerful two-word liftoff call—'Poyekhali!' ('Let's go!')—and the very first human words describing Earth from space.
+- [Voyager 1's Pale Blue Dot Command (February 14, 1990)](https://dateglimpse.com/dispatches/voyager1-pale-blue-dot-1990): Why NASA briefly turned Voyager 1 around 3.7 billion miles from home to snap Earth as a single 0.12-pixel speck.
+- [Bletchley Park Cracks U-110 Enigma (May 9, 1941)](https://dateglimpse.com/dispatches/enigma-bletchley-1941): The daring naval boarding that pulled intact Enigma codebooks off a sinking German U-boat—turning the Battle of the Atlantic.
+- [First Internet Message: 'LO' (October 29, 1969)](https://dateglimpse.com/dispatches/first-arpanet-lo-1969): The world's very first host-to-host internet message tried to spell 'LOGIN'—and crashed right after two letters.
+- [1906 San Francisco Quake Telegram (April 18, 1906)](https://dateglimpse.com/dispatches/san-francisco-1906): Heroic telegraph operators stayed at their keys surrounded by rising flames to tell a stunned world the city was burning.
+- [Scott's Final Antarctic Journal (January 17, 1912)](https://dateglimpse.com/dispatches/scott-antarctic-diary-1912): Heartbreaking final entries from Robert Falcon Scott—who reached the South Pole second and died just 11 miles from rescue food.
 
 ## 3. Rise & Fall Races (Interactive Historical Data Races)
 - [Largest Cities on Earth](https://dateglimpse.com/races/largest-cities): From Babylon and Rome to Tokyo and Delhi—3,000 years of urban rise and collapse.
@@ -56,6 +74,19 @@
 - [Summer Olympic Gold Leaders (1896–2024)](https://dateglimpse.com/races/olympic-gold-leaders): All-time cumulative Summer Games gold medal totals.
 - [Most Spoken Languages (Total Speakers)](https://dateglimpse.com/races/most-spoken-languages): How global media, migration, and booming economies shape what humanity speaks.
 - [Highest Human Altitude Records](https://dateglimpse.com/races/human-altitude-depth): From wooden hot-air balloons in Paris to 400,000 km behind the Moon.
+- [World's Most Valuable Companies](https://dateglimpse.com/races/largest-companies-value): From spice monopolies and oil titans to trillion-dollar chipmakers.
+- [Global Life Expectancy by Region](https://dateglimpse.com/races/life-expectancy-regions): How clean water, soap, vaccines, and antibiotics doubled human lifespans.
+- [Internet Users by Country](https://dateglimpse.com/races/internet-users-countries): From dial-up modems to over 5.5 billion connected humans.
+- [Annual Orbital Rocket Launches](https://dateglimpse.com/races/space-launches-nations): From the Cold War sprint to reusable boosters launching every few days.
+- [World Rail Network Leaders](https://dateglimpse.com/races/rail-network-length): Iron ribbons that shrank continents from months to days.
+- [Largest Auto-Making Nations](https://dateglimpse.com/races/world-car-production): How assembly lines moved from Detroit to Tokyo to Shanghai.
+- [Highest-Grossing Films (Nominal)](https://dateglimpse.com/races/film-box-office-records): A century of blockbuster spectacle from silent reels to global IMAX.
+- [Global Literacy Climb (1820–2026)](https://dateglimpse.com/races/world-literacy-rates): One of humanity's quietest triumphs—from 12% able to read to 87%.
+- [Global Nuclear Warhead Stockpiles](https://dateglimpse.com/races/nuclear-warhead-stockpiles): The terrifying Cold War buildup—and the historic 80% drawdown since 1986.
+- [Solar & Wind Capacity Leaders](https://dateglimpse.com/races/renewable-electricity-leaders): How falling panel prices turned clean power into a global race.
+- [Busiest Container Ports on Earth](https://dateglimpse.com/races/global-trade-ports): How global trade shifted from Europe and New York to East Asia.
+- [Deepest Holes Humans Ever Dug](https://dateglimpse.com/races/deepest-boreholes-mines): How far we've pierced Earth's crust—still barely 0.2% to the center!
+- [Largest Stadiums in History](https://dateglimpse.com/races/largest-stadiums-history): Where humanity gathered—from Roman chariot races to cricket & football.
 
 ## 4. Near-Misses & Flops (Spot the Fatal Flaw Museum)
 - [NASA Mars Climate Orbiter (1999)](https://dateglimpse.com/blunders/mars-climate-orbiter): A $327 million spacecraft vanished because one team wrote pounds instead of newtons.
@@ -70,6 +101,19 @@
 - [Blockbuster Passes on Netflix ($50M) (2000)](https://dateglimpse.com/blunders/blockbuster-netflix-2000): In 2000, Netflix offered to sell itself for $50 million—and Blockbuster laughed them out.
 - [Boston's Great Molasses Flood (1919)](https://dateglimpse.com/blunders/great-molasses-flood-1919): A thin, uninspected steel tank burst—sending a 25-foot sticky wave down Boston streets at 35 mph.
 - [Space Shuttle Challenger O-Ring Seal (1986)](https://dateglimpse.com/blunders/challenger-oring-1986): Engineers begged to delay launch in 36°F frost—because rubber rings lose bounce in the cold.
+- [RMS Titanic Bulkhead Design (1912)](https://dateglimpse.com/blunders/titanic-bulkheads-1912): Called 'unsinkable'—yet its watertight walls stopped short of the ceiling like an ice tray.
+- [Chernobyl Reactor #4 Test (1986)](https://dateglimpse.com/blunders/chernobyl-rbmk-1986): Pressing the emergency 'STOP' button actually caused a deadly graphite power spike.
+- [Hindenburg Hydrogen Airship (1937)](https://dateglimpse.com/blunders/hindenburg-hydrogen-1937): Helium was safe—but politics forced a giant fabric ship to float on explosive hydrogen.
+- [Ariane 5 64-to-16 Bit Bug (1996)](https://dateglimpse.com/blunders/ariane5-overflow-1996): Reusing old rocket software blew up a $370M flight in 37 seconds flat.
+- [Knight Capital $440M Glitch (2012)](https://dateglimpse.com/blunders/knight-capital-2012): One forgotten server left running old dead code lost $440 million in 45 minutes.
+- [Hyatt Regency Walkway Change (1981)](https://dateglimpse.com/blunders/hyatt-regency-walkway-1981): A 'simple' steel-rod drawing change secretly doubled the weight on a single bolt.
+- [Vajont Dam Landslide Wave (1963)](https://dateglimpse.com/blunders/vajont-dam-1963): The concrete dam itself barely cracked—yet a whole mountain plunged into its lake.
+- [Xerox Lets Apple Tour PARC (1979)](https://dateglimpse.com/blunders/xerox-parc-gui-1979): Xerox invented the mouse, icons, windows, and laser printer—then gave them away.
+- [Yahoo Rejects Buying Google ($1M) (1998)](https://dateglimpse.com/blunders/yahoo-google-1998): Yahoo turned down buying Google for $1M—then turned down $5B in 2002 too.
+- [Citicorp Center Secret Weld Fix (1978)](https://dateglimpse.com/blunders/citicorp-wind-bracing-1978): A curious college student caught a deadly flaw in a brand-new 59-story Manhattan skyscraper.
+- [Comet Square Window Fatigue (1954)](https://dateglimpse.com/blunders/de-havilland-comet-1954): Why every single commercial airliner window on Earth is rounded today.
+- [London's 'Wobbly' Millennium Bridge (2000)](https://dateglimpse.com/blunders/millennium-bridge-wobble-2000): On opening day, 90,000 normal walkers accidentally synced footsteps and swayed a bridge sideways.
+- [Mariner 1 Missing Overbar ($18M) (1962)](https://dateglimpse.com/blunders/mariner1-hyphen-1962): Called 'the most expensive hyphen in history'—one omitted symbol doomed a Venus probe.
 
 ## About
 - Cost: 100% free, zero ads, zero logins, zero trackers (privacy-first analytics only).
