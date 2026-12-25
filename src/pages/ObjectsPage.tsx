@@ -303,22 +303,24 @@ export function ObjectsPage({slug}: {slug: string | null}) {
       </div>
 
       {/* Filter Pills */}
-      <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-6 mb-4 border-b border-[#e6e3dd]">
-        {THEMES.map((t) => (
-          <button
-            key={t}
-            type="button"
-            onClick={() => setTheme(t)}
-            className={`px-3.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
-              theme === t
-                ? 'bg-[#141413] text-white'
-                : 'bg-[#efece6] text-[#57534e] hover:text-[#141413]'
-            }`}
-          >
-            {t}
-          </button>
-        ))}
-        <span className="ml-auto text-xs font-mono text-[#78716c] whitespace-nowrap pl-2">
+      <div className="flex items-center justify-between gap-3 pb-6 mb-4 border-b border-[#e6e3dd]">
+        <div className="flex items-center gap-2 overflow-x-auto no-scrollbar min-w-0 flex-1">
+          {THEMES.map((t) => (
+            <button
+              key={t}
+              type="button"
+              onClick={() => setTheme(t)}
+              className={`px-3.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
+                theme === t
+                  ? 'bg-[#141413] text-white'
+                  : 'bg-[#efece6] text-[#57534e] hover:text-[#141413]'
+              }`}
+            >
+              {t}
+            </button>
+          ))}
+        </div>
+        <span className="text-xs font-mono text-[#78716c] whitespace-nowrap shrink-0">
           {filtered.length} shown
         </span>
       </div>

@@ -206,27 +206,29 @@ export function BlundersPage({slug}: {slug: string | null}) {
         </label>
       </div>
 
-      <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-6 mb-4 border-b border-[#e6e3dd]">
-        {[
-          {id: 'all', label: 'All Cases'},
-          {id: 'nearmiss', label: 'Severe / Near-Miss (90+)'},
-          {id: 'engineering', label: 'Engineering'},
-          {id: 'strategy', label: 'Strategy'},
-        ].map((f) => (
-          <button
-            key={f.id}
-            type="button"
-            onClick={() => setFilter(f.id as typeof filter)}
-            className={`px-3.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
-              filter === f.id
-                ? 'bg-[#9a3412] text-white'
-                : 'bg-[#efece6] text-[#57534e] hover:text-[#141413]'
-            }`}
-          >
-            {f.label}
-          </button>
-        ))}
-        <span className="ml-auto text-xs font-mono text-[#78716c] whitespace-nowrap pl-2">
+      <div className="flex items-center justify-between gap-3 pb-6 mb-4 border-b border-[#e6e3dd]">
+        <div className="flex items-center gap-2 overflow-x-auto no-scrollbar min-w-0 flex-1">
+          {[
+            {id: 'all', label: 'All Cases'},
+            {id: 'nearmiss', label: 'Severe / Near-Miss (90+)'},
+            {id: 'engineering', label: 'Engineering'},
+            {id: 'strategy', label: 'Strategy'},
+          ].map((f) => (
+            <button
+              key={f.id}
+              type="button"
+              onClick={() => setFilter(f.id as typeof filter)}
+              className={`px-3.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
+                filter === f.id
+                  ? 'bg-[#9a3412] text-white'
+                  : 'bg-[#efece6] text-[#57534e] hover:text-[#141413]'
+              }`}
+            >
+              {f.label}
+            </button>
+          ))}
+        </div>
+        <span className="text-xs font-mono text-[#78716c] whitespace-nowrap shrink-0">
           {filtered.length} shown
         </span>
       </div>
