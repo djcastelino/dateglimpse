@@ -3,6 +3,7 @@ import {
   ArrowLeft,
   ArrowRight,
   Bookmark,
+  Cake,
   Calendar,
   Check,
   Clock,
@@ -43,6 +44,7 @@ import {BirthdayModal} from './components/BirthdayModal';
 import {CalendarGrid} from './components/CalendarGrid';
 import {SiteHeader} from './components/SiteHeader';
 import {PlaygroundHubSection, RelatedPlaygroundStrip} from './components/RelatedPlaygroundStrip';
+import {SandsOfTimeStage} from './components/SandsOfTimeStage';
 import {ObjectsPage} from './pages/ObjectsPage';
 import {DispatchesPage} from './pages/DispatchesPage';
 import {RacesPage} from './pages/RacesPage';
@@ -325,7 +327,6 @@ export default function App() {
     <div className="min-h-screen flex flex-col bg-[#faf9f7] text-[#141413]">
       <SiteHeader
         activeRoom={route.room}
-        onOpenBirthday={() => setIsBirthdayOpen(true)}
         onLogoClick={() => {
           navigate('/');
           navigateToDate(TODAY_KEY, false);
@@ -340,44 +341,32 @@ export default function App() {
         {route.room === 'daily' && <DailyChallengePage />}
         {route.room === 'today' && (
           <>
+        {/* Signature 3D Sands of Time Interactive Timeline */}
+        <SandsOfTimeStage />
+
         {/* Hero Stage */}
         <section
           id="stage"
           className="max-w-[1200px] mx-auto px-5 sm:px-8 pt-8 pb-16 lg:pt-12 lg:pb-20"
         >
-          {/* Quiet prototype clip switcher + Prev/Next day utility bar */}
+          {/* On This Day label + Prev/Next/Random utility bar */}
           <div className="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-[#e6e3dd]">
-            <div
-              className="flex items-center gap-1 p-1 rounded-lg bg-[#efece6] overflow-x-auto no-scrollbar max-w-full"
-              role="group"
-              aria-label="Available video clips"
-            >
-              {['12-19', ...Object.keys(remoteClips).sort().filter((k) => k !== '12-19').slice(0, 5)].map((key) => {
-                const p = parseDateKey(key);
-                const label =
-                  key === '12-19'
-                    ? 'Dec 19'
-                      : p
-                        ? formatReadableDate(p.month, p.day).replace(/(\w{3})\w+\s/, '$1 ')
-                        : key;
-                return (
-                  <button
-                    key={key}
-                    type="button"
-                    onClick={() => navigateToDate(key, false)}
-                    className={`px-3.5 py-1.5 text-xs font-medium rounded-md transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
-                      selectedDateKey === key
-                        ? 'bg-white text-[#141413] shadow-[0_1px_2px_rgba(20,20,19,0.08)]'
-                        : 'text-[#57534e] hover:text-[#141413]'
-                    }`}
-                  >
-                    {label}
-                  </button>
-                );
-              })}
+            <div className="flex flex-wrap items-center gap-3">
+              <p className="font-mono text-xs uppercase tracking-wider text-[#78716c]">
+                On This Day · <span className="text-[#141413] font-medium">{readableDate}</span>
+              </p>
+              {selectedDateKey !== TODAY_KEY && (
+                <button
+                  type="button"
+                  onClick={() => navigateToDate(TODAY_KEY, false)}
+                  className="text-xs font-medium text-[#1e3a8a] hover:underline underline-offset-4 cursor-pointer whitespace-nowrap"
+                >
+                  Jump to today
+                </button>
+              )}
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <button
                 type="button"
                 onClick={() =>
@@ -407,6 +396,21 @@ export default function App() {
               >
                 <Shuffle className="w-3.5 h-3.5" />
                 Random day
+              </button>
+              <button
+                type="button"
+                onClick={() => setIsBirthdayOpen(true)}
+                title="See what happened in history on your birthday — zero login"
+                className={`h-9 px-3 rounded-lg border text-xs font-medium transition-colors inline-flex items-center gap-1.5 cursor-pointer whitespace-nowrap shrink-0 ${
+                  birthday
+                    ? 'border-[#8e6134] bg-[#f6f2ea] text-[#141413]'
+                    : 'border-[#e6e3dd] bg-white text-[#292524] hover:border-[#8e6134]'
+                }`}
+              >
+                <Cake className="w-3.5 h-3.5 text-[#8e6134]" />
+                {birthday
+                  ? formatReadableDate(birthday.month, birthday.day).replace(/(\w{3})\w+\s/, '$1 ')
+                  : 'Your Birthday'}
               </button>
             </div>
           </div>

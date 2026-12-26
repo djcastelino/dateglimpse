@@ -14,6 +14,7 @@ import {BlunderCase} from '../types/playground';
 import {navigate} from '../utils/router';
 import {playFlawFound, playWrongTap} from '../utils/sfx';
 import {trackEvent} from '../utils/analytics';
+import {RoomSandBanner} from '../components/RoomSandBanner';
 
 function BlueprintVector({type}: {type: BlunderCase['diagramType']}) {
   if (type === 'orbiter') {
@@ -178,33 +179,31 @@ export function BlundersPage({slug}: {slug: string | null}) {
   }
 
   return (
-    <section className="max-w-[1200px] mx-auto px-5 sm:px-8 py-12 lg:py-16">
-      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
-        <div className="max-w-2xl space-y-3">
-          <p className="text-xs font-mono uppercase tracking-wider text-[#9a3412]">
-            Room 04 · Spot the Fatal Flaw Museum · {BLUNDERS.length} Cases
-          </p>
-          <h1 className="font-serif text-[clamp(2.2rem,4.5vw,3.4rem)] font-medium tracking-[-0.02em] leading-[1.06] text-[#141413]">
-            Near-Misses &amp; Flops
-          </h1>
-          <p className="text-[16px] leading-relaxed text-[#57534e]">
-            Inspect interactive schematics of history&apos;s costliest blind spots and
-            closest calls. Tap directly on the blueprint to find the one-inch mistake that
-            changed everything.
-          </p>
-        </div>
+    <>
+      <RoomSandBanner
+        kicker={`Room 04 · Spot the Fatal Flaw Museum · ${BLUNDERS.length} Cases`}
+        title="Near-Misses & Flops"
+        description="Inspect interactive schematics of history's costliest blind spots and closest calls. Tap directly on the blueprint to find the one-inch mistake that changed everything."
+        accentClass="text-[#9a3412]"
+        shapes={[
+          {id: 'calipers', label: 'Drafting Calipers'},
+          {id: 'fracture', label: 'Fractured Orbit'},
+        ]}
+        rightSlot={
+          <label className="relative block w-full">
+            <Search className="w-4 h-4 text-[#78716c] absolute left-3.5 top-1/2 -translate-y-1/2" />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search blueprints..."
+              className="w-full h-11 pl-10 pr-4 rounded-xl border border-[#d6d3cd] bg-white text-sm text-[#141413] placeholder:text-[#78716c] focus:outline-none focus:ring-2 focus:ring-[#9a3412]"
+            />
+          </label>
+        }
+      />
 
-        <label className="relative w-full lg:w-[290px] shrink-0">
-          <Search className="w-4 h-4 text-[#78716c] absolute left-3.5 top-1/2 -translate-y-1/2" />
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search blueprints..."
-            className="w-full h-11 pl-10 pr-4 rounded-xl border border-[#d6d3cd] bg-white text-sm text-[#141413] placeholder:text-[#78716c] focus:outline-none focus:ring-2 focus:ring-[#9a3412]"
-          />
-        </label>
-      </div>
+      <section className="max-w-[1200px] mx-auto px-5 sm:px-8 py-8 lg:py-10">
 
       <div className="flex items-center justify-between gap-3 pb-6 mb-4 border-b border-[#e6e3dd]">
         <div className="flex items-center gap-2 overflow-x-auto no-scrollbar min-w-0 flex-1">
@@ -274,7 +273,8 @@ export function BlundersPage({slug}: {slug: string | null}) {
           </button>
         ))}
       </div>
-    </section>
+      </section>
+    </>
   );
 }
 

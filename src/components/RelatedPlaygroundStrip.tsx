@@ -1,6 +1,7 @@
 import {AlertTriangle, ArrowRight, BarChart3, Layers, Radio, Sparkles} from 'lucide-react';
 import {BLUNDERS, DISPATCHES, getCrossLinksForDate, OBJECTS, RACES} from '../data/crosslinks';
 import {navigate} from '../utils/router';
+import {SandRevealCard} from './SandRevealCard';
 
 export function RelatedPlaygroundStrip({
   dateKey,
@@ -53,36 +54,40 @@ export function RelatedPlaygroundStrip({
 export function PlaygroundHubSection() {
   const rooms = [
     {
+      roomKey: 'objects' as const,
       href: '/objects',
       icon: Layers,
-      accent: 'text-[#9a3412] bg-[#9a3412]/8',
+      accent: 'text-[#9a3412]',
       label: 'Room 01 · Microhistory',
       title: 'Object Dominoes',
       desc: 'Tap Nutmeg, Salt, Glass, or the Shipping Container to tip a 5-step butterfly-effect chain linked straight into the calendar.',
       stat: `${OBJECTS.length} interactive chains`,
     },
     {
+      roomKey: 'dispatches' as const,
       href: '/dispatches',
       icon: Radio,
-      accent: 'text-[#1e3a8a] bg-[#1e3a8a]/8',
+      accent: 'text-[#1e3a8a]',
       label: 'Room 02 · Primary Sources',
       title: 'Live Dispatches',
       desc: 'Replay Titanic wireless signals, Apollo 11’s final descent, Pliny’s Vesuvius letter, and the Zimmermann Telegram with sound & PNG share cards.',
       stat: `${DISPATCHES.length} verbatim archives`,
     },
     {
+      roomKey: 'races' as const,
       href: '/races',
       icon: BarChart3,
-      accent: 'text-[#0f766e] bg-[#0f766e]/8',
+      accent: 'text-[#0f766e]',
       label: 'Room 03 · Data Races',
       title: 'Rise & Fall Races',
       desc: 'Scrub 60fps animated races of cities, towers, speed, and empires—tap any bar at any year to see why it surged or collapsed.',
       stat: `${RACES.length} playable races`,
     },
     {
+      roomKey: 'blunders' as const,
       href: '/blunders',
       icon: AlertTriangle,
-      accent: 'text-[#b45309] bg-[#b45309]/10',
+      accent: 'text-[#b45309]',
       label: 'Room 04 · Fatal Flaw Museum',
       title: 'Near-Misses & Flops',
       desc: 'Inspect interactive SVG blueprints to tap the exact 1-inch mistake that doomed Mars Climate Orbiter, Warship Vasa, and Kodak.',
@@ -116,34 +121,19 @@ export function PlaygroundHubSection() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {rooms.map((r) => {
-            const Icon = r.icon;
-            return (
-              <button
-                key={r.href}
-                type="button"
-                onClick={() => navigate(r.href)}
-                className="group text-left bg-white border border-[#e6e3dd] rounded-2xl p-6 hover:border-[#1e3a8a] hover:shadow-[0_14px_30px_-20px_rgba(30,58,138,0.28)] transition-all cursor-pointer flex flex-col h-full"
-              >
-                <div className={`w-10 h-10 rounded-xl flex items-center justify-center mb-4 ${r.accent}`}>
-                  <Icon className="w-5 h-5" />
-                </div>
-                <p className="font-mono text-[10px] uppercase tracking-wider text-[#78716c]">
-                  {r.label}
-                </p>
-                <h3 className="mt-1 font-serif text-xl font-medium text-[#141413] group-hover:text-[#1e3a8a] transition-colors">
-                  {r.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#57534e] flex-1">
-                  {r.desc}
-                </p>
-                <div className="mt-5 pt-3.5 border-t border-[#efece6] flex items-center justify-between text-xs">
-                  <span className="font-mono text-[#78716c]">{r.stat}</span>
-                  <ArrowRight className="w-3.5 h-3.5 text-[#1e3a8a] transition-transform group-hover:translate-x-0.5" />
-                </div>
-              </button>
-            );
-          })}
+          {rooms.map((r) => (
+            <SandRevealCard
+              key={r.href}
+              roomKey={r.roomKey}
+              href={r.href}
+              icon={r.icon}
+              accent={r.accent}
+              label={r.label}
+              title={r.title}
+              desc={r.desc}
+              stat={r.stat}
+            />
+          ))}
         </div>
       </div>
     </section>

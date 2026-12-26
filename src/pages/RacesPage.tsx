@@ -14,6 +14,7 @@ import {HistoricalRace, RaceEntry} from '../types/playground';
 import {navigate} from '../utils/router';
 import {formatReadableDate, parseDateKey} from '../data/clips';
 import {trackEvent} from '../utils/analytics';
+import {RoomSandBanner} from '../components/RoomSandBanner';
 
 function formatYear(year: number): string {
   const y = Math.round(year);
@@ -53,33 +54,31 @@ export function RacesPage({slug}: {slug: string | null}) {
   }
 
   return (
-    <section className="max-w-[1200px] mx-auto px-5 sm:px-8 py-12 lg:py-16">
-      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
-        <div className="max-w-2xl space-y-3">
-          <p className="text-xs font-mono uppercase tracking-wider text-[#1e3a8a]">
-            Room 03 · Playable 60fps Historical Data Races · {RACES.length} Races
-          </p>
-          <h1 className="font-serif text-[clamp(2.2rem,4.5vw,3.4rem)] font-medium tracking-[-0.02em] leading-[1.06] text-[#141413]">
-            Rise &amp; Fall Races
-          </h1>
-          <p className="text-[16px] leading-relaxed text-[#57534e]">
-            Scrub across millennia to watch cities, towers, empires, and human speed
-            overtake one another. Tap any bar at any year to pause and uncover why it
-            surged—or collapsed.
-          </p>
-        </div>
+    <>
+      <RoomSandBanner
+        kicker={`Room 03 · Playable 60fps Historical Data Races · ${RACES.length} Races`}
+        title="Rise & Fall Races"
+        description="Scrub across millennia to watch cities, towers, empires, and human speed overtake one another. Tap any bar at any year to pause and uncover why it surged—or collapsed."
+        accentClass="text-[#0f766e]"
+        shapes={[
+          {id: 'skyline', label: 'Rising Skyline'},
+          {id: 'ziggurat', label: 'Ancient Ziggurat'},
+        ]}
+        rightSlot={
+          <label className="relative block w-full">
+            <Search className="w-4 h-4 text-[#78716c] absolute left-3.5 top-1/2 -translate-y-1/2" />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search races..."
+              className="w-full h-11 pl-10 pr-4 rounded-xl border border-[#d6d3cd] bg-white text-sm text-[#141413] placeholder:text-[#78716c] focus:outline-none focus:ring-2 focus:ring-[#1e3a8a]"
+            />
+          </label>
+        }
+      />
 
-        <label className="relative w-full lg:w-[290px] shrink-0">
-          <Search className="w-4 h-4 text-[#78716c] absolute left-3.5 top-1/2 -translate-y-1/2" />
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search races..."
-            className="w-full h-11 pl-10 pr-4 rounded-xl border border-[#d6d3cd] bg-white text-sm text-[#141413] placeholder:text-[#78716c] focus:outline-none focus:ring-2 focus:ring-[#1e3a8a]"
-          />
-        </label>
-      </div>
+      <section className="max-w-[1200px] mx-auto px-5 sm:px-8 py-8 lg:py-10">
 
       <div className="flex items-center justify-between gap-3 pb-6 mb-4 border-b border-[#e6e3dd]">
         <div className="flex items-center gap-2 overflow-x-auto no-scrollbar min-w-0 flex-1">
@@ -153,7 +152,8 @@ export function RacesPage({slug}: {slug: string | null}) {
           );
         })}
       </div>
-    </section>
+      </section>
+    </>
   );
 }
 

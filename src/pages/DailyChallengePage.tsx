@@ -13,6 +13,7 @@ import {DailyChallengeRecord, RoomId} from '../types/playground';
 import {navigate} from '../utils/router';
 import {playFlawFound, playSuccessChime, playWrongTap} from '../utils/sfx';
 import {trackEvent} from '../utils/analytics';
+import {RoomSandBanner} from '../components/RoomSandBanner';
 
 const STORAGE_KEY = 'dateglimpse.daily.v1';
 
@@ -310,34 +311,37 @@ export function DailyChallengePage() {
   const activeQ = questions[qIdx];
 
   return (
-    <section className="max-w-[780px] mx-auto px-5 sm:px-8 py-12 lg:py-16">
-      {/* Incoming Friend Challenge Banner */}
-      {beatScore !== null && !Number.isNaN(beatScore) && phase !== 'done' && (
-        <div className="mb-6 rounded-xl bg-[#1e3a8a] text-white px-5 py-3.5 flex items-center justify-between gap-3 text-sm">
-          <span>
-            A friend scored <strong>{beatScore}/{questions.length}</strong> on{' '}
-            <span className="font-mono">{challengeDate}</span>. Can you beat them?
-          </span>
-          <Trophy className="w-4 h-4 text-[#daaf4c] shrink-0" />
-        </div>
-      )}
+    <>
+      <RoomSandBanner
+        narrow
+        kicker={`${challengeDate} · Rotating Daily Challenge`}
+        title={meta.title}
+        description="One fresh 60-second challenge every day, rotating Mon–Sun across Object Dominoes, Live Dispatches, Rise & Fall Races, and Near-Misses & Flops."
+        accentClass="text-[#8e6134]"
+        shapes={[
+          {id: 'sundial', label: 'Bronze Sundial'},
+          {id: 'hourglass', label: '60s Hourglass'},
+        ]}
+        rightSlot={
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-[#e5dfd3] font-mono text-sm">
+            <Flame className="w-4 h-4 text-[#b45309]" />
+            <span className="font-semibold text-[#141413]">{record.streak}</span>
+            <span className="text-[#78716c] text-xs">day streak</span>
+          </div>
+        }
+      />
 
-      {/* Header */}
-      <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
-        <div>
-          <p className="font-mono text-xs uppercase tracking-wider text-[#1e3a8a]">
-            {challengeDate} · Rotating Daily Challenge
-          </p>
-          <h1 className="font-serif text-[clamp(2rem,4vw,3rem)] font-medium tracking-[-0.02em] leading-[1.08] text-[#141413] mt-1">
-            {meta.title}
-          </h1>
-        </div>
-        <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-[#e6e3dd] font-mono text-sm">
-          <Flame className="w-4 h-4 text-[#b45309]" />
-          <span className="font-semibold">{record.streak}</span>
-          <span className="text-[#78716c] text-xs">day streak</span>
-        </div>
-      </div>
+      <section className="max-w-[780px] mx-auto px-5 sm:px-8 py-8 lg:py-12">
+        {/* Incoming Friend Challenge Banner */}
+        {beatScore !== null && !Number.isNaN(beatScore) && phase !== 'done' && (
+          <div className="mb-6 rounded-xl bg-[#1e3a8a] text-white px-5 py-3.5 flex items-center justify-between gap-3 text-sm">
+            <span>
+              A friend scored <strong>{beatScore}/{questions.length}</strong> on{' '}
+              <span className="font-mono">{challengeDate}</span>. Can you beat them?
+            </span>
+            <Trophy className="w-4 h-4 text-[#daaf4c] shrink-0" />
+          </div>
+        )}
 
       {phase === 'intro' && (
         <div className="bg-white border border-[#e6e3dd] rounded-2xl p-8 sm:p-10 space-y-6">
@@ -516,6 +520,7 @@ export function DailyChallengePage() {
           </div>
         </div>
       )}
-    </section>
+      </section>
+    </>
   );
 }

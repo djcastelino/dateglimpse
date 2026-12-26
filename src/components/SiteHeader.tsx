@@ -15,11 +15,9 @@ const NAV_ITEMS: {id: RoomId; label: string; href: string}[] = [
 
 export function SiteHeader({
   activeRoom,
-  onOpenBirthday,
   onLogoClick,
 }: {
   activeRoom: RoomId;
-  onOpenBirthday: () => void;
   onLogoClick: () => void;
 }) {
   const [streak, setStreak] = useState<number>(() => loadDailyRecord().streak);
@@ -80,14 +78,6 @@ export function SiteHeader({
             );
           })}
         </nav>
-
-        <button
-          type="button"
-          onClick={onOpenBirthday}
-          className="px-4 py-2 rounded-lg text-sm font-medium bg-[#1e3a8a] text-white hover:bg-[#172e6e] transition-colors cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e3a8a] focus-visible:ring-offset-2"
-        >
-          My Birthday
-        </button>
       </div>
 
       {/* Compact scrollable room bar for mobile */}
