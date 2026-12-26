@@ -9,19 +9,23 @@ declare global {
 let initialized = false;
 
 const DEFAULT_UMAMI_SCRIPT_URL = 'https://stats.192-227-172-231.sslip.io/script.js';
+const DEFAULT_UMAMI_WEBSITE_ID = 'aaffc257-b2d0-4637-960c-0a4ea58b84eb';
 
 /**
- * Loads self-hosted Umami privacy-first analytics when VITE_UMAMI_WEBSITE_ID is configured.
- * Defaults script host to the user's RackNerd Umami instance; leaves zero tracking
- * calls when VITE_UMAMI_WEBSITE_ID is unset.
+ * Loads self-hosted Umami privacy-first analytics on live domains.
+ * Skips localhost/127.0.0.1 so local development never pollutes production stats.
  */
 export function initAnalytics(): void {
   if (initialized || typeof window === 'undefined') return;
   initialized = true;
 
+  const host = window.location.hostname;
+  if (host === 'localhost' || host === '127.0.0.1') return;
+
   const scriptUrl =
     (import.meta.env.VITE_UMAMI_SCRIPT_URL as string | undefined) || DEFAULT_UMAMI_SCRIPT_URL;
-  const websiteId = import.meta.env.VITE_UMAMI_WEBSITE_ID as string | undefined;
+  const websiteId =
+    (import.meta.env.VITE_UMAMI_WEBSITE_ID as string | undefined) || DEFAULT_UMAMI_WEBSITE_ID;
   if (!scriptUrl || !websiteId) return;
 
   const existing = document.querySelector(`script[data-website-id="${websiteId}"]`);
