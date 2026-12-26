@@ -33,6 +33,8 @@
 - [Concrete](https://dateglimpse.com/objects/concrete): Liquid rock that built the Pantheon, skyscrapers, dams, and modern cities.
 - [Refrigerator](https://dateglimpse.com/objects/refrigerator): How bottled winter reshaped groceries, vaccines, and where humans can live.
 - [Barbed Wire](https://dateglimpse.com/objects/barbed-wire): The $2 twisted fence that closed the Wild West and defined World War I.
+- [Sheet Music](https://dateglimpse.com/objects/musical-notation): How five ink lines turned fleeting songs into software anyone could play centuries later.
+- [The Dictionary](https://dateglimpse.com/objects/dictionary): How alphabetized word lists froze spelling, split dialects, and taught computers to read.
 
 ## 2. Live Dispatches (Primary-Source Inbox Replay)
 - [RMS Titanic Marconi Wireless Log (April 14–15, 1912)](https://dateglimpse.com/dispatches/titanic-marconi): Verbatim distress signals tapped across the freezing North Atlantic as radio operators summoned help through the night.
@@ -60,6 +62,9 @@
 - [First Internet Message: 'LO' (October 29, 1969)](https://dateglimpse.com/dispatches/first-arpanet-lo-1969): The world's very first host-to-host internet message tried to spell 'LOGIN'—and crashed right after two letters.
 - [1906 San Francisco Quake Telegram (April 18, 1906)](https://dateglimpse.com/dispatches/san-francisco-1906): Heroic telegraph operators stayed at their keys surrounded by rising flames to tell a stunned world the city was burning.
 - [Scott's Final Antarctic Journal (January 17, 1912)](https://dateglimpse.com/dispatches/scott-antarctic-diary-1912): Heartbreaking final entries from Robert Falcon Scott—who reached the South Pole second and died just 11 miles from rescue food.
+- [Midway 'AF' Water-Shortage Trap (May 20–21, 1942)](https://dateglimpse.com/dispatches/midway-af-cipher-1942): How a fake radio complaint about a broken freshwater pipe tricked Japan into confirming its secret target—Midway Atoll.
+- [Iwo Jima Navajo Code Signal (February 23, 1945)](https://dateglimpse.com/dispatches/navajo-code-talkers-iwo-jima-1945): The unbroken spoken cipher that relayed over 800 battlefield messages during the first 48 hours of Iwo Jima without a single mistake.
+- [The Babington Plot Beer-Barrel Cipher (July 17, 1586)](https://dateglimpse.com/dispatches/babington-mary-cipher-1586): Coded letters smuggled inside hollow beer-keg stoppers—intercepted, decrypted, and sealed with a tiny sketched gallows.
 
 ## 3. Rise & Fall Races (Interactive Historical Data Races)
 - [Largest Cities on Earth](https://dateglimpse.com/races/largest-cities): From Babylon and Rome to Tokyo and Delhi—3,000 years of urban rise and collapse.
@@ -87,6 +92,9 @@
 - [Busiest Container Ports on Earth](https://dateglimpse.com/races/global-trade-ports): How global trade shifted from Europe and New York to East Asia.
 - [Deepest Holes Humans Ever Dug](https://dateglimpse.com/races/deepest-boreholes-mines): How far we've pierced Earth's crust—still barely 0.2% to the center!
 - [Largest Stadiums in History](https://dateglimpse.com/races/largest-stadiums-history): Where humanity gathered—from Roman chariot races to cricket & football.
+- [Longest Tunnels Ever Bored](https://dateglimpse.com/races/longest-tunnels-history): How engineers moved from black-powder picks under the Alps to laser-guided machines 35 miles deep.
+- [Largest Hydroelectric Dams](https://dateglimpse.com/races/largest-dams-hydro-power): Peak generating capacity (GW) of humanity’s biggest river-taming concrete giants.
+- [Marathon Speed Climbers](https://dateglimpse.com/races/fastest-marathon-records): Average cruising pace (km/h) sustained across all 42.195 km by history’s fastest runners.
 
 ## 4. Near-Misses & Flops (Spot the Fatal Flaw Museum)
 - [NASA Mars Climate Orbiter (1999)](https://dateglimpse.com/blunders/mars-climate-orbiter): A $327 million spacecraft vanished because one team wrote pounds instead of newtons.
@@ -114,6 +122,10 @@
 - [Comet Square Window Fatigue (1954)](https://dateglimpse.com/blunders/de-havilland-comet-1954): Why every single commercial airliner window on Earth is rounded today.
 - [London's 'Wobbly' Millennium Bridge (2000)](https://dateglimpse.com/blunders/millennium-bridge-wobble-2000): On opening day, 90,000 normal walkers accidentally synced footsteps and swayed a bridge sideways.
 - [Mariner 1 Missing Overbar ($18M) (1962)](https://dateglimpse.com/blunders/mariner1-hyphen-1962): Called 'the most expensive hyphen in history'—one omitted symbol doomed a Venus probe.
+- [New Coke Formula Swap (1985)](https://dateglimpse.com/blunders/new-coke-1985): A sweeter recipe won 200,000 blind taste tests—then triggered 400,000 angry phone calls.
+- [Decca Rejects The Beatles (1962)](https://dateglimpse.com/blunders/decca-rejects-beatles-1962): Record executives passed on four kids from Liverpool because "guitar groups are on the way out."
+- [Excite Passes on Google ($750K) (1999)](https://dateglimpse.com/blunders/excite-rejects-google-1999): A giant web portal refused to buy Google for $750,000—because its search worked too fast.
+- [BlackBerry Dismisses the iPhone (2007)](https://dateglimpse.com/blunders/blackberry-ignores-iphone-2007): The smartphone king owned half the U.S. market—then laughed off a phone with no keyboard.
 
 ## About
 - Cost: 100% free, zero ads, zero logins, zero trackers (privacy-first analytics only).

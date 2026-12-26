@@ -1563,5 +1563,200 @@
         "align": "system"
       }
     ]
+  },
+  {
+    "slug": "midway-af-cipher-1942",
+    "title": "Midway 'AF' Water-Shortage Trap",
+    "dateKey": "05-21",
+    "displayDate": "May 20–21, 1942",
+    "year": 1942,
+    "channelType": "cipher",
+    "channelLabel": "Station HYPO · JN-25 Intercept",
+    "summary": "How a fake radio complaint about a broken freshwater pipe tricked Japan into confirming its secret target—Midway Atoll.",
+    "sourceCredit": "U.S. Naval History and Heritage Command (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Midway#Code-breaking",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "mw-1",
+        "timestamp": "MAY 19 · 08:15 HST",
+        "sender": "Station HYPO (Pearl Harbor)",
+        "role": "U.S. Navy Cryptanalyst",
+        "text": "Intercepted JN-25 message orders Imperial fleet strike on objective code \"AF\". Washington insists AF is Oahu or Aleutians. We suspect Midway.",
+        "hiddenContext": "Admiral Nimitz needed hard proof before committing his last three aircraft carriers to an ambush.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "mw-2",
+        "timestamp": "MAY 20 · 11:00 HST",
+        "sender": "Commander Joseph Rochefort",
+        "role": "Lead Codebreaker",
+        "text": "Order Midway via secure undersea cable to broadcast in plain uncoded English: their saltwater evaporator broke down and fresh water is critically low.",
+        "hiddenContext": "Because the fake distress message traveled by undersea cable first, Japanese listeners could never spot the setup.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "mw-3",
+        "timestamp": "MAY 20 · 14:42 HST",
+        "sender": "Midway Garrison Radio",
+        "role": "Plaintext Decoy Broadcast",
+        "text": "URGENT — Distillation plant damaged. Reserve freshwater down to two weeks supply. Request immediate replenishment tanker.",
+        "hiddenContext": "Midway actually had plenty of working condensers—the transmission was pure bait.",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "mw-4",
+        "timestamp": "MAY 21 · 09:20 HST",
+        "sender": "IJN Intelligence (Wake Island)",
+        "role": "Decrypted JN-25 Intercept",
+        "text": "AF is short of fresh water. Attack force should plan additional desalination provisions after occupation.",
+        "hiddenContext": "Within 24 hours, the Japanese message repeated the exact fake water shortage—confirming AF equaled Midway beyond doubt.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "mw-5",
+        "timestamp": "MAY 21 · 10:05 HST",
+        "sender": "Admiral Chester Nimitz",
+        "role": "CINCPAC Command",
+        "text": "Confirmation logged. Dispatching Task Force 16 and Task Force 17 northeast of Midway immediately.",
+        "hiddenContext": "Two weeks later, the resulting Battle of Midway sank four Japanese fleet carriers and turned the Pacific War.",
+        "isKeyMoment": false,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "navajo-code-talkers-iwo-jima-1945",
+    "title": "Iwo Jima Navajo Code Signal",
+    "dateKey": "02-23",
+    "displayDate": "February 23, 1945",
+    "year": 1945,
+    "channelType": "cipher",
+    "channelLabel": "USMC Radio · Navajo Code",
+    "summary": "The unbroken spoken cipher that relayed over 800 battlefield messages during the first 48 hours of Iwo Jima without a single mistake.",
+    "sourceCredit": "U.S. Marine Corps Archives / CIA Historical Collections",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Code_talker#Navajo_code_talkers",
+    "accentColor": "#9a3412",
+    "messages": [
+      {
+        "id": "nv-1",
+        "timestamp": "FEB 19 · 09:04 JST",
+        "sender": "5th Marine Division Radio",
+        "role": "Landing Beach Net",
+        "text": "Switch primary artillery and air-support nets to Navajo code talkers. Standard voice circuits heavily jammed and monitored.",
+        "hiddenContext": "Japanese forces spoke fluent English and routinely broke conventional battlefield cipher machines in minutes.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "nv-2",
+        "timestamp": "FEB 19 · 11:30 JST",
+        "sender": "Code Talker Relay",
+        "role": "USMC Signal Pair",
+        "text": "Spoken cipher sample — \"Be-la-sana\" (apple/A), \"Moasi\" (cat/C), \"Gini\" (chicken hawk/dive bomber) transmitted at full speech speed.",
+        "hiddenContext": "Instead of slow encryption wheels, code talkers translated double-encoded Navajo vocabulary into English in under 20 seconds.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "nv-3",
+        "timestamp": "FEB 21 · 23:45 JST",
+        "sender": "Major Howard Connor",
+        "role": "5th Division Signal Officer",
+        "text": "Six Navajo Marines working nonstop around the clock. Over 800 messages passed since D-Day—zero transmission errors recorded.",
+        "hiddenContext": "Connor later credited the code talkers as the sole reason the Marines took Iwo Jima.",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "nv-4",
+        "timestamp": "FEB 23 · 10:32 JST",
+        "sender": "Mount Suribachi Summit",
+        "role": "Coded Voice Dispatch",
+        "text": "D-ye-shii-di-ti (Mount Suribachi) — \"sheep-uncle-ram-ice-bear-ant-cat-horse-itch\" — summit secured, colors flying.",
+        "hiddenContext": "The code spelled out \"Suribachi\" using Navajo words whose English translations began with each letter.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "nv-5",
+        "timestamp": "1968 · ARCHIVE LOG",
+        "sender": "U.S. Department of Defense",
+        "role": "Declassification Notice",
+        "text": "Navajo battlefield cipher formally declassified after 23 years of silence. Code status: NEVER BROKEN.",
+        "hiddenContext": "Because it remained a vital strategic asset during the Cold War, code talkers could not even tell their families until 1968.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "babington-mary-cipher-1586",
+    "title": "The Babington Plot Beer-Barrel Cipher",
+    "dateKey": "07-17",
+    "displayDate": "July 17, 1586",
+    "year": 1586,
+    "channelType": "cipher",
+    "channelLabel": "Walsingham Cipher · Seal",
+    "summary": "Coded letters smuggled inside hollow beer-keg stoppers—intercepted, decrypted, and sealed with a tiny sketched gallows.",
+    "sourceCredit": "The National Archives (UK) / State Papers (Public Domain)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Babington_Plot",
+    "accentColor": "#8e6134",
+    "messages": [
+      {
+        "id": "bb-1",
+        "timestamp": "JUL 6, 1586",
+        "sender": "Anthony Babington",
+        "role": "Conspirator (Encoded Letter)",
+        "text": "Cipher text delivered via brewer’s beer cask outlines rescue of Mary, Queen of Scots—and asks her consent for \"the dispatch of the usurper.\"",
+        "hiddenContext": "Unknown to Babington, the brewer Gilbert Gifford was a double agent delivering every barrel straight to Queen Elizabeth’s spymaster.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "bb-2",
+        "timestamp": "JUL 10, 1586",
+        "sender": "Thomas Phelippes",
+        "role": "Walsingham’s Chief Cryptanalyst",
+        "text": "Breaking substitution alphabet of 23 symbols and 36 word-signs using letter frequency. Copying clear text before resealing the wax.",
+        "hiddenContext": "Elizabethan cipher-breaking used early frequency analysis—counting which symbol appeared most often to locate the letter \"E\".",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "bb-3",
+        "timestamp": "JUL 17, 1586",
+        "sender": "Mary, Queen of Scots",
+        "role": "Coded Reply (Chartley Castle)",
+        "text": "\"Set the six gentlemen to work... when all is ready, provide horses and fleet to carry me hence.\"",
+        "hiddenContext": "By explicitly approving the plotters’ plan inside her coded reply, Mary provided the written treason evidence Walsingham needed.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "bb-4",
+        "timestamp": "JUL 19, 1586",
+        "sender": "Thomas Phelippes",
+        "role": "Decrypted Copy Margin",
+        "text": "Plaintext forwarded to Sir Francis Walsingham. Phelippes draws a tiny ink gallows across the back of the sealed packet.",
+        "hiddenContext": "That surviving hand-drawn gallows mark can still be seen today in the UK National Archives.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "bb-5",
+        "timestamp": "AUG 1586",
+        "sender": "Sir Francis Walsingham",
+        "role": "Principal Secretary",
+        "text": "Babington and co-conspirators apprehended. Decoded correspondence placed before Parliament as Exhibit A.",
+        "hiddenContext": "The broken cipher led directly to Mary’s execution in February 1587 and triggered Spain’s decision to launch the 1588 Armada.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
   }
 ]

@@ -1415,5 +1415,119 @@
         "impactTag": "Military Tech"
       }
     ]
+  },
+  {
+    "slug": "musical-notation",
+    "name": "Sheet Music",
+    "icon": "music",
+    "theme": "Culture & Ideas",
+    "era": "1025 – Present",
+    "accentColor": "#7c3aed",
+    "tagline": "How five ink lines turned fleeting songs into software anyone could play centuries later.",
+    "summary": "Before musical notation, melodies died with the singer who remembered them. Drawing pitch on ruled lines let music travel across oceans, survive empires, and eventually power digital production.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1025,
+        "dateKey": "05-17",
+        "displayDate": "May 17, 1025",
+        "headline": "Guido of Arezzo invents the four-line musical staff",
+        "detail": "Italian monk Guido replaces vague memory cues with horizontal lines and \"ut-re-mi\" syllables so choirboys can sight-read unfamiliar chants.",
+        "impactTag": "Readable Sound"
+      },
+      {
+        "step": 2,
+        "year": 1501,
+        "dateKey": "05-15",
+        "displayDate": "May 15, 1501",
+        "headline": "Ottaviano Petrucci prints movable-type music in Venice",
+        "detail": "His collection Harmonice Musices Odhecaton applies Gutenberg-style printing to polyphonic songbooks, spreading melodies across Europe overnight.",
+        "impactTag": "Mass Publishing"
+      },
+      {
+        "step": 3,
+        "year": 1722,
+        "dateKey": "03-21",
+        "displayDate": "March 21, 1722",
+        "headline": "Bach and Beethoven standardize complex orchestral scores",
+        "detail": "Printed scores let dozens of strangers in London or Vienna perform the exact same symphony without ever meeting the composer.",
+        "impactTag": "Global Repertoire"
+      },
+      {
+        "step": 4,
+        "year": 1886,
+        "dateKey": "09-09",
+        "displayDate": "September 9, 1886",
+        "headline": "Copyright treaties turn sheet music into a global hit industry",
+        "detail": "The Berne Convention protects printed songs internationally, fueling Tin Pan Alley parlor pianos and the birth of the modern music business.",
+        "impactTag": "Hit Industry"
+      },
+      {
+        "step": 5,
+        "year": 1983,
+        "dateKey": "08-05",
+        "displayDate": "August 5, 1983",
+        "headline": "MIDI transforms the staff into digital piano-roll code",
+        "detail": "Synthesizer makers agree on one universal protocol encoding pitch and timing—bringing Guido’s thousand-year grid straight into every laptop studio.",
+        "impactTag": "Digital Music"
+      }
+    ]
+  },
+  {
+    "slug": "dictionary",
+    "name": "The Dictionary",
+    "icon": "book",
+    "theme": "Culture & Ideas",
+    "era": "1604 – Present",
+    "accentColor": "#1e3a8a",
+    "tagline": "How alphabetized word lists froze spelling, split dialects, and taught computers to read.",
+    "summary": "Early English writers spelled the same word five ways on one page. Organizing language from A to Z standardized law, science, education, and eventually modern search engines.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1604,
+        "dateKey": "04-15",
+        "displayDate": "April 15, 1604",
+        "headline": "Robert Cawdrey publishes A Table Alphabeticall",
+        "detail": "With just 2,543 \"hard words\" in London, a retired schoolmaster creates the first monolingual English dictionary meant for everyday readers.",
+        "impactTag": "First Lexicon"
+      },
+      {
+        "step": 2,
+        "year": 1755,
+        "dateKey": "04-15",
+        "displayDate": "April 15, 1755",
+        "headline": "Samuel Johnson completes his landmark London dictionary",
+        "detail": "Working largely alone in an attic for nine years, Johnson anchors 42,773 definitions with real literary quotes from Shakespeare to Milton.",
+        "impactTag": "Fixed Spelling"
+      },
+      {
+        "step": 3,
+        "year": 1828,
+        "dateKey": "04-14",
+        "displayDate": "April 14, 1828",
+        "headline": "Noah Webster reshapes American English",
+        "detail": "Dropping silent letters (\"colour\" to \"color\", \"centre\" to \"center\") gives a young nation its own distinct written identity in classrooms nationwide.",
+        "impactTag": "Dialect Split"
+      },
+      {
+        "step": 4,
+        "year": 1884,
+        "dateKey": "02-01",
+        "displayDate": "February 1, 1884",
+        "headline": "Oxford crowdsources millions of paper slips for the OED",
+        "detail": "Volunteer readers worldwide mail in quotation slips tracking every word’s birth date—creating the world’s earliest giant collaborative knowledge project.",
+        "impactTag": "Crowdsourcing"
+      },
+      {
+        "step": 5,
+        "year": 1971,
+        "dateKey": "11-04",
+        "displayDate": "November 4, 1971",
+        "headline": "Digital word lists power spellcheck, search, and language AI",
+        "detail": "Early Unix spellcheckers and lexical databases like WordNet turn paper dictionaries into structured machine-readable vocabulary powering modern software.",
+        "impactTag": "Search & AI"
+      }
+    ]
   }
 ]

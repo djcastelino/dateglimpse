@@ -237,6 +237,28 @@ function ObjectShelfIcon({icon, color, name}: {icon: string; color: string; name
           <path d="M24 28 L32 52 M32 28 L24 52 M48 28 L56 52 M56 28 L48 52" stroke="#141413" strokeWidth="2.2" strokeLinecap="round" />
         </svg>
       );
+    case 'music':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <line x1="14" y1="26" x2="66" y2="26" stroke="#d6d3cd" strokeWidth="1.6" />
+          <line x1="14" y1="36" x2="66" y2="36" stroke="#d6d3cd" strokeWidth="1.6" />
+          <line x1="14" y1="46" x2="66" y2="46" stroke="#d6d3cd" strokeWidth="1.6" />
+          <line x1="14" y1="56" x2="66" y2="56" stroke="#d6d3cd" strokeWidth="1.6" />
+          <path d="M32 50 V22 L54 16 V44" fill="none" stroke={color} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+          <ellipse cx="26" cy="51" rx="7" ry="5" transform="rotate(-18 26 51)" fill={color} />
+          <ellipse cx="48" cy="45" rx="7" ry="5" transform="rotate(-18 48 45)" fill="#daaf4c" stroke={color} strokeWidth="2" />
+        </svg>
+      );
+    case 'book':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M16 18 C16 14 20 12 24 12 H60 V62 H24 C20 62 16 64 16 66 Z" fill={color} opacity="0.16" stroke={color} strokeWidth="2.5" strokeLinejoin="round" />
+          <path d="M16 62 C16 58 20 56 24 56 H60 V66 H24 C20 66 16 64 16 62 Z" fill="#ffffff" stroke={color} strokeWidth="2.2" />
+          <line x1="28" y1="24" x2="50" y2="24" stroke="#daaf4c" strokeWidth="2.6" strokeLinecap="round" />
+          <line x1="28" y1="34" x2="48" y2="34" stroke="#141413" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="28" y1="43" x2="44" y2="43" stroke="#141413" strokeWidth="2.2" strokeLinecap="round" />
+        </svg>
+      );
     default:
       return (
         <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
@@ -353,7 +375,7 @@ export function ObjectsPage({slug}: {slug: string | null}) {
             <div className="mt-5 pt-4 border-t border-[#efece6] flex items-center justify-between text-xs font-medium text-[#141413]">
               <span className="font-mono text-[#78716c]">{inferObjectTheme(obj)}</span>
               <span className="inline-flex items-center gap-1 text-[#1e3a8a]">
-                Tip chain
+                See 5-step story
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
               </span>
             </div>
@@ -414,6 +436,12 @@ function ObjectChainView({story}: {story: ObjectDominoStory}) {
     setRevealedCount(1);
   };
 
+  const handleShowAll = () => {
+    clearTimers();
+    setIsCascading(false);
+    setRevealedCount(story.dominoes.length);
+  };
+
   const handleSelectStep = (stepNum: number) => {
     clearTimers();
     setIsCascading(false);
@@ -445,6 +473,9 @@ function ObjectChainView({story}: {story: ObjectDominoStory}) {
               {story.name}
             </h1>
             <p className="text-[15px] leading-relaxed text-[#57534e]">{story.summary}</p>
+            <p className="text-xs text-[#78716c]">
+              Watch how {story.name} set off 5 chain-reaction events in history — or tap any step below.
+            </p>
           </div>
         </div>
 
@@ -456,8 +487,21 @@ function ObjectChainView({story}: {story: ObjectDominoStory}) {
             className="h-11 px-5 rounded-lg bg-[#1e3a8a] text-white text-sm font-medium hover:bg-[#172e6e] disabled:opacity-70 transition-colors inline-flex items-center gap-2 cursor-pointer whitespace-nowrap"
           >
             <Play className="w-4 h-4" />
-            {isCascading ? 'Tipping dominoes…' : 'Trigger Domino Chain'}
+            {isCascading
+              ? 'Playing 5-step chain…'
+              : revealedCount >= story.dominoes.length
+                ? 'Replay 5-Step Chain'
+                : 'Play 5-Step Chain'}
           </button>
+          {revealedCount < story.dominoes.length && (
+            <button
+              type="button"
+              onClick={handleShowAll}
+              className="h-11 px-4 rounded-lg border border-[#d6d3cd] bg-white text-sm font-medium text-[#292524] hover:border-[#8e6134] hover:text-[#141413] transition-colors cursor-pointer whitespace-nowrap"
+            >
+              Show all {story.dominoes.length}
+            </button>
+          )}
           <button
             type="button"
             onClick={handleReset}
@@ -475,6 +519,12 @@ function ObjectChainView({story}: {story: ObjectDominoStory}) {
             {sfxOn ? <Volume2 className="w-4 h-4" /> : <VolumeX className="w-4 h-4 text-[#a8a29e]" />}
           </button>
         </div>
+      </div>
+
+      <div className="flex items-center justify-between gap-2 mb-3">
+        <p className="font-mono text-xs text-[#78716c]">
+          <strong className="text-[#141413]">{revealedCount}</strong> of {story.dominoes.length} steps revealed
+        </p>
       </div>
 
       <div className="flex items-center gap-2 mb-8 overflow-x-auto no-scrollbar pb-1">
@@ -546,7 +596,7 @@ function ObjectChainView({story}: {story: ObjectDominoStory}) {
                   {!isRevealed && (
                     <span className="text-xs font-medium text-[#1e3a8a] inline-flex items-center gap-1">
                       <Sparkles className="w-3.5 h-3.5" />
-                      Tap to tip domino
+                      Tap to reveal step {step.step}
                     </span>
                   )}
                 </div>

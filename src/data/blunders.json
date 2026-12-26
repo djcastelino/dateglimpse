@@ -1394,5 +1394,229 @@
         "feedback": "Nailed it! Transcribing raw velocity instead of averaged velocity fed wild corrections straight into the rocket fins."
       }
     ]
+  },
+  {
+    "slug": "new-coke-1985",
+    "title": "New Coke Formula Swap",
+    "dateKey": "04-23",
+    "displayDate": "April 23, 1985",
+    "year": 1985,
+    "category": "Strategy",
+    "tagline": "A sweeter recipe won 200,000 blind taste tests—then triggered 400,000 angry phone calls.",
+    "disasterScore": 76,
+    "disasterLabel": "79-Day Backlash",
+    "diagramType": "storefront",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$30M wasted syrup & PR",
+    "fatalFlawSummary": "Coca-Cola tested single blind sips in malls—never asking how fiercely customers loved the original 99-year-old identity.",
+    "whatHappened": "Within weeks, furious fans hoarded old cans and formed protest clubs. Seventy-nine days later, Coca-Cola rushed \"Classic\" back to shelves.",
+    "whatAlmostHappened": "Launching New Coke alongside the original (instead of discontinuing Classic) would have avoided the revolt while capturing sweeter-sip fans.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/New_Coke",
+    "hotspots": [
+      {
+        "id": "nc-1",
+        "x": 148,
+        "y": 192,
+        "r": 26,
+        "label": "200,000 Blind Sip Tests",
+        "isFatalFlaw": false,
+        "feedback": "The sip tests actually ran accurately—sweeter drinks beat dry ones in a single tiny sip."
+      },
+      {
+        "id": "nc-2",
+        "x": 307,
+        "y": 175,
+        "r": 26,
+        "label": "Can Packaging Refresh",
+        "isFatalFlaw": false,
+        "feedback": "Design wasn’t the issue—shoppers noticed the flavor missing inside."
+      },
+      {
+        "id": "nc-3",
+        "x": 462,
+        "y": 192,
+        "r": 30,
+        "label": "Killing Original Formula",
+        "isFatalFlaw": true,
+        "feedback": "Direct hit! Executives assumed taste alone mattered, erasing a beloved 99-year-old ritual and replacing it outright."
+      },
+      {
+        "id": "nc-4",
+        "x": 307,
+        "y": 260,
+        "r": 24,
+        "label": "Pepsi Challenge Panic",
+        "isFatalFlaw": false,
+        "feedback": "Pepsi’s ads created pressure, though Coke still led overall supermarket share."
+      }
+    ]
+  },
+  {
+    "slug": "decca-rejects-beatles-1962",
+    "title": "Decca Rejects The Beatles",
+    "dateKey": "01-01",
+    "displayDate": "January 1, 1962",
+    "year": 1962,
+    "category": "Strategy",
+    "tagline": "Record executives passed on four kids from Liverpool because \"guitar groups are on the way out.\"",
+    "disasterScore": 84,
+    "disasterLabel": "Music Industry Miss",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "600M+ records missed",
+    "fatalFlawSummary": "Decca’s head of A&R judged the band on a nervous 15-song cover audition—and dismissed guitar rock itself as a dying fad.",
+    "whatHappened": "Decca signed a local London group instead. Six months later, rival label Parlophone signed The Beatles, launching Beatlemania globally.",
+    "whatAlmostHappened": "A second audition focusing on Lennon-McCartney originals would have made Decca the richest record label of the 20th century.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Beatles_audition_for_Decca_Records",
+    "hotspots": [
+      {
+        "id": "dc-1",
+        "x": 148,
+        "y": 192,
+        "r": 26,
+        "label": "15-Song Tape Session",
+        "isFatalFlaw": false,
+        "feedback": "The tape wasn’t flawless, though George Martin heard their raw energy right away."
+      },
+      {
+        "id": "dc-2",
+        "x": 307,
+        "y": 175,
+        "r": 26,
+        "label": "New Year’s Eve Travel",
+        "isFatalFlaw": false,
+        "feedback": "A snowy 10-hour drive tired the band out, but it didn’t decide the verdict."
+      },
+      {
+        "id": "dc-3",
+        "x": 462,
+        "y": 192,
+        "r": 30,
+        "label": "Executive Verdict Node",
+        "isFatalFlaw": true,
+        "feedback": "Fatal flaw! Dick Rowe wrote \"guitar groups are on the way out\" and signed Brian Poole and the Tremeloes instead."
+      },
+      {
+        "id": "dc-4",
+        "x": 240,
+        "y": 125,
+        "r": 24,
+        "label": "Cover Song Heavy Setlist",
+        "isFatalFlaw": false,
+        "feedback": "Manager Brian Epstein picked safe standards, hiding the band’s strongest songwriting."
+      }
+    ]
+  },
+  {
+    "slug": "excite-rejects-google-1999",
+    "title": "Excite Passes on Google ($750K)",
+    "dateKey": "03-15",
+    "displayDate": "March 1999",
+    "year": 1999,
+    "category": "Strategy",
+    "tagline": "A giant web portal refused to buy Google for $750,000—because its search worked too fast.",
+    "disasterScore": 95,
+    "disasterLabel": "Trillion-Dollar Miss",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$2T+ future value lost",
+    "fatalFlawSummary": "Excite made money by trapping visitors inside its sticky portal longer—so faster search felt like a threat to ad impressions.",
+    "whatHappened": "Larry Page and Sergey Brin dropped their asking price from $1M to $750K. Excite still said no, then collapsed in bankruptcy two years later.",
+    "whatAlmostHappened": "Acquiring PageRank for less than a single Silicon Valley starter home would have made Excite the backbone of the modern internet.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Excite#Attempted_acquisition_of_Google",
+    "hotspots": [
+      {
+        "id": "ex-1",
+        "x": 148,
+        "y": 192,
+        "r": 26,
+        "label": "PageRank Algorithm Core",
+        "isFatalFlaw": false,
+        "feedback": "In a live demo, Google actually crushed Excite’s own search engine instantly."
+      },
+      {
+        "id": "ex-2",
+        "x": 307,
+        "y": 175,
+        "r": 26,
+        "label": "Price Drop to $750K",
+        "isFatalFlaw": false,
+        "feedback": "Cash wasn’t blocking the deal—Excite had just merged with @Home for $6.7 billion."
+      },
+      {
+        "id": "ex-3",
+        "x": 462,
+        "y": 192,
+        "r": 30,
+        "label": "Sticky Portal Metric",
+        "isFatalFlaw": true,
+        "feedback": "Direct hit! CEO George Bell feared better search would send users off Excite’s portal too fast, hurting pageview ad sales."
+      },
+      {
+        "id": "ex-4",
+        "x": 307,
+        "y": 262,
+        "r": 24,
+        "label": "VC Investor Push",
+        "isFatalFlaw": false,
+        "feedback": "Investor Vinod Khosla actively pushed Excite to buy Google and brokered the discount."
+      }
+    ]
+  },
+  {
+    "slug": "blackberry-ignores-iphone-2007",
+    "title": "BlackBerry Dismisses the iPhone",
+    "dateKey": "01-09",
+    "displayDate": "January 9, 2007",
+    "year": 2007,
+    "category": "Strategy",
+    "tagline": "The smartphone king owned half the U.S. market—then laughed off a phone with no keyboard.",
+    "disasterScore": 89,
+    "disasterLabel": "Market Collapse",
+    "diagramType": "camera",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "85% market share erased",
+    "fatalFlawSummary": "BlackBerry assumed corporate buyers only wanted battery life, tiny plastic keys, and compressed email—missing the mobile app computer revolution.",
+    "whatHappened": "When Apple unveiled the multi-touch iPhone, RIM’s co-CEOs declared it \"not a threat.\" Within five years, BlackBerry’s stock plunged over 90%.",
+    "whatAlmostHappened": "Opening BBM cross-platform early and shipping a modern touch OS in 2008 could have kept BlackBerry in the global top three.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/BlackBerry#Decline",
+    "hotspots": [
+      {
+        "id": "bbm-1",
+        "x": 148,
+        "y": 192,
+        "r": 26,
+        "label": "Secure Email Servers",
+        "isFatalFlaw": false,
+        "feedback": "Enterprise security was BlackBerry’s genuine moat—not the reason it lost consumers."
+      },
+      {
+        "id": "bbm-2",
+        "x": 307,
+        "y": 175,
+        "r": 26,
+        "label": "Physical QWERTY Keyboard",
+        "isFatalFlaw": false,
+        "feedback": "Executives loved tactile keys, though full-screen glass won everyone else for video and apps."
+      },
+      {
+        "id": "bbm-3",
+        "x": 462,
+        "y": 192,
+        "r": 30,
+        "label": "Battery & Toy Assumption",
+        "isFatalFlaw": true,
+        "feedback": "Fatal flaw! Leadership dismissed full-screen web/app phones as battery-hungry consumer toys until Android and iOS took over completely."
+      },
+      {
+        "id": "bbm-4",
+        "x": 220,
+        "y": 260,
+        "r": 24,
+        "label": "Carrier Bandwidth Concern",
+        "isFatalFlaw": false,
+        "feedback": "Carriers worried about data traffic, yet 3G/4G networks scaled far faster than RIM predicted."
+      }
+    ]
   }
 ]

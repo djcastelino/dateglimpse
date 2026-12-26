@@ -8,15 +8,19 @@ declare global {
 
 let initialized = false;
 
+const DEFAULT_UMAMI_SCRIPT_URL = 'https://stats.192-227-172-231.sslip.io/script.js';
+
 /**
- * Loads Umami privacy-first analytics only when both env vars are configured.
- * Leaves zero tracking scripts or network calls when unset.
+ * Loads self-hosted Umami privacy-first analytics when VITE_UMAMI_WEBSITE_ID is configured.
+ * Defaults script host to the user's RackNerd Umami instance; leaves zero tracking
+ * calls when VITE_UMAMI_WEBSITE_ID is unset.
  */
 export function initAnalytics(): void {
   if (initialized || typeof window === 'undefined') return;
   initialized = true;
 
-  const scriptUrl = import.meta.env.VITE_UMAMI_SCRIPT_URL as string | undefined;
+  const scriptUrl =
+    (import.meta.env.VITE_UMAMI_SCRIPT_URL as string | undefined) || DEFAULT_UMAMI_SCRIPT_URL;
   const websiteId = import.meta.env.VITE_UMAMI_WEBSITE_ID as string | undefined;
   if (!scriptUrl || !websiteId) return;
 

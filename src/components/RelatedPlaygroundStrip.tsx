@@ -1,5 +1,5 @@
 import {AlertTriangle, ArrowRight, BarChart3, Layers, Radio, Sparkles} from 'lucide-react';
-import {BLUNDERS, DISPATCHES, getCrossLinksForDate, OBJECTS, RACES} from '../data/crosslinks';
+import {BLUNDERS, DISPATCHES, getRelatedRoomsForDate, OBJECTS, RACES} from '../data/crosslinks';
 import {navigate} from '../utils/router';
 import {SandRevealCard} from './SandRevealCard';
 
@@ -10,8 +10,7 @@ export function RelatedPlaygroundStrip({
   dateKey: string;
   readableDate: string;
 }) {
-  const links = getCrossLinksForDate(dateKey);
-  if (links.length === 0) return null;
+  const {items: links, hasDirectMatch} = getRelatedRoomsForDate(dateKey);
 
   return (
     <section className="max-w-[1200px] mx-auto px-5 sm:px-8 pb-12">
@@ -19,7 +18,9 @@ export function RelatedPlaygroundStrip({
         <div className="flex items-center justify-between gap-2">
           <p className="font-mono text-xs uppercase tracking-wider text-[#1e3a8a] inline-flex items-center gap-1.5">
             <Sparkles className="w-3.5 h-3.5" />
-            Interactive Rooms Linked to {readableDate}
+            {hasDirectMatch
+              ? `Interactive Rooms Linked to ${readableDate}`
+              : `Explore Interactive Rooms Paired with ${readableDate}`}
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">

@@ -187,6 +187,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://dateglimpse.com/objects/musical-notation</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dateglimpse.com/objects/dictionary</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://dateglimpse.com/dispatches/titanic-marconi</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -332,6 +344,24 @@
   </url>
   <url>
     <loc>https://dateglimpse.com/dispatches/scott-antarctic-diary-1912</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dateglimpse.com/dispatches/midway-af-cipher-1942</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dateglimpse.com/dispatches/navajo-code-talkers-iwo-jima-1945</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dateglimpse.com/dispatches/babington-mary-cipher-1586</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -487,6 +517,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://dateglimpse.com/races/longest-tunnels-history</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dateglimpse.com/races/largest-dams-hydro-power</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dateglimpse.com/races/fastest-marathon-records</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://dateglimpse.com/blunders/mars-climate-orbiter</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -632,6 +680,30 @@
   </url>
   <url>
     <loc>https://dateglimpse.com/blunders/mariner1-hyphen-1962</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dateglimpse.com/blunders/new-coke-1985</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dateglimpse.com/blunders/decca-rejects-beatles-1962</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dateglimpse.com/blunders/excite-rejects-google-1999</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dateglimpse.com/blunders/blackberry-ignores-iphone-2007</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
