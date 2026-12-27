@@ -9,12 +9,16 @@ import {
   RotateCcw,
   Search,
 } from 'lucide-react';
-import {RACES} from '../data/crosslinks';
+import racesData from '../data/races.json';
 import {HistoricalRace, RaceEntry} from '../types/playground';
 import {navigate} from '../utils/router';
+import {dateKeyToPath} from '../utils/dateSlugs';
+import {SITE, syncPageSeo} from '../utils/seo';
 import {formatReadableDate, parseDateKey} from '../data/clips';
 import {trackEvent} from '../utils/analytics';
 import {RoomSandBanner} from '../components/RoomSandBanner';
+
+const RACES = racesData as HistoricalRace[];
 
 function formatYear(year: number): string {
   const y = Math.round(year);
@@ -177,7 +181,12 @@ function RacePlayerView({race}: {race: HistoricalRace}) {
     setProgress(0);
     setIsPlaying(false);
     setSelectedBar(null);
-  }, [race.slug]);
+    syncPageSeo({
+      title: `${race.title} (${formatYear(race.startYear)}–${formatYear(race.endYear)}) Interactive Chart | DateGlimpse`,
+      description: `${race.subtitle} Scrub the interactive 60fps chart and tap any bar to see why it surged or collapsed.`,
+      canonical: `${SITE}/races/${race.slug}`,
+    });
+  }, [race.slug, race.title, race.startYear, race.endYear, race.subtitle]);
 
   useEffect(() => {
     if (!isPlaying) {
@@ -475,7 +484,7 @@ function RacePlayerView({race}: {race: HistoricalRace}) {
               <button
                 key={dk}
                 type="button"
-                onClick={() => navigate(`/?date=${dk}`)}
+                onClick={() => navigate(dateKeyToPath(dk))}
                 className="px-2.5 py-1 rounded-md border border-[#d6d3cd] bg-white text-[#1e3a8a] hover:border-[#1e3a8a] cursor-pointer"
               >
                 {label}

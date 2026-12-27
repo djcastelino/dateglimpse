@@ -1,4 +1,4 @@
-import {useEffect, useMemo, useState} from 'react';
+import {lazy, Suspense, useEffect, useMemo, useState} from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -45,12 +45,24 @@ import {CalendarGrid} from './components/CalendarGrid';
 import {SiteHeader} from './components/SiteHeader';
 import {PlaygroundHubSection, RelatedPlaygroundStrip} from './components/RelatedPlaygroundStrip';
 import {SandsOfTimeStage} from './components/SandsOfTimeStage';
-import {ObjectsPage} from './pages/ObjectsPage';
-import {DispatchesPage} from './pages/DispatchesPage';
-import {RacesPage} from './pages/RacesPage';
-import {BlundersPage} from './pages/BlundersPage';
-import {DailyChallengePage} from './pages/DailyChallengePage';
 import {navigate, useRoute} from './utils/router';
+import {dateKeyToPath} from './utils/dateSlugs';
+
+const ObjectsPage = lazy(() =>
+  import('./pages/ObjectsPage').then((m) => ({default: m.ObjectsPage}))
+);
+const DispatchesPage = lazy(() =>
+  import('./pages/DispatchesPage').then((m) => ({default: m.DispatchesPage}))
+);
+const RacesPage = lazy(() =>
+  import('./pages/RacesPage').then((m) => ({default: m.RacesPage}))
+);
+const BlundersPage = lazy(() =>
+  import('./pages/BlundersPage').then((m) => ({default: m.BlundersPage}))
+);
+const DailyChallengePage = lazy(() =>
+  import('./pages/DailyChallengePage').then((m) => ({default: m.DailyChallengePage}))
+);
 
 const BIRTHDAY_STORAGE_KEY = 'dateglimpse.birthday.v1';
 const SAVED_DATES_STORAGE_KEY = 'dateglimpse.savedDates.v1';
@@ -87,21 +99,33 @@ export default function App() {
   const route = useRoute();
 
   const [unlockedShareKey, setUnlockedShareKey] = useState<string | null>(() => {
+    if (route.room === 'today' && route.slug && parseDateKey(route.slug)) {
+      return route.slug;
+    }
     const params = new URLSearchParams(window.location.search);
     const paramDate = params.get('date');
     return paramDate && parseDateKey(paramDate) ? paramDate : null;
   });
 
   const [selectedDateKey, setSelectedDateKey] = useState<string>(() => {
+    if (route.room === 'today' && route.slug && parseDateKey(route.slug)) {
+      return route.slug;
+    }
     const params = new URLSearchParams(window.location.search);
     const paramDate = params.get('date');
     if (paramDate && parseDateKey(paramDate)) return paramDate;
     return TODAY_KEY;
   });
 
-  // Sync ?date=MM-DD when navigating back from interactive rooms to Today
+  // Sync /on-this-day/[month-day] or ?date=MM-DD when navigating back from interactive rooms to Today
   useEffect(() => {
     if (route.room !== 'today') return;
+    if (route.slug && parseDateKey(route.slug)) {
+      setUnlockedShareKey(route.slug);
+      setSelectedDateKey(route.slug);
+      setActiveLens('All');
+      return;
+    }
     const params = new URLSearchParams(route.search);
     const paramDate = params.get('date');
     if (paramDate && parseDateKey(paramDate)) {
@@ -109,7 +133,7 @@ export default function App() {
       setSelectedDateKey(paramDate);
       setActiveLens('All');
     }
-  }, [route.room, route.search]);
+  }, [route.room, route.slug, route.search]);
 
   const [birthday, setBirthday] = useState<BirthdayPreference | null>(loadBirthday);
   const [savedDates, setSavedDates] = useState<string[]>(loadSavedDates);
@@ -258,7 +282,7 @@ export default function App() {
     const key = formatDateKey(pref.month, pref.day);
     setUnlockedShareKey(key);
     if (route.room !== 'today') {
-      navigate(`/?date=${key}`);
+      navigate(dateKeyToPath(key));
     } else {
       navigateToDate(key, Boolean(allClips[key]));
     }
@@ -281,7 +305,7 @@ export default function App() {
   };
 
   const handleShareDate = async () => {
-    const shareUrl = `${window.location.origin}${window.location.pathname}?date=${selectedDateKey}`;
+    const shareUrl = `${window.location.origin}${dateKeyToPath(selectedDateKey)}`;
     try {
       await navigator.clipboard.writeText(shareUrl);
     } catch {
@@ -334,11 +358,19 @@ export default function App() {
       />
 
       <main id="top" className="flex-1">
-        {route.room === 'objects' && <ObjectsPage slug={route.slug} />}
-        {route.room === 'dispatches' && <DispatchesPage slug={route.slug} />}
-        {route.room === 'races' && <RacesPage slug={route.slug} />}
-        {route.room === 'blunders' && <BlundersPage slug={route.slug} />}
-        {route.room === 'daily' && <DailyChallengePage />}
+        <Suspense
+          fallback={
+            <div className="max-w-[1200px] mx-auto px-5 py-24 text-center font-mono text-xs uppercase tracking-widest text-[#78716c]">
+              Loading archive…
+            </div>
+          }
+        >
+          {route.room === 'objects' && <ObjectsPage slug={route.slug} />}
+          {route.room === 'dispatches' && <DispatchesPage slug={route.slug} />}
+          {route.room === 'races' && <RacesPage slug={route.slug} />}
+          {route.room === 'blunders' && <BlundersPage slug={route.slug} />}
+          {route.room === 'daily' && <DailyChallengePage />}
+        </Suspense>
         {route.room === 'today' && (
           <>
         {/* Signature 3D Sands of Time Interactive Timeline */}

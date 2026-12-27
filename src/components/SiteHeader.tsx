@@ -2,7 +2,7 @@ import {useEffect, useState} from 'react';
 import {Flame} from 'lucide-react';
 import {RoomId} from '../types/playground';
 import {navigate} from '../utils/router';
-import {loadDailyRecord} from '../pages/DailyChallengePage';
+import {loadDailyRecord} from '../utils/dailyStreak';
 
 const NAV_ITEMS: {id: RoomId; label: string; href: string}[] = [
   {id: 'today', label: 'Today', href: '/'},

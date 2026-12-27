@@ -10,12 +10,16 @@ import {
   Volume2,
   VolumeX,
 } from 'lucide-react';
-import {OBJECTS} from '../data/crosslinks';
+import objectsData from '../data/objects.json';
 import {ObjectDominoStory} from '../types/playground';
 import {navigate} from '../utils/router';
+import {dateKeyToPath} from '../utils/dateSlugs';
+import {SITE, syncPageSeo} from '../utils/seo';
 import {playDominoClack, playSuccessChime} from '../utils/sfx';
 import {trackEvent} from '../utils/analytics';
 import {RoomSandBanner} from '../components/RoomSandBanner';
+
+const OBJECTS = objectsData as ObjectDominoStory[];
 
 function inferObjectTheme(obj: ObjectDominoStory): string {
   if (obj.theme) return obj.theme;
@@ -1033,11 +1037,16 @@ function ObjectChainView({story}: {story: ObjectDominoStory}) {
   useEffect(() => {
     setRevealedCount(1);
     setIsCascading(false);
+    syncPageSeo({
+      title: `History of ${story.name}: 5 Turning Points That Changed the World | DateGlimpse`,
+      description: `${story.tagline} Explore the 5-step interactive timeline from ${story.era} on DateGlimpse.`,
+      canonical: `${SITE}/objects/${story.slug}`,
+    });
     return () => {
       timersRef.current.forEach((id) => window.clearTimeout(id));
       timersRef.current = [];
     };
-  }, [story.slug]);
+  }, [story.slug, story.name, story.tagline, story.era]);
 
   const clearTimers = () => {
     timersRef.current.forEach((id) => window.clearTimeout(id));
@@ -1251,7 +1260,7 @@ function ObjectChainView({story}: {story: ObjectDominoStory}) {
                       type="button"
                       onClick={(e) => {
                         e.stopPropagation();
-                        navigate(`/?date=${step.dateKey}`);
+                        navigate(dateKeyToPath(step.dateKey));
                       }}
                       className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1e3a8a] hover:underline underline-offset-4 cursor-pointer"
                     >

@@ -9,12 +9,16 @@ import {
   RotateCcw,
   Search,
 } from 'lucide-react';
-import {BLUNDERS} from '../data/crosslinks';
+import blundersData from '../data/blunders.json';
 import {BlunderCase} from '../types/playground';
 import {navigate} from '../utils/router';
+import {dateKeyToPath} from '../utils/dateSlugs';
+import {SITE, syncPageSeo} from '../utils/seo';
 import {playFlawFound, playWrongTap} from '../utils/sfx';
 import {trackEvent} from '../utils/analytics';
 import {RoomSandBanner} from '../components/RoomSandBanner';
+
+const BLUNDERS = blundersData as BlunderCase[];
 
 function BlueprintVector({type}: {type: BlunderCase['diagramType']}) {
   if (type === 'orbiter') {
@@ -289,7 +293,12 @@ function BlunderDetailView({item}: {item: BlunderCase}) {
     setFoundFlaw(false);
     setWrongAttempts([]);
     setMode('happened');
-  }, [item.slug]);
+    syncPageSeo({
+      title: `${item.title} (${item.year}): The Fatal Flaw Explained | DateGlimpse`,
+      description: `${item.tagline} Inspect the interactive blueprint and spot the fatal flaw on DateGlimpse.`,
+      canonical: `${SITE}/blunders/${item.slug}`,
+    });
+  }, [item.slug, item.title, item.year, item.tagline]);
 
   const activeHotspot = item.hotspots.find((h) => h.id === selectedId) ?? null;
 
@@ -538,7 +547,7 @@ function BlunderDetailView({item}: {item: BlunderCase}) {
 
           <button
             type="button"
-            onClick={() => navigate(`/?date=${item.dateKey}`)}
+            onClick={() => navigate(dateKeyToPath(item.dateKey))}
             className="h-10 px-4 rounded-lg bg-[#1e3a8a] text-white text-sm font-medium hover:bg-[#172e6e] transition-colors inline-flex items-center gap-2 cursor-pointer"
           >
             <Calendar className="w-4 h-4" />

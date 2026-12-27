@@ -8,8 +8,23 @@ import {
   Share2,
   Trophy,
 } from 'lucide-react';
-import {BLUNDERS, DISPATCHES, OBJECTS, RACES} from '../data/crosslinks';
-import {DailyChallengeRecord, RoomId} from '../types/playground';
+import objectsData from '../data/objects.json';
+import dispatchesData from '../data/dispatches.json';
+import racesData from '../data/races.json';
+import blundersData from '../data/blunders.json';
+import {
+  BlunderCase,
+  DailyChallengeRecord,
+  HistoricalRace,
+  LiveDispatch,
+  ObjectDominoStory,
+  RoomId,
+} from '../types/playground';
+
+const OBJECTS = objectsData as ObjectDominoStory[];
+const DISPATCHES = dispatchesData as LiveDispatch[];
+const RACES = racesData as HistoricalRace[];
+const BLUNDERS = blundersData as BlunderCase[];
 import {navigate} from '../utils/router';
 import {playFlawFound, playSuccessChime, playWrongTap} from '../utils/sfx';
 import {trackEvent} from '../utils/analytics';
@@ -175,21 +190,8 @@ function buildQuestions(dateIso: string, room: ChallengeRoom): ChallengeQuestion
   });
 }
 
-export function loadDailyRecord(): DailyChallengeRecord {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return {lastCompletedDate: null, streak: 0, bestStreak: 0, history: {}};
-    const parsed = JSON.parse(raw) as DailyChallengeRecord;
-    return {
-      lastCompletedDate: parsed.lastCompletedDate ?? null,
-      streak: typeof parsed.streak === 'number' ? parsed.streak : 0,
-      bestStreak: typeof parsed.bestStreak === 'number' ? parsed.bestStreak : 0,
-      history: parsed.history && typeof parsed.history === 'object' ? parsed.history : {},
-    };
-  } catch {
-    return {lastCompletedDate: null, streak: 0, bestStreak: 0, history: {}};
-  }
-}
+import {loadDailyRecord} from '../utils/dailyStreak';
+export {loadDailyRecord};
 
 export function DailyChallengePage() {
   const params = useMemo(() => new URLSearchParams(window.location.search), []);

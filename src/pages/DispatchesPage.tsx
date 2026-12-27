@@ -16,13 +16,17 @@ import {
   Volume2,
   VolumeX,
 } from 'lucide-react';
-import {DISPATCHES} from '../data/crosslinks';
+import dispatchesData from '../data/dispatches.json';
 import {DispatchMessage, LiveDispatch} from '../types/playground';
 import {navigate} from '../utils/router';
+import {dateKeyToPath} from '../utils/dateSlugs';
+import {SITE, syncPageSeo} from '../utils/seo';
 import {playLetterRustle, playMorseClick, playQuindarBeep} from '../utils/sfx';
 import {downloadTelegramCard} from '../utils/shareCard';
 import {trackEvent} from '../utils/analytics';
 import {RoomSandBanner} from '../components/RoomSandBanner';
+
+const DISPATCHES = dispatchesData as LiveDispatch[];
 
 function ChannelIcon({type}: {type: LiveDispatch['channelType']}) {
   if (type === 'radio') return <Radio className="w-4 h-4" />;
@@ -164,7 +168,12 @@ function DispatchReplayView({dispatch}: {dispatch: LiveDispatch}) {
     setVisibleCount(2);
     setIsPlaying(false);
     setOpenContextId(dispatch.messages[1]?.id ?? dispatch.messages[0]?.id ?? null);
-  }, [dispatch.slug]);
+    syncPageSeo({
+      title: `${dispatch.title} (${dispatch.displayDate}): Full Transcript & Context | DateGlimpse`,
+      description: `${dispatch.summary} Replay verbatim public-domain messages with hidden context and a shareable telegram card.`,
+      canonical: `${SITE}/dispatches/${dispatch.slug}`,
+    });
+  }, [dispatch.slug, dispatch.title, dispatch.displayDate, dispatch.summary]);
 
   const playChannelSfx = (msg: DispatchMessage) => {
     if (!sfxOn) return;
@@ -412,7 +421,7 @@ function DispatchReplayView({dispatch}: {dispatch: LiveDispatch}) {
 
         <button
           type="button"
-          onClick={() => navigate(`/?date=${dispatch.dateKey}`)}
+          onClick={() => navigate(dateKeyToPath(dispatch.dateKey))}
           className="h-10 px-4 rounded-lg bg-[#1e3a8a] text-white text-sm font-medium hover:bg-[#172e6e] transition-colors inline-flex items-center gap-2 cursor-pointer whitespace-nowrap"
         >
           <Calendar className="w-4 h-4" />

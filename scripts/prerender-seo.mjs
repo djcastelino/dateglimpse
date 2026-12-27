@@ -9,6 +9,28 @@ const distDir = path.join(rootDir, 'dist');
 const SITE = 'https://dateglimpse.com';
 const OG_IMAGE = `${SITE}/og-card.png`;
 
+const MONTH_SLUGS = [
+  'january', 'february', 'march', 'april', 'may', 'june',
+  'july', 'august', 'september', 'october', 'november', 'december',
+];
+const MONTH_NAMES = [
+  'January', 'February', 'March', 'April', 'May', 'June',
+  'July', 'August', 'September', 'October', 'November', 'December',
+];
+const DAYS_IN_MONTH = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+
+const HANDCRAFTED_12_19 = {
+  dateKey: '12-19',
+  year: 1843,
+  category: 'History',
+  title: 'A Christmas Carol',
+  ytDescription:
+    'On December 19, 1843, Charles Dickens published A Christmas Carol in London—selling out all 6,000 copies by Christmas Eve and forever shaping how the world celebrates the season.',
+  sourceUrl: 'https://en.wikipedia.org/wiki/A_Christmas_Carol',
+  durationSec: 45,
+  videoUrl: 'https://videos.dateglimpse.com/12-19.mp4',
+};
+
 function readJson(filename) {
   return JSON.parse(fs.readFileSync(path.join(dataDir, filename), 'utf-8'));
 }
@@ -20,6 +42,27 @@ function escapeHtml(value) {
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;')
     .replaceAll("'", '&#39;');
+}
+
+function dateKeyToSlug(dk) {
+  const [mm, dd] = dk.split('-').map(Number);
+  return `${MONTH_SLUGS[mm - 1]}-${dd}`;
+}
+
+function dateKeyToReadable(dk) {
+  const [mm, dd] = dk.split('-').map(Number);
+  return `${MONTH_NAMES[mm - 1]} ${dd}`;
+}
+
+function cleanStoryText(raw) {
+  if (!raw) return '';
+  return String(raw)
+    .replace(/\s*\(pictured\)\s*/gi, ' ')
+    .replace(/Watch ad-free[^\n]*/gi, '')
+    .replace(/#\w+/g, '')
+    .replace(/\n{2,}/g, ' ')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
 }
 
 function breadcrumbLd(items) {
@@ -43,6 +86,18 @@ const objects = readJson('objects.json');
 const dispatches = readJson('dispatches.json');
 const races = readJson('races.json');
 const blunders = readJson('blunders.json');
+const crosslinksIdx = readJson('crosslinks-index.json');
+const catalogRaw = fs.existsSync(path.join(dataDir, 'catalog-snapshot.json'))
+  ? readJson('catalog-snapshot.json')
+  : {};
+const catalog = {'12-19': HANDCRAFTED_12_19, ...catalogRaw};
+
+const allDateKeys = [];
+for (let m = 0; m < 12; m++) {
+  for (let d = 1; d <= DAYS_IN_MONTH[m]; d++) {
+    allDateKeys.push(`${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`);
+  }
+}
 
 const templatePath = path.join(distDir, 'index.html');
 if (!fs.existsSync(templatePath)) {
@@ -113,12 +168,16 @@ function renderPage({routePath, title, description, ogType = 'article', jsonLd =
 
 const pages = [];
 
-// Home (/)
+// Home (/) with 12-month jump ring for instant Google discovery of all 366 /on-this-day pages
+const monthJumpLinks = MONTH_SLUGS.map(
+  (ms, idx) => `<li><a href="/on-this-day/${ms}-1">${MONTH_NAMES[idx]} 1 in History</a></li>`
+).join('');
+
 pages.push({
   routePath: '/',
-  title: 'DateGlimpse — Interactive History & Timeline Playground',
+  title: 'DateGlimpse — On This Day in History Videos & Interactive Timelines',
   description:
-    'Ad-free daily history stories across 366 days, plus Object Dominoes, Live Dispatches, Rise & Fall Races, Near-Misses & Flops, and a 60-second Daily Challenge.',
+    'Ad-free daily history videos across all 366 calendar days, plus 400 interactive Object Dominoes, Primary-Source Dispatches, Data Races, and Blunder blueprints.',
   ogType: 'website',
   jsonLd: [
     {
@@ -138,54 +197,133 @@ pages.push({
       sameAs: ['https://youtube.com/@DateGlimpse', 'https://tiktok.com/@dateglimpse'],
     },
   ],
-  bodyHtml: `<main><h1>DateGlimpse — Interactive History &amp; Timeline Playground</h1><p>Ad-free daily stories in under 60 seconds across all 366 calendar days (including Feb 29), plus four interactive rooms.</p><nav><ul><li><a href="/objects">Object Dominoes</a></li><li><a href="/dispatches">Live Dispatches</a></li><li><a href="/races">Rise &amp; Fall Races</a></li><li><a href="/blunders">Near-Misses &amp; Flops</a></li><li><a href="/daily">Daily 60-Second Challenge</a></li></ul></nav></main>`,
+  bodyHtml: `<main><h1>DateGlimpse — On This Day in History Videos &amp; Interactive Timelines</h1><p>Ad-free daily stories in under 60 seconds across all 366 calendar days (including Feb 29), plus four interactive rooms with 400 deep-dive experiences.</p><nav><ul><li><a href="/objects">How Everyday Objects Changed History (100 Timelines)</a></li><li><a href="/dispatches">Primary-Source History Transcripts (100 Archives)</a></li><li><a href="/races">Interactive Historical Data Races (100 Charts)</a></li><li><a href="/blunders">Famous Engineering Disasters &amp; Blunders (100 Cases)</a></li><li><a href="/daily">Daily 60-Second History Quiz</a></li></ul></nav><section><h2>Browse the 366-Day Calendar</h2><ul>${monthJumpLinks}</ul></section></main>`,
 });
 
 // /daily
 pages.push({
   routePath: '/daily',
-  title: 'Daily 60-Second History Challenge | DateGlimpse',
+  title: 'Daily 60-Second History Quiz & Trivia Challenge | DateGlimpse',
   description:
-    'Play a fresh 60-second history challenge rotating Mon–Sun across Object Dominoes, Live Dispatches, Rise & Fall Races, and Near-Misses & Flops.',
+    'Play a fresh 60-second history challenge rotating Mon–Sun across Object Dominoes, Primary-Source Dispatches, Data Races, and Engineering Blunders.',
   ogType: 'website',
   jsonLd: [
     {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
-      name: 'Daily 60-Second History Challenge',
+      name: 'Daily 60-Second History Quiz & Trivia Challenge',
       url: `${SITE}/daily`,
       description:
         'One rotating 60-second daily history quiz across four interactive rooms with local streak tracking.',
     },
     breadcrumbLd([
       {name: 'Home', path: '/'},
-      {name: 'Daily Challenge', path: '/daily'},
+      {name: 'Daily Quiz', path: '/daily'},
     ]),
   ],
-  bodyHtml: `<main><article><h1>Daily 60-Second History Challenge</h1><p>One rotating 60-second challenge every day across Object Dominoes (Mon/Fri), Live Dispatches (Tue/Sat), Rise &amp; Fall Races (Wed/Sun), and Near-Misses &amp; Flops (Thu). Zero login, zero ads.</p><p><a href="/">Back to DateGlimpse</a></p></article></main>`,
+  bodyHtml: `<main><article><h1>Daily 60-Second History Quiz &amp; Trivia Challenge</h1><p>One rotating 60-second challenge every day across Object Dominoes, Primary-Source Dispatches, Data Races, and Engineering Blunders. Zero login, zero ads.</p><p><a href="/">Back to DateGlimpse</a></p></article></main>`,
 });
+
+// 366 /on-this-day/[month-day] pages with VideoObject JSON-LD
+for (let i = 0; i < allDateKeys.length; i++) {
+  const dk = allDateKeys[i];
+  const prevDk = allDateKeys[(i - 1 + allDateKeys.length) % allDateKeys.length];
+  const nextDk = allDateKeys[(i + 1) % allDateKeys.length];
+  const slug = dateKeyToSlug(dk);
+  const readable = dateKeyToReadable(dk);
+  const entry = catalog[dk];
+  const linkedRooms = crosslinksIdx.byDate?.[dk] ?? [];
+
+  const storyText = entry ? cleanStoryText(entry.ytDescription) : '';
+  const durationSec = Math.max(15, Math.round(entry?.durationSec || 35));
+  const title = entry
+    ? `On This Day ${readable} in History (${entry.year}: ${entry.title}) | DateGlimpse`
+    : `On This Day ${readable} in History — Daily Story | DateGlimpse`;
+  const description = entry
+    ? `What happened on ${readable} in history? Watch our ${durationSec}s story on ${entry.title} (${entry.year}), explore archival photos, and browse linked interactive timelines.`
+    : `Explore what happened on ${readable} in history with ad-free stories, archival photos, and interactive timelines on DateGlimpse.`;
+
+  const jsonLd = [];
+  if (entry?.videoUrl) {
+    jsonLd.push({
+      '@context': 'https://schema.org',
+      '@type': 'VideoObject',
+      name: `${readable} in History: ${entry.title} (${entry.year})`,
+      description: storyText || description,
+      thumbnailUrl: OG_IMAGE,
+      uploadDate: '2026-12-27T00:00:00Z',
+      duration: `PT${durationSec}S`,
+      contentUrl: entry.videoUrl,
+      embedUrl: `${SITE}/on-this-day/${slug}`,
+      publisher: {
+        '@type': 'Organization',
+        name: 'DateGlimpse',
+        logo: {'@type': 'ImageObject', url: `${SITE}/icons/icon.svg`},
+      },
+    });
+  }
+  jsonLd.push({
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: entry ? `${readable} in History: ${entry.title} (${entry.year})` : `${readable} in History`,
+    description,
+    url: `${SITE}/on-this-day/${slug}`,
+    image: OG_IMAGE,
+    publisher: {'@type': 'Organization', name: 'DateGlimpse', url: SITE},
+  });
+  jsonLd.push(
+    breadcrumbLd([
+      {name: 'Home', path: '/'},
+      {name: 'On This Day', path: '/'},
+      {name: readable, path: `/on-this-day/${slug}`},
+    ])
+  );
+
+  const relatedHtml = linkedRooms.length
+    ? `<section><h2>Interactive Timelines Linked to ${escapeHtml(readable)}</h2><ul>${linkedRooms
+        .map(
+          (lr) =>
+            `<li><a href="${escapeHtml(lr.href)}">${escapeHtml(lr.title)}</a> (${escapeHtml(lr.roomLabel)})</li>`
+        )
+        .join('')}</ul></section>`
+    : '';
+
+  pages.push({
+    routePath: `/on-this-day/${slug}`,
+    title,
+    description,
+    jsonLd,
+    bodyHtml: `<main><article><h1>On This Day ${escapeHtml(readable)} in History${entry ? `: ${escapeHtml(entry.title)} (${entry.year})` : ''}</h1>${
+      storyText ? `<p>${escapeHtml(storyText)}</p>` : `<p>${escapeHtml(description)}</p>`
+    }${
+      entry?.sourceUrl
+        ? `<p><a href="${escapeHtml(entry.sourceUrl)}" rel="noopener noreferrer">Source: Wikipedia — ${escapeHtml(entry.title)}</a></p>`
+        : ''
+    }${relatedHtml}<nav><a href="/on-this-day/${dateKeyToSlug(prevDk)}">Previous Day: ${escapeHtml(dateKeyToReadable(prevDk))}</a> · <a href="/on-this-day/${dateKeyToSlug(nextDk)}">Next Day: ${escapeHtml(dateKeyToReadable(nextDk))}</a></nav></article></main>`,
+  });
+}
 
 // /objects hub
 pages.push({
   routePath: '/objects',
-  title: 'Object Dominoes — Everyday Things That Changed History | DateGlimpse',
+  title: 'How Everyday Objects Changed History (100 Interactive Timelines) | DateGlimpse',
   description:
-    'Tap ordinary objects like Nutmeg, Salt, Glass, and the Shipping Container to tip 5-step historical domino chains linking straight into the 366-day calendar.',
+    'Explore 100 everyday objects—from Nutmeg and Glass to Eyeglasses and GPS—with interactive 5-step domino timelines linking into the 366-day calendar.',
   ogType: 'website',
   jsonLd: [
     {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
-      name: 'Object Dominoes',
+      name: 'How Everyday Objects Changed History',
       url: `${SITE}/objects`,
-      description: 'Microhistory & butterfly-effect domino chains for everyday objects.',
+      description: '100 microhistory & butterfly-effect domino timelines for everyday objects.',
     },
     breadcrumbLd([
       {name: 'Home', path: '/'},
-      {name: 'Object Dominoes', path: '/objects'},
+      {name: 'Objects', path: '/objects'},
     ]),
   ],
-  bodyHtml: `<main><h1>Everyday Object Dominoes</h1><p>How ordinary things quietly rewrote global history.</p><ul>${objects
+  bodyHtml: `<main><h1>How Everyday Objects Changed History</h1><p>Explore 100 ordinary things that quietly rewrote global history.</p><ul>${objects
     .map(
       (o) =>
         `<li><a href="/objects/${escapeHtml(o.slug)}">${escapeHtml(o.name)} (${escapeHtml(o.era)})</a> — ${escapeHtml(o.tagline)}</li>`
@@ -197,13 +335,13 @@ pages.push({
 for (const o of objects) {
   pages.push({
     routePath: `/objects/${o.slug}`,
-    title: `${o.name} — Object Dominoes | DateGlimpse`,
-    description: `${o.tagline} Tip the 5-step historical domino chain from ${o.era} on DateGlimpse.`,
+    title: `History of ${o.name}: 5 Turning Points That Changed the World | DateGlimpse`,
+    description: `${o.tagline} Explore the 5-step interactive timeline from ${o.era} on DateGlimpse.`,
     jsonLd: [
       {
         '@context': 'https://schema.org',
         '@type': 'Article',
-        headline: `${o.name}: ${o.tagline}`,
+        headline: `History of ${o.name}: ${o.tagline}`,
         description: o.summary,
         url: `${SITE}/objects/${o.slug}`,
         image: OG_IMAGE,
@@ -212,7 +350,7 @@ for (const o of objects) {
       {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
-        name: `${o.name} 5-Step Domino Chain`,
+        name: `${o.name} 5-Step Turning Points`,
         itemListElement: o.dominoes.map((s) => ({
           '@type': 'ListItem',
           position: s.step,
@@ -222,40 +360,40 @@ for (const o of objects) {
       },
       breadcrumbLd([
         {name: 'Home', path: '/'},
-        {name: 'Object Dominoes', path: '/objects'},
+        {name: 'Objects', path: '/objects'},
         {name: o.name, path: `/objects/${o.slug}`},
       ]),
     ],
-    bodyHtml: `<main><article><h1>${escapeHtml(o.name)} — Object Dominoes</h1><p>${escapeHtml(o.summary)}</p><ol>${o.dominoes
+    bodyHtml: `<main><article><h1>History of ${escapeHtml(o.name)}: 5 Turning Points</h1><p>${escapeHtml(o.summary)}</p><ol>${o.dominoes
       .map(
         (s) =>
-          `<li><h2>${s.year} · ${escapeHtml(s.headline)}</h2><p>${escapeHtml(s.detail)}</p><a href="/?date=${escapeHtml(s.dateKey)}">Watch ${escapeHtml(s.displayDate)} on DateGlimpse</a></li>`
+          `<li><h2>${s.year} · ${escapeHtml(s.headline)}</h2><p>${escapeHtml(s.detail)}</p><a href="/on-this-day/${dateKeyToSlug(s.dateKey)}">Watch ${escapeHtml(s.displayDate)} in History</a></li>`
       )
-      .join('')}</ol><p><a href="/objects">All Object Dominoes</a></p></article></main>`,
+      .join('')}</ol><p><a href="/objects">All 100 Object Timelines</a></p></article></main>`,
   });
 }
 
 // /dispatches hub
 pages.push({
   routePath: '/dispatches',
-  title: 'Live Dispatches — Primary-Source Archive Replays | DateGlimpse',
+  title: 'Primary-Source History Transcripts & Secret Ciphers (100 Archives) | DateGlimpse',
   description:
-    'Replay authentic public-domain archives—Titanic wireless logs, Apollo 11 landing transcript, Pliny on Vesuvius, and the Zimmermann Telegram.',
+    'Replay 100 authentic public-domain archives—Titanic wireless logs, Apollo 11, Miracle on the Hudson, and cracked wartime ciphers—with hidden context.',
   ogType: 'website',
   jsonLd: [
     {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
-      name: 'Live Dispatches',
+      name: 'Primary-Source History Transcripts & Secret Ciphers',
       url: `${SITE}/dispatches`,
-      description: 'Verbatim public-domain historical transcripts replayed line by line.',
+      description: '100 verbatim public-domain historical transcripts replayed line by line.',
     },
     breadcrumbLd([
       {name: 'Home', path: '/'},
-      {name: 'Live Dispatches', path: '/dispatches'},
+      {name: 'Dispatches', path: '/dispatches'},
     ]),
   ],
-  bodyHtml: `<main><h1>Live Dispatches</h1><p>Primary-source historical transcripts replayed line by line.</p><ul>${dispatches
+  bodyHtml: `<main><h1>Primary-Source History Transcripts &amp; Secret Ciphers</h1><p>100 historical archives replayed line by line with context.</p><ul>${dispatches
     .map(
       (d) =>
         `<li><a href="/dispatches/${escapeHtml(d.slug)}">${escapeHtml(d.title)} (${escapeHtml(d.displayDate)})</a> — ${escapeHtml(d.summary)}</li>`
@@ -267,13 +405,13 @@ pages.push({
 for (const d of dispatches) {
   pages.push({
     routePath: `/dispatches/${d.slug}`,
-    title: `${d.title} (${d.displayDate}) — Live Dispatches | DateGlimpse`,
-    description: `${d.summary} Replay verbatim public-domain messages with hidden context and a 9:16 telegram share card.`,
+    title: `${d.title} (${d.displayDate}): Full Transcript & Context | DateGlimpse`,
+    description: `${d.summary} Replay verbatim public-domain messages with hidden context and a shareable telegram card.`,
     jsonLd: [
       {
         '@context': 'https://schema.org',
         '@type': 'Article',
-        headline: d.title,
+        headline: `${d.title} (${d.displayDate})`,
         description: d.summary,
         url: `${SITE}/dispatches/${d.slug}`,
         image: OG_IMAGE,
@@ -281,7 +419,7 @@ for (const d of dispatches) {
       },
       breadcrumbLd([
         {name: 'Home', path: '/'},
-        {name: 'Live Dispatches', path: '/dispatches'},
+        {name: 'Dispatches', path: '/dispatches'},
         {name: d.title, path: `/dispatches/${d.slug}`},
       ]),
     ],
@@ -290,31 +428,31 @@ for (const d of dispatches) {
         (m) =>
           `<li><strong>${escapeHtml(m.timestamp)} · ${escapeHtml(m.sender)}:</strong> ${escapeHtml(m.text)} <em>(${escapeHtml(m.hiddenContext)})</em></li>`
       )
-      .join('')}</ol><p>Source: ${escapeHtml(d.sourceCredit)}</p><p><a href="/?date=${escapeHtml(d.dateKey)}">Open ${escapeHtml(d.displayDate)} on Calendar</a></p></article></main>`,
+      .join('')}</ol><p>Source: ${escapeHtml(d.sourceCredit)}</p><p><a href="/on-this-day/${dateKeyToSlug(d.dateKey)}">Watch ${escapeHtml(d.displayDate)} in History</a></p></article></main>`,
   });
 }
 
 // /races hub
 pages.push({
   routePath: '/races',
-  title: 'Rise & Fall Races — Animated Historical Data | DateGlimpse',
+  title: 'Interactive Historical Data Charts & Timeline Races (100 Charts) | DateGlimpse',
   description:
-    'Playable 60fps historical bar-chart races: Largest Cities, Tallest Structures, Fastest Travel Speeds, and Largest Empires.',
+    'Play and scrub 100 smooth animated historical bar-chart races: Largest Cities, Fastest Trains, Tallest Structures, and Best-Selling Consoles.',
   ogType: 'website',
   jsonLd: [
     {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
-      name: 'Rise & Fall Races',
+      name: 'Interactive Historical Data Charts & Timeline Races',
       url: `${SITE}/races`,
-      description: 'Interactive scrubbable historical bar-chart races across millennia.',
+      description: '100 interactive scrubbable historical bar-chart races across millennia.',
     },
     breadcrumbLd([
       {name: 'Home', path: '/'},
-      {name: 'Rise & Fall Races', path: '/races'},
+      {name: 'Data Races', path: '/races'},
     ]),
   ],
-  bodyHtml: `<main><h1>Rise &amp; Fall Races</h1><p>Scrub across centuries and tap any bar to see why it surged or collapsed.</p><ul>${races
+  bodyHtml: `<main><h1>Interactive Historical Data Charts &amp; Timeline Races</h1><p>Scrub across centuries and tap any bar to see why it surged or collapsed.</p><ul>${races
     .map(
       (r) =>
         `<li><a href="/races/${escapeHtml(r.slug)}">${escapeHtml(r.title)} (${formatYear(r.startYear)}–${formatYear(r.endYear)})</a> — ${escapeHtml(r.subtitle)}</li>`
@@ -326,7 +464,7 @@ pages.push({
 for (const r of races) {
   pages.push({
     routePath: `/races/${r.slug}`,
-    title: `${r.title} — Rise & Fall Races | DateGlimpse`,
+    title: `${r.title} (${formatYear(r.startYear)}–${formatYear(r.endYear)}) Interactive Chart | DateGlimpse`,
     description: `${r.subtitle} Scrub the interactive 60fps chart and tap any bar to see why it surged or collapsed.`,
     jsonLd: [
       {
@@ -340,11 +478,11 @@ for (const r of races) {
       },
       breadcrumbLd([
         {name: 'Home', path: '/'},
-        {name: 'Rise & Fall Races', path: '/races'},
+        {name: 'Data Races', path: '/races'},
         {name: r.title, path: `/races/${r.slug}`},
       ]),
     ],
-    bodyHtml: `<main><article><h1>${escapeHtml(r.title)}</h1><p>${escapeHtml(r.subtitle)} (${formatYear(r.startYear)}–${formatYear(r.endYear)}, ${escapeHtml(r.unit)})</p><ul>${r.frames
+    bodyHtml: `<main><article><h1>${escapeHtml(r.title)} (${formatYear(r.startYear)}–${formatYear(r.endYear)})</h1><p>${escapeHtml(r.subtitle)} (${escapeHtml(r.unit)})</p><ul>${r.frames
       .map((f) => {
         const leader = [...f.entries].sort((a, b) => b.value - a.value)[0];
         return `<li><strong>${escapeHtml(f.label ?? formatYear(f.year))}:</strong> #1 ${escapeHtml(leader.label)} — ${escapeHtml(leader.note)}</li>`;
@@ -356,24 +494,24 @@ for (const r of races) {
 // /blunders hub
 pages.push({
   routePath: '/blunders',
-  title: 'Near-Misses & Flops — Spot the Fatal Flaw | DateGlimpse',
+  title: 'Famous Engineering Disasters & Historic Blunders Explained (100 Cases) | DateGlimpse',
   description:
-    'Interactive SVG blueprints of Mars Climate Orbiter, Submarine B-59, Warship Vasa, and Kodak’s buried 1975 digital camera.',
+    'Interactive Spot-the-Fatal-Flaw museum covering 100 real engineering failures, software bugs, near-misses, and billion-dollar business blunders.',
   ogType: 'website',
   jsonLd: [
     {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
-      name: 'Near-Misses & Flops',
+      name: 'Famous Engineering Disasters & Historic Blunders Explained',
       url: `${SITE}/blunders`,
-      description: 'Interactive Spot the Fatal Flaw museum of engineering blunders and near-misses.',
+      description: '100 interactive Spot-the-Fatal-Flaw blueprints of engineering disasters and historic blunders.',
     },
     breadcrumbLd([
       {name: 'Home', path: '/'},
-      {name: 'Near-Misses & Flops', path: '/blunders'},
+      {name: 'Blunders', path: '/blunders'},
     ]),
   ],
-  bodyHtml: `<main><h1>Near-Misses &amp; Flops</h1><p>Spot the exact one-inch mistake that doomed history.</p><ul>${blunders
+  bodyHtml: `<main><h1>Famous Engineering Disasters &amp; Historic Blunders Explained</h1><p>Spot the exact one-inch mistake that changed history across 100 interactive blueprints.</p><ul>${blunders
     .map(
       (b) =>
         `<li><a href="/blunders/${escapeHtml(b.slug)}">${escapeHtml(b.title)} (${b.year})</a> — ${escapeHtml(b.tagline)}</li>`
@@ -385,13 +523,13 @@ pages.push({
 for (const b of blunders) {
   pages.push({
     routePath: `/blunders/${b.slug}`,
-    title: `${b.title} (${b.year}) — Near-Misses & Flops | DateGlimpse`,
+    title: `${b.title} (${b.year}): The Fatal Flaw Explained | DateGlimpse`,
     description: `${b.tagline} Inspect the interactive blueprint and spot the fatal flaw on DateGlimpse.`,
     jsonLd: [
       {
         '@context': 'https://schema.org',
         '@type': 'Article',
-        headline: `${b.title} (${b.year})`,
+        headline: `${b.title} (${b.year}): The Fatal Flaw Explained`,
         description: b.tagline,
         url: `${SITE}/blunders/${b.slug}`,
         image: OG_IMAGE,
@@ -420,11 +558,11 @@ for (const b of blunders) {
       },
       breadcrumbLd([
         {name: 'Home', path: '/'},
-        {name: 'Near-Misses & Flops', path: '/blunders'},
+        {name: 'Blunders', path: '/blunders'},
         {name: b.title, path: `/blunders/${b.slug}`},
       ]),
     ],
-    bodyHtml: `<main><article><h1>${escapeHtml(b.title)} (${b.year})</h1><p>${escapeHtml(b.tagline)}</p><h2>Root Cause</h2><p>${escapeHtml(b.fatalFlawSummary)}</p><h2>What Actually Happened</h2><p>${escapeHtml(b.whatHappened)}</p><h2>What Almost Happened</h2><p>${escapeHtml(b.whatAlmostHappened)}</p><p><a href="/?date=${escapeHtml(b.dateKey)}">Watch ${escapeHtml(b.displayDate)} on Calendar</a></p></article></main>`,
+    bodyHtml: `<main><article><h1>${escapeHtml(b.title)} (${b.year}): The Fatal Flaw Explained</h1><p>${escapeHtml(b.tagline)}</p><h2>Root Cause</h2><p>${escapeHtml(b.fatalFlawSummary)}</p><h2>What Actually Happened</h2><p>${escapeHtml(b.whatHappened)}</p><h2>What Almost Happened</h2><p>${escapeHtml(b.whatAlmostHappened)}</p><p><a href="/on-this-day/${dateKeyToSlug(b.dateKey)}">Watch ${escapeHtml(b.displayDate)} in History</a></p></article></main>`,
   });
 }
 

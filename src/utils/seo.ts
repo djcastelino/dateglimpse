@@ -1,9 +1,9 @@
-import {BLUNDERS, DISPATCHES, OBJECTS, RACES} from '../data/crosslinks';
 import {AppRoute} from '../types/playground';
+import {dateKeyToPath, dateKeyToReadable} from './dateSlugs';
 
-const SITE = 'https://dateglimpse.com';
+export const SITE = 'https://dateglimpse.com';
 
-interface SeoMeta {
+export interface SeoMeta {
   title: string;
   description: string;
   canonical: string;
@@ -12,87 +12,84 @@ interface SeoMeta {
 export function resolveRouteSeo(route: AppRoute): SeoMeta {
   if (route.room === 'objects') {
     if (route.slug) {
-      const obj = OBJECTS.find((o) => o.slug === route.slug);
-      if (obj) {
-        return {
-          title: `${obj.name} — Object Dominoes | DateGlimpse`,
-          description: `${obj.tagline} Tip the 5-step historical domino chain from ${obj.era} on DateGlimpse.`,
-          canonical: `${SITE}/objects/${obj.slug}`,
-        };
-      }
+      return {
+        title: `History of ${route.slug.replace(/-/g, ' ')}: 5 Turning Points | DateGlimpse`,
+        description: 'Tap through a 5-step interactive historical domino chain linking straight into the 366-day calendar.',
+        canonical: `${SITE}/objects/${route.slug}`,
+      };
     }
     return {
-      title: 'Object Dominoes — Everyday Things That Changed History | DateGlimpse',
-      description: 'Tap ordinary objects like Nutmeg, Salt, Glass, and the Shipping Container to tip 5-step historical domino chains linking straight into the 366-day calendar.',
+      title: 'How Everyday Objects Changed History (100 Interactive Timelines) | DateGlimpse',
+      description: 'Explore 100 everyday objects—from Nutmeg and Glass to Eyeglasses and GPS—with interactive 5-step domino timelines linking into the 366-day calendar.',
       canonical: `${SITE}/objects`,
     };
   }
 
   if (route.room === 'dispatches') {
     if (route.slug) {
-      const d = DISPATCHES.find((item) => item.slug === route.slug);
-      if (d) {
-        return {
-          title: `${d.title} (${d.displayDate}) — Live Dispatches | DateGlimpse`,
-          description: `${d.summary} Replay verbatim public-domain messages with hidden context and a 9:16 telegram share card.`,
-          canonical: `${SITE}/dispatches/${d.slug}`,
-        };
-      }
+      return {
+        title: 'Primary-Source History Transcript & Context | DateGlimpse',
+        description: 'Replay authentic public-domain telegrams, radio logs, letters, and secret ciphers line by line.',
+        canonical: `${SITE}/dispatches/${route.slug}`,
+      };
     }
     return {
-      title: 'Live Dispatches — Primary-Source Archive Replays | DateGlimpse',
-      description: 'Replay authentic public-domain archives—Titanic wireless logs, Apollo 11 landing transcript, Pliny on Vesuvius, and the Zimmermann Telegram.',
+      title: 'Primary-Source History Transcripts & Secret Ciphers (100 Archives) | DateGlimpse',
+      description: 'Replay 100 authentic public-domain archives—Titanic wireless logs, Apollo 11, Miracle on the Hudson, and cracked wartime ciphers—with hidden context.',
       canonical: `${SITE}/dispatches`,
     };
   }
 
   if (route.room === 'races') {
     if (route.slug) {
-      const r = RACES.find((item) => item.slug === route.slug);
-      if (r) {
-        return {
-          title: `${r.title} — Rise & Fall Races | DateGlimpse`,
-          description: `${r.subtitle} Scrub the interactive 60fps chart and tap any bar to see why it surged or collapsed.`,
-          canonical: `${SITE}/races/${r.slug}`,
-        };
-      }
+      return {
+        title: 'Interactive Historical Data Race Chart | DateGlimpse',
+        description: 'Scrub through decades and tap any bar to see why empires, cities, records, and technologies surged or collapsed.',
+        canonical: `${SITE}/races/${route.slug}`,
+      };
     }
     return {
-      title: 'Rise & Fall Races — Animated Historical Data | DateGlimpse',
-      description: 'Playable 60fps historical bar-chart races: Largest Cities, Tallest Structures, Fastest Travel Speeds, and Largest Empires.',
+      title: 'Interactive Historical Data Charts & Timeline Races (100 Charts) | DateGlimpse',
+      description: 'Play and scrub 100 smooth animated historical bar-chart races: Largest Cities, Fastest Trains, Tallest Structures, and Best-Selling Consoles.',
       canonical: `${SITE}/races`,
     };
   }
 
   if (route.room === 'blunders') {
     if (route.slug) {
-      const b = BLUNDERS.find((item) => item.slug === route.slug);
-      if (b) {
-        return {
-          title: `${b.title} (${b.year}) — Near-Misses & Flops | DateGlimpse`,
-          description: `${b.tagline} Inspect the interactive blueprint and spot the fatal flaw on DateGlimpse.`,
-          canonical: `${SITE}/blunders/${b.slug}`,
-        };
-      }
+      return {
+        title: 'Famous Disaster or Historic Blunder Explained | DateGlimpse',
+        description: 'Inspect the interactive blueprint and spot the exact fatal flaw that changed history.',
+        canonical: `${SITE}/blunders/${route.slug}`,
+      };
     }
     return {
-      title: 'Near-Misses & Flops — Spot the Fatal Flaw | DateGlimpse',
-      description: 'Interactive SVG blueprints of Mars Climate Orbiter, Submarine B-59, Warship Vasa, and Kodak’s buried 1975 digital camera.',
+      title: 'Famous Engineering Disasters & Historic Blunders Explained (100 Cases) | DateGlimpse',
+      description: 'Interactive Spot-the-Fatal-Flaw museum covering 100 real engineering failures, software bugs, near-misses, and billion-dollar business blunders.',
       canonical: `${SITE}/blunders`,
     };
   }
 
   if (route.room === 'daily') {
     return {
-      title: 'Daily 60-Second History Challenge | DateGlimpse',
-      description: 'Play a fresh 60-second history challenge rotating Mon–Sun across Object Dominoes, Live Dispatches, Rise & Fall Races, and Near-Misses & Flops.',
+      title: 'Daily 60-Second History Quiz & Trivia Challenge | DateGlimpse',
+      description: 'Play a fresh 60-second history challenge rotating Mon–Sun across Object Dominoes, Primary-Source Dispatches, Data Races, and Engineering Blunders.',
       canonical: `${SITE}/daily`,
     };
   }
 
+  if (route.room === 'today' && route.slug) {
+    const readable = dateKeyToReadable(route.slug);
+    return {
+      title: `On This Day ${readable} in History | DateGlimpse`,
+      description: `What happened on ${readable} in history? Watch our under-60-second vertical story, browse archival photos, and explore linked interactive timelines.`,
+      canonical: `${SITE}${dateKeyToPath(route.slug)}`,
+    };
+  }
+
   return {
-    title: 'DateGlimpse — Interactive History & Timeline Playground',
-    description: 'Ad-free daily history stories across 366 days, plus Object Dominoes, Live Dispatches, Rise & Fall Races, Near-Misses & Flops, and a 60-second Daily Challenge.',
+    title: 'DateGlimpse — On This Day in History Videos & Interactive Timelines',
+    description: 'Ad-free daily history videos across all 366 calendar days, plus 400 interactive Object Dominoes, Primary-Source Dispatches, Data Races, and Blunder blueprints.',
     canonical: `${SITE}/`,
   };
 }
@@ -107,9 +104,8 @@ function setMetaTag(attr: 'name' | 'property', key: string, content: string): vo
   el.setAttribute('content', content);
 }
 
-export function syncRouteSeo(route: AppRoute): void {
+export function syncPageSeo(meta: SeoMeta): void {
   if (typeof document === 'undefined') return;
-  const meta = resolveRouteSeo(route);
   document.title = meta.title;
 
   setMetaTag('name', 'description', meta.description);
@@ -126,4 +122,8 @@ export function syncRouteSeo(route: AppRoute): void {
     document.head.appendChild(canonicalEl);
   }
   canonicalEl.setAttribute('href', meta.canonical);
+}
+
+export function syncRouteSeo(route: AppRoute): void {
+  syncPageSeo(resolveRouteSeo(route));
 }

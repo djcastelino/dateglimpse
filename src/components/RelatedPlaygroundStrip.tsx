@@ -1,5 +1,5 @@
 import {AlertTriangle, ArrowRight, BarChart3, Layers, Radio, Sparkles} from 'lucide-react';
-import {BLUNDERS, DISPATCHES, getRelatedRoomsForDate, OBJECTS, RACES} from '../data/crosslinks';
+import {getRelatedRoomsForDate, ROOM_COUNTS} from '../data/crosslinks';
 import {navigate} from '../utils/router';
 import {SandRevealCard} from './SandRevealCard';
 
@@ -62,7 +62,7 @@ export function PlaygroundHubSection() {
       label: 'Room 01 · Microhistory',
       title: 'Object Dominoes',
       desc: 'Tap Nutmeg, Salt, Glass, or the Shipping Container to tip a 5-step butterfly-effect chain linked straight into the calendar.',
-      stat: `${OBJECTS.length} interactive chains`,
+      stat: `${ROOM_COUNTS.objects} interactive chains`,
     },
     {
       roomKey: 'dispatches' as const,
@@ -72,7 +72,7 @@ export function PlaygroundHubSection() {
       label: 'Room 02 · Primary Sources',
       title: 'Live Dispatches',
       desc: 'Replay Titanic wireless signals, Apollo 11’s final descent, Pliny’s Vesuvius letter, and the Zimmermann Telegram with sound & PNG share cards.',
-      stat: `${DISPATCHES.length} verbatim archives`,
+      stat: `${ROOM_COUNTS.dispatches} verbatim archives`,
     },
     {
       roomKey: 'races' as const,
@@ -82,7 +82,7 @@ export function PlaygroundHubSection() {
       label: 'Room 03 · Data Races',
       title: 'Rise & Fall Races',
       desc: 'Scrub 60fps animated races of cities, towers, speed, and empires—tap any bar at any year to see why it surged or collapsed.',
-      stat: `${RACES.length} playable races`,
+      stat: `${ROOM_COUNTS.races} playable races`,
     },
     {
       roomKey: 'blunders' as const,
@@ -92,7 +92,7 @@ export function PlaygroundHubSection() {
       label: 'Room 04 · Fatal Flaw Museum',
       title: 'Near-Misses & Flops',
       desc: 'Inspect interactive SVG blueprints to tap the exact 1-inch mistake that doomed Mars Climate Orbiter, Warship Vasa, and Kodak.',
-      stat: `${BLUNDERS.length} blueprints`,
+      stat: `${ROOM_COUNTS.blunders} blueprints`,
     },
   ];
 

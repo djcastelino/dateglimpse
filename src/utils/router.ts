@@ -1,6 +1,7 @@
 import {useEffect, useState} from 'react';
 import {AppRoute} from '../types/playground';
 import {trackEvent} from './analytics';
+import {slugToDateKey} from './dateSlugs';
 import {syncRouteSeo} from './seo';
 
 export function parseLocation(pathname: string, search: string): AppRoute {
@@ -14,6 +15,10 @@ export function parseLocation(pathname: string, search: string): AppRoute {
   const head = parts[0].toLowerCase();
   const slug = parts[1] ? decodeURIComponent(parts[1]) : null;
 
+  if (head === 'on-this-day' && slug) {
+    const dk = slugToDateKey(slug);
+    if (dk) return {room: 'today', slug: dk, search};
+  }
   if (head === 'objects') return {room: 'objects', slug, search};
   if (head === 'dispatches') return {room: 'dispatches', slug, search};
   if (head === 'races') return {room: 'races', slug, search};
