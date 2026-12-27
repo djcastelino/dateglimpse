@@ -8293,5 +8293,5395 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "longest-rivers-civilizations",
+    "title": "Longest Rivers on Earth",
+    "subtitle": "River length (km) — tracing the lifelines of Egypt, China, Brazil, and North America.",
+    "category": "World",
+    "unit": "kilometers",
+    "unitShort": " km",
+    "startYear": 1850,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "03-22",
+      "06-05",
+      "09-25"
+    ],
+    "sourceCredit": "USGS & Hydrological Surveys (approximate km)",
+    "frames": [
+      {
+        "year": 1850,
+        "label": "1850",
+        "entries": [
+          {
+            "id": "nile",
+            "label": "Nile",
+            "value": 6650,
+            "color": "#1e3a8a",
+            "note": "Anchored pyramids, irrigation, and ancient astronomy."
+          },
+          {
+            "id": "amaz",
+            "label": "Amazon",
+            "value": 6400,
+            "color": "#0f766e",
+            "note": "Carries one-fifth of all river water flowing into Earth's oceans."
+          },
+          {
+            "id": "yang",
+            "label": "Yangtze",
+            "value": 6300,
+            "color": "#b45309",
+            "note": "Rice paddies along its valley fed early East Asian cities."
+          },
+          {
+            "id": "miss",
+            "label": "Mississippi-Missouri",
+            "value": 6275,
+            "color": "#7c2d12",
+            "note": "Steamboat highway linking America's heartland to New Orleans."
+          }
+        ]
+      },
+      {
+        "year": 1950,
+        "label": "1950",
+        "entries": [
+          {
+            "id": "nile",
+            "label": "Nile",
+            "value": 6650,
+            "color": "#1e3a8a",
+            "note": "Aerial surveys map remote Lake Victoria headwaters."
+          },
+          {
+            "id": "amaz",
+            "label": "Amazon",
+            "value": 6400,
+            "color": "#0f766e",
+            "note": "Dense rainforest hides countless uncharted tributaries."
+          },
+          {
+            "id": "yang",
+            "label": "Yangtze",
+            "value": 6300,
+            "color": "#b45309",
+            "note": "Industrial heartland cities expand rapidly along its banks."
+          },
+          {
+            "id": "miss",
+            "label": "Mississippi-Missouri",
+            "value": 6275,
+            "color": "#7c2d12",
+            "note": "Flood-control levees reshape the entire lower delta."
+          }
+        ]
+      },
+      {
+        "year": 2007,
+        "label": "2007",
+        "entries": [
+          {
+            "id": "amaz",
+            "label": "Amazon (re-measured)",
+            "value": 6992,
+            "color": "#0f766e",
+            "note": "Brazilian-Peruvian GPS expeditions propose a higher Andean source."
+          },
+          {
+            "id": "nile",
+            "label": "Nile",
+            "value": 6650,
+            "color": "#1e3a8a",
+            "note": "Classic textbook longest river still recognized by many atlases."
+          },
+          {
+            "id": "yang",
+            "label": "Yangtze",
+            "value": 6300,
+            "color": "#b45309",
+            "note": "Three Gorges Dam opens the world's largest hydro station."
+          },
+          {
+            "id": "miss",
+            "label": "Mississippi-Missouri",
+            "value": 6275,
+            "color": "#7c2d12",
+            "note": "Drains parts of 31 U.S. states and two Canadian provinces."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "nile",
+            "label": "Nile",
+            "value": 6650,
+            "color": "#1e3a8a",
+            "note": "Supports over 100 million people across eleven African nations."
+          },
+          {
+            "id": "amaz",
+            "label": "Amazon",
+            "value": 6400,
+            "color": "#0f766e",
+            "note": "Satellite altimetry closely monitors seasonal drought swings."
+          },
+          {
+            "id": "yang",
+            "label": "Yangtze",
+            "value": 6300,
+            "color": "#b45309",
+            "note": "Ten-year fishing ban boosts endangered river biodiversity."
+          },
+          {
+            "id": "miss",
+            "label": "Mississippi-Missouri",
+            "value": 6275,
+            "color": "#7c2d12",
+            "note": "Still hauls 60% of all U.S. grain exports southward."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-islands-world",
+    "title": "Largest Islands on Earth",
+    "subtitle": "Land area (thousand km²) — excluding continental Australia.",
+    "category": "World",
+    "unit": "thousand km²",
+    "unitShort": "k km²",
+    "startYear": 1900,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "06-21",
+      "01-26",
+      "08-17"
+    ],
+    "sourceCredit": "National Geographic & World Atlas Surveys",
+    "frames": [
+      {
+        "year": 1900,
+        "label": "1900",
+        "entries": [
+          {
+            "id": "grl",
+            "label": "Greenland",
+            "value": 2166,
+            "color": "#0369a1",
+            "note": "Over 80% buried beneath mile-thick glacial ice."
+          },
+          {
+            "id": "ng",
+            "label": "New Guinea",
+            "value": 786,
+            "color": "#0f766e",
+            "note": "Home to over 1,000 distinct spoken languages!"
+          },
+          {
+            "id": "bor",
+            "label": "Borneo",
+            "value": 748,
+            "color": "#15803d",
+            "note": "Shared peacefully among three nations: Indonesia, Malaysia, Brunei."
+          },
+          {
+            "id": "mad",
+            "label": "Madagascar",
+            "value": 587,
+            "color": "#b45309",
+            "note": "Isolated 88 million years ago—unique home of wild lemurs."
+          }
+        ]
+      },
+      {
+        "year": 1975,
+        "label": "1975",
+        "entries": [
+          {
+            "id": "grl",
+            "label": "Greenland",
+            "value": 2166,
+            "color": "#0369a1",
+            "note": "Cold War weather stations chart Arctic polar air."
+          },
+          {
+            "id": "ng",
+            "label": "New Guinea",
+            "value": 786,
+            "color": "#0f766e",
+            "note": "Papua New Guinea gains independence."
+          },
+          {
+            "id": "bor",
+            "label": "Borneo",
+            "value": 748,
+            "color": "#15803d",
+            "note": "Tropical timber exports surge across Southeast Asia."
+          },
+          {
+            "id": "mad",
+            "label": "Madagascar",
+            "value": 587,
+            "color": "#b45309",
+            "note": "Produces roughly 80% of the planet's real vanilla beans."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "grl",
+            "label": "Greenland",
+            "value": 2166,
+            "color": "#0369a1",
+            "note": "Nearly 3× the size of Texas—not Africa, despite Mercator maps!"
+          },
+          {
+            "id": "ng",
+            "label": "New Guinea",
+            "value": 786,
+            "color": "#0f766e",
+            "note": "Contains some of Earth's tallest tropical glaciers."
+          },
+          {
+            "id": "bor",
+            "label": "Borneo",
+            "value": 748,
+            "color": "#15803d",
+            "note": "Major wildlife corridors aim to protect wild orangutans."
+          },
+          {
+            "id": "mad",
+            "label": "Madagascar",
+            "value": 587,
+            "color": "#b45309",
+            "note": "Iconic baobab avenues draw eco-travelers globally."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-deserts-earth",
+    "title": "Largest Deserts on Earth",
+    "subtitle": "Total arid area (million km²) — surprise: polar deserts top the chart!",
+    "category": "World",
+    "unit": "million km²",
+    "unitShort": "M km²",
+    "startYear": 1950,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "06-17",
+      "04-22",
+      "12-01"
+    ],
+    "sourceCredit": "USGS & Polar Climatology Estimates",
+    "frames": [
+      {
+        "year": 1950,
+        "label": "1950",
+        "entries": [
+          {
+            "id": "ant",
+            "label": "Antarctic Polar Desert",
+            "value": 14.2,
+            "color": "#0284c7",
+            "note": "Receives less annual precipitation than the Sahara."
+          },
+          {
+            "id": "arc",
+            "label": "Arctic Polar Desert",
+            "value": 13.9,
+            "color": "#0369a1",
+            "note": "Frozen tundra & sea ice span Canada, Russia, and Greenland."
+          },
+          {
+            "id": "sah",
+            "label": "Sahara",
+            "value": 9.2,
+            "color": "#b45309",
+            "note": "Largest hot desert—nearly matches the entire contiguous United States."
+          },
+          {
+            "id": "aus",
+            "label": "Australian Outback",
+            "value": 2.7,
+            "color": "#c2410c",
+            "note": "Ancient iron-rich soils paint red dunes across the interior."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "ant",
+            "label": "Antarctic Polar Desert",
+            "value": 14.2,
+            "color": "#0284c7",
+            "note": "International Treaty keeps Antarctica dedicated purely to peace & science."
+          },
+          {
+            "id": "arc",
+            "label": "Arctic Polar Desert",
+            "value": 13.9,
+            "color": "#0369a1",
+            "note": "Warming rapidly relative to global averages."
+          },
+          {
+            "id": "sah",
+            "label": "Sahara",
+            "value": 9.2,
+            "color": "#b45309",
+            "note": "Once a lush 'Green Sahara' dotted with lakes just 6,000 years ago."
+          },
+          {
+            "id": "ara",
+            "label": "Arabian Desert",
+            "value": 2.3,
+            "color": "#9a3412",
+            "note": "Holds the Empty Quarter—largest continuous sand desert."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "ant",
+            "label": "Antarctic Polar Desert",
+            "value": 14.2,
+            "color": "#0284c7",
+            "note": "Ice cores lock 800,000 years of Earth's past atmosphere."
+          },
+          {
+            "id": "arc",
+            "label": "Arctic Polar Desert",
+            "value": 13.9,
+            "color": "#0369a1",
+            "note": "Summer melt opens seasonal northern shipping lanes."
+          },
+          {
+            "id": "sah",
+            "label": "Sahara",
+            "value": 9.2,
+            "color": "#b45309",
+            "note": "Dust plumes fly across the Atlantic to fertilize Amazon soil!"
+          },
+          {
+            "id": "gob",
+            "label": "Gobi Desert",
+            "value": 1.3,
+            "color": "#57534e",
+            "note": "Cold rock desert famous for feathered dinosaur fossils."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "highest-mountain-peaks",
+    "title": "Highest Mountain Peaks (Meters Above Sea Level)",
+    "subtitle": "Elevation in meters — all five sit inside the Himalayas and Karakoram.",
+    "category": "World",
+    "unit": "meters",
+    "unitShort": " m",
+    "startYear": 1900,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "05-29",
+      "07-31",
+      "09-25"
+    ],
+    "sourceCredit": "Survey of India / 2020 Nepal-China Joint Survey",
+    "frames": [
+      {
+        "year": 1900,
+        "label": "1900",
+        "entries": [
+          {
+            "id": "ev",
+            "label": "Mount Everest",
+            "value": 8840,
+            "color": "#1e3a8a",
+            "note": "Early Great Trigonometrical Survey placed Peak XV far above rivals."
+          },
+          {
+            "id": "k2",
+            "label": "K2 (Godwin-Austen)",
+            "value": 8611,
+            "color": "#44403c",
+            "note": "Steeper and deadlier than Everest—first climbed only in 1954."
+          },
+          {
+            "id": "kan",
+            "label": "Kangchenjunga",
+            "value": 8586,
+            "color": "#0f766e",
+            "note": "Local Sikkimese reverence forbids stepping on the very summit."
+          },
+          {
+            "id": "lho",
+            "label": "Lhotse",
+            "value": 8516,
+            "color": "#b45309",
+            "note": "Shares the dramatic South Col ridge beside Everest."
+          }
+        ]
+      },
+      {
+        "year": 1955,
+        "label": "1955",
+        "entries": [
+          {
+            "id": "ev",
+            "label": "Mount Everest",
+            "value": 8848,
+            "color": "#1e3a8a",
+            "note": "Standardized after Hillary and Tenzing's historic 1953 ascent."
+          },
+          {
+            "id": "k2",
+            "label": "K2",
+            "value": 8611,
+            "color": "#44403c",
+            "note": "Conquered by Italian climbers Compagnoni and Lacedelli."
+          },
+          {
+            "id": "kan",
+            "label": "Kangchenjunga",
+            "value": 8586,
+            "color": "#0f766e",
+            "note": "Climbed in 1955 by Joe Brown and George Band."
+          },
+          {
+            "id": "mak",
+            "label": "Makalu",
+            "value": 8485,
+            "color": "#7c2d12",
+            "note": "Distinct four-sided pyramid peak climbed by French team."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "ev",
+            "label": "Mount Everest",
+            "value": 8849,
+            "color": "#1e3a8a",
+            "note": "2020 joint GNSS survey locked height at 8,848.86 meters."
+          },
+          {
+            "id": "k2",
+            "label": "K2",
+            "value": 8611,
+            "color": "#44403c",
+            "note": "First conquered in winter only in January 2021 by Sherpa climbers!"
+          },
+          {
+            "id": "kan",
+            "label": "Kangchenjunga",
+            "value": 8586,
+            "color": "#0f766e",
+            "note": "Third highest mountain anywhere on planet Earth."
+          },
+          {
+            "id": "lho",
+            "label": "Lhotse",
+            "value": 8516,
+            "color": "#b45309",
+            "note": "Connected directly to Everest's iconic climbing route."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-lakes-volume",
+    "title": "Largest Freshwater Lakes by Volume",
+    "subtitle": "Thousand cubic km of liquid water — depth beats surface area!",
+    "category": "World",
+    "unit": "thousand km³",
+    "unitShort": "k km³",
+    "startYear": 1950,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "03-22",
+      "05-14",
+      "07-04"
+    ],
+    "sourceCredit": "Global Lakes Database (approximate km³)",
+    "frames": [
+      {
+        "year": 1950,
+        "label": "1950",
+        "entries": [
+          {
+            "id": "bai",
+            "label": "Lake Baikal (Russia)",
+            "value": 23.6,
+            "color": "#1e3a8a",
+            "note": "Contains over 20% of Earth's unfrozen surface freshwater!"
+          },
+          {
+            "id": "tan",
+            "label": "Lake Tanganyika",
+            "value": 18.9,
+            "color": "#0f766e",
+            "note": "Second deepest lake—stretches 410 miles along Africa's Rift."
+          },
+          {
+            "id": "sup",
+            "label": "Lake Superior",
+            "value": 12.1,
+            "color": "#0369a1",
+            "note": "Largest surface area freshwater lake on Earth."
+          },
+          {
+            "id": "mal",
+            "label": "Lake Malawi",
+            "value": 8.4,
+            "color": "#b45309",
+            "note": "Hosts more fish species than any other lake globally."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "bai",
+            "label": "Lake Baikal",
+            "value": 23.6,
+            "color": "#1e3a8a",
+            "note": "1,642 meters deep—older than 25 million years."
+          },
+          {
+            "id": "tan",
+            "label": "Lake Tanganyika",
+            "value": 18.9,
+            "color": "#0f766e",
+            "note": "Supports freshwater sardines feeding millions."
+          },
+          {
+            "id": "sup",
+            "label": "Lake Superior",
+            "value": 12.1,
+            "color": "#0369a1",
+            "note": "Holds enough water to cover North & South America a foot deep."
+          },
+          {
+            "id": "mic",
+            "label": "Lake Michigan",
+            "value": 4.9,
+            "color": "#475569",
+            "note": "Hydrologically connected to Lake Huron as one body."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "bai",
+            "label": "Lake Baikal",
+            "value": 23.6,
+            "color": "#1e3a8a",
+            "note": "UNESCO World Heritage home of the rare freshwater nerpa seal."
+          },
+          {
+            "id": "tan",
+            "label": "Lake Tanganyika",
+            "value": 18.9,
+            "color": "#0f766e",
+            "note": "Vital transport link across four East African nations."
+          },
+          {
+            "id": "sup",
+            "label": "Lake Superior",
+            "value": 12.1,
+            "color": "#0369a1",
+            "note": "Cold clear waters preserve historic wooden shipwrecks."
+          },
+          {
+            "id": "hur",
+            "label": "Lake Huron",
+            "value": 3.5,
+            "color": "#475569",
+            "note": "Combined Michigan-Huron rivals Baikal in area, not depth."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "deepest-ocean-trenches",
+    "title": "Deepest Ocean Trenches on Earth",
+    "subtitle": "Maximum depth in meters below sea level — Mount Everest fits inside with room to spare.",
+    "category": "World",
+    "unit": "meters deep",
+    "unitShort": " m",
+    "startYear": 1951,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "01-23",
+      "06-08",
+      "03-26"
+    ],
+    "sourceCredit": "NOAA & Multibeam Sonar Surveys",
+    "frames": [
+      {
+        "year": 1951,
+        "label": "1951",
+        "entries": [
+          {
+            "id": "mar",
+            "label": "Mariana Trench",
+            "value": 10863,
+            "color": "#1e3a8a",
+            "note": "HMS Challenger II sonar shocked oceanographers past 10 km down."
+          },
+          {
+            "id": "ton",
+            "label": "Tonga Trench",
+            "value": 10800,
+            "color": "#0369a1",
+            "note": "Deepest zone in the entire Southern Hemisphere."
+          },
+          {
+            "id": "phi",
+            "label": "Philippine Trench",
+            "value": 10540,
+            "color": "#0f766e",
+            "note": "Rapid tectonic subduction carves steep abyssal walls."
+          },
+          {
+            "id": "kur",
+            "label": "Kuril-Kamchatka Trench",
+            "value": 9600,
+            "color": "#475569",
+            "note": "Drives dramatic volcanic arcs across the northwest Pacific."
+          }
+        ]
+      },
+      {
+        "year": 1960,
+        "label": "1960",
+        "entries": [
+          {
+            "id": "mar",
+            "label": "Mariana (Trieste Dive)",
+            "value": 10916,
+            "color": "#1e3a8a",
+            "note": "Piccard & Walsh reach Challenger Deep inside a gasoline-filled sphere!"
+          },
+          {
+            "id": "ton",
+            "label": "Tonga Trench",
+            "value": 10820,
+            "color": "#0369a1",
+            "note": "Site of the fastest tectonic plate motion on Earth."
+          },
+          {
+            "id": "phi",
+            "label": "Philippine Trench",
+            "value": 10540,
+            "color": "#0f766e",
+            "note": "Over 1,000 atmospheres of crushing pressure."
+          },
+          {
+            "id": "ker",
+            "label": "Kermadec Trench",
+            "value": 10047,
+            "color": "#475569",
+            "note": "Over 1,000 km canyon northeast of New Zealand."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "mar",
+            "label": "Mariana (Challenger Deep)",
+            "value": 10935,
+            "color": "#1e3a8a",
+            "note": "Refined multibeam sonar—pressure equals 50 jumbo jets on a fingertip."
+          },
+          {
+            "id": "ton",
+            "label": "Tonga (Horizon Deep)",
+            "value": 10820,
+            "color": "#0369a1",
+            "note": "Second deepest point confirmed via full-ocean submersible."
+          },
+          {
+            "id": "phi",
+            "label": "Philippine (Emden Deep)",
+            "value": 10540,
+            "color": "#0f766e",
+            "note": "First crewed descent completed in 2021."
+          },
+          {
+            "id": "kur",
+            "label": "Kuril-Kamchatka",
+            "value": 9604,
+            "color": "#475569",
+            "note": "Teems with chemosynthetic deep-sea snailfish."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "longest-national-coastlines",
+    "title": "Longest Coastlines by Country",
+    "subtitle": "Thousand km (fractal coastline standard) — glacial fjords multiply length wildly!",
+    "category": "World",
+    "unit": "thousand km",
+    "unitShort": "k km",
+    "startYear": 1970,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "07-01",
+      "09-28",
+      "06-08"
+    ],
+    "sourceCredit": "World Factbook / WRI Consistent Scale",
+    "frames": [
+      {
+        "year": 1970,
+        "label": "1970",
+        "entries": [
+          {
+            "id": "ca",
+            "label": "Canada",
+            "value": 202,
+            "color": "#1e3a8a",
+            "note": "Arctic islands & rugged fjords give Canada more coast than Earth's equator × 5."
+          },
+          {
+            "id": "id",
+            "label": "Indonesia",
+            "value": 55,
+            "color": "#0f766e",
+            "note": "Over 17,000 volcanic islands span 3,000 miles of ocean."
+          },
+          {
+            "id": "no",
+            "label": "Norway",
+            "value": 25,
+            "color": "#0369a1",
+            "note": "Carved by Ice Age glaciers into dramatic steep inlets."
+          },
+          {
+            "id": "ru",
+            "label": "USSR / Russia",
+            "value": 38,
+            "color": "#991b1b",
+            "note": "Massive Arctic rim stretches half-way around the pole."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "ca",
+            "label": "Canada",
+            "value": 202,
+            "color": "#1e3a8a",
+            "note": "Bordered by three oceans: Atlantic, Pacific, and Arctic."
+          },
+          {
+            "id": "id",
+            "label": "Indonesia",
+            "value": 55,
+            "color": "#0f766e",
+            "note": "Heart of the planet's Coral Triangle biodiversity."
+          },
+          {
+            "id": "ru",
+            "label": "Russia",
+            "value": 38,
+            "color": "#991b1b",
+            "note": "Melting ice extends northern shipping window."
+          },
+          {
+            "id": "ph",
+            "label": "Philippines",
+            "value": 36,
+            "color": "#b45309",
+            "note": "7,600+ islands make ferries everyday highways."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "ca",
+            "label": "Canada",
+            "value": 202,
+            "color": "#1e3a8a",
+            "note": "Unmatched coastal length—also illustrates the math 'Coastline Paradox.'"
+          },
+          {
+            "id": "id",
+            "label": "Indonesia",
+            "value": 55,
+            "color": "#0f766e",
+            "note": "Vital seagrass and mangrove carbon sinks."
+          },
+          {
+            "id": "ru",
+            "label": "Russia",
+            "value": 38,
+            "color": "#991b1b",
+            "note": "Longest Arctic coastline of any nation."
+          },
+          {
+            "id": "au",
+            "label": "Australia",
+            "value": 26,
+            "color": "#c2410c",
+            "note": "Over 10,000 beaches ring the entire island continent."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fastest-100m-sprint-records",
+    "title": "Men's 100m World Record Progression (km/h Peak Avg)",
+    "subtitle": "Average sprint speed in km/h — shaving fractions of a second takes decades.",
+    "category": "People",
+    "unit": "km/h avg",
+    "unitShort": " km/h",
+    "startYear": 1912,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "08-16",
+      "06-20",
+      "08-05"
+    ],
+    "sourceCredit": "World Athletics Historical Records",
+    "frames": [
+      {
+        "year": 1912,
+        "label": "1912",
+        "entries": [
+          {
+            "id": "lipp",
+            "label": "Donald Lippincott (10.6s)",
+            "value": 33.9,
+            "color": "#1e3a8a",
+            "note": "First ratified IAAF electronic-era standard at Stockholm."
+          },
+          {
+            "id": "walk",
+            "label": "Reggie Walker",
+            "value": 33.3,
+            "color": "#475569",
+            "note": "South African Olympic champion on cinder tracks."
+          },
+          {
+            "id": "hahn",
+            "label": "Archie Hahn",
+            "value": 32.7,
+            "color": "#b45309",
+            "note": "Triple gold winner in early 1904 Games."
+          }
+        ]
+      },
+      {
+        "year": 1936,
+        "label": "1936",
+        "entries": [
+          {
+            "id": "owen",
+            "label": "Jesse Owens (10.2s)",
+            "value": 35.3,
+            "color": "#991b1b",
+            "note": "Iconic speed on soft packed cinders in rubber-soled spikes."
+          },
+          {
+            "id": "metc",
+            "label": "Ralph Metcalfe",
+            "value": 34.9,
+            "color": "#475569",
+            "note": "Narrow silver behind Owens in Berlin."
+          },
+          {
+            "id": "wyko",
+            "label": "Frank Wykoff",
+            "value": 34.6,
+            "color": "#0f766e",
+            "note": "Early U.S. relay anchor pioneer."
+          }
+        ]
+      },
+      {
+        "year": 1968,
+        "label": "1968",
+        "entries": [
+          {
+            "id": "hine",
+            "label": "Jim Hines (9.95s)",
+            "value": 36.2,
+            "color": "#0f766e",
+            "note": "First human under 10 seconds at Mexico City's synthetic track!"
+          },
+          {
+            "id": "gree",
+            "label": "Charlie Greene",
+            "value": 35.9,
+            "color": "#b45309",
+            "note": "Matched early electronic timing breakthroughs."
+          },
+          {
+            "id": "mill",
+            "label": "Lennox Miller",
+            "value": 35.9,
+            "color": "#1e3a8a",
+            "note": "Launched Jamaica's modern sprint powerhouse legacy."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "bolt",
+            "label": "Usain Bolt (9.58s)",
+            "value": 37.6,
+            "color": "#ca8a04",
+            "note": "2009 Berlin mark—peak speed topped 44.7 km/h!"
+          },
+          {
+            "id": "gay",
+            "label": "Tyson Gay / Yohan Blake (9.69s)",
+            "value": 37.2,
+            "color": "#1e3a8a",
+            "note": "Shared #2 fastest humans ever recorded."
+          },
+          {
+            "id": "powa",
+            "label": "Asafa Powell (9.72s)",
+            "value": 37.0,
+            "color": "#0f766e",
+            "note": "Ran sub-10 seconds 97 separate times."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "highest-pole-vault-records",
+    "title": "Men's Pole Vault World Record (Meters)",
+    "subtitle": "From stiff bamboo poles to springy fiberglass—soaring past 6 meters!",
+    "category": "People",
+    "unit": "meters",
+    "unitShort": " m",
+    "startYear": 1912,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "08-05",
+      "02-08",
+      "04-20"
+    ],
+    "sourceCredit": "World Athletics Pole Vault Records",
+    "frames": [
+      {
+        "year": 1912,
+        "label": "1912",
+        "entries": [
+          {
+            "id": "wrig",
+            "label": "Marc Wright (USA)",
+            "value": 4.02,
+            "color": "#1e3a8a",
+            "note": "First human to clear 4 meters using a bamboo pole."
+          },
+          {
+            "id": "nels",
+            "label": "Frank Nelson",
+            "value": 3.95,
+            "color": "#475569",
+            "note": "Early landing pits were just shallow sand or sawdust."
+          }
+        ]
+      },
+      {
+        "year": 1942,
+        "label": "1942",
+        "entries": [
+          {
+            "id": "warm",
+            "label": "Cornelius Warmerdam",
+            "value": 4.77,
+            "color": "#b45309",
+            "note": "Unbeaten bamboo king cleared 15 feet 43 times."
+          },
+          {
+            "id": "mead",
+            "label": "Earle Meadows",
+            "value": 4.54,
+            "color": "#0f766e",
+            "note": "Olympic champion of the 1936 bamboo era."
+          }
+        ]
+      },
+      {
+        "year": 1994,
+        "label": "1994",
+        "entries": [
+          {
+            "id": "bubk",
+            "label": "Sergey Bubka (UKR)",
+            "value": 6.14,
+            "color": "#0369a1",
+            "note": "Broke the world record 35 separate times in fiberglass!"
+          },
+          {
+            "id": "tara",
+            "label": "Maksim Tarasov",
+            "value": 6.05,
+            "color": "#475569",
+            "note": "Chased Bubka closely through the 1990s."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "dupl",
+            "label": "Mondo Duplantis (SWE)",
+            "value": 6.26,
+            "color": "#ca8a04",
+            "note": "Re-wrote physics—clearing 20.5 feet repeatedly and still climbing!"
+          },
+          {
+            "id": "lavi",
+            "label": "Renaud Lavillenie",
+            "value": 6.16,
+            "color": "#1e3a8a",
+            "note": "Snapped Bubka's 21-year indoor mark in 2014."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "world-cup-titles-nations",
+    "title": "FIFA World Cup Titles Won",
+    "subtitle": "Cumulative trophies — tracing football dynasties from Uruguay 1930 to Argentina 2022.",
+    "category": "People",
+    "unit": "titles",
+    "unitShort": "",
+    "startYear": 1950,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "07-13",
+      "07-15",
+      "12-18"
+    ],
+    "sourceCredit": "FIFA World Cup Archive",
+    "frames": [
+      {
+        "year": 1950,
+        "label": "1950",
+        "entries": [
+          {
+            "id": "uy",
+            "label": "Uruguay",
+            "value": 2,
+            "color": "#0369a1",
+            "note": "Tiny nation won 1930 AND shocked Brazil at the Maracanã in 1950."
+          },
+          {
+            "id": "it",
+            "label": "Italy",
+            "value": 2,
+            "color": "#1e3a8a",
+            "note": "Back-to-back titles in 1934 and 1938."
+          }
+        ]
+      },
+      {
+        "year": 1970,
+        "label": "1970",
+        "entries": [
+          {
+            "id": "br",
+            "label": "Brazil",
+            "value": 3,
+            "color": "#ca8a04",
+            "note": "Pelé's sublime 1970 squad kept the Jules Rimet Trophy forever."
+          },
+          {
+            "id": "it",
+            "label": "Italy",
+            "value": 2,
+            "color": "#1e3a8a",
+            "note": "Runner-up in Mexico City."
+          },
+          {
+            "id": "uy",
+            "label": "Uruguay",
+            "value": 2,
+            "color": "#0369a1",
+            "note": "Early golden generation."
+          },
+          {
+            "id": "de",
+            "label": "West Germany",
+            "value": 1,
+            "color": "#44403c",
+            "note": "Miracle of Bern winner in 1954."
+          }
+        ]
+      },
+      {
+        "year": 1994,
+        "label": "1994",
+        "entries": [
+          {
+            "id": "br",
+            "label": "Brazil",
+            "value": 4,
+            "color": "#ca8a04",
+            "note": "Romário & Dunga clinch fourth star in Pasadena."
+          },
+          {
+            "id": "it",
+            "label": "Italy",
+            "value": 3,
+            "color": "#1e3a8a",
+            "note": "1982 triumph drew level with Brazil temporarily."
+          },
+          {
+            "id": "de",
+            "label": "Germany",
+            "value": 3,
+            "color": "#44403c",
+            "note": "1990 win capped Franz Beckenbauer's legend."
+          },
+          {
+            "id": "ar",
+            "label": "Argentina",
+            "value": 2,
+            "color": "#0284c7",
+            "note": "Maradona's 1986 masterpiece cemented a second star."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "br",
+            "label": "Brazil",
+            "value": 5,
+            "color": "#ca8a04",
+            "note": "Only nation to appear in every single World Cup since 1930."
+          },
+          {
+            "id": "de",
+            "label": "Germany",
+            "value": 4,
+            "color": "#44403c",
+            "note": "2014 Brazil triumph added a fourth star."
+          },
+          {
+            "id": "it",
+            "label": "Italy",
+            "value": 4,
+            "color": "#1e3a8a",
+            "note": "2006 shootout victory sealed four titles."
+          },
+          {
+            "id": "ar",
+            "label": "Argentina",
+            "value": 3,
+            "color": "#0284c7",
+            "note": "Lionel Messi crowned a fairytale 2022 Qatar final."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "longest-reigning-monarchs",
+    "title": "Longest-Reigning Verified Monarchs",
+    "subtitle": "Years on the throne — spanning seven decades of rapid world change.",
+    "category": "People",
+    "unit": "years reigned",
+    "unitShort": " yrs",
+    "startYear": 1715,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "09-08",
+      "02-06",
+      "05-14"
+    ],
+    "sourceCredit": "Royal Historical Records",
+    "frames": [
+      {
+        "year": 1715,
+        "label": "1715",
+        "entries": [
+          {
+            "id": "l14",
+            "label": "Louis XIV (France)",
+            "value": 72,
+            "color": "#1e3a8a",
+            "note": "The 'Sun King' built Versailles—crowned at age four!"
+          },
+          {
+            "id": "kx",
+            "label": "Kangxi Emperor (China)",
+            "value": 54,
+            "color": "#991b1b",
+            "note": "Still ruling—reached 61 years in 1722."
+          },
+          {
+            "id": "aur",
+            "label": "Aurangzeb (Mughal)",
+            "value": 49,
+            "color": "#b45309",
+            "note": "Stretched Mughal borders to widest reach."
+          }
+        ]
+      },
+      {
+        "year": 1901,
+        "label": "1901",
+        "entries": [
+          {
+            "id": "l14",
+            "label": "Louis XIV (France)",
+            "value": 72,
+            "color": "#1e3a8a",
+            "note": "Remained Europe's unbroken benchmark for two centuries."
+          },
+          {
+            "id": "vic",
+            "label": "Queen Victoria (UK)",
+            "value": 63,
+            "color": "#7e22ce",
+            "note": "Gave her name to an entire global era of railways and steam."
+          },
+          {
+            "id": "fj",
+            "label": "Franz Joseph (Austria)",
+            "value": 53,
+            "color": "#44403c",
+            "note": "Still ruling—reached 68 years by 1916."
+          }
+        ]
+      },
+      {
+        "year": 2016,
+        "label": "2016",
+        "entries": [
+          {
+            "id": "l14",
+            "label": "Louis XIV (France)",
+            "value": 72,
+            "color": "#1e3a8a",
+            "note": "Long-standing sovereign record."
+          },
+          {
+            "id": "bhu",
+            "label": "Bhumibol Adulyadej (Thailand)",
+            "value": 70,
+            "color": "#b45309",
+            "note": "Served steadily through seven turbulent decades."
+          },
+          {
+            "id": "el2",
+            "label": "Elizabeth II (UK)",
+            "value": 64,
+            "color": "#1e3a8a",
+            "note": "Already Britain's longest-reigning monarch."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "l14",
+            "label": "Louis XIV (France)",
+            "value": 72,
+            "color": "#1e3a8a",
+            "note": "72 years, 110 days—still #1 verified sovereign monarch."
+          },
+          {
+            "id": "el2",
+            "label": "Elizabeth II (UK)",
+            "value": 70,
+            "color": "#1e3a8a",
+            "note": "70 years, 214 days—served alongside 15 British Prime Ministers!"
+          },
+          {
+            "id": "bhu",
+            "label": "Bhumibol Adulyadej (Thailand)",
+            "value": 70,
+            "color": "#b45309",
+            "note": "70 years, 126 days—revered across Thailand."
+          },
+          {
+            "id": "joh",
+            "label": "Johann II (Liechtenstein)",
+            "value": 70,
+            "color": "#475569",
+            "note": "70 years, 91 days—steered a tiny alpine nation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "most-populated-capitals",
+    "title": "World's Most Populous National Capitals (City Proper / Metro Est.)",
+    "subtitle": "Million residents inside major national capitals — megacities anchoring governance.",
+    "category": "People",
+    "unit": "million people",
+    "unitShort": "M",
+    "startYear": 1950,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "07-11",
+      "10-01",
+      "08-15"
+    ],
+    "sourceCredit": "UN World Urbanization Prospects (metro rounded)",
+    "frames": [
+      {
+        "year": 1950,
+        "label": "1950",
+        "entries": [
+          {
+            "id": "tok",
+            "label": "Tokyo",
+            "value": 11.3,
+            "color": "#991b1b",
+            "note": "Rebuilding rapidly after World War II."
+          },
+          {
+            "id": "lon",
+            "label": "London",
+            "value": 8.4,
+            "color": "#1e3a8a",
+            "note": "Historic seat recovering from the Blitz."
+          },
+          {
+            "id": "par",
+            "label": "Paris",
+            "value": 6.5,
+            "color": "#0369a1",
+            "note": "Cultural magnet across Western Europe."
+          },
+          {
+            "id": "mos",
+            "label": "Moscow",
+            "value": 5.4,
+            "color": "#44403c",
+            "note": "Center of Soviet industrialization."
+          }
+        ]
+      },
+      {
+        "year": 1990,
+        "label": "1990",
+        "entries": [
+          {
+            "id": "tok",
+            "label": "Tokyo",
+            "value": 32.5,
+            "color": "#991b1b",
+            "note": "First metro capital past 30 million people!"
+          },
+          {
+            "id": "mex",
+            "label": "Mexico City",
+            "value": 15.6,
+            "color": "#0f766e",
+            "note": "Rapid highland migration turns Valley of Mexico giant."
+          },
+          {
+            "id": "seo",
+            "label": "Seoul",
+            "value": 15.2,
+            "color": "#1e3a8a",
+            "note": "South Korea's Miracle on the Han River."
+          },
+          {
+            "id": "del",
+            "label": "Delhi",
+            "value": 9.7,
+            "color": "#b45309",
+            "note": "Growing steadily beside Mumbai and Kolkata."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "tok",
+            "label": "Tokyo",
+            "value": 37.0,
+            "color": "#991b1b",
+            "note": "Largest urban agglomeration in human history—clean & rail-powered."
+          },
+          {
+            "id": "del",
+            "label": "Delhi",
+            "value": 33.8,
+            "color": "#b45309",
+            "note": "On track to overtake Tokyo around 2028!"
+          },
+          {
+            "id": "dhk",
+            "label": "Dhaka",
+            "value": 24.0,
+            "color": "#0f766e",
+            "note": "Fast-growing textile and riverine capital."
+          },
+          {
+            "id": "cai",
+            "label": "Cairo",
+            "value": 22.6,
+            "color": "#c2410c",
+            "note": "Ancient Nile hub anchors North Africa."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "global-median-age-regions",
+    "title": "Median Age by World Region",
+    "subtitle": "Years — capturing the dramatic demographic divide between aging and youthful continents.",
+    "category": "People",
+    "unit": "years median",
+    "unitShort": " yrs",
+    "startYear": 1950,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "07-11",
+      "11-15",
+      "01-01"
+    ],
+    "sourceCredit": "UN Population Division",
+    "frames": [
+      {
+        "year": 1950,
+        "label": "1950",
+        "entries": [
+          {
+            "id": "eu",
+            "label": "Europe",
+            "value": 28.9,
+            "color": "#1e3a8a",
+            "note": "Already slightly older after early industrial health gains."
+          },
+          {
+            "id": "na",
+            "label": "North America",
+            "value": 29.3,
+            "color": "#0369a1",
+            "note": "Baby boom is just beginning to flatten the median."
+          },
+          {
+            "id": "as",
+            "label": "Asia",
+            "value": 21.4,
+            "color": "#b45309",
+            "note": "Over half of Asians were barely out of their teens."
+          },
+          {
+            "id": "af",
+            "label": "Africa",
+            "value": 18.6,
+            "color": "#0f766e",
+            "note": "Very young agrarian population."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "eu",
+            "label": "Europe",
+            "value": 37.7,
+            "color": "#1e3a8a",
+            "note": "Falling birthrates raise median steadily."
+          },
+          {
+            "id": "na",
+            "label": "North America",
+            "value": 35.4,
+            "color": "#0369a1",
+            "note": "Immigration slows rapid aging."
+          },
+          {
+            "id": "as",
+            "label": "Asia",
+            "value": 25.4,
+            "color": "#b45309",
+            "note": "Rapid healthcare & family shifts."
+          },
+          {
+            "id": "af",
+            "label": "Africa",
+            "value": 17.3,
+            "color": "#0f766e",
+            "note": "Falling infant mortality keeps continent remarkably young."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "eu",
+            "label": "Europe",
+            "value": 42.7,
+            "color": "#1e3a8a",
+            "note": "Half of Europeans are now over age 42!"
+          },
+          {
+            "id": "na",
+            "label": "North America",
+            "value": 39.0,
+            "color": "#0369a1",
+            "note": "Boomers enter retirement decades."
+          },
+          {
+            "id": "as",
+            "label": "Asia",
+            "value": 32.5,
+            "color": "#b45309",
+            "note": "Rapid aging in Japan, Korea, and China."
+          },
+          {
+            "id": "af",
+            "label": "Africa",
+            "value": 19.3,
+            "color": "#0f766e",
+            "note": "Youngest continent by over 20 years—driving future workforce."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "women-in-parliament-leaders",
+    "title": "Countries Leading Women in Parliament (%)",
+    "subtitle": "Percent of lower-house seats held by women — showing modern representation milestones.",
+    "category": "People",
+    "unit": "percent seats",
+    "unitShort": "%",
+    "startYear": 1997,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "03-08",
+      "08-26",
+      "09-19"
+    ],
+    "sourceCredit": "Inter-Parliamentary Union (IPU)",
+    "frames": [
+      {
+        "year": 1997,
+        "label": "1997",
+        "entries": [
+          {
+            "id": "se",
+            "label": "Sweden",
+            "value": 40.4,
+            "color": "#1e3a8a",
+            "note": "Nordic pioneers normalized equal legislative representation early."
+          },
+          {
+            "id": "no",
+            "label": "Norway",
+            "value": 39.4,
+            "color": "#0369a1",
+            "note": "Party quotas pushed parliament near 40%."
+          },
+          {
+            "id": "fi",
+            "label": "Finland",
+            "value": 33.5,
+            "color": "#0f766e",
+            "note": "First European nation to grant women voting rights (1906)."
+          },
+          {
+            "id": "rw",
+            "label": "Rwanda",
+            "value": 17.1,
+            "color": "#b45309",
+            "note": "Rebuilding after 1994—about to shock the world."
+          }
+        ]
+      },
+      {
+        "year": 2008,
+        "label": "2008",
+        "entries": [
+          {
+            "id": "rw",
+            "label": "Rwanda",
+            "value": 56.3,
+            "color": "#b45309",
+            "note": "First country in history to elect a majority-female parliament!"
+          },
+          {
+            "id": "se",
+            "label": "Sweden",
+            "value": 47.0,
+            "color": "#1e3a8a",
+            "note": "Maintained steady Nordic parity."
+          },
+          {
+            "id": "cu",
+            "label": "Cuba",
+            "value": 43.2,
+            "color": "#991b1b",
+            "note": "Climbs into global top three."
+          },
+          {
+            "id": "fi",
+            "label": "Finland",
+            "value": 41.5,
+            "color": "#0f766e",
+            "note": "Consistent balanced cabinet leadership."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "rw",
+            "label": "Rwanda",
+            "value": 63.8,
+            "color": "#b45309",
+            "note": "Still #1 worldwide with nearly two-thirds of seats."
+          },
+          {
+            "id": "cu",
+            "label": "Cuba",
+            "value": 55.7,
+            "color": "#991b1b",
+            "note": "Second highest share globally."
+          },
+          {
+            "id": "mx",
+            "label": "Mexico",
+            "value": 50.4,
+            "color": "#0f766e",
+            "note": "Strict parity laws lift Latin America—and elect first female president!"
+          },
+          {
+            "id": "ae",
+            "label": "UAE",
+            "value": 50.0,
+            "color": "#475569",
+            "note": "Achieves exact 50/50 legislative representation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "top-coffee-producing-nations",
+    "title": "Top Coffee-Producing Countries",
+    "subtitle": "Million 60-kg bags — from Ethiopian origins to Brazil's towering highland crop.",
+    "category": "Economy",
+    "unit": "million bags",
+    "unitShort": "M bags",
+    "startYear": 1965,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "10-01",
+      "09-29",
+      "05-15"
+    ],
+    "sourceCredit": "USDA & International Coffee Organization",
+    "frames": [
+      {
+        "year": 1965,
+        "label": "1965",
+        "entries": [
+          {
+            "id": "br",
+            "label": "Brazil",
+            "value": 28,
+            "color": "#15803d",
+            "note": "Single-handedly shaped global morning prices for a century."
+          },
+          {
+            "id": "co",
+            "label": "Colombia",
+            "value": 8,
+            "color": "#ca8a04",
+            "note": "Andean volcanic slopes famed for smooth Arabica beans."
+          },
+          {
+            "id": "id",
+            "label": "Indonesia",
+            "value": 2,
+            "color": "#b45309",
+            "note": "Java and Sumatra anchor classic island roasts."
+          },
+          {
+            "id": "et",
+            "label": "Ethiopia",
+            "value": 2,
+            "color": "#7c2d12",
+            "note": "Birthplace of wild Arabica coffee forests."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "br",
+            "label": "Brazil",
+            "value": 34,
+            "color": "#15803d",
+            "note": "Mechanized Minas Gerais estates expand output."
+          },
+          {
+            "id": "vn",
+            "label": "Vietnam",
+            "value": 15,
+            "color": "#991b1b",
+            "note": "Explosive Robusta surge vaults Vietnam straight into #2!"
+          },
+          {
+            "id": "co",
+            "label": "Colombia",
+            "value": 11,
+            "color": "#ca8a04",
+            "note": "Juan Valdez campaign crowns specialty reputation."
+          },
+          {
+            "id": "id",
+            "label": "Indonesia",
+            "value": 6,
+            "color": "#b45309",
+            "note": "Steady Asia-Pacific supplier."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "br",
+            "label": "Brazil",
+            "value": 66,
+            "color": "#15803d",
+            "note": "Grows roughly one-third of every cup brewed on Earth."
+          },
+          {
+            "id": "vn",
+            "label": "Vietnam",
+            "value": 29,
+            "color": "#991b1b",
+            "note": "Powers instant coffee and bold espresso blends globally."
+          },
+          {
+            "id": "co",
+            "label": "Colombia",
+            "value": 13,
+            "color": "#ca8a04",
+            "note": "Renowned for hand-picked high-altitude lots."
+          },
+          {
+            "id": "et",
+            "label": "Ethiopia",
+            "value": 9,
+            "color": "#7c2d12",
+            "note": "Heirloom washed beans prized by specialty cafes."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "top-wheat-producing-nations",
+    "title": "Top Wheat-Producing Countries",
+    "subtitle": "Million metric tons — global breadbasket shifts over six decades.",
+    "category": "Economy",
+    "unit": "million tons",
+    "unitShort": "M t",
+    "startYear": 1965,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "10-16",
+      "06-21",
+      "05-20"
+    ],
+    "sourceCredit": "FAOSTAT Agricultural Production",
+    "frames": [
+      {
+        "year": 1965,
+        "label": "1965",
+        "entries": [
+          {
+            "id": "su",
+            "label": "Soviet Union",
+            "value": 60,
+            "color": "#991b1b",
+            "note": "Virgin Lands steppes scaled vast grain belts."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 36,
+            "color": "#1e3a8a",
+            "note": "Great Plains silos exported heavily worldwide."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 25,
+            "color": "#b45309",
+            "note": "Rebuilding agricultural yields across northern plains."
+          },
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 15,
+            "color": "#0369a1",
+            "note": "Europe's traditional grain powerhouse."
+          }
+        ]
+      },
+      {
+        "year": 1995,
+        "label": "1995",
+        "entries": [
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 102,
+            "color": "#b45309",
+            "note": "Overtook all rivals with intensive irrigation & hybrid seed."
+          },
+          {
+            "id": "in",
+            "label": "India",
+            "value": 66,
+            "color": "#0f766e",
+            "note": "Green Revolution vaulted India into #2 globally."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 59,
+            "color": "#1e3a8a",
+            "note": "Top exporter across Middle East and Asia."
+          },
+          {
+            "id": "ru",
+            "label": "Russia",
+            "value": 30,
+            "color": "#991b1b",
+            "note": "Brief post-Soviet contraction before rebound."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 138,
+            "color": "#b45309",
+            "note": "Feeds 1.4 billion domestic noodle and dumpling eaters."
+          },
+          {
+            "id": "in",
+            "label": "India",
+            "value": 113,
+            "color": "#0f766e",
+            "note": "Punjab & Haryana sustain massive national buffer stocks."
+          },
+          {
+            "id": "ru",
+            "label": "Russia",
+            "value": 83,
+            "color": "#991b1b",
+            "note": "Now the world's single largest wheat exporter by sea."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 53,
+            "color": "#1e3a8a",
+            "note": "Consistent hard-red winter wheat quality benchmark."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "top-copper-producing-nations",
+    "title": "Top Copper-Producing Countries",
+    "subtitle": "Million metric tons — the orange metal wiring electricity, EVs, and wind farms.",
+    "category": "Economy",
+    "unit": "million tons",
+    "unitShort": "M t",
+    "startYear": 1970,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "08-24",
+      "10-21",
+      "03-20"
+    ],
+    "sourceCredit": "USGS Mineral Commodity Summaries",
+    "frames": [
+      {
+        "year": 1970,
+        "label": "1970",
+        "entries": [
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 1.6,
+            "color": "#1e3a8a",
+            "note": "Arizona & Utah open-pit mines wired modern America."
+          },
+          {
+            "id": "su",
+            "label": "Soviet Union",
+            "value": 0.9,
+            "color": "#991b1b",
+            "note": "Industrial grids consumed massive domestic ore."
+          },
+          {
+            "id": "zm",
+            "label": "Zambia",
+            "value": 0.7,
+            "color": "#0f766e",
+            "note": "Africa's famed Copperbelt peaked globally."
+          },
+          {
+            "id": "cl",
+            "label": "Chile",
+            "value": 0.7,
+            "color": "#b45309",
+            "note": "Andean giants were just starting massive expansion."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "cl",
+            "label": "Chile",
+            "value": 4.6,
+            "color": "#b45309",
+            "note": "Escondida & Chuquicamata turned Chile into copper's Saudi Arabia."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 1.4,
+            "color": "#1e3a8a",
+            "note": "Mature mines held steady output."
+          },
+          {
+            "id": "id",
+            "label": "Indonesia",
+            "value": 1.0,
+            "color": "#991b1b",
+            "note": "Grasberg high-mountain mine ramped rapidly."
+          },
+          {
+            "id": "pe",
+            "label": "Peru",
+            "value": 0.6,
+            "color": "#0f766e",
+            "note": "Emerging Andean powerhouse."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "cl",
+            "label": "Chile",
+            "value": 5.3,
+            "color": "#b45309",
+            "note": "Supplies over a quarter of the entire planet's copper."
+          },
+          {
+            "id": "cd",
+            "label": "DR Congo",
+            "value": 2.9,
+            "color": "#1e3a8a",
+            "note": "Stunning surge vaults Congo past Peru into #2!"
+          },
+          {
+            "id": "pe",
+            "label": "Peru",
+            "value": 2.6,
+            "color": "#0f766e",
+            "note": "High-grade mines critical for EV motors."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 1.8,
+            "color": "#991b1b",
+            "note": "Dominates refining even while importing raw ore."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "world-steel-production",
+    "title": "Global Crude Steel Production",
+    "subtitle": "Million metric tons — building skyscrapers, rails, bridges, and container ships.",
+    "category": "Economy",
+    "unit": "million tons",
+    "unitShort": "M t",
+    "startYear": 1950,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "01-03",
+      "05-01",
+      "10-01"
+    ],
+    "sourceCredit": "World Steel Association",
+    "frames": [
+      {
+        "year": 1950,
+        "label": "1950",
+        "entries": [
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 88,
+            "color": "#1e3a8a",
+            "note": "Pittsburgh & Gary forged nearly half of the world's steel!"
+          },
+          {
+            "id": "su",
+            "label": "Soviet Union",
+            "value": 27,
+            "color": "#991b1b",
+            "note": "Rebuilding post-war bridges and heavy rail."
+          },
+          {
+            "id": "gb",
+            "label": "United Kingdom",
+            "value": 17,
+            "color": "#475569",
+            "note": "Historic birthplace of Bessemer steel."
+          },
+          {
+            "id": "de",
+            "label": "West Germany",
+            "value": 12,
+            "color": "#b45309",
+            "note": "Ruhr mills sparked Europe's post-war recovery."
+          }
+        ]
+      },
+      {
+        "year": 1980,
+        "label": "1980",
+        "entries": [
+          {
+            "id": "su",
+            "label": "Soviet Union",
+            "value": 148,
+            "color": "#991b1b",
+            "note": "Briefly led the globe in raw steel tonnage."
+          },
+          {
+            "id": "jp",
+            "label": "Japan",
+            "value": 111,
+            "color": "#0f766e",
+            "note": "Lean blast furnaces supplied cars and supertankers worldwide."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 102,
+            "color": "#1e3a8a",
+            "note": "Mini-mills began recycling scrap efficiently."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 37,
+            "color": "#b45309",
+            "note": "Just beginning historic economic reforms."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 1005,
+            "color": "#991b1b",
+            "note": "Forges MORE steel than the entire rest of planet Earth combined!"
+          },
+          {
+            "id": "in",
+            "label": "India",
+            "value": 149,
+            "color": "#b45309",
+            "note": "Rapid infrastructure buildout locks in #2."
+          },
+          {
+            "id": "jp",
+            "label": "Japan",
+            "value": 84,
+            "color": "#0f766e",
+            "note": "High-grade specialty alloys for autos and robotics."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 80,
+            "color": "#1e3a8a",
+            "note": "Cleanest major fleet—mostly electric-arc recycled steel."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-sovereign-wealth-funds",
+    "title": "Largest Sovereign Wealth Funds",
+    "subtitle": "Billion USD assets — saving resource booms for future generations.",
+    "category": "Economy",
+    "unit": "billion USD",
+    "unitShort": "B",
+    "startYear": 2000,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "09-01",
+      "12-01",
+      "01-15"
+    ],
+    "sourceCredit": "SWF Institute Historical Data (rounded)",
+    "frames": [
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "ad",
+            "label": "Abu Dhabi (ADIA)",
+            "value": 200,
+            "color": "#b45309",
+            "note": "Early Gulf pioneer compounding oil surpluses globally."
+          },
+          {
+            "id": "ku",
+            "label": "Kuwait (KIA)",
+            "value": 65,
+            "color": "#0f766e",
+            "note": "World's oldest sovereign fund—founded 1953!"
+          },
+          {
+            "id": "sg",
+            "label": "Singapore (GIC)",
+            "value": 90,
+            "color": "#991b1b",
+            "note": "Invested trade reserves without oil."
+          },
+          {
+            "id": "no",
+            "label": "Norway (NBIM)",
+            "value": 45,
+            "color": "#1e3a8a",
+            "note": "Just starting its famous North Sea oil nest egg."
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "label": "2015",
+        "entries": [
+          {
+            "id": "no",
+            "label": "Norway Oil Fund",
+            "value": 840,
+            "color": "#1e3a8a",
+            "note": "Owns ~1.5% of EVERY publicly listed company on Earth!"
+          },
+          {
+            "id": "ad",
+            "label": "Abu Dhabi (ADIA)",
+            "value": 770,
+            "color": "#b45309",
+            "note": "Decades of compounding across real estate & equities."
+          },
+          {
+            "id": "cn",
+            "label": "China (CIC)",
+            "value": 740,
+            "color": "#991b1b",
+            "note": "Deployed foreign exchange surpluses globally."
+          },
+          {
+            "id": "sa",
+            "label": "Saudi Arabia (SAMA/PIF)",
+            "value": 650,
+            "color": "#0f766e",
+            "note": "Preparing pivot toward Vision 2030."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "no",
+            "label": "Norway Oil Fund",
+            "value": 1750,
+            "color": "#1e3a8a",
+            "note": "~$315,000 saved for every single Norwegian citizen!"
+          },
+          {
+            "id": "cn",
+            "label": "China (CIC)",
+            "value": 1350,
+            "color": "#991b1b",
+            "note": "Global institutional equity & infrastructure powerhouse."
+          },
+          {
+            "id": "ad",
+            "label": "Abu Dhabi (ADIA)",
+            "value": 1050,
+            "color": "#b45309",
+            "note": "Passes the $1 trillion milestone."
+          },
+          {
+            "id": "sa",
+            "label": "Saudi PIF",
+            "value": 925,
+            "color": "#0f766e",
+            "note": "Fast-growing mega-investor in tech, sports, and cities."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "top-semiconductor-export-hubs",
+    "title": "Leading Semiconductor Foundry Share (%)",
+    "subtitle": "Percent of global contract chipmaking — showing how Silicon Island became vital.",
+    "category": "Economy",
+    "unit": "percent share",
+    "unitShort": "%",
+    "startYear": 1995,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "02-21",
+      "11-15",
+      "04-19"
+    ],
+    "sourceCredit": "TrendForce / SIA Foundry Estimates",
+    "frames": [
+      {
+        "year": 1995,
+        "label": "1995",
+        "entries": [
+          {
+            "id": "us",
+            "label": "United States / Intel",
+            "value": 35,
+            "color": "#1e3a8a",
+            "note": "Vertical giants designed and built chips under one roof."
+          },
+          {
+            "id": "jp",
+            "label": "Japan",
+            "value": 30,
+            "color": "#991b1b",
+            "note": "Memory & equipment titans dominated 1980s–90s fabs."
+          },
+          {
+            "id": "tw",
+            "label": "Taiwan (TSMC/UMC)",
+            "value": 15,
+            "color": "#0f766e",
+            "note": "Morris Chang pioneered the pure-play contract foundry model!"
+          },
+          {
+            "id": "kr",
+            "label": "South Korea",
+            "value": 12,
+            "color": "#475569",
+            "note": "Samsung rose aggressively in DRAM memory."
+          }
+        ]
+      },
+      {
+        "year": 2012,
+        "label": "2012",
+        "entries": [
+          {
+            "id": "tw",
+            "label": "Taiwan",
+            "value": 54,
+            "color": "#0f766e",
+            "note": "TSMC built iPhone & GPU chips nobody else could print."
+          },
+          {
+            "id": "kr",
+            "label": "South Korea",
+            "value": 15,
+            "color": "#475569",
+            "note": "Key rival across advanced memory and logic."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 12,
+            "color": "#1e3a8a",
+            "note": "Focused design in Silicon Valley, moved fabs overseas."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 8,
+            "color": "#991b1b",
+            "note": "Rapid expansion in mature node chips."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "tw",
+            "label": "Taiwan",
+            "value": 66,
+            "color": "#0f766e",
+            "note": "Produces over 90% of the world's most advanced AI & phone chips!"
+          },
+          {
+            "id": "kr",
+            "label": "South Korea",
+            "value": 12,
+            "color": "#475569",
+            "note": "Strong HBM memory backbone for AI servers."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 8,
+            "color": "#991b1b",
+            "note": "Heavy domestic investment in mature chip supply."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 4,
+            "color": "#1e3a8a",
+            "note": "CHIPS Act fabs under construction to diversify supply."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-retail-chains-history",
+    "title": "Largest Global Retailers by Revenue",
+    "subtitle": "Billion USD annual sales — from Sears catalogs to Walmart and Amazon.",
+    "category": "Economy",
+    "unit": "billion USD",
+    "unitShort": "B",
+    "startYear": 1970,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "07-02",
+      "07-05",
+      "11-29"
+    ],
+    "sourceCredit": "Fortune 500 & NRF Top Retailers",
+    "frames": [
+      {
+        "year": 1970,
+        "label": "1970",
+        "entries": [
+          {
+            "id": "sea",
+            "label": "Sears, Roebuck",
+            "value": 9,
+            "color": "#1e3a8a",
+            "note": "America's undisputed king of malls and mail-order catalogs."
+          },
+          {
+            "id": "aep",
+            "label": "A&P Grocery",
+            "value": 6,
+            "color": "#991b1b",
+            "note": "Historic pioneer of the modern chain supermarket."
+          },
+          {
+            "id": "kma",
+            "label": "Kmart (Kresge)",
+            "value": 2,
+            "color": "#b45309",
+            "note": "Fast-rising suburban discount store."
+          },
+          {
+            "id": "wal",
+            "label": "Walmart",
+            "value": 0.04,
+            "color": "#0369a1",
+            "note": "Tiny 38-store Arkansas chain going public that year."
+          }
+        ]
+      },
+      {
+        "year": 1995,
+        "label": "1995",
+        "entries": [
+          {
+            "id": "wal",
+            "label": "Walmart",
+            "value": 94,
+            "color": "#0369a1",
+            "note": "Supply-chain barcodes made Bentonville #1 on Earth!"
+          },
+          {
+            "id": "sea",
+            "label": "Sears",
+            "value": 35,
+            "color": "#1e3a8a",
+            "note": "Shut its legendary catalog two years prior."
+          },
+          {
+            "id": "kma",
+            "label": "Kmart",
+            "value": 34,
+            "color": "#b45309",
+            "note": "Struggling to match Walmart's logistics."
+          },
+          {
+            "id": "car",
+            "label": "Carrefour",
+            "value": 31,
+            "color": "#0f766e",
+            "note": "Hypermarket pioneer led Europe and Latin America."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "wal",
+            "label": "Walmart",
+            "value": 680,
+            "color": "#0369a1",
+            "note": "Still the largest retailer & private employer in the world."
+          },
+          {
+            "id": "amz",
+            "label": "Amazon",
+            "value": 638,
+            "color": "#b45309",
+            "note": "E-commerce + cloud nearly eclipses Walmart's entire crown!"
+          },
+          {
+            "id": "cos",
+            "label": "Costco",
+            "value": 254,
+            "color": "#991b1b",
+            "note": "Membership-warehouse loyalty spans three continents."
+          },
+          {
+            "id": "sch",
+            "label": "Schwarz Group (Lidl)",
+            "value": 180,
+            "color": "#0f766e",
+            "note": "Europe's quiet discount grocery giant."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tallest-roller-coasters",
+    "title": "Tallest Roller Coasters Ever Built",
+    "subtitle": "Height in meters — from wooden Coney Island classics to hydraulic rockets.",
+    "category": "Engineering",
+    "unit": "meters",
+    "unitShort": " m",
+    "startYear": 1927,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "05-16",
+      "05-21",
+      "08-22"
+    ],
+    "sourceCredit": "RCDB World Record Coaster Heights",
+    "frames": [
+      {
+        "year": 1927,
+        "label": "1927",
+        "entries": [
+          {
+            "id": "cyc",
+            "label": "Coney Island Cyclone",
+            "value": 26,
+            "color": "#b45309",
+            "note": "Legendary wooden rattle still thrilling riders nearly 100 years later."
+          },
+          {
+            "id": "gia",
+            "label": "Giant Dipper (Santa Cruz)",
+            "value": 21,
+            "color": "#1e3a8a",
+            "note": "Built in just 47 days in 1924."
+          }
+        ]
+      },
+      {
+        "year": 1989,
+        "label": "1989",
+        "entries": [
+          {
+            "id": "mag",
+            "label": "Magnum XL-200 (Cedar Point)",
+            "value": 62,
+            "color": "#991b1b",
+            "note": "World's first 'hypercoaster' smashed past 200 feet!"
+          },
+          {
+            "id": "ban",
+            "label": "Bandit (Japan)",
+            "value": 51,
+            "color": "#0f766e",
+            "note": "Sleek steel curves kicked off the height war."
+          }
+        ]
+      },
+      {
+        "year": 2005,
+        "label": "2005",
+        "entries": [
+          {
+            "id": "kk",
+            "label": "Kingda Ka (NJ)",
+            "value": 139,
+            "color": "#0f766e",
+            "note": "Hydraulic launch blasted riders to 128 mph straight into the clouds."
+          },
+          {
+            "id": "ttd",
+            "label": "Top Thrill Dragster",
+            "value": 128,
+            "color": "#b45309",
+            "note": "Iconic Lake Erie skyline tower."
+          },
+          {
+            "id": "sd",
+            "label": "Steel Dragon 2000 (Japan)",
+            "value": 97,
+            "color": "#1e3a8a",
+            "note": "World's longest track stretching over 1.5 miles."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "fal",
+            "label": "Falcon's Flight (Qiddiya, 2025)",
+            "value": 195,
+            "color": "#991b1b",
+            "note": "Dives off a real desert cliff—nearly 640 feet tall & 155 mph!"
+          },
+          {
+            "id": "tt2",
+            "label": "Top Thrill 2 (Ohio)",
+            "value": 128,
+            "color": "#b45309",
+            "note": "Rebuilt triple-launch steel spike."
+          },
+          {
+            "id": "red",
+            "label": "Red Force (Spain)",
+            "value": 112,
+            "color": "#0f766e",
+            "note": "Europe's tallest coaster hugs the Mediterranean."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-cargo-aircraft",
+    "title": "Largest Cargo Aircraft by Max Takeoff Weight",
+    "subtitle": "Metric tons — lifting locomotives, satellites, and entire jet fuselages into the sky.",
+    "category": "Engineering",
+    "unit": "metric tons",
+    "unitShort": "t",
+    "startYear": 1947,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "12-21",
+      "11-02",
+      "02-27"
+    ],
+    "sourceCredit": "Aviation Specs (MTOW metric tons)",
+    "frames": [
+      {
+        "year": 1947,
+        "label": "1947",
+        "entries": [
+          {
+            "id": "h4",
+            "label": "Hughes H-4 'Spruce Goose'",
+            "value": 181,
+            "color": "#78350f",
+            "note": "Giant wooden flying boat flew once for 26 seconds—immense wingspan!"
+          },
+          {
+            "id": "b36",
+            "label": "Convair B-36",
+            "value": 186,
+            "color": "#475569",
+            "note": "Ten engines ('six turning, four burning')."
+          }
+        ]
+      },
+      {
+        "year": 1970,
+        "label": "1970",
+        "entries": [
+          {
+            "id": "c5",
+            "label": "Lockheed C-5 Galaxy",
+            "value": 381,
+            "color": "#1e3a8a",
+            "note": "Hinged nose lets tanks roll straight onto the tarmac."
+          },
+          {
+            "id": "747",
+            "label": "Boeing 747-100",
+            "value": 333,
+            "color": "#0369a1",
+            "note": "Turned widebody freight into instant global supply lines."
+          }
+        ]
+      },
+      {
+        "year": 1988,
+        "label": "1988",
+        "entries": [
+          {
+            "id": "an225",
+            "label": "Antonov An-225 Mriya",
+            "value": 640,
+            "color": "#991b1b",
+            "note": "Six-engine Ukrainian legend carried Soviet Buran space shuttle!"
+          },
+          {
+            "id": "an124",
+            "label": "Antonov An-124",
+            "value": 405,
+            "color": "#475569",
+            "note": "Workhorse heavy-lifter across continents."
+          },
+          {
+            "id": "c5m",
+            "label": "C-5M Super Galaxy",
+            "value": 381,
+            "color": "#1e3a8a",
+            "note": "Backbone of global humanitarian airlifts."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "748",
+            "label": "Boeing 747-8F",
+            "value": 448,
+            "color": "#0369a1",
+            "note": "Largest active commercial freighter after Mriya's 2022 loss."
+          },
+          {
+            "id": "an124",
+            "label": "Antonov An-124",
+            "value": 405,
+            "color": "#475569",
+            "note": "Carries giant power turbines where ships can't reach."
+          },
+          {
+            "id": "bel",
+            "label": "Airbus BelugaXL",
+            "value": 227,
+            "color": "#0f766e",
+            "note": "Smiling whale fuselage hauls complete A350 wings across Europe."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fastest-production-cars",
+    "title": "Fastest Street-Legal Production Cars (km/h)",
+    "subtitle": "Verified top speed — from brass-era roadsters to 500 km/h engineering.",
+    "category": "Engineering",
+    "unit": "km/h",
+    "unitShort": " km/h",
+    "startYear": 1955,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "05-26",
+      "09-12",
+      "03-15"
+    ],
+    "sourceCredit": "Verified Two-Way Production Speed Records",
+    "frames": [
+      {
+        "year": 1955,
+        "label": "1955",
+        "entries": [
+          {
+            "id": "300sl",
+            "label": "Mercedes 300 SL Gullwing",
+            "value": 260,
+            "color": "#475569",
+            "note": "Fuel-injected tubular icon ruled the Autobahn."
+          },
+          {
+            "id": "fer",
+            "label": "Ferrari 250 GT",
+            "value": 252,
+            "color": "#991b1b",
+            "note": "Classic Italian grand tourer."
+          }
+        ]
+      },
+      {
+        "year": 1993,
+        "label": "1993",
+        "entries": [
+          {
+            "id": "mcl",
+            "label": "McLaren F1",
+            "value": 386,
+            "color": "#b45309",
+            "note": "Naturally aspirated V12 + gold-foil engine bay stunned the world!"
+          },
+          {
+            "id": "jag",
+            "label": "Jaguar XJ220",
+            "value": 341,
+            "color": "#0f766e",
+            "note": "Twin-turbo sleek British missile."
+          },
+          {
+            "id": "bug",
+            "label": "Bugatti EB110",
+            "value": 342,
+            "color": "#1e3a8a",
+            "note": "Four-turbo revival of a classic marque."
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "label": "2010",
+        "entries": [
+          {
+            "id": "vey",
+            "label": "Bugatti Veyron Super Sport",
+            "value": 431,
+            "color": "#1e3a8a",
+            "note": "1,200 hp quad-turbo W16 shattered the 400 km/h ceiling."
+          },
+          {
+            "id": "ssc",
+            "label": "SSC Ultimate Aero",
+            "value": 412,
+            "color": "#991b1b",
+            "note": "Small Washington shop briefly dethroned Bugatti."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "tuat",
+            "label": "SSC Tuatara",
+            "value": 455,
+            "color": "#991b1b",
+            "note": "Two-way Florida runway average stunned hypercar rivals."
+          },
+          {
+            "id": "agera",
+            "label": "Koenigsegg Agera RS",
+            "value": 447,
+            "color": "#b45309",
+            "note": "Closed Nevada highway run—plus 0-400-0 record!"
+          },
+          {
+            "id": "chiron",
+            "label": "Bugatti Chiron SS (1-way)",
+            "value": 490,
+            "color": "#1e3a8a",
+            "note": "Reached 304.77 mph at Ehra-Lessien test track."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "deepest-metro-stations",
+    "title": "Deepest Subway Stations on Earth",
+    "subtitle": "Depth below street level (meters) — diving beneath rivers and Cold War bedrock.",
+    "category": "Engineering",
+    "unit": "meters deep",
+    "unitShort": " m",
+    "startYear": 1960,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "01-10",
+      "05-15",
+      "10-27"
+    ],
+    "sourceCredit": "Municipal Transit Engineering Specs",
+    "frames": [
+      {
+        "year": 1960,
+        "label": "1960",
+        "entries": [
+          {
+            "id": "ars",
+            "label": "Arsenalna (Kyiv)",
+            "value": 105.5,
+            "color": "#1e3a8a",
+            "note": "Held #1 record for 62 years—two long escalators take 5 minutes!"
+          },
+          {
+            "id": "adm",
+            "label": "Admiralteyskaya (planned)",
+            "value": 86,
+            "color": "#475569",
+            "note": "Deep Soviet stations doubled as nuclear blast shelters."
+          },
+          {
+            "id": "pp",
+            "label": "Park Pobedy (Moscow)",
+            "value": 73,
+            "color": "#991b1b",
+            "note": "Deepest tunnel shaft dug beneath Moscow clay."
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "label": "2010",
+        "entries": [
+          {
+            "id": "ars",
+            "label": "Arsenalna (Kyiv)",
+            "value": 105.5,
+            "color": "#1e3a8a",
+            "note": "Still deeper than a 30-story building inverted!"
+          },
+          {
+            "id": "adm",
+            "label": "Admiralteyskaya (St. Pete)",
+            "value": 86,
+            "color": "#475569",
+            "note": "Deepest in Russia after opening in 2011."
+          },
+          {
+            "id": "wa",
+            "label": "Washington Park (Portland)",
+            "value": 79,
+            "color": "#0f766e",
+            "note": "Deepest station in North America—elevators drop 260 ft!"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "hon",
+            "label": "Hongyancun (Chongqing)",
+            "value": 116,
+            "color": "#991b1b",
+            "note": "Overtook Arsenalna in 2022—carved beneath steep mountain city!"
+          },
+          {
+            "id": "ars",
+            "label": "Arsenalna (Kyiv)",
+            "value": 105.5,
+            "color": "#1e3a8a",
+            "note": "Continues serving as both transit hub and real air-raid shelter."
+          },
+          {
+            "id": "adm",
+            "label": "Admiralteyskaya (St. Pete)",
+            "value": 86,
+            "color": "#475569",
+            "note": "Classic marble subterranean station."
+          },
+          {
+            "id": "wa",
+            "label": "Washington Park (Portland)",
+            "value": 79,
+            "color": "#0f766e",
+            "note": "Quickest access straight into Oregon Zoo."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "longest-suspension-bridges",
+    "title": "Longest Suspension Bridge Main Spans",
+    "subtitle": "Clear span between towers (meters) — crossing straits once thought impossible.",
+    "category": "Engineering",
+    "unit": "meters",
+    "unitShort": " m",
+    "startYear": 1931,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "05-27",
+      "03-18",
+      "04-05"
+    ],
+    "sourceCredit": "Structurae World Bridge Records",
+    "frames": [
+      {
+        "year": 1931,
+        "label": "1931",
+        "entries": [
+          {
+            "id": "gwb",
+            "label": "George Washington (NY)",
+            "value": 1067,
+            "color": "#475569",
+            "note": "First bridge ever to cross the 1-kilometer span mark!"
+          },
+          {
+            "id": "amb",
+            "label": "Ambassador (Detroit)",
+            "value": 564,
+            "color": "#1e3a8a",
+            "note": "Linked U.S. & Canada auto plants across Detroit River."
+          }
+        ]
+      },
+      {
+        "year": 1964,
+        "label": "1964",
+        "entries": [
+          {
+            "id": "ver",
+            "label": "Verrazzano-Narrows (NY)",
+            "value": 1298,
+            "color": "#0369a1",
+            "note": "Towers stand slightly tilted outward because of Earth's curve!"
+          },
+          {
+            "id": "gg",
+            "label": "Golden Gate (SF)",
+            "value": 1280,
+            "color": "#b45309",
+            "note": "Iconic International Orange span held #1 for 27 years."
+          }
+        ]
+      },
+      {
+        "year": 1998,
+        "label": "1998",
+        "entries": [
+          {
+            "id": "aka",
+            "label": "Akashi Kaikyo (Japan)",
+            "value": 1991,
+            "color": "#0f766e",
+            "note": "1995 Kobe quake literally stretched its unfinished span by a meter!"
+          },
+          {
+            "id": "hum",
+            "label": "Humber Bridge (UK)",
+            "value": 1410,
+            "color": "#1e3a8a",
+            "note": "Held European crown for 17 years."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "can",
+            "label": "1915 Çanakkale (Turkey)",
+            "value": 2023,
+            "color": "#991b1b",
+            "note": "First suspension bridge past 2 km—links Europe & Asia over Dardanelles!"
+          },
+          {
+            "id": "aka",
+            "label": "Akashi Kaikyo (Japan)",
+            "value": 1991,
+            "color": "#0f766e",
+            "note": "Endured typhoons and mega-quakes cleanly."
+          },
+          {
+            "id": "xih",
+            "label": "Xihoumen (China)",
+            "value": 1650,
+            "color": "#b45309",
+            "note": "Twin-box deck prevents vortex wind wobble."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-wind-turbines",
+    "title": "Largest Offshore Wind Turbines (Rotor Diameter)",
+    "subtitle": "Blade sweep in meters — bigger than two soccer fields spinning above open seas!",
+    "category": "Engineering",
+    "unit": "meters diameter",
+    "unitShort": " m",
+    "startYear": 1991,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "06-15",
+      "04-22",
+      "10-08"
+    ],
+    "sourceCredit": "Global Offshore Wind Specs",
+    "frames": [
+      {
+        "year": 1991,
+        "label": "1991",
+        "entries": [
+          {
+            "id": "vin",
+            "label": "Vindeby (Denmark, 0.45 MW)",
+            "value": 35,
+            "color": "#0f766e",
+            "note": "World's first offshore wind farm—powered ~2,200 homes."
+          },
+          {
+            "id": "bon",
+            "label": "Bonus 1 MW",
+            "value": 54,
+            "color": "#475569",
+            "note": "Early coastal pioneer turbines."
+          }
+        ]
+      },
+      {
+        "year": 2009,
+        "label": "2009",
+        "entries": [
+          {
+            "id": "si3",
+            "label": "Siemens 3.6 MW",
+            "value": 107,
+            "color": "#1e3a8a",
+            "note": "Crossed 100-meter spinning diameter over the North Sea."
+          },
+          {
+            "id": "ve3",
+            "label": "Vestas V90",
+            "value": 90,
+            "color": "#0369a1",
+            "note": "Helped UK overtake Denmark in offshore capacity."
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "label": "2019",
+        "entries": [
+          {
+            "id": "hal",
+            "label": "GE Haliade-X (14 MW)",
+            "value": 220,
+            "color": "#b45309",
+            "note": "One single blade spin powers an average home for two full days!"
+          },
+          {
+            "id": "ve8",
+            "label": "Vestas V164 (8 MW)",
+            "value": 164,
+            "color": "#0f766e",
+            "note": "Pioneered massive North Sea offshore arrays."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "my",
+            "label": "MingYang MySE 18.X (20 MW)",
+            "value": 260,
+            "color": "#991b1b",
+            "note": "Sweeps over 53,000 square meters of ocean wind!"
+          },
+          {
+            "id": "ve15",
+            "label": "Vestas V236 (15 MW)",
+            "value": 236,
+            "color": "#0f766e",
+            "note": "Major European offshore standard."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-solar-parks",
+    "title": "World's Largest Solar Power Parks",
+    "subtitle": "Megawatts (MW) peak capacity — from tiny desert mirrors to multi-gigawatt cities.",
+    "category": "Engineering",
+    "unit": "megawatts",
+    "unitShort": " MW",
+    "startYear": 2008,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "06-21",
+      "04-22",
+      "10-10"
+    ],
+    "sourceCredit": "IEA & Utility Operator Filings",
+    "frames": [
+      {
+        "year": 2008,
+        "label": "2008",
+        "entries": [
+          {
+            "id": "olme",
+            "label": "Olmedilla (Spain)",
+            "value": 60,
+            "color": "#b45309",
+            "note": "Briefly world's largest solar PV plant—tiny by modern standards!"
+          },
+          {
+            "id": "nel",
+            "label": "Nellis AFB (USA)",
+            "value": 14,
+            "color": "#1e3a8a",
+            "note": "Early U.S. utility milestone in Nevada."
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "label": "2015",
+        "entries": [
+          {
+            "id": "ss",
+            "label": "Solar Star (USA)",
+            "value": 579,
+            "color": "#1e3a8a",
+            "note": "1.7 million tracking panels across Mojave Desert."
+          },
+          {
+            "id": "top",
+            "label": "Topaz Solar (USA)",
+            "value": 550,
+            "color": "#0369a1",
+            "note": "Early proof utility PV rivals gas peaker plants."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "xin",
+            "label": "Midong Desert Solar (China)",
+            "value": 3500,
+            "color": "#991b1b",
+            "note": "3.5 GW single site—powers a whole mid-sized country's homes!"
+          },
+          {
+            "id": "bha",
+            "label": "Bhadla Solar Park (India)",
+            "value": 2245,
+            "color": "#b45309",
+            "note": "Stretches across 14,000 Rajasthan desert acres."
+          },
+          {
+            "id": "hua",
+            "label": "Huanghe Hydropower (China)",
+            "value": 2200,
+            "color": "#0f766e",
+            "note": "Paired straight with giant grid-scale battery packs."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "top-web-browsers-share",
+    "title": "Global Web Browser Market Share (%)",
+    "subtitle": "From Netscape's early crown to IE's peak and Chrome's global dominance.",
+    "category": "Tech",
+    "unit": "percent share",
+    "unitShort": "%",
+    "startYear": 1995,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "08-06",
+      "12-15",
+      "09-02"
+    ],
+    "sourceCredit": "StatCounter / Historical NetMarketShare Estimates",
+    "frames": [
+      {
+        "year": 1995,
+        "label": "1995",
+        "entries": [
+          {
+            "id": "ns",
+            "label": "Netscape Navigator",
+            "value": 80,
+            "color": "#0f766e",
+            "note": "Brought clickable images & HTTPS to ordinary families."
+          },
+          {
+            "id": "ie",
+            "label": "Internet Explorer 1",
+            "value": 5,
+            "color": "#1e3a8a",
+            "note": "Microsoft had only just bundled its rival."
+          }
+        ]
+      },
+      {
+        "year": 2003,
+        "label": "2003",
+        "entries": [
+          {
+            "id": "ie",
+            "label": "Internet Explorer 6",
+            "value": 94,
+            "color": "#1e3a8a",
+            "note": "Pre-installed Windows dominance erased Netscape almost totally."
+          },
+          {
+            "id": "ff",
+            "label": "Mozilla / Phoenix",
+            "value": 3,
+            "color": "#b45309",
+            "note": "Open-source rebellion quietly planted Firefox's seed."
+          }
+        ]
+      },
+      {
+        "year": 2012,
+        "label": "2012",
+        "entries": [
+          {
+            "id": "chr",
+            "label": "Google Chrome",
+            "value": 34,
+            "color": "#ca8a04",
+            "note": "Speedy V8 engine & tabs overtook IE globally in May 2012!"
+          },
+          {
+            "id": "ie",
+            "label": "Internet Explorer",
+            "value": 31,
+            "color": "#1e3a8a",
+            "note": "Losing share rapidly across home & mobile."
+          },
+          {
+            "id": "ff",
+            "label": "Firefox",
+            "value": 23,
+            "color": "#b45309",
+            "note": "Peak developer favorite for extensions."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "chr",
+            "label": "Google Chrome",
+            "value": 66,
+            "color": "#ca8a04",
+            "note": "Two of every three web visits worldwide."
+          },
+          {
+            "id": "saf",
+            "label": "Apple Safari",
+            "value": 18,
+            "color": "#475569",
+            "note": "Dominates mobile browsing across iPhones."
+          },
+          {
+            "id": "edg",
+            "label": "Microsoft Edge",
+            "value": 5,
+            "color": "#0369a1",
+            "note": "Rebuilt atop Chromium for clean speed."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "best-selling-video-game-consoles",
+    "title": "Best-Selling Video Game Consoles All-Time",
+    "subtitle": "Million units sold worldwide — living-room & handheld legends.",
+    "category": "Tech",
+    "unit": "million units",
+    "unitShort": "M",
+    "startYear": 1995,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "03-04",
+      "11-21",
+      "03-03"
+    ],
+    "sourceCredit": "Nintendo / Sony / Microsoft Official Disclosures",
+    "frames": [
+      {
+        "year": 1995,
+        "label": "1995",
+        "entries": [
+          {
+            "id": "nes",
+            "label": "NES (Nintendo)",
+            "value": 62,
+            "color": "#991b1b",
+            "note": "Revived gaming single-handedly after the 1983 crash."
+          },
+          {
+            "id": "gb",
+            "label": "Game Boy (running)",
+            "value": 45,
+            "color": "#475569",
+            "note": "Tetris made pocket gaming timeless."
+          },
+          {
+            "id": "snes",
+            "label": "SNES",
+            "value": 49,
+            "color": "#7e22ce",
+            "note": "16-bit golden age of RPGs and platformers."
+          }
+        ]
+      },
+      {
+        "year": 2005,
+        "label": "2005",
+        "entries": [
+          {
+            "id": "gb",
+            "label": "Game Boy / Color",
+            "value": 119,
+            "color": "#475569",
+            "note": "Indestructible handheld ruled road trips."
+          },
+          {
+            "id": "ps1",
+            "label": "PlayStation 1",
+            "value": 102,
+            "color": "#1e3a8a",
+            "note": "First console past 100M—brought 3D gaming to teens."
+          },
+          {
+            "id": "ps2",
+            "label": "PlayStation 2 (soaring)",
+            "value": 100,
+            "color": "#0369a1",
+            "note": "Built-in DVD player doubled living-room appeal."
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "label": "2015",
+        "entries": [
+          {
+            "id": "ps2",
+            "label": "PlayStation 2",
+            "value": 155,
+            "color": "#0369a1",
+            "note": "Unchallenged console king for twenty years."
+          },
+          {
+            "id": "ds",
+            "label": "Nintendo DS",
+            "value": 154,
+            "color": "#b45309",
+            "note": "Dual touchscreens welcomed non-gamers worldwide."
+          },
+          {
+            "id": "wii",
+            "label": "Nintendo Wii",
+            "value": 102,
+            "color": "#0f766e",
+            "note": "Motion remotes packed nursing homes & living rooms alike."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "ps2",
+            "label": "PlayStation 2",
+            "value": 160,
+            "color": "#0369a1",
+            "note": "Sony updated official tally to 160M in late 2024!"
+          },
+          {
+            "id": "ds",
+            "label": "Nintendo DS",
+            "value": 154,
+            "color": "#b45309",
+            "note": "All-time top-selling handheld."
+          },
+          {
+            "id": "swi",
+            "label": "Nintendo Switch",
+            "value": 150,
+            "color": "#991b1b",
+            "note": "Hybrid docked-handheld design nearly caught PS2!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "social-media-active-users",
+    "title": "Largest Social Media Platforms (Monthly Users)",
+    "subtitle": "Millions of monthly active users — how screens connected billions.",
+    "category": "Tech",
+    "unit": "million MAU",
+    "unitShort": "M",
+    "startYear": 2006,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "02-04",
+      "02-14",
+      "10-06"
+    ],
+    "sourceCredit": "Platform Earnings & DataReportal Estimates",
+    "frames": [
+      {
+        "year": 2006,
+        "label": "2006",
+        "entries": [
+          {
+            "id": "mys",
+            "label": "MySpace",
+            "value": 90,
+            "color": "#1e3a8a",
+            "note": "Every band and teenager coded custom HTML glitter pages."
+          },
+          {
+            "id": "fb",
+            "label": "Facebook",
+            "value": 12,
+            "color": "#0369a1",
+            "note": "Just opening beyond college campuses."
+          },
+          {
+            "id": "yt",
+            "label": "YouTube",
+            "value": 30,
+            "color": "#991b1b",
+            "note": "Google bought it for $1.65B that autumn."
+          }
+        ]
+      },
+      {
+        "year": 2012,
+        "label": "2012",
+        "entries": [
+          {
+            "id": "fb",
+            "label": "Facebook",
+            "value": 1050,
+            "color": "#0369a1",
+            "note": "First network ever past 1 BILLION active humans!"
+          },
+          {
+            "id": "yt",
+            "label": "YouTube",
+            "value": 800,
+            "color": "#991b1b",
+            "note": "Gangnam Style broke the 1-billion-view counter."
+          },
+          {
+            "id": "ig",
+            "label": "Instagram",
+            "value": 80,
+            "color": "#7e22ce",
+            "note": "Acquired by Facebook for $1 billion with 13 employees."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "fb",
+            "label": "Facebook",
+            "value": 3070,
+            "color": "#0369a1",
+            "note": "Nearly 40% of the entire human race logs in monthly."
+          },
+          {
+            "id": "yt",
+            "label": "YouTube",
+            "value": 2500,
+            "color": "#991b1b",
+            "note": "Largest free video library and living-room TV app."
+          },
+          {
+            "id": "ig",
+            "label": "Instagram",
+            "value": 2000,
+            "color": "#7e22ce",
+            "note": "Reels & Stories drive global visual culture."
+          },
+          {
+            "id": "tt",
+            "label": "TikTok",
+            "value": 1600,
+            "color": "#141413",
+            "note": "Interest-graph algorithm reshaped short vertical video."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cloud-infrastructure-leaders",
+    "title": "Cloud Infrastructure Market Share (%)",
+    "subtitle": "Share of global IaaS cloud spend powering websites, banks, and AI.",
+    "category": "Tech",
+    "unit": "percent share",
+    "unitShort": "%",
+    "startYear": 2015,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "03-14",
+      "02-01",
+      "09-09"
+    ],
+    "sourceCredit": "Synergy Research / Canalys / Gartner Estimates",
+    "frames": [
+      {
+        "year": 2015,
+        "label": "2015",
+        "entries": [
+          {
+            "id": "aws",
+            "label": "Amazon AWS",
+            "value": 31,
+            "color": "#b45309",
+            "note": "Virtually invented modern rentable server infrastructure."
+          },
+          {
+            "id": "az",
+            "label": "Microsoft Azure",
+            "value": 9,
+            "color": "#0369a1",
+            "note": "Enterprise Windows firms began migrating upward."
+          },
+          {
+            "id": "gcp",
+            "label": "Google Cloud",
+            "value": 4,
+            "color": "#0f766e",
+            "note": "Opened planet-scale Kubernetes & BigQuery tech."
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "label": "2020",
+        "entries": [
+          {
+            "id": "aws",
+            "label": "Amazon AWS",
+            "value": 32,
+            "color": "#b45309",
+            "note": "Steady one-third share during pandemic digital boom."
+          },
+          {
+            "id": "az",
+            "label": "Microsoft Azure",
+            "value": 19,
+            "color": "#0369a1",
+            "note": "Doubled share via Office 365 cloud integration."
+          },
+          {
+            "id": "gcp",
+            "label": "Google Cloud",
+            "value": 7,
+            "color": "#0f766e",
+            "note": "Surged with startups & data analytics."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "aws",
+            "label": "Amazon AWS",
+            "value": 31,
+            "color": "#b45309",
+            "note": "Still #1 infrastructure backbone worldwide."
+          },
+          {
+            "id": "az",
+            "label": "Microsoft Azure",
+            "value": 24,
+            "color": "#0369a1",
+            "note": "Closed gap sharply via enterprise AI integration."
+          },
+          {
+            "id": "gcp",
+            "label": "Google Cloud",
+            "value": 12,
+            "color": "#0f766e",
+            "note": "Fast-growing GPU/TPU & BigQuery AI engine."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ev-sales-by-country",
+    "title": "Annual Plug-In Electric Car Sales",
+    "subtitle": "Millions sold per year — racing past early skepticism toward global adoption.",
+    "category": "Tech",
+    "unit": "million EVs",
+    "unitShort": "M",
+    "startYear": 2015,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "04-22",
+      "06-22",
+      "10-09"
+    ],
+    "sourceCredit": "IEA Global EV Outlook (rounded)",
+    "frames": [
+      {
+        "year": 2015,
+        "label": "2015",
+        "entries": [
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 0.2,
+            "color": "#991b1b",
+            "note": "Early city subsidies spark electric taxi & bus fleets."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 0.1,
+            "color": "#1e3a8a",
+            "note": "Tesla Model S proved EVs could feel thrilling."
+          },
+          {
+            "id": "no",
+            "label": "Norway",
+            "value": 0.03,
+            "color": "#0f766e",
+            "note": "Tax perks gave tiny Norway the world's highest share."
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "label": "2020",
+        "entries": [
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 1.3,
+            "color": "#991b1b",
+            "note": "Domestic battery scale slashes sticker prices."
+          },
+          {
+            "id": "eu",
+            "label": "Europe",
+            "value": 1.4,
+            "color": "#0369a1",
+            "note": "Emission targets temporarily vaulted Europe to #1."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 0.3,
+            "color": "#1e3a8a",
+            "note": "Model 3 & Y lifted U.S. adoption."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 11.0,
+            "color": "#991b1b",
+            "note": "Over HALF of all new cars sold in China are now electric or plug-in!"
+          },
+          {
+            "id": "eu",
+            "label": "Europe",
+            "value": 3.2,
+            "color": "#0369a1",
+            "note": "Steady fleet electrification across Germany, UK & Nordics."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 1.6,
+            "color": "#1e3a8a",
+            "note": "Domestic battery factories expand across Midwest & South."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ai-model-parameter-milestones",
+    "title": "Flagship AI Model Scale (Billion Parameters)",
+    "subtitle": "Log milestones showing the explosive leap from early transformers to modern frontier AI.",
+    "category": "Tech",
+    "unit": "billion params",
+    "unitShort": "B",
+    "startYear": 2018,
+    "endYear": 2024,
+    "relatedDateKeys": [
+      "06-12",
+      "11-30",
+      "03-14"
+    ],
+    "sourceCredit": "Published Technical Reports (where disclosed)",
+    "frames": [
+      {
+        "year": 2018,
+        "label": "2018",
+        "entries": [
+          {
+            "id": "gpt1",
+            "label": "GPT-1",
+            "value": 0.12,
+            "color": "#475569",
+            "note": "117M parameters—proved pre-training worked cleanly."
+          },
+          {
+            "id": "bert",
+            "label": "BERT-Large",
+            "value": 0.34,
+            "color": "#0f766e",
+            "note": "Transformed search engine understanding overnight."
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "label": "2020",
+        "entries": [
+          {
+            "id": "gpt3",
+            "label": "GPT-3",
+            "value": 175,
+            "color": "#1e3a8a",
+            "note": "1,500× jump in two years stunned researchers with few-shot prose!"
+          },
+          {
+            "id": "t5",
+            "label": "T5-11B",
+            "value": 11,
+            "color": "#b45309",
+            "note": "Unified text-to-text framework across benchmarks."
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "label": "2024",
+        "entries": [
+          {
+            "id": "l31",
+            "label": "Llama 3.1 (Open)",
+            "value": 405,
+            "color": "#0369a1",
+            "note": "Largest openly downloadable frontier dense model."
+          },
+          {
+            "id": "grok",
+            "label": "Grok-1 (MoE)",
+            "value": 314,
+            "color": "#44403c",
+            "note": "Sparse Mixture-of-Experts cut inference energy cost."
+          },
+          {
+            "id": "palm",
+            "label": "PaLM (2022 ref)",
+            "value": 540,
+            "color": "#0f766e",
+            "note": "Showed emergent multi-step reasoning at scale."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "undersea-fiber-capacity",
+    "title": "Transoceanic Internet Cable Capacity (Tbps)",
+    "subtitle": "Total terabits/sec across major submarine highways carrying 99% of global internet.",
+    "category": "Tech",
+    "unit": "terabits/sec",
+    "unitShort": " Tbps",
+    "startYear": 2000,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "08-16",
+      "04-28",
+      "09-25"
+    ],
+    "sourceCredit": "TeleGeography Submarine Cable Map (approx.)",
+    "frames": [
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "ta",
+            "label": "Transatlantic",
+            "value": 1.2,
+            "color": "#1e3a8a",
+            "note": "Dot-com fiber boom laid glass strands thinner than hair."
+          },
+          {
+            "id": "tp",
+            "label": "Transpacific",
+            "value": 0.5,
+            "color": "#0f766e",
+            "note": "Connected Tokyo & California cleanly for early broadband."
+          }
+        ]
+      },
+      {
+        "year": 2012,
+        "label": "2012",
+        "entries": [
+          {
+            "id": "ta",
+            "label": "Transatlantic",
+            "value": 25,
+            "color": "#1e3a8a",
+            "note": "HD video & cloud apps multiplied demand 20×."
+          },
+          {
+            "id": "tp",
+            "label": "Transpacific",
+            "value": 18,
+            "color": "#0f766e",
+            "note": "Asia-Pacific mobile growth fueled new cables."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "ta",
+            "label": "Transatlantic",
+            "value": 350,
+            "color": "#1e3a8a",
+            "note": "Grace Hopper & Marea cables haul petabytes daily under sharks & anchors!"
+          },
+          {
+            "id": "tp",
+            "label": "Transpacific",
+            "value": 280,
+            "color": "#0f766e",
+            "note": "Direct Google/Meta private cables cross 10,000 km."
+          },
+          {
+            "id": "euas",
+            "label": "Europe–Asia",
+            "value": 190,
+            "color": "#b45309",
+            "note": "Vital link passing through Egypt's Red Sea corridor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "best-selling-video-games",
+    "title": "Best-Selling Individual Video Games",
+    "subtitle": "Million copies sold — from block-stacking puzzles to limitless sandbox worlds.",
+    "category": "Culture",
+    "unit": "million copies",
+    "unitShort": "M",
+    "startYear": 1996,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "06-06",
+      "11-18",
+      "09-17"
+    ],
+    "sourceCredit": "Publisher Verified Sales Reports",
+    "frames": [
+      {
+        "year": 1996,
+        "label": "1996",
+        "entries": [
+          {
+            "id": "smb",
+            "label": "Super Mario Bros.",
+            "value": 40,
+            "color": "#991b1b",
+            "note": "Defined crisp jumping physics inside millions of homes."
+          },
+          {
+            "id": "tet",
+            "label": "Tetris (Game Boy)",
+            "value": 35,
+            "color": "#0f766e",
+            "note": "Addictive Soviet puzzle swept the globe."
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "label": "2010",
+        "entries": [
+          {
+            "id": "wii",
+            "label": "Wii Sports",
+            "value": 83,
+            "color": "#0369a1",
+            "note": "Bundled tennis & bowling got grandparents playing!"
+          },
+          {
+            "id": "smb",
+            "label": "Super Mario Bros.",
+            "value": 40,
+            "color": "#991b1b",
+            "note": "Evergreen NES classic."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "mc",
+            "label": "Minecraft",
+            "value": 300,
+            "color": "#15803d",
+            "note": "Digital LEGO blocks—only game ever past 300 million copies!"
+          },
+          {
+            "id": "gtav",
+            "label": "Grand Theft Auto V",
+            "value": 205,
+            "color": "#44403c",
+            "note": "Topped charts continuously across THREE console generations!"
+          },
+          {
+            "id": "tet",
+            "label": "Tetris (all paid)",
+            "value": 100,
+            "color": "#0f766e",
+            "note": "Over four decades of timeless geometric genius."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "longest-running-broadway-shows",
+    "title": "Longest-Running Broadway Shows",
+    "subtitle": "Total live performances — decades of nightly standing ovations in Midtown NYC.",
+    "category": "Culture",
+    "unit": "performances",
+    "unitShort": "",
+    "startYear": 1988,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "01-26",
+      "10-07",
+      "11-13"
+    ],
+    "sourceCredit": "Playbill / IBDB Official Records",
+    "frames": [
+      {
+        "year": 1988,
+        "label": "1988",
+        "entries": [
+          {
+            "id": "acl",
+            "label": "A Chorus Line",
+            "value": 5200,
+            "color": "#b45309",
+            "note": "Held Broadway's crown after capturing dancers' real struggles."
+          },
+          {
+            "id": "oh",
+            "label": "Oh! Calcutta!",
+            "value": 5600,
+            "color": "#475569",
+            "note": "Long-running Off/On-Broadway revue."
+          },
+          {
+            "id": "cats",
+            "label": "Cats",
+            "value": 2500,
+            "color": "#1e3a8a",
+            "note": "Just warming up toward 7,485 shows."
+          }
+        ]
+      },
+      {
+        "year": 2006,
+        "label": "2006",
+        "entries": [
+          {
+            "id": "pho",
+            "label": "The Phantom of the Opera",
+            "value": 7486,
+            "color": "#141413",
+            "note": "Overtook Cats in Jan 2006—never looked back for 17 years!"
+          },
+          {
+            "id": "cats",
+            "label": "Cats",
+            "value": 7485,
+            "color": "#b45309",
+            "note": "Closed in 2000 as a cultural juggernaut."
+          },
+          {
+            "id": "lm",
+            "label": "Les Misérables",
+            "value": 6680,
+            "color": "#991b1b",
+            "note": "Revolving barricade rocked Broadway for 16 years."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "pho",
+            "label": "The Phantom of the Opera",
+            "value": 13981,
+            "color": "#141413",
+            "note": "Ran 35 historic years before lowering its chandelier in 2023."
+          },
+          {
+            "id": "chi",
+            "label": "Chicago (1996 revival)",
+            "value": 11000,
+            "color": "#991b1b",
+            "note": "Still playing nightly—longest-running American musical!"
+          },
+          {
+            "id": "tlk",
+            "label": "The Lion King",
+            "value": 10700,
+            "color": "#b45309",
+            "note": "Highest-grossing live theater production in history."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "most-attended-sporting-events",
+    "title": "All-Time Record Single-Day Event Crowds",
+    "subtitle": "Estimated spectators (thousands) — before TV, roaring stadiums packed jaw-dropping crowds.",
+    "category": "Culture",
+    "unit": "thousand fans",
+    "unitShort": "k",
+    "startYear": 1950,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "07-16",
+      "05-26",
+      "02-12"
+    ],
+    "sourceCredit": "Historical Stadium & Race Records",
+    "frames": [
+      {
+        "year": 1950,
+        "label": "1950",
+        "entries": [
+          {
+            "id": "mar",
+            "label": "1950 World Cup Final (Rio)",
+            "value": 200,
+            "color": "#0f766e",
+            "note": "Nearly 200,000 packed Maracanã—official paid 173,850!"
+          },
+          {
+            "id": "indy",
+            "label": "Indianapolis 500",
+            "value": 175,
+            "color": "#b45309",
+            "note": "Memorial Day spectacle filled giant oval grandstands."
+          }
+        ]
+      },
+      {
+        "year": 1975,
+        "label": "1975",
+        "entries": [
+          {
+            "id": "indy",
+            "label": "Indianapolis 500",
+            "value": 260,
+            "color": "#b45309",
+            "note": "Expands toward 300,000+ single-day fans."
+          },
+          {
+            "id": "mar",
+            "label": "Maracanã (all-standing)",
+            "value": 180,
+            "color": "#0f766e",
+            "note": "Safety seat conversions later lowered capacity."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "indy",
+            "label": "Indianapolis 500",
+            "value": 330,
+            "color": "#b45309",
+            "note": "Largest single-day annual sporting crowd on planet Earth!"
+          },
+          {
+            "id": "run",
+            "label": "1951 Rungrado / May Day",
+            "value": 150,
+            "color": "#991b1b",
+            "note": "Largest permanent stadium structure in the world."
+          },
+          {
+            "id": "um",
+            "label": "Michigan Stadium (CFB)",
+            "value": 115,
+            "color": "#1e3a8a",
+            "note": "'The Big House' packs 107k+ almost every autumn Saturday."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-libraries-volumes",
+    "title": "World's Largest Libraries by Cataloged Items",
+    "subtitle": "Millions of books, maps, manuscripts, photos, and recordings preserved.",
+    "category": "Culture",
+    "unit": "million items",
+    "unitShort": "M",
+    "startYear": 1900,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "04-24",
+      "07-05",
+      "04-23"
+    ],
+    "sourceCredit": "Library Annual Reports (all cataloged items)",
+    "frames": [
+      {
+        "year": 1900,
+        "label": "1900",
+        "entries": [
+          {
+            "id": "bnf",
+            "label": "Bibliothèque Nationale (Paris)",
+            "value": 3.0,
+            "color": "#1e3a8a",
+            "note": "Centuries of royal French manuscripts led Europe."
+          },
+          {
+            "id": "bl",
+            "label": "British Museum Library",
+            "value": 2.0,
+            "color": "#0f766e",
+            "note": "Karl Marx and Virginia Woolf wrote inside its dome."
+          },
+          {
+            "id": "loc",
+            "label": "Library of Congress",
+            "value": 1.0,
+            "color": "#b45309",
+            "note": "Growing steadily after Jefferson's founding donation."
+          }
+        ]
+      },
+      {
+        "year": 1970,
+        "label": "1970",
+        "entries": [
+          {
+            "id": "loc",
+            "label": "Library of Congress",
+            "value": 64,
+            "color": "#b45309",
+            "note": "Copyright deposits vaulted D.C. far into #1."
+          },
+          {
+            "id": "bl",
+            "label": "British Library",
+            "value": 25,
+            "color": "#0f766e",
+            "note": "Preserves Magna Carta & Gutenberg Bibles."
+          },
+          {
+            "id": "rsl",
+            "label": "Lenin / Russian State Lib.",
+            "value": 26,
+            "color": "#991b1b",
+            "note": "Massive Slavic & scientific collections."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "loc",
+            "label": "Library of Congress (USA)",
+            "value": 178,
+            "color": "#b45309",
+            "note": "838 miles of bookshelves—largest library ever assembled!"
+          },
+          {
+            "id": "bl",
+            "label": "British Library (UK)",
+            "value": 170,
+            "color": "#0f766e",
+            "note": "Adds three million new items every single year."
+          },
+          {
+            "id": "nypl",
+            "label": "New York Public Library",
+            "value": 56,
+            "color": "#1e3a8a",
+            "note": "Public anchor across 92 neighborhood branches."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "highest-grossing-animated-films",
+    "title": "Highest-Grossing Animated Films (Nominal USD)",
+    "subtitle": "Million USD worldwide box office — from hand-drawn classics to 3D phenoms.",
+    "category": "Culture",
+    "unit": "million USD",
+    "unitShort": "M",
+    "startYear": 1995,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "12-21",
+      "06-15",
+      "11-27"
+    ],
+    "sourceCredit": "Box Office Mojo Historical Tallies",
+    "frames": [
+      {
+        "year": 1995,
+        "label": "1995",
+        "entries": [
+          {
+            "id": "tlk",
+            "label": "The Lion King (1994)",
+            "value": 763,
+            "color": "#b45309",
+            "note": "Disney Renaissance masterpiece stunned theaters worldwide."
+          },
+          {
+            "id": "ala",
+            "label": "Aladdin",
+            "value": 504,
+            "color": "#1e3a8a",
+            "note": "Robin Williams sparked modern celebrity voice casting."
+          }
+        ]
+      },
+      {
+        "year": 2014,
+        "label": "2014",
+        "entries": [
+          {
+            "id": "frz",
+            "label": "Frozen",
+            "value": 1280,
+            "color": "#0369a1",
+            "note": "'Let It Go' echoed in every household for two straight years!"
+          },
+          {
+            "id": "ts3",
+            "label": "Toy Story 3",
+            "value": 1067,
+            "color": "#991b1b",
+            "note": "First animated film ever past $1 billion."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "io2",
+            "label": "Inside Out 2 (2024)",
+            "value": 1699,
+            "color": "#7e22ce",
+            "note": "Pixar hit smashed box office records globally!"
+          },
+          {
+            "id": "frz2",
+            "label": "Frozen II",
+            "value": 1454,
+            "color": "#0369a1",
+            "note": "Global musical phenomenon."
+          },
+          {
+            "id": "sm",
+            "label": "Super Mario Bros. Movie",
+            "value": 1362,
+            "color": "#991b1b",
+            "note": "Proved classic video-game nostalgia crosses generations."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "most-popular-board-games",
+    "title": "Best-Selling Classic Board Games (Cumulative)",
+    "subtitle": "Estimated million boxes sold — cardboard nights spanning generations.",
+    "category": "Culture",
+    "unit": "million boxes",
+    "unitShort": "M",
+    "startYear": 1960,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "03-19",
+      "01-26",
+      "04-14"
+    ],
+    "sourceCredit": "Publisher Disclosures & Toy Industry Estimates",
+    "frames": [
+      {
+        "year": 1960,
+        "label": "1960",
+        "entries": [
+          {
+            "id": "mon",
+            "label": "Monopoly",
+            "value": 40,
+            "color": "#991b1b",
+            "note": "Based on Lizzie Magie's 1904 Landlord's Game—adapted during Depression."
+          },
+          {
+            "id": "scr",
+            "label": "Scrabble",
+            "value": 20,
+            "color": "#0f766e",
+            "note": "Architect Alfred Butts tallied letter frequencies from NYT pages!"
+          }
+        ]
+      },
+      {
+        "year": 1995,
+        "label": "1995",
+        "entries": [
+          {
+            "id": "mon",
+            "label": "Monopoly",
+            "value": 180,
+            "color": "#991b1b",
+            "note": "Translated into 40+ languages and endless city editions."
+          },
+          {
+            "id": "scr",
+            "label": "Scrabble",
+            "value": 100,
+            "color": "#0f766e",
+            "note": "Competitive tournaments thrive on every continent."
+          },
+          {
+            "id": "clu",
+            "label": "Clue / Cluedo",
+            "value": 90,
+            "color": "#7e22ce",
+            "note": "Invented during WWII air-raid blackouts in Britain!"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "mon",
+            "label": "Monopoly",
+            "value": 275,
+            "color": "#991b1b",
+            "note": "Nearly 300 million family table arguments and counting."
+          },
+          {
+            "id": "scr",
+            "label": "Scrabble",
+            "value": 165,
+            "color": "#0f766e",
+            "note": "Found inside half of English-speaking living rooms."
+          },
+          {
+            "id": "cat",
+            "label": "Catan",
+            "value": 45,
+            "color": "#b45309",
+            "note": "Sparked the modern golden age of strategy board games."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "most-streamed-spotify-eras",
+    "title": "All-Time Most Streamed Songs (Billions, Snapshot)",
+    "subtitle": "Billion streams — showcasing how repeat listening replaced CD sales.",
+    "category": "Culture",
+    "unit": "billion streams",
+    "unitShort": "B",
+    "startYear": 2016,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "04-23",
+      "11-29",
+      "01-01"
+    ],
+    "sourceCredit": "Spotify Official Billions Club",
+    "frames": [
+      {
+        "year": 2016,
+        "label": "2016",
+        "entries": [
+          {
+            "id": "one",
+            "label": "One Dance (Drake)",
+            "value": 1.0,
+            "color": "#1e3a8a",
+            "note": "First song ever to cross 1 billion Spotify streams!"
+          },
+          {
+            "id": "lea",
+            "label": "Lean On (Major Lazer)",
+            "value": 0.9,
+            "color": "#b45309",
+            "note": "Global electronic pop crossed borders seamlessly."
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "label": "2020",
+        "entries": [
+          {
+            "id": "sou",
+            "label": "Shape of You (Ed Sheeran)",
+            "value": 2.7,
+            "color": "#0f766e",
+            "note": "Dominated playlists worldwide for over three years."
+          },
+          {
+            "id": "roc",
+            "label": "Rockstar (Post Malone)",
+            "value": 2.1,
+            "color": "#b45309",
+            "note": "Hip-hop streaming boom reshapes Billboard rules."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "bl",
+            "label": "Blinding Lights (The Weeknd)",
+            "value": 4.6,
+            "color": "#991b1b",
+            "note": "80s synth-pop nostalgia sails past 4.6 billion spins!"
+          },
+          {
+            "id": "sou",
+            "label": "Shape of You (Ed Sheeran)",
+            "value": 4.1,
+            "color": "#0f766e",
+            "note": "Enduring #2 global anthem."
+          },
+          {
+            "id": "sy",
+            "label": "Someone You Loved",
+            "value": 3.7,
+            "color": "#475569",
+            "note": "Piano ballad proves simple emotion goes viral."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "human-spaceflight-duration",
+    "title": "Longest Single Human Spaceflight (Days)",
+    "subtitle": "Consecutive days living in microgravity — testing human limits for Mars.",
+    "category": "Science",
+    "unit": "days in orbit",
+    "unitShort": " days",
+    "startYear": 1961,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "04-12",
+      "03-22",
+      "09-27"
+    ],
+    "sourceCredit": "NASA / Roscosmos Official Mission Logs",
+    "frames": [
+      {
+        "year": 1961,
+        "label": "1961",
+        "entries": [
+          {
+            "id": "gag",
+            "label": "Yuri Gagarin (Vostok 1)",
+            "value": 0.08,
+            "color": "#991b1b",
+            "note": "108 historic minutes orbiting Earth once!"
+          },
+          {
+            "id": "tit",
+            "label": "Gherman Titov",
+            "value": 1.0,
+            "color": "#475569",
+            "note": "First human to spend a full day & sleep in space."
+          }
+        ]
+      },
+      {
+        "year": 1974,
+        "label": "1974",
+        "entries": [
+          {
+            "id": "sky4",
+            "label": "Skylab 4 Crew (USA)",
+            "value": 84,
+            "color": "#1e3a8a",
+            "note": "First mission approaching three full months in orbit."
+          },
+          {
+            "id": "sal3",
+            "label": "Salyut 3 Crew (USSR)",
+            "value": 15.7,
+            "color": "#991b1b",
+            "note": "Short military reconnaissance orbital stay."
+          }
+        ]
+      },
+      {
+        "year": 1995,
+        "label": "1995",
+        "entries": [
+          {
+            "id": "poly",
+            "label": "Valeri Polyakov (Mir)",
+            "value": 437.7,
+            "color": "#0f766e",
+            "note": "Doctor volunteered 14+ months straight—still holds ALL-TIME single-flight record!"
+          },
+          {
+            "id": "tha",
+            "label": "Norman Thagard (Mir)",
+            "value": 115,
+            "color": "#1e3a8a",
+            "note": "First American astronaut launched on a Russian Soyuz!"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "poly",
+            "label": "Valeri Polyakov (1995)",
+            "value": 437.7,
+            "color": "#0f766e",
+            "note": "Still unbroken 30 years later!"
+          },
+          {
+            "id": "avd",
+            "label": "Sergey Avdeyev",
+            "value": 379.6,
+            "color": "#475569",
+            "note": "1999 Mir endurance stay."
+          },
+          {
+            "id": "rub",
+            "label": "Frank Rubio (ISS, 2023)",
+            "value": 370.9,
+            "color": "#1e3a8a",
+            "note": "U.S. record—extended by a tiny micrometeoroid leak!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "known-exoplanets-discovered",
+    "title": "Confirmed Exoplanets Beyond Our Solar System",
+    "subtitle": "Cumulative alien worlds spotted orbiting distant stars.",
+    "category": "Science",
+    "unit": "confirmed planets",
+    "unitShort": "",
+    "startYear": 1995,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "01-09",
+      "10-06",
+      "03-06"
+    ],
+    "sourceCredit": "NASA Exoplanet Archive",
+    "frames": [
+      {
+        "year": 1995,
+        "label": "1995",
+        "entries": [
+          {
+            "id": "exo",
+            "label": "All Confirmed",
+            "value": 3,
+            "color": "#1e3a8a",
+            "note": "Mayor & Queloz spot 51 Pegasi b—first around a Sun-like star!"
+          },
+          {
+            "id": "puls",
+            "label": "Pulsar Worlds (1992)",
+            "value": 2,
+            "color": "#475569",
+            "note": "Wolszczan & Frail found the first planets around a dead neutron star."
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "label": "2010",
+        "entries": [
+          {
+            "id": "exo",
+            "label": "Pre-Kepler Surge",
+            "value": 490,
+            "color": "#0f766e",
+            "note": "Radial velocity spots mostly giant 'hot Jupiters.'"
+          },
+          {
+            "id": "tran",
+            "label": "Transit Discoveries",
+            "value": 108,
+            "color": "#b45309",
+            "note": "Dimming starlight method began overtaking radial wobble."
+          }
+        ]
+      },
+      {
+        "year": 2016,
+        "label": "2016",
+        "entries": [
+          {
+            "id": "exo",
+            "label": "Kepler Space Telescope Wave",
+            "value": 3400,
+            "color": "#b45309",
+            "note": "1,284 planets announced in a single May 2016 press call!"
+          },
+          {
+            "id": "rv",
+            "label": "Radial Velocity Worlds",
+            "value": 600,
+            "color": "#1e3a8a",
+            "note": "Ground telescopes tracked tiny stellar wobbles."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "exo",
+            "label": "NASA Confirmed Total",
+            "value": 5800,
+            "color": "#7e22ce",
+            "note": "Now estimating there are MORE planets than stars inside the Milky Way!"
+          },
+          {
+            "id": "tess",
+            "label": "TESS Nearby Finds",
+            "value": 560,
+            "color": "#0f766e",
+            "note": "Hunting bright neighboring stars for JWST follow-up."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mars-rovers-distance-driven",
+    "title": "Total Distance Driven by Mars Rovers (km)",
+    "subtitle": "Kilometers rolled across dusty alien craters — Opportunity held the crown for a decade.",
+    "category": "Science",
+    "unit": "kilometers",
+    "unitShort": " km",
+    "startYear": 1997,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "07-04",
+      "01-25",
+      "02-18"
+    ],
+    "sourceCredit": "NASA JPL Mars Exploration Odometers",
+    "frames": [
+      {
+        "year": 1997,
+        "label": "1997",
+        "entries": [
+          {
+            "id": "soj",
+            "label": "Sojourner",
+            "value": 0.1,
+            "color": "#b45309",
+            "note": "Microwave-sized pioneer rolled 100 meters proving wheels work on Mars."
+          },
+          {
+            "id": "path",
+            "label": "Pathfinder Lander (Static)",
+            "value": 0.001,
+            "color": "#475569",
+            "note": "Deployed Sojourner down twin aluminum ramps."
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "label": "2010",
+        "entries": [
+          {
+            "id": "opp",
+            "label": "Opportunity",
+            "value": 26,
+            "color": "#1e3a8a",
+            "note": "Designed for 90 days—still going strong in year 6!"
+          },
+          {
+            "id": "spi",
+            "label": "Spirit",
+            "value": 7.7,
+            "color": "#475569",
+            "note": "Stuck in soft sand in 2009 after awesome volcano finds."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "opp",
+            "label": "Opportunity (retired 2018)",
+            "value": 45.2,
+            "color": "#1e3a8a",
+            "note": "Completed a full marathon across Mars before a global dust storm!"
+          },
+          {
+            "id": "cur",
+            "label": "Curiosity (active)",
+            "value": 34.0,
+            "color": "#b45309",
+            "note": "Climbing Mount Sharp steadily since 2012."
+          },
+          {
+            "id": "per",
+            "label": "Perseverance (active)",
+            "value": 31.5,
+            "color": "#0f766e",
+            "note": "Fastest autonomous AI-driven Mars rover ever built!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "vaccine-eradication-milestones",
+    "title": "Annual Global Polio Cases (Sharp Collapse)",
+    "subtitle": "Thousand estimated annual cases — showing how vaccines erased a dreaded paralysis.",
+    "category": "Science",
+    "unit": "thousand cases",
+    "unitShort": "k",
+    "startYear": 1988,
+    "endYear": 2024,
+    "relatedDateKeys": [
+      "04-12",
+      "10-24",
+      "05-08"
+    ],
+    "sourceCredit": "WHO Global Polio Eradication Initiative",
+    "frames": [
+      {
+        "year": 1988,
+        "label": "1988",
+        "entries": [
+          {
+            "id": "pol",
+            "label": "Wild Polio Cases",
+            "value": 350,
+            "color": "#991b1b",
+            "note": "125 endemic nations—nearly 1,000 kids paralyzed every single day."
+          },
+          {
+            "id": "spox",
+            "label": "Smallpox (Eradicated 1980)",
+            "value": 0,
+            "color": "#0f766e",
+            "note": "History's first—and so far only—eradicated human disease!"
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "pol",
+            "label": "Wild Polio Cases",
+            "value": 3.0,
+            "color": "#b45309",
+            "note": "Over 99% erased inside twelve years thanks to global campaigns!"
+          },
+          {
+            "id": "spox",
+            "label": "Smallpox (Eradicated)",
+            "value": 0,
+            "color": "#0f766e",
+            "note": "Zero natural cases worldwide for twenty years running."
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "label": "2024",
+        "entries": [
+          {
+            "id": "pol",
+            "label": "Wild Polio Cases",
+            "value": 0.09,
+            "color": "#0f766e",
+            "note": "Down by 99.97%—surviving in just tiny border pockets today."
+          },
+          {
+            "id": "spox",
+            "label": "Smallpox (Eradicated)",
+            "value": 0,
+            "color": "#0f766e",
+            "note": "Over 44 years free of wild smallpox globally."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "deepest-diving-mammals-subs",
+    "title": "Maximum Dive Depth Record (Meters)",
+    "subtitle": "Air-breathing whales vs. steel machines plunging into pitch-black abyssal zones.",
+    "category": "Science",
+    "unit": "meters deep",
+    "unitShort": " m",
+    "startYear": 1934,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "08-15",
+      "01-23",
+      "06-08"
+    ],
+    "sourceCredit": "Marine Biology & Submersible Records",
+    "frames": [
+      {
+        "year": 1934,
+        "label": "1934",
+        "entries": [
+          {
+            "id": "bath",
+            "label": "Beebe Bathysphere (steel)",
+            "value": 923,
+            "color": "#475569",
+            "note": "First humans past half a mile down on a steel tether."
+          },
+          {
+            "id": "sperm",
+            "label": "Sperm Whale (est.)",
+            "value": 1000,
+            "color": "#0f766e",
+            "note": "Held mammal depth record centuries before steel spheres."
+          }
+        ]
+      },
+      {
+        "year": 1960,
+        "label": "1960",
+        "entries": [
+          {
+            "id": "tri",
+            "label": "Trieste Bathyscaphe",
+            "value": 10916,
+            "color": "#1e3a8a",
+            "note": "Plunged straight to Earth's deepest seabed."
+          },
+          {
+            "id": "sperm",
+            "label": "Sperm Whale (est.)",
+            "value": 1200,
+            "color": "#0f766e",
+            "note": "Hunts giant squid in total darkness."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "tri",
+            "label": "Deepest Submersibles",
+            "value": 10935,
+            "color": "#1e3a8a",
+            "note": "Five Deeps Limiting Factor reached every ocean's floor."
+          },
+          {
+            "id": "cuv",
+            "label": "Cuvier's Beaked Whale",
+            "value": 2992,
+            "color": "#0f766e",
+            "note": "Holds air-breathing mammal record—held breath 222 minutes!"
+          },
+          {
+            "id": "ele",
+            "label": "Elephant Seal",
+            "value": 2388,
+            "color": "#b45309",
+            "note": "Dives continuously for months without ever touching shore."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fastest-land-animals",
+    "title": "Fastest Recorded Land Speeds (km/h)",
+    "subtitle": "Sprint burst vs. human athlete — nature's aerodynamic masterpieces.",
+    "category": "Science",
+    "unit": "km/h",
+    "unitShort": " km/h",
+    "startYear": 1950,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "07-29",
+      "08-16",
+      "03-03"
+    ],
+    "sourceCredit": "Zoological Telemetry & Field Measurements",
+    "frames": [
+      {
+        "year": 1950,
+        "label": "1950",
+        "entries": [
+          {
+            "id": "che",
+            "label": "Cheetah (top burst)",
+            "value": 105,
+            "color": "#ca8a04",
+            "note": "Flexible spine + claws accelerate 0–60 mph in three seconds!"
+          },
+          {
+            "id": "pro",
+            "label": "Pronghorn Antelope",
+            "value": 88,
+            "color": "#b45309",
+            "note": "Endurance king built to outrun extinct American cheetahs."
+          },
+          {
+            "id": "hum",
+            "label": "Human Sprint Peak",
+            "value": 36,
+            "color": "#1e3a8a",
+            "note": "Short on top speed—unmatched at 100°F marathon endurance!"
+          }
+        ]
+      },
+      {
+        "year": 1988,
+        "label": "1988",
+        "entries": [
+          {
+            "id": "che",
+            "label": "Cheetah (high-speed film)",
+            "value": 98,
+            "color": "#ca8a04",
+            "note": "Film analysis refined early stopwatch claims slightly."
+          },
+          {
+            "id": "pro",
+            "label": "Pronghorn Antelope",
+            "value": 88,
+            "color": "#b45309",
+            "note": "Built for blazing multi-mile endurance."
+          },
+          {
+            "id": "lio",
+            "label": "Lion / Springbok",
+            "value": 80,
+            "color": "#9a3412",
+            "note": "Explosive short bursts across open plains."
+          },
+          {
+            "id": "hum",
+            "label": "Human Sprint Peak (1988)",
+            "value": 37,
+            "color": "#1e3a8a",
+            "note": "Carl Lewis era pushed human top speed near 42 km/h."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "che",
+            "label": "Cheetah (collars)",
+            "value": 93,
+            "color": "#ca8a04",
+            "note": "GPS collars show hunting bursts rely more on turning agility than raw top speed."
+          },
+          {
+            "id": "pro",
+            "label": "Pronghorn",
+            "value": 88,
+            "color": "#b45309",
+            "note": "Cruises 40 mph for miles."
+          },
+          {
+            "id": "lio",
+            "label": "Lion / Zebra",
+            "value": 80,
+            "color": "#9a3412",
+            "note": "Short ambush explosions across savannas."
+          },
+          {
+            "id": "hum",
+            "label": "Usain Bolt Peak",
+            "value": 45,
+            "color": "#1e3a8a",
+            "note": "Fastest instantaneous stride ever clocked by a human."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-dinosaurs-length",
+    "title": "Longest Known Dinosaurs (Estimated Meters)",
+    "subtitle": "Fossil discoveries keep stretching the upper size limit of land life!",
+    "category": "Science",
+    "unit": "meters long",
+    "unitShort": " m",
+    "startYear": 1905,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "04-17",
+      "10-12",
+      "05-15"
+    ],
+    "sourceCredit": "Paleontological Estimates (approximate)",
+    "frames": [
+      {
+        "year": 1905,
+        "label": "1905",
+        "entries": [
+          {
+            "id": "dip",
+            "label": "Diplodocus",
+            "value": 25,
+            "color": "#0f766e",
+            "note": "Carnegie's cast skeletons introduced millions to giant sauropods."
+          },
+          {
+            "id": "bra",
+            "label": "Brachiosaurus",
+            "value": 22,
+            "color": "#1e3a8a",
+            "note": "Towering front legs lifted heads past treetops."
+          }
+        ]
+      },
+      {
+        "year": 1993,
+        "label": "1993",
+        "entries": [
+          {
+            "id": "arg",
+            "label": "Argentinosaurus",
+            "value": 35,
+            "color": "#b45309",
+            "note": "Patagonian vertebrae weighed 1 ton apiece—estimated 75 tons alive!"
+          },
+          {
+            "id": "dip",
+            "label": "Diplodocus",
+            "value": 25,
+            "color": "#0f766e",
+            "note": "Whip-like tail kept balance."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "pat",
+            "label": "Patagotitan mayorum",
+            "value": 37,
+            "color": "#991b1b",
+            "note": "Well-preserved giant fills the American Museum of Natural History hall!"
+          },
+          {
+            "id": "arg",
+            "label": "Argentinosaurus",
+            "value": 35,
+            "color": "#b45309",
+            "note": "Close heavyweight rival in Cretaceous South America."
+          },
+          {
+            "id": "sup",
+            "label": "Supersaurus",
+            "value": 39,
+            "color": "#0f766e",
+            "note": "Extra-long neck and whip tail may top 128 feet."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "particle-collider-energies",
+    "title": "Particle Accelerator Energy (TeV Equivalent)",
+    "subtitle": "Trillion electron-volts (TeV) — slamming protons to recreate Big Bang flickers.",
+    "category": "Science",
+    "unit": "TeV collision energy",
+    "unitShort": " TeV",
+    "startYear": 1959,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "09-10",
+      "07-04",
+      "03-30"
+    ],
+    "sourceCredit": "CERN / Fermilab Historical Specs",
+    "frames": [
+      {
+        "year": 1959,
+        "label": "1959",
+        "entries": [
+          {
+            "id": "ps",
+            "label": "CERN Proton Synchrotron",
+            "value": 0.028,
+            "color": "#0f766e",
+            "note": "28 GeV unlocked early subatomic quark discoveries."
+          },
+          {
+            "id": "ags",
+            "label": "Brookhaven AGS",
+            "value": 0.033,
+            "color": "#1e3a8a",
+            "note": "Discovered multiple Nobel-winning particles."
+          }
+        ]
+      },
+      {
+        "year": 1987,
+        "label": "1987",
+        "entries": [
+          {
+            "id": "tev",
+            "label": "Fermilab Tevatron (USA)",
+            "value": 1.96,
+            "color": "#b45309",
+            "note": "Discovered the massive top quark in 1995."
+          },
+          {
+            "id": "sps",
+            "label": "CERN SpS",
+            "value": 0.63,
+            "color": "#0f766e",
+            "note": "Discovered W and Z bosons in 1983."
+          }
+        ]
+      },
+      {
+        "year": 2012,
+        "label": "2012",
+        "entries": [
+          {
+            "id": "lhc1",
+            "label": "CERN LHC Run 1",
+            "value": 8.0,
+            "color": "#7e22ce",
+            "note": "Found the elusive Higgs boson on July 4, 2012!"
+          },
+          {
+            "id": "tev",
+            "label": "Fermilab Tevatron (retired)",
+            "value": 1.96,
+            "color": "#b45309",
+            "note": "Concluded a legendary 28-year discovery run in 2011."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "lhc3",
+            "label": "CERN LHC Run 3",
+            "value": 13.6,
+            "color": "#7e22ce",
+            "note": "17-mile superconducting ring beneath Geneva—13.6 trillion eV!"
+          },
+          {
+            "id": "rhic",
+            "label": "Brookhaven RHIC (ions)",
+            "value": 0.2,
+            "color": "#1e3a8a",
+            "note": "Recreates primordial quark-gluon plasma."
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -2840,5 +2840,2855 @@
         "impactTag": "Digital"
       }
     ]
+  },
+  {
+    "slug": "cinnamon",
+    "name": "Cinnamon",
+    "icon": "spice-bark",
+    "theme": "Food & Spice",
+    "era": "2000 BCE – Modern",
+    "accentColor": "#9a3412",
+    "tagline": "A fragrant tree bark whose secret island source sparked centuries of sea wars.",
+    "summary": "Arab traders spun tall tales of giant cinnamon-stealing birds to hide Sri Lanka from Rome, fueling European voyages that redrew Indian Ocean empires.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -2000,
+        "dateKey": "03-14",
+        "displayDate": "Mar 14",
+        "headline": "Egyptian embalmers import cassia and cinnamon",
+        "detail": "Pharaohs valued aromatic bark so highly they stocked temple vaults and royal tombs alongside frankincense and gold.",
+        "impactTag": "Antiquity"
+      },
+      {
+        "step": 2,
+        "year": 1505,
+        "dateKey": "11-15",
+        "displayDate": "Nov 15",
+        "headline": "Portuguese fleet lands in Sri Lanka",
+        "detail": "Following monsoon winds past India, Lourenço de Almeida locates true Ceylon cinnamon and demands annual bark tribute.",
+        "impactTag": "Monopoly"
+      },
+      {
+        "step": 3,
+        "year": 1658,
+        "dateKey": "06-23",
+        "displayDate": "Jun 23",
+        "headline": "Dutch East India Company captures Colombo",
+        "detail": "The VOC seizes Sri Lanka's cinnamon coasts and burns surplus warehouses in Amsterdam simply to keep prices sky-high.",
+        "impactTag": "Price Control"
+      },
+      {
+        "step": 4,
+        "year": 1796,
+        "dateKey": "02-16",
+        "displayDate": "Feb 16",
+        "headline": "Britain takes Ceylon during the Napoleonic Wars",
+        "detail": "Expanding estates inland breaks scarcity, pushing warm cinnamon sticks into everyday European bakeries.",
+        "impactTag": "Global Trade"
+      },
+      {
+        "step": 5,
+        "year": 1960,
+        "dateKey": "09-20",
+        "displayDate": "Sep 20",
+        "headline": "Supermarket cassia makes cinnamon rolls global",
+        "detail": "Affordable Indonesian and Vietnamese cassia brings the ancient royal spice into breakfast kitchens worldwide.",
+        "impactTag": "Everyday"
+      }
+    ]
+  },
+  {
+    "slug": "saffron",
+    "name": "Saffron",
+    "icon": "saffron",
+    "theme": "Food & Spice",
+    "era": "1600 BCE – Modern",
+    "accentColor": "#b45309",
+    "tagline": "Three crimson threads per crocus flower—still worth more per ounce than silver.",
+    "summary": "Harvested strictly by hand at dawn, saffron dyed royal robes, illuminated medieval manuscripts, and scented dishes from Persia to Spain.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -1600,
+        "dateKey": "10-12",
+        "displayDate": "Oct 12",
+        "headline": "Minoan frescoes depict saffron gatherers",
+        "detail": "Walls on Santorini preserve vibrant women harvesting purple crocus stigmas—a sacred medicine and dye.",
+        "impactTag": "Bronze Age"
+      },
+      {
+        "step": 2,
+        "year": 1374,
+        "dateKey": "07-04",
+        "displayDate": "Jul 4",
+        "headline": "Basel merchants spark the 'Saffron War'",
+        "detail": "When nobles hijack a mule train hauling 800 pounds of saffron, Swiss merchants wage a 14-week feud over spice cargo.",
+        "impactTag": "Value"
+      },
+      {
+        "step": 3,
+        "year": 1450,
+        "dateKey": "11-01",
+        "displayDate": "Nov 1",
+        "headline": "Nuremberg enforces burning of fake saffron",
+        "detail": "City inspectors publicly punish adulterators mixing safflower into real threads—an early food-purity law.",
+        "impactTag": "Regulation"
+      },
+      {
+        "step": 4,
+        "year": 1730,
+        "dateKey": "10-08",
+        "displayDate": "Oct 8",
+        "headline": "Pennsylvania Dutch plant heirloom crocus bulbs",
+        "detail": "Religious migrants bring saffron bulbs across the Atlantic, turning Lancaster County into America's saffron patch.",
+        "impactTag": "Transplant"
+      },
+      {
+        "step": 5,
+        "year": 1998,
+        "dateKey": "10-25",
+        "displayDate": "Oct 25",
+        "headline": "Modern DNA tests guard authentic Persian & Spanish saffron",
+        "detail": "Genetic fingerprinting detects dye fraud in the world's most expensive agricultural crop.",
+        "impactTag": "Science"
+      }
+    ]
+  },
+  {
+    "slug": "garlic",
+    "name": "Garlic",
+    "icon": "garlic",
+    "theme": "Food & Spice",
+    "era": "3000 BCE – Modern",
+    "accentColor": "#6d28d9",
+    "tagline": "A pungent underground bulb issued as stamina rations to pyramid builders and Roman legions.",
+    "summary": "Prized for flavor and natural antimicrobial compounds, garlic crossed every mountain range along the Silk Road to become a universal kitchen anchor.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -2550,
+        "dateKey": "02-10",
+        "displayDate": "Feb 10",
+        "headline": "Giza workers strike when garlic rations run short",
+        "detail": "Herodotus records giant quantities of onions and garlic feeding the crews who quarried Egypt's Great Pyramid.",
+        "impactTag": "Rations"
+      },
+      {
+        "step": 2,
+        "year": 150,
+        "dateKey": "04-18",
+        "displayDate": "Apr 18",
+        "headline": "Roman physician Galen calls garlic the 'rustic's cure-all'",
+        "detail": "Legionaries ate raw cloves before marches believing they strengthened courage and fought camp fevers.",
+        "impactTag": "Medicine"
+      },
+      {
+        "step": 3,
+        "year": 1858,
+        "dateKey": "06-12",
+        "displayDate": "Jun 12",
+        "headline": "Pasteur confirms garlic kills bacteria in dishes",
+        "detail": "Early lab flasks show crushed garlic inhibits microbial growth long before modern antibiotic pills.",
+        "impactTag": "Discovery"
+      },
+      {
+        "step": 4,
+        "year": 1914,
+        "dateKey": "09-10",
+        "displayDate": "Sep 10",
+        "headline": "WWI medics dress trench wounds with garlic juice",
+        "detail": "Lacking sterile supplies, British field hospitals soak sphagnum moss in diluted garlic extract.",
+        "impactTag": "Wartime"
+      },
+      {
+        "step": 5,
+        "year": 1975,
+        "dateKey": "07-26",
+        "displayDate": "Jul 26",
+        "headline": "Gilroy Garlic Festival crowns California's 'garlic capital'",
+        "detail": "Mechanical harvesting and global fusion cuisine turn a humble bulb into a worldwide staple.",
+        "impactTag": "Culture"
+      }
+    ]
+  },
+  {
+    "slug": "rice",
+    "name": "Rice",
+    "icon": "grain",
+    "theme": "Food & Spice",
+    "era": "7000 BCE – Modern",
+    "accentColor": "#4d7c0f",
+    "tagline": "A marsh grass that feeds more than half of all living humans every single day.",
+    "summary": "Terraced paddies along the Yangtze sparked early villages, tax codes, and the 1960s Green Revolution that averted global famine.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -7000,
+        "dateKey": "05-18",
+        "displayDate": "May 18",
+        "headline": "Yangtze Valley farmers domesticate wet-paddy rice",
+        "detail": "Shallow flooded fields suppress weeds naturally, letting settlements sustain dense populations year after year.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": 1012,
+        "dateKey": "06-03",
+        "displayDate": "Jun 3",
+        "headline": "Song China distributes fast-ripening Champa rice",
+        "detail": "Imported from Vietnam, drought-tolerant double-harvest rice doubles China's population within two centuries.",
+        "impactTag": "Boom"
+      },
+      {
+        "step": 3,
+        "year": 1685,
+        "dateKey": "08-22",
+        "displayDate": "Aug 22",
+        "headline": "West African expertise powers Carolina 'Gold' rice",
+        "detail": "Enslaved growers bring tidal sluice engineering across the Atlantic, reshaping Lowcountry coastlines.",
+        "impactTag": "Knowledge"
+      },
+      {
+        "step": 4,
+        "year": 1966,
+        "dateKey": "11-28",
+        "displayDate": "Nov 28",
+        "headline": "IRRI releases semi-dwarf 'Miracle Rice' IR8",
+        "detail": "Shorter, sturdy stalks hold triple the grain without snapping, saving hundreds of millions from starvation across Asia.",
+        "impactTag": "Green Rev"
+      },
+      {
+        "step": 5,
+        "year": 2002,
+        "dateKey": "04-05",
+        "displayDate": "Apr 5",
+        "headline": "Scientists sequence the full rice genome",
+        "detail": "Rice becomes the first major crop decoded, opening climate-resilient breeding against flood and salt stress.",
+        "impactTag": "Genetics"
+      }
+    ]
+  },
+  {
+    "slug": "wheat",
+    "name": "Wheat",
+    "icon": "grain",
+    "theme": "Food & Spice",
+    "era": "9600 BCE – Modern",
+    "accentColor": "#a16207",
+    "tagline": "The golden grain that anchored Mesopotamia, Roman bread doles, and modern pasta.",
+    "summary": "Easy to thresh, store, and grind into flour, wheat helped turn wandering foragers into walled cities and industrial millers.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -9600,
+        "dateKey": "06-15",
+        "displayDate": "Jun 15",
+        "headline": "Fertile Crescent farmers plant einkorn and emmer",
+        "detail": "Cultivating wild grasses along the Tigris and Euphrates launches agriculture and permanent mud-brick towns.",
+        "impactTag": "Neolithic"
+      },
+      {
+        "step": 2,
+        "year": -123,
+        "dateKey": "03-01",
+        "displayDate": "Mar 1",
+        "headline": "Rome passes its subsidized grain dole",
+        "detail": "Shipping Egyptian and Sicilian wheat across the Mediterranean feeds a metropolis of one million citizens.",
+        "impactTag": "Empire"
+      },
+      {
+        "step": 3,
+        "year": 1834,
+        "dateKey": "06-21",
+        "displayDate": "Jun 21",
+        "headline": "Cyrus McCormick patents the mechanical reaper",
+        "detail": "Horse-drawn blades harvest five times faster than scythes, turning American prairies into global breadbaskets.",
+        "impactTag": "Machinery"
+      },
+      {
+        "step": 4,
+        "year": 1944,
+        "dateKey": "10-16",
+        "displayDate": "Oct 16",
+        "headline": "Norman Borlaug breeds rust-resistant dwarf wheat",
+        "detail": "Crossing Japanese and Mexican varieties turns Mexico from importer to exporter—winning the Nobel Peace Prize.",
+        "impactTag": "Breakthrough"
+      },
+      {
+        "step": 5,
+        "year": 2022,
+        "dateKey": "07-22",
+        "displayDate": "Jul 22",
+        "headline": "Black Sea grain corridor highlights global wheat stakes",
+        "detail": "Port blockades ripple into bakery prices from Cairo to Jakarta, proving modern cities still depend on ancient grass.",
+        "impactTag": "Geopolitics"
+      }
+    ]
+  },
+  {
+    "slug": "cheese",
+    "name": "Cheese",
+    "icon": "cheese",
+    "theme": "Food & Spice",
+    "era": "6000 BCE – Modern",
+    "accentColor": "#ca8a04",
+    "tagline": "Controlled spoilage that turned perishable milk into portable protein for millennia.",
+    "summary": "Whether sealed inside an alpine cave or pressed into a Parmesan wheel used as bank collateral, cheese solved winter storage long before fridges.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -6000,
+        "dateKey": "04-08",
+        "displayDate": "Apr 8",
+        "headline": "Sieved clay pots appear across Neolithic Poland",
+        "detail": "Tiny pinholes drained liquid whey from curds, letting early farmers digest concentrated dairy nutrients.",
+        "impactTag": "Preservation"
+      },
+      {
+        "step": 2,
+        "year": 1200,
+        "dateKey": "05-24",
+        "displayDate": "May 24",
+        "headline": "Monks perfect aged alpine Gruyère and Parmigiano",
+        "detail": "Monastery cellars standardize salt-brining and aging, creating giant wheels that last years without spoiling.",
+        "impactTag": "Craft"
+      },
+      {
+        "step": 3,
+        "year": 1851,
+        "dateKey": "03-10",
+        "displayDate": "Mar 10",
+        "headline": "Jesse Williams opens America's first cheese factory",
+        "detail": "Pooling neighboring farms' milk in Rome, New York launches standardized industrial cheddar production.",
+        "impactTag": "Scale"
+      },
+      {
+        "step": 4,
+        "year": 1916,
+        "dateKey": "06-06",
+        "displayDate": "Jun 6",
+        "headline": "James Kraft patents pasteurized processed cheese",
+        "detail": "Shelf-stable tins ship effortlessly to Allied soldiers in France—and later onto every supermarket burger.",
+        "impactTag": "Packaging"
+      },
+      {
+        "step": 5,
+        "year": 1953,
+        "dateKey": "09-14",
+        "displayDate": "Sep 14",
+        "headline": "Credito Emiliano begins accepting Parmesan as loan collateral",
+        "detail": "Italian banks store hundreds of thousands of aging wheels inside climate-controlled vaults worth millions.",
+        "impactTag": "Finance"
+      }
+    ]
+  },
+  {
+    "slug": "wine",
+    "name": "Wine",
+    "icon": "wine",
+    "theme": "Food & Spice",
+    "era": "6000 BCE – Modern",
+    "accentColor": "#881337",
+    "tagline": "Fermented grapes that doubled as safer drinking water, cargo, and diplomacy.",
+    "summary": "From Georgian clay qvevri buried underground to California's 1976 blind tasting upset, wine mapped ancient ports and modern chemistry.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -6000,
+        "dateKey": "10-05",
+        "displayDate": "Oct 5",
+        "headline": "South Caucasus villagers bury giant wine jars",
+        "detail": "Chemical residue on Georgian pottery marks the earliest known grape fermentation in human history.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": -500,
+        "dateKey": "09-18",
+        "displayDate": "Sep 18",
+        "headline": "Greek colonies haul wine amphorae to southern France",
+        "detail": "Phoenician and Greek merchants plant vineyards around Marseille, anchoring Mediterranean sea trade.",
+        "impactTag": "Expansion"
+      },
+      {
+        "step": 3,
+        "year": 1863,
+        "dateKey": "08-12",
+        "displayDate": "Aug 12",
+        "headline": "Phylloxera aphid nearly wipes out European vineyards",
+        "detail": "American grape rootstocks grafted onto French vines save Bordeaux and Burgundy from total extinction.",
+        "impactTag": "Rescue"
+      },
+      {
+        "step": 4,
+        "year": 1935,
+        "dateKey": "07-30",
+        "displayDate": "Jul 30",
+        "headline": "France codifies Appellation d'Origine Contrôlée",
+        "detail": "Protecting regional names like Champagne sets the global blueprint for food and drink authenticity labels.",
+        "impactTag": "Law"
+      },
+      {
+        "step": 5,
+        "year": 1976,
+        "dateKey": "05-24",
+        "displayDate": "May 24",
+        "headline": "Judgment of Paris shocks the wine world",
+        "detail": "Unknown Napa Valley bottles beat top French grands crus in a blind tasting, democratizing fine wine globally.",
+        "impactTag": "Upset"
+      }
+    ]
+  },
+  {
+    "slug": "beer",
+    "name": "Beer",
+    "icon": "beer",
+    "theme": "Food & Spice",
+    "era": "5000 BCE – Modern",
+    "accentColor": "#d97706",
+    "tagline": "Liquid bread whose yeast, hops, and purity laws reshaped cities and public health.",
+    "summary": "Boiling wort made beer safer than polluted river water in crowded medieval towns—and inspired both thermodynamics and statistical testing.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -3500,
+        "dateKey": "03-28",
+        "displayDate": "Mar 28",
+        "headline": "Sumerian tablets record daily beer paychecks",
+        "detail": "Workers in Uruk sip unfiltered barley brew through long reed straws as part of state rations.",
+        "impactTag": "Wages"
+      },
+      {
+        "step": 2,
+        "year": 1516,
+        "dateKey": "04-23",
+        "displayDate": "Apr 23",
+        "headline": "Bavaria decrees the Reinheitsgebot purity law",
+        "detail": "Limiting beer to water, barley, and hops creates one of the world's oldest surviving consumer safety laws.",
+        "impactTag": "Standard"
+      },
+      {
+        "step": 3,
+        "year": 1842,
+        "dateKey": "10-05",
+        "displayDate": "Oct 5",
+        "headline": "Pilsner Urquell debuts the clear golden lager",
+        "detail": "Paired with newly cheap glass mugs, bright sparkling pilsner replaces dark cloudy ales worldwide.",
+        "impactTag": "Style"
+      },
+      {
+        "step": 4,
+        "year": 1847,
+        "dateKey": "11-10",
+        "displayDate": "Nov 10",
+        "headline": "Carlsberg brewery backs pure yeast isolation",
+        "detail": "Emil Christian Hansen's pure yeast lab makes every batch consistent—and funds Danish science forever.",
+        "impactTag": "Science"
+      },
+      {
+        "step": 5,
+        "year": 1908,
+        "dateKey": "03-19",
+        "displayDate": "Mar 19",
+        "headline": "Guinness chemist invents the Student's t-test",
+        "detail": "William Sealy Gosset develops modern small-sample statistics simply to evaluate barley harvests.",
+        "impactTag": "Math"
+      }
+    ]
+  },
+  {
+    "slug": "chili-pepper",
+    "name": "Chili Pepper",
+    "icon": "chili",
+    "theme": "Food & Spice",
+    "era": "4000 BCE – Modern",
+    "accentColor": "#b91c1c",
+    "tagline": "A fiery American fruit that quietly rewired Indian, Thai, Sichuan, and Korean cooking.",
+    "summary": "Before 1492, zero red chili peppers grew anywhere in Asia or Africa. One botanical molecule—capsaicin—conquered global cuisine in fifty years.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -4000,
+        "dateKey": "08-08",
+        "displayDate": "Aug 8",
+        "headline": "Mesoamerican growers breed pungent capsicum pods",
+        "detail": "Ancient farmers selected fiery heat levels to preserve food and ward off fungal rot in humid climates.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": 1493,
+        "dateKey": "01-15",
+        "displayDate": "Jan 15",
+        "headline": "Columbus mistakes hot peppers for black pepper",
+        "detail": "Calling them 'peppers' permanently mixes up two completely unrelated botanical families across languages.",
+        "impactTag": "Misnomer"
+      },
+      {
+        "step": 3,
+        "year": 1542,
+        "dateKey": "05-05",
+        "displayDate": "May 5",
+        "headline": "Portuguese traders drop chilies at Goa and Malacca",
+        "detail": "Easy-to-grow pods spread inland along spice lanes, transforming regional curries and sambals within a generation.",
+        "impactTag": "Diffusion"
+      },
+      {
+        "step": 4,
+        "year": 1614,
+        "dateKey": "09-29",
+        "displayDate": "Sep 29",
+        "headline": "Chilies reach Korea and revolutionize kimchi",
+        "detail": "Vibrant red gochugaru pepper flakes turn salted cabbage into Korea's iconic probiotic staple.",
+        "impactTag": "Fusion"
+      },
+      {
+        "step": 5,
+        "year": 1912,
+        "dateKey": "04-11",
+        "displayDate": "Apr 11",
+        "headline": "Wilbur Scoville invents the chili heat scale",
+        "detail": "Diluting extracts in sugar water lets cooks and scientists rank everything from bell peppers to Carolina Reapers.",
+        "impactTag": "Measure"
+      }
+    ]
+  },
+  {
+    "slug": "tomato",
+    "name": "Tomato",
+    "icon": "tomato",
+    "theme": "Food & Spice",
+    "era": "1521 – Modern",
+    "accentColor": "#dc2626",
+    "tagline": "Once feared in Europe as deadly 'poison apples'—now central to Italian and global food.",
+    "summary": "Rich pewter plates leached lead when touched by acidic tomato juice, giving a harmless Aztec berry a centuries-long murder reputation.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1521,
+        "dateKey": "08-13",
+        "displayDate": "Aug 13",
+        "headline": "Spanish chroniclers document Aztec market tomatoes",
+        "detail": "Indigenous Mexican farmers had already cultivated bright yellow and red tomatl varieties for centuries.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": 1544,
+        "dateKey": "07-02",
+        "displayDate": "Jul 2",
+        "headline": "Italian botanist names it 'pomo d'oro' (golden apple)",
+        "detail": "Aristocrats admire tomatoes solely as ornamental garden vines, wary of their nightshade cousins.",
+        "impactTag": "Suspicion"
+      },
+      {
+        "step": 3,
+        "year": 1839,
+        "dateKey": "06-28",
+        "displayDate": "Jun 28",
+        "headline": "First recorded Naples tomato-sauce pasta recipe",
+        "detail": "Working-class cooks pair cheap acidic fruit with dried semolina pasta and garlic, forging an icon.",
+        "impactTag": "Cuisine"
+      },
+      {
+        "step": 4,
+        "year": 1876,
+        "dateKey": "05-15",
+        "displayDate": "May 15",
+        "headline": "Heinz launches clear-glass tomato ketchup",
+        "detail": "Proving there were zero hidden adulterants inside transparent bottles creates a global pantry fixture.",
+        "impactTag": "Branding"
+      },
+      {
+        "step": 5,
+        "year": 1893,
+        "dateKey": "05-10",
+        "displayDate": "May 10",
+        "headline": "U.S. Supreme Court rules tomatoes are 'vegetables'",
+        "detail": "For tariff taxes, Nix v. Hedden decides everyday dinner habits outweigh strict botanical fruit definitions.",
+        "impactTag": "Law"
+      }
+    ]
+  },
+  {
+    "slug": "ice-cream",
+    "name": "Ice Cream",
+    "icon": "ice-cream",
+    "theme": "Food & Spice",
+    "era": "1660 – Modern",
+    "accentColor": "#0284c7",
+    "tagline": "A snowy royal treat turned everyday joy by salt-and-ice buckets, waffle cones, and freezers.",
+    "summary": "For centuries only emperors could send runners up mountains for snow. Cheap refrigeration turned frozen custard into summer's universal ritual.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1660,
+        "dateKey": "07-19",
+        "displayDate": "Jul 19",
+        "headline": "Café Procope serves gelato in Paris",
+        "detail": "Sicilian chef Francesco Procopio pairs churned sugar, cream, and fruit ice for Parisian playwrights and thinkers.",
+        "impactTag": "Salon"
+      },
+      {
+        "step": 2,
+        "year": 1843,
+        "dateKey": "09-09",
+        "displayDate": "Sep 9",
+        "headline": "Nancy Johnson patents the hand-crank freezer",
+        "detail": "Nested tin cylinders packed in rock salt and ice let ordinary homes churn smooth frozen cream.",
+        "impactTag": "Invention"
+      },
+      {
+        "step": 3,
+        "year": 1904,
+        "dateKey": "07-23",
+        "displayDate": "Jul 23",
+        "headline": "St. Louis World's Fair popularizes the waffle cone",
+        "detail": "When an ice cream stall runs out of bowls, a neighboring Syrian wafer baker rolls warm pastry cones.",
+        "impactTag": "Icon"
+      },
+      {
+        "step": 4,
+        "year": 1921,
+        "dateKey": "03-04",
+        "displayDate": "Mar 4",
+        "headline": "Christian Nelson creates chocolate-coated Eskimo Pie",
+        "detail": "Hard chocolate shells solve melting messiness, launching modern impulse-buy ice cream trucks.",
+        "impactTag": "Packaging"
+      },
+      {
+        "step": 5,
+        "year": 1943,
+        "dateKey": "08-12",
+        "displayDate": "Aug 12",
+        "headline": "U.S. Navy spends $1M on floating ice-cream barges",
+        "detail": "Keeping morale high in the Pacific theater spreads American scoop culture across post-war Europe and Japan.",
+        "impactTag": "Morale"
+      }
+    ]
+  },
+  {
+    "slug": "honey",
+    "name": "Honey",
+    "icon": "honey",
+    "theme": "Food & Spice",
+    "era": "7000 BCE – Modern",
+    "accentColor": "#d97706",
+    "tagline": "Nature's only food that practically never spoils—preserved inside 3,000-year-old tombs.",
+    "summary": "Low moisture and natural hydrogen peroxide let honey endure millennia, serving as ancient sweetener, wound salve, and the first fermented drink.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -6000,
+        "dateKey": "05-03",
+        "displayDate": "May 3",
+        "headline": "Cave art in Spain shows a climber harvesting wild comb",
+        "detail": "Mesolithic painters in Cuevas de la Araña capture humanity's earliest picture of honey hunting.",
+        "impactTag": "Prehistory"
+      },
+      {
+        "step": 2,
+        "year": -1323,
+        "dateKey": "11-04",
+        "displayDate": "Nov 4",
+        "headline": "Sealed honey jars buried inside King Tut's tomb",
+        "detail": "High sugar density and sealed wax kept Egyptian offerings edible more than three millennia later.",
+        "impactTag": "Timeless"
+      },
+      {
+        "step": 3,
+        "year": 1851,
+        "dateKey": "10-05",
+        "displayDate": "Oct 5",
+        "headline": "Lorenzo Langstroth patents the removable-frame hive",
+        "detail": "Discovering the exact 3/8-inch 'bee space' lets beekeepers harvest comb without destroying the colony.",
+        "impactTag": "Beekeeping"
+      },
+      {
+        "step": 4,
+        "year": 1953,
+        "dateKey": "05-29",
+        "displayDate": "May 29",
+        "headline": "Beekeeper Edmund Hillary summits Mount Everest",
+        "detail": "A New Zealand honey farmer stands on Earth's highest peak—carrying royal prestige to rural apiaries.",
+        "impactTag": "Culture"
+      },
+      {
+        "step": 5,
+        "year": 2010,
+        "dateKey": "09-07",
+        "displayDate": "Sep 7",
+        "headline": "Hospitals adopt medical-grade Manuka honey dressings",
+        "detail": "Controlled trials confirm sterile honey fights drug-resistant burn and ulcer bacteria naturally.",
+        "impactTag": "Medicine"
+      }
+    ]
+  },
+  {
+    "slug": "wheel",
+    "name": "The Wheel",
+    "icon": "wheel",
+    "theme": "Trade & Travel",
+    "era": "3500 BCE – Modern",
+    "accentColor": "#78350f",
+    "tagline": "Ironically invented for spinning clay pots—centuries before rolling beneath a heavy cart.",
+    "summary": "Adding a smooth fixed axle around 3500 BCE unlocked wagons, grain mills, waterwheels, gears, and every vehicle on Earth.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -4000,
+        "dateKey": "03-11",
+        "displayDate": "Mar 11",
+        "headline": "Potters spin clay faster on horizontal wooden discs",
+        "detail": "Mesopotamian workshops introduce continuous rotary motion long before carts haul harvest loads.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": -3500,
+        "dateKey": "07-17",
+        "displayDate": "Jul 17",
+        "headline": "Bronocice pot depicts the oldest known four-wheel wagon",
+        "detail": "Carved onto clay in southern Poland, solid oak discs link heavy farming harvests to distant villages.",
+        "impactTag": "Transport"
+      },
+      {
+        "step": 3,
+        "year": -2000,
+        "dateKey": "09-03",
+        "displayDate": "Sep 3",
+        "headline": "Steppe artisans invent lightweight spoked wheels",
+        "detail": "Shaving 80% of the dead weight lets horse chariots outpace foot armies from Egypt to China.",
+        "impactTag": "Speed"
+      },
+      {
+        "step": 4,
+        "year": 1802,
+        "dateKey": "05-28",
+        "displayDate": "May 28",
+        "headline": "Wire-tension bicycle spokes transform lightweight frames",
+        "detail": "Thin crossed steel wires replace chunky timber spokes—still carrying bikes and early airplanes.",
+        "impactTag": "Tension"
+      },
+      {
+        "step": 5,
+        "year": 1888,
+        "dateKey": "07-23",
+        "displayDate": "Jul 23",
+        "headline": "John Dunlop patents pneumatic rubber tires",
+        "detail": "Air-filled cushions smooth cobbled streets, making fast bicycles and smooth highway cars practical.",
+        "impactTag": "Comfort"
+      }
+    ]
+  },
+  {
+    "slug": "sail",
+    "name": "Ocean Sail",
+    "icon": "sail",
+    "theme": "Trade & Travel",
+    "era": "3100 BCE – Modern",
+    "accentColor": "#0369a1",
+    "tagline": "Stitched cloth that harnessed invisible trade winds to stitch continents together.",
+    "summary": "Switching from square sails to angled lateen and fore-and-aft rigs let ships zig-zag directly against headwinds for the first time.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -3100,
+        "dateKey": "04-12",
+        "displayDate": "Apr 12",
+        "headline": "Nile barges raise woven papyrus square sails",
+        "detail": "Wind pushes boats upstream against Egypt's river current while floating downstream effortlessly with oars.",
+        "impactTag": "River Link"
+      },
+      {
+        "step": 2,
+        "year": 200,
+        "dateKey": "06-21",
+        "displayDate": "Jun 21",
+        "headline": "Austronesian claw sails cross open Pacific horizons",
+        "detail": "Twin-hull canoes sail thousands of miles without compasses, populating Hawaii, Samoa, and New Zealand.",
+        "impactTag": "Voyage"
+      },
+      {
+        "step": 3,
+        "year": 900,
+        "dateKey": "08-05",
+        "displayDate": "Aug 5",
+        "headline": "Triangular lateen sails unlock Indian Ocean tacking",
+        "detail": "Arab dhows ride predictable monsoon cycles between East Africa, India, and the Persian Gulf.",
+        "impactTag": "Geometry"
+      },
+      {
+        "step": 4,
+        "year": 1450,
+        "dateKey": "03-07",
+        "displayDate": "Mar 7",
+        "headline": "Hybrid caravels blend square and lateen masts",
+        "detail": "Small agile ships can finally sail deep into the Atlantic—and turn safely back home against trade winds.",
+        "impactTag": "Exploration"
+      },
+      {
+        "step": 5,
+        "year": 2023,
+        "dateKey": "08-24",
+        "displayDate": "Aug 24",
+        "headline": "Modern cargo ships bolt giant steel WindWings on decks",
+        "detail": "Computer-trimmed rigid sails trim tanker fuel burn by up to 20%, reviving wind power for net-zero trade.",
+        "impactTag": "Revival"
+      }
+    ]
+  },
+  {
+    "slug": "saddle",
+    "name": "Contoured Saddle",
+    "icon": "stirrup",
+    "theme": "Trade & Travel",
+    "era": "200 BCE – Modern",
+    "accentColor": "#7c2d12",
+    "tagline": "A rigid wooden tree lifted riders off horses' spines—doubling speed and endurance.",
+    "summary": "Before rigid frames, soft blankets bruised horses' backs on long hauls. Proper saddle weight distribution made courier empires possible.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -200,
+        "dateKey": "04-22",
+        "displayDate": "Apr 22",
+        "headline": "Han cavalry adopt front-and-rear braced saddles",
+        "detail": "Molded wooden arches clear the horse's spine, allowing messengers to ride hundreds of miles safely.",
+        "impactTag": "Anatomy"
+      },
+      {
+        "step": 2,
+        "year": 400,
+        "dateKey": "10-14",
+        "displayDate": "Oct 14",
+        "headline": "Four-horned Roman saddles lock legionaries upright",
+        "detail": "Before stirrups arrived in Europe, curved leather horns braced riders through sharp lance turns.",
+        "impactTag": "Stability"
+      },
+      {
+        "step": 3,
+        "year": 1211,
+        "dateKey": "05-06",
+        "displayDate": "May 6",
+        "headline": "Mongol Yam relay stations carry mail 200 miles a day",
+        "detail": "Featherlight leather saddles let riders swap fresh horses every 25 miles across Eurasia.",
+        "impactTag": "Postal Net"
+      },
+      {
+        "step": 4,
+        "year": 1860,
+        "dateKey": "04-03",
+        "displayDate": "Apr 3",
+        "headline": "Pony Express debuts minimalist 13-lb racing saddles",
+        "detail": "Cutting saddle weight in half shaved days off transcontinental mail from Missouri to California.",
+        "impactTag": "Express"
+      },
+      {
+        "step": 5,
+        "year": 1874,
+        "dateKey": "09-12",
+        "displayDate": "Sep 12",
+        "headline": "Lightweight McClellan saddles standardize cavalry mounts",
+        "detail": "Slotted center frames vented heat on long trails, staying in U.S. service for nearly 70 years.",
+        "impactTag": "Standard"
+      }
+    ]
+  },
+  {
+    "slug": "horseshoe",
+    "name": "Iron Horseshoe",
+    "icon": "horseshoe",
+    "theme": "Trade & Travel",
+    "era": "900 CE – Modern",
+    "accentColor": "#57534e",
+    "tagline": "A curved iron rim nailed into keratin that turned damp farms into booming economies.",
+    "summary": "Wet northern European mud rotted bare horse hooves. Nailed iron shoes unlocked heavy plowing, faster coaches, and urban freight.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 900,
+        "dateKey": "03-15",
+        "displayDate": "Mar 15",
+        "headline": "Nailed iron horseshoes spread across Europe",
+        "detail": "Unlike strap-on Roman hipposandals, iron nails stay locked inside thick hoof walls through deep mud.",
+        "impactTag": "Breakthrough"
+      },
+      {
+        "step": 2,
+        "year": 1086,
+        "dateKey": "08-01",
+        "displayDate": "Aug 1",
+        "headline": "Domesday Book records bustling village blacksmiths",
+        "detail": "Almost every manor needed a forge to shoe plow teams—driving rural metallurgy and tool repair.",
+        "impactTag": "Economy"
+      },
+      {
+        "step": 3,
+        "year": 1835,
+        "dateKey": "06-15",
+        "displayDate": "Jun 15",
+        "headline": "Henry Burden builds the mechanical horseshoe machine",
+        "detail": "Turning out 60 forged shoes a minute ended slow hand-hammering and supplied vast Civil War armies.",
+        "impactTag": "Industry"
+      },
+      {
+        "step": 4,
+        "year": 1862,
+        "dateKey": "04-10",
+        "displayDate": "Apr 10",
+        "headline": "U.S. Army keeps million-shoe strategic stockpiles",
+        "detail": "A single missing nail could cripple a cannon team—immortalized in 'For want of a nail, the kingdom was lost.'",
+        "impactTag": "Logistics"
+      },
+      {
+        "step": 5,
+        "year": 1960,
+        "dateKey": "10-20",
+        "displayDate": "Oct 20",
+        "headline": "Aluminum race plates shave ounces off thoroughbreds",
+        "detail": "Modern alloys and glue-on composite shoes bring millennia of equine biomechanics to peak athletic care.",
+        "impactTag": "Modern"
+      }
+    ]
+  },
+  {
+    "slug": "paved-road",
+    "name": "Paved Road",
+    "icon": "road",
+    "theme": "Trade & Travel",
+    "era": "312 BCE – Modern",
+    "accentColor": "#44403c",
+    "tagline": "Crowned stone layers that kept armies, tax carts, and ideas rolling in pouring rain.",
+    "summary": "A dirt track turns into soup every winter. Roman drainage ditches and Macadam crushed stone built the physical nervous system of nations.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -312,
+        "dateKey": "06-08",
+        "displayDate": "Jun 8",
+        "headline": "Rome starts laying the Appian Way (Via Appia)",
+        "detail": "Layered gravel, lime mortar, and interlocking basalt blocks carried legions and olive oil across Italy.",
+        "impactTag": "Empire"
+      },
+      {
+        "step": 2,
+        "year": 1816,
+        "dateKey": "05-11",
+        "displayDate": "May 11",
+        "headline": "John McAdam introduces compacted crushed stone",
+        "detail": "Shallow convex surfaces shed rainwater fast, ending bottomless coach mud across Britain.",
+        "impactTag": "Design"
+      },
+      {
+        "step": 3,
+        "year": 1909,
+        "dateKey": "07-02",
+        "displayDate": "Jul 2",
+        "headline": "First mile of concrete highway poured in Detroit",
+        "detail": "Woodward Avenue welcomes swelling Model T traffic, launching America's modern paved road era.",
+        "impactTag": "Auto Age"
+      },
+      {
+        "step": 4,
+        "year": 1924,
+        "dateKey": "09-21",
+        "displayDate": "Sep 21",
+        "headline": "Italy opens the Autostrada—world's first motorway",
+        "detail": "Dedicated toll lanes free of horse carts invent high-speed intercity driving.",
+        "impactTag": "Expressway"
+      },
+      {
+        "step": 5,
+        "year": 1956,
+        "dateKey": "06-29",
+        "displayDate": "Jun 29",
+        "headline": "U.S. Interstate Highway Act connects 48 states",
+        "detail": "41,000+ miles of standardized asphalt redefine suburbs, trucking, and road-trip culture.",
+        "impactTag": "Network"
+      }
+    ]
+  },
+  {
+    "slug": "canal-lock",
+    "name": "Canal Lock",
+    "icon": "canal",
+    "theme": "Trade & Travel",
+    "era": "984 CE – Modern",
+    "accentColor": "#0f766e",
+    "tagline": "A double-gated water elevator that let ships climb hills and cross continents.",
+    "summary": "Water normally flows downhill—so canals had to hug flat ground until pound locks lifted barges step-by-step right over mountain passes.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 984,
+        "dateKey": "04-16",
+        "displayDate": "Apr 16",
+        "headline": "Qiao Weiyue invents the pound lock on China's Grand Canal",
+        "detail": "Two sliding gates trap water safely, sparing grain barges from violent wooden slipway crashes.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": 1497,
+        "dateKey": "07-09",
+        "displayDate": "Jul 9",
+        "headline": "Leonardo da Vinci sketches mitered V-shaped lock gates",
+        "detail": "Water pressure itself slams angled gates watertight—a design still built on every major canal today.",
+        "impactTag": "Genius"
+      },
+      {
+        "step": 3,
+        "year": 1825,
+        "dateKey": "10-26",
+        "displayDate": "Oct 26",
+        "headline": "Erie Canal opens 83 locks across New York",
+        "detail": "Shipping wheat drops 90% in price, vaulting New York City past Philadelphia as America's top port.",
+        "impactTag": "Boom"
+      },
+      {
+        "step": 4,
+        "year": 1894,
+        "dateKey": "01-01",
+        "displayDate": "Jan 1",
+        "headline": "Manchester Ship Canal brings ocean freight inland",
+        "detail": "Massive concrete locks prove even heavy steel steamers can sail miles above sea level.",
+        "impactTag": "Scale"
+      },
+      {
+        "step": 5,
+        "year": 1914,
+        "dateKey": "08-15",
+        "displayDate": "Aug 15",
+        "headline": "Panama Canal lifts ships 85 feet over the Americas",
+        "detail": "Three giant gravity-fed lock steps slice 8,000 miles off voyages between Atlantic and Pacific oceans.",
+        "impactTag": "Global"
+      }
+    ]
+  },
+  {
+    "slug": "anchor",
+    "name": "Stocked Anchor",
+    "icon": "anchor",
+    "theme": "Trade & Travel",
+    "era": "1500 BCE – Modern",
+    "accentColor": "#334155",
+    "tagline": "A heavy hooked claw whose hidden sideways angle lets ships sleep safely through gales.",
+    "summary": "Early captains tied ropes to perforated boulders. Adding angled flukes dug deeper the harder storms tugged—unlocking safe deep-water harbors.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -1500,
+        "dateKey": "05-20",
+        "displayDate": "May 20",
+        "headline": "Bronze Age fleets drop pierced limestone weight anchors",
+        "detail": "Mediterranean wrecks hold half-ton stone blocks relying purely on friction against sandy bottoms.",
+        "impactTag": "Stone Era"
+      },
+      {
+        "step": 2,
+        "year": -400,
+        "dateKey": "07-12",
+        "displayDate": "Jul 12",
+        "headline": "Lead-weighted wooden crossbars force flukes downward",
+        "detail": "The sideways 'stock' rotates hooks straight into seabed mud instead of skimming across the top.",
+        "impactTag": "Physics"
+      },
+      {
+        "step": 3,
+        "year": 1852,
+        "dateKey": "09-03",
+        "displayDate": "Sep 3",
+        "headline": "Martin's pivoting fluke anchor simplifies warship stowage",
+        "detail": "Flat swiveling arms slide cleanly inside bow hawsepipes without snagging rigging.",
+        "impactTag": "Design"
+      },
+      {
+        "step": 4,
+        "year": 1933,
+        "dateKey": "03-22",
+        "displayDate": "Mar 22",
+        "headline": "Geoffrey Taylor invents the plowshare CQR anchor",
+        "detail": "Aerodynamic geometry lets lightweight modern anchors hold yachts against hurricane gusts.",
+        "impactTag": "Hydro"
+      },
+      {
+        "step": 5,
+        "year": 2016,
+        "dateKey": "11-04",
+        "displayDate": "Nov 4",
+        "headline": "GPS dynamic positioning trims deep-water anchors",
+        "detail": "Computer-controlled thrusters hold drillships motionless over mile-deep seabeds without chains.",
+        "impactTag": "Digital"
+      }
+    ]
+  },
+  {
+    "slug": "hot-air-balloon",
+    "name": "Hot Air Balloon",
+    "icon": "balloon",
+    "theme": "Trade & Travel",
+    "era": "1783 – Modern",
+    "accentColor": "#c2410c",
+    "tagline": "Paper, silk, and a straw bonfire that lifted humans off Earth for the very first time.",
+    "summary": "Two French paper-mill brothers unlocked the sky—launching weather forecasting, aerial mapping, and the entire age of human flight.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1783,
+        "dateKey": "11-21",
+        "displayDate": "Nov 21",
+        "headline": "Montgolfier balloon lifts first free-flying humans",
+        "detail": "Pilâtre de Rozier and Marquis d'Arlandes drift 5 miles over stunned Paris crowds for 25 minutes.",
+        "impactTag": "First Flight"
+      },
+      {
+        "step": 2,
+        "year": 1785,
+        "dateKey": "01-07",
+        "displayDate": "Jan 7",
+        "headline": "Blanchard and Jeffries cross the English Channel",
+        "detail": "Ditching coats and pants as ballast barely carries them to French clifftops—first airmail delivered!",
+        "impactTag": "Crossing"
+      },
+      {
+        "step": 3,
+        "year": 1794,
+        "dateKey": "06-26",
+        "displayDate": "Jun 26",
+        "headline": "Observation balloon guides artillery at Fleurus",
+        "detail": "French army tether spotters inaugurate aerial reconnaissance from 1,000 feet above battlefields.",
+        "impactTag": "Scout"
+      },
+      {
+        "step": 4,
+        "year": 1960,
+        "dateKey": "10-22",
+        "displayDate": "Oct 22",
+        "headline": "Ed Yost debuts nylon ripstop and propane burners",
+        "detail": "Safe portable heat revives sport ballooning from Albuquerque fiestas to alpine crossings.",
+        "impactTag": "Modern"
+      },
+      {
+        "step": 5,
+        "year": 1999,
+        "dateKey": "03-21",
+        "displayDate": "Mar 21",
+        "headline": "Breitling Orbiter 3 circles the globe nonstop",
+        "detail": "Bertrand Piccard and Brian Jones ride high jet streams 28,431 miles around Earth in 19 days.",
+        "impactTag": "Record"
+      }
+    ]
+  },
+  {
+    "slug": "airplane",
+    "name": "Fixed-Wing Airplane",
+    "icon": "airplane",
+    "theme": "Trade & Travel",
+    "era": "1903 – Modern",
+    "accentColor": "#1e3a8a",
+    "tagline": "Two bicycle mechanics cracked three-axis control—shrinking a 3-week ocean trip into 7 hours.",
+    "summary": "Many inventors built bigger engines; the Wrights solved wing warping, wind-tunnel lift math, and controlled turning.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1903,
+        "dateKey": "12-17",
+        "displayDate": "Dec 17",
+        "headline": "Wright Flyer flies 120 feet at Kitty Hawk",
+        "detail": "Four chilly December flights prove heavier-than-air powered, controlled flight is real.",
+        "impactTag": "Breakthrough"
+      },
+      {
+        "step": 2,
+        "year": 1927,
+        "dateKey": "05-21",
+        "displayDate": "May 21",
+        "headline": "Lindbergh lands Spirit of St. Louis in Paris",
+        "detail": "33.5 sleepless hours across the Atlantic spark global commercial airline fever overnight.",
+        "impactTag": "Milestone"
+      },
+      {
+        "step": 3,
+        "year": 1936,
+        "dateKey": "06-25",
+        "displayDate": "Jun 25",
+        "headline": "Douglas DC-3 makes passenger flying profitable",
+        "detail": "Fast, quiet metal cabins finally pay for themselves carrying humans instead of just airmail bags.",
+        "impactTag": "Airlines"
+      },
+      {
+        "step": 4,
+        "year": 1958,
+        "dateKey": "10-04",
+        "displayDate": "Oct 4",
+        "headline": "Jetliners launch nonstop transatlantic service",
+        "detail": "Cutting crossing times in half retires luxury ocean liners almost within a single decade.",
+        "impactTag": "Jet Age"
+      },
+      {
+        "step": 5,
+        "year": 1970,
+        "dateKey": "01-22",
+        "displayDate": "Jan 22",
+        "headline": "Boeing 747 'Jumbo Jet' democratizes global travel",
+        "detail": "Doubling seat capacity per flight puts overseas travel within reach of middle-class families.",
+        "impactTag": "Mass Flight"
+      }
+    ]
+  },
+  {
+    "slug": "asphalt",
+    "name": "Asphalt (Bitumen)",
+    "icon": "road",
+    "theme": "Trade & Travel",
+    "era": "1870 – Modern",
+    "accentColor": "#1c1917",
+    "tagline": "Sticky black petroleum residue that quieted steel wheel noise and paved modern suburbs.",
+    "summary": "Before smooth tarmac, booming cities drowned in echoing iron wagon noise and slippery cobblestone dust.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -625,
+        "dateKey": "04-14",
+        "displayDate": "Apr 14",
+        "headline": "Babylonians waterproof processional roads with natural tar",
+        "detail": "Seeps along the Euphrates sealed brick highways, boat hulls, and even the Hanging Gardens.",
+        "impactTag": "Ancient"
+      },
+      {
+        "step": 2,
+        "year": 1870,
+        "dateKey": "07-29",
+        "displayDate": "Jul 29",
+        "headline": "Edward De Smedt lays America's first asphalt sheet",
+        "detail": "Outside Newark City Hall, hot Trinidad pitch softens hoof clatter and stops horse-cart jarring.",
+        "impactTag": "Urban"
+      },
+      {
+        "step": 3,
+        "year": 1901,
+        "dateKey": "05-06",
+        "displayDate": "May 6",
+        "headline": "Edgar Purnell Hooley patents tarred macadam ('tarmac')",
+        "detail": "Seeing a burst tar barrel stop dust beside a stone quarry sparks the word tarmac used at airports today.",
+        "impactTag": "Patent"
+      },
+      {
+        "step": 4,
+        "year": 1926,
+        "dateKey": "11-11",
+        "displayDate": "Nov 11",
+        "headline": "Route 66 becomes America's iconic paved ribbon",
+        "detail": "Connecting Chicago to Santa Monica turns blacktop ribbons into freedom symbols and diner culture.",
+        "impactTag": "Icon"
+      },
+      {
+        "step": 5,
+        "year": 2015,
+        "dateKey": "09-28",
+        "displayDate": "Sep 28",
+        "headline": "Recycled asphalt dominates global resurfacing",
+        "detail": "Over 80% of milled highway blacktop gets reheated and re-laid—making roads Earth's most recycled material.",
+        "impactTag": "Circular"
+      }
+    ]
+  },
+  {
+    "slug": "passport",
+    "name": "Modern Passport",
+    "icon": "passport",
+    "theme": "Trade & Travel",
+    "era": "1920 – Modern",
+    "accentColor": "#1e3a8a",
+    "tagline": "A tiny pocket booklet invented as a 'temporary' WWI rule that never went away.",
+    "summary": "Before 1914, travelers boarded steamships across Europe without photo ID. Wartime spy fears standardized borders forever.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -450,
+        "dateKey": "03-19",
+        "displayDate": "Mar 19",
+        "headline": "Persian king issues clay safe-passage letters",
+        "detail": "Nehemiah carries sealed imperial orders letting him pass governors between Susa and Jerusalem.",
+        "impactTag": "Safe Conduct"
+      },
+      {
+        "step": 2,
+        "year": 1414,
+        "dateKey": "05-01",
+        "displayDate": "May 1",
+        "headline": "England's Parliament references 'safe conducts' in law",
+        "detail": "King Henry V grants signed parchment passes to help merchants travel safely during European wars.",
+        "impactTag": "Legal Term"
+      },
+      {
+        "step": 3,
+        "year": 1914,
+        "dateKey": "08-04",
+        "displayDate": "Aug 4",
+        "headline": "WWI border panic requires photo ID booklets",
+        "detail": "Britain mandates photographs, physical traits, and nationality stamps to halt enemy espionage.",
+        "impactTag": "Wartime"
+      },
+      {
+        "step": 4,
+        "year": 1920,
+        "dateKey": "10-21",
+        "displayDate": "Oct 21",
+        "headline": "League of Nations standardizes 32-page blue booklet",
+        "detail": "Uniform dimensions and languages keep international borders flowing despite tighter security.",
+        "impactTag": "Global"
+      },
+      {
+        "step": 5,
+        "year": 1998,
+        "dateKey": "06-15",
+        "displayDate": "Jun 15",
+        "headline": "Biometric RFID e-passports roll out globally",
+        "detail": "Tiny embedded chips store facial geometry and digital signatures—slashing border forgery.",
+        "impactTag": "Digital"
+      }
+    ]
+  },
+  {
+    "slug": "credit-card",
+    "name": "Credit Card",
+    "icon": "credit-card",
+    "theme": "Trade & Travel",
+    "era": "1950 – Modern",
+    "accentColor": "#0f766e",
+    "tagline": "One forgotten wallet at a Manhattan steakhouse sparked the global cashless economy.",
+    "summary": "Dining tabs evolved into embossed plastic strips and tap-to-pay chips—moving trillions every second without touching a coin.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1950,
+        "dateKey": "02-08",
+        "displayDate": "Feb 8",
+        "headline": "Frank McNamara forgets his wallet at Major's Cabin Grill",
+        "detail": "Embarrassed waiting for his wife to bring cash, he hatches cardboard Diners Club charge cards.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": 1958,
+        "dateKey": "09-18",
+        "displayDate": "Sep 18",
+        "headline": "Bank of America mails 60,000 live BankAmericards to Fresno",
+        "detail": "The 'Fresno Drop' launches revolving credit—later spinning off into the worldwide Visa network.",
+        "impactTag": "Launch"
+      },
+      {
+        "step": 3,
+        "year": 1969,
+        "dateKey": "04-16",
+        "displayDate": "Apr 16",
+        "headline": "IBM engineers glue magnetic tape onto plastic",
+        "detail": "Using an iron to melt audio tape onto a card gives cash registers instant electronic verification.",
+        "impactTag": "Magstripe"
+      },
+      {
+        "step": 4,
+        "year": 1994,
+        "dateKey": "11-01",
+        "displayDate": "Nov 1",
+        "headline": "EMV microchips cut counterfeit card fraud",
+        "detail": "Europe leads encrypted chip-and-PIN cards that make cloning magnetic stripes nearly impossible.",
+        "impactTag": "Security"
+      },
+      {
+        "step": 5,
+        "year": 2014,
+        "dateKey": "10-20",
+        "displayDate": "Oct 20",
+        "headline": "Tokenized phone taps turn cards invisible",
+        "detail": "Apple Pay and contactless NFC shift credit rails straight onto phones and smartwatches.",
+        "impactTag": "Tap Era"
+      }
+    ]
+  },
+  {
+    "slug": "barcode",
+    "name": "UPC Barcode",
+    "icon": "barcode",
+    "theme": "Trade & Travel",
+    "era": "1952 – Modern",
+    "accentColor": "#141413",
+    "tagline": "Drawn in sand on a Miami beach—now scanned over six billion times every single day.",
+    "summary": "Inspired by Morse code dots and dashes stretched downward, black-and-white stripes sped up checkouts and powered real-time global inventory.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1949,
+        "dateKey": "02-11",
+        "displayDate": "Feb 11",
+        "headline": "Norman Woodland drags fingers through Miami Beach sand",
+        "detail": "Stretching Morse code vertically creates thick and thin lines readable from any laser angle.",
+        "impactTag": "Sketch"
+      },
+      {
+        "step": 2,
+        "year": 1952,
+        "dateKey": "10-07",
+        "displayDate": "Oct 7",
+        "headline": "Bullseye barcode patent granted—too early for lasers",
+        "detail": "Using a 500-watt bulb and oscilloscope filled a whole desk, waiting two decades for cheap semiconductors.",
+        "impactTag": "Patent"
+      },
+      {
+        "step": 3,
+        "year": 1974,
+        "dateKey": "06-26",
+        "displayDate": "Jun 26",
+        "headline": "Wrigley's Juicy Fruit becomes the first scanned item",
+        "detail": "At 8:01 AM in Troy, Ohio, a supermarket clerk beeps a 67¢ pack of gum—changing retail forever.",
+        "impactTag": "Beep"
+      },
+      {
+        "step": 4,
+        "year": 1994,
+        "dateKey": "08-08",
+        "displayDate": "Aug 8",
+        "headline": "Denso Wave invents 2D QR codes for Toyota parts",
+        "detail": "Packing 100× more characters into tiny squares tracks car doors—and later menus, tickets, and payments.",
+        "impactTag": "2D Leap"
+      },
+      {
+        "step": 5,
+        "year": 2027,
+        "dateKey": "01-01",
+        "displayDate": "Jan 1",
+        "headline": "Retailers transition globally toward smart 2D barcodes",
+        "detail": "Single scans carry expiration dates, allergen alerts, and batch origins straight to phones.",
+        "impactTag": "Future"
+      }
+    ]
+  },
+  {
+    "slug": "microscope",
+    "name": "Microscope",
+    "icon": "microscope",
+    "theme": "Tech & Tools",
+    "era": "1590 – Modern",
+    "accentColor": "#0f766e",
+    "tagline": "A brass tube that revealed an invisible universe swimming inside one drop of pond water.",
+    "summary": "Before compound lenses, nobody imagined cells, bacteria, or viruses existed. Opening that tiny cosmos doubled human life expectancy.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1590,
+        "dateKey": "04-06",
+        "displayDate": "Apr 6",
+        "headline": "Dutch spectacle makers stack lenses inside a tube",
+        "detail": "Hans and Zacharias Janssen discover magnified details leap sharply past simple handheld magnifiers.",
+        "impactTag": "Invention"
+      },
+      {
+        "step": 2,
+        "year": 1665,
+        "dateKey": "01-12",
+        "displayDate": "Jan 12",
+        "headline": "Robert Hooke publishes Micrographia—coining 'cell'",
+        "detail": "Detailed ink drawings of cork pores and fleas become London's sensational bestseller overnight.",
+        "impactTag": "Name"
+      },
+      {
+        "step": 3,
+        "year": 1676,
+        "dateKey": "10-09",
+        "displayDate": "Oct 9",
+        "headline": "Leeuwenhoek spots 'animalcules' in rainwater",
+        "detail": "Using single bead-sized glass drops, a Dutch draper becomes the first human ever to see living bacteria.",
+        "impactTag": "Discovery"
+      },
+      {
+        "step": 4,
+        "year": 1882,
+        "dateKey": "03-24",
+        "displayDate": "Mar 24",
+        "headline": "Robert Koch stains tuberculosis bacteria under oil immersion",
+        "detail": "Pinpointing invisible germs behind deadly plagues launches modern vaccines, antibiotics, and sanitation.",
+        "impactTag": "Germ Theory"
+      },
+      {
+        "step": 5,
+        "year": 1931,
+        "dateKey": "04-07",
+        "displayDate": "Apr 7",
+        "headline": "Ernst Ruska builds the first electron microscope",
+        "detail": "Swapping light rays for electron beams unlocks views of individual viruses and crystal atoms.",
+        "impactTag": "Atomic Scale"
+      }
+    ]
+  },
+  {
+    "slug": "telescope",
+    "name": "Telescope",
+    "icon": "telescope",
+    "theme": "Tech & Tools",
+    "era": "1608 – Modern",
+    "accentColor": "#1e3a8a",
+    "tagline": "Two aligned lenses that pulled Moon craters, rings, and billion-year-old galaxies into reach.",
+    "summary": "Originally pitched as a naval spyglass for spotting distant ships, the telescope instantly shrank Earth from the center of creation to a speck.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1608,
+        "dateKey": "10-02",
+        "displayDate": "Oct 2",
+        "headline": "Hans Lippershey applies for a spyglass patent",
+        "detail": "Dutch lens-grinders line up convex and concave glass so distant church clocks look three times closer.",
+        "impactTag": "Spyglass"
+      },
+      {
+        "step": 2,
+        "year": 1609,
+        "dateKey": "11-30",
+        "displayDate": "Nov 30",
+        "headline": "Galileo aims his 20x tube upward at the Moon",
+        "detail": "Spotting jagged mountain shadows destroys Aristotle's myth of smooth heavenly spheres.",
+        "impactTag": "Cosmos"
+      },
+      {
+        "step": 3,
+        "year": 1668,
+        "dateKey": "09-25",
+        "displayDate": "Sep 25",
+        "headline": "Isaac Newton swaps lenses for curved mirrors",
+        "detail": "Reflectors banish rainbow color-fringing, paving the way for giant mountain-top mirrors.",
+        "impactTag": "Optics"
+      },
+      {
+        "step": 4,
+        "year": 1924,
+        "dateKey": "11-23",
+        "displayDate": "Nov 23",
+        "headline": "Edwin Hubble reveals Andromeda is another galaxy",
+        "detail": "Our universe expands billions of times larger in a single headline inside the New York Times.",
+        "impactTag": "Galaxies"
+      },
+      {
+        "step": 5,
+        "year": 2021,
+        "dateKey": "12-25",
+        "displayDate": "Dec 25",
+        "headline": "James Webb Space Telescope launches gold hexagons",
+        "detail": "Infrared eyes peer back over 13.5 billion years to watch the very first stars switch on.",
+        "impactTag": "Cosmic Dawn"
+      }
+    ]
+  },
+  {
+    "slug": "sewing-machine",
+    "name": "Sewing Machine",
+    "icon": "sewing",
+    "theme": "Tech & Tools",
+    "era": "1846 – Modern",
+    "accentColor": "#7e22ce",
+    "tagline": "A tiny hole moved to the tip of a needle—creating ready-to-wear fashion and factory jobs.",
+    "summary": "Hand-sewing one shirt took 14 hours. Mechanized lockstitching cut that to 75 minutes, lowering clothing prices and reshaping global labor.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1846,
+        "dateKey": "09-10",
+        "displayDate": "Sep 10",
+        "headline": "Elias Howe patents the eye-pointed lockstitch needle",
+        "detail": "Copying weavers' shuttles catches a second thread neatly underneath fabric without jamming.",
+        "impactTag": "Patent"
+      },
+      {
+        "step": 2,
+        "year": 1851,
+        "dateKey": "08-12",
+        "displayDate": "Aug 12",
+        "headline": "Isaac Singer introduces the foot treadle & installments",
+        "detail": "Monthly payment plans put heavy cast-iron sewing machines inside millions of everyday parlors.",
+        "impactTag": "Finance"
+      },
+      {
+        "step": 3,
+        "year": 1861,
+        "dateKey": "05-15",
+        "displayDate": "May 15",
+        "headline": "Civil War uniform drives standardize clothing sizes",
+        "detail": "Measuring thousands of soldiers creates small-medium-large sizing racks still used in malls today.",
+        "impactTag": "Sizing"
+      },
+      {
+        "step": 4,
+        "year": 1908,
+        "dateKey": "04-20",
+        "displayDate": "Apr 20",
+        "headline": "Singer Building briefly stands as world's tallest tower",
+        "detail": "One sewing-machine company's global profits build Manhattan's iconic red-brick skyscraper.",
+        "impactTag": "Empire"
+      },
+      {
+        "step": 5,
+        "year": 1980,
+        "dateKey": "06-14",
+        "displayDate": "Jun 14",
+        "headline": "Apparel chains outsource stitching globally",
+        "detail": "Affordable garment factories drive rapid industrialization across East and South Asia.",
+        "impactTag": "Global"
+      }
+    ]
+  },
+  {
+    "slug": "stethoscope",
+    "name": "Stethoscope",
+    "icon": "stethoscope",
+    "theme": "Tech & Tools",
+    "era": "1816 – Modern",
+    "accentColor": "#0369a1",
+    "tagline": "A rolled sheet of paper turned doctors from guessers into quiet listeners of the human chest.",
+    "summary": "Before 1816, physicians pressed their ears straight onto patients' ribs—awkward and muffled. René Laennec's tube invented modern diagnosis.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1816,
+        "dateKey": "09-15",
+        "displayDate": "Sep 15",
+        "headline": "Laennec rolls paper tightly to listen to a heart",
+        "detail": "Immediately shocked how crisply murmurs traveled, the French doctor turns a hollow wooden cylinder on a lathe.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": 1851,
+        "dateKey": "02-18",
+        "displayDate": "Feb 18",
+        "headline": "Arthur Leared invents the binaural double-ear design",
+        "detail": "Flexible rubber tubing lets doctors use both ears while standing comfortably upright.",
+        "impactTag": "Ergonomics"
+      },
+      {
+        "step": 3,
+        "year": 1961,
+        "dateKey": "03-27",
+        "displayDate": "Mar 27",
+        "headline": "Harvard's David Littmann cuts weight in half",
+        "detail": "Tunable diaphragms catch high valve snaps and low breath rumbles on a single iconic chest piece.",
+        "impactTag": "Icon"
+      },
+      {
+        "step": 4,
+        "year": 1975,
+        "dateKey": "07-08",
+        "displayDate": "Jul 8",
+        "headline": "Cardiologists drape stethoscopes around necks globally",
+        "detail": "The tool becomes humanity's unmistakable visual symbol of trust and medical care.",
+        "impactTag": "Symbol"
+      },
+      {
+        "step": 5,
+        "year": 2024,
+        "dateKey": "05-02",
+        "displayDate": "May 2",
+        "headline": "AI-assisted digital stethoscopes flag hidden valve disease",
+        "detail": "Sound-wave amplification pairs timeless bedside listening with smartphone waveform screening.",
+        "impactTag": "AI Era"
+      }
+    ]
+  },
+  {
+    "slug": "zipper",
+    "name": "Zipper",
+    "icon": "zipper",
+    "theme": "Tech & Tools",
+    "era": "1913 – Modern",
+    "accentColor": "#57534e",
+    "tagline": "Interlocking metal teeth that sat ignored for twenty years until rubber galoshes made them viral.",
+    "summary": "Replacing rows of fiddly buttons on boots, jackets, jeans, and sleeping bags quietly sped up getting dressed around the globe.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1893,
+        "dateKey": "08-29",
+        "displayDate": "Aug 29",
+        "headline": "Whitcomb Judson patents a clunky 'clasp locker'",
+        "detail": "At Chicago's World's Fair, the bulky hook-and-eye shoe fastener jammed constantly and flopped commercially.",
+        "impactTag": "Draft"
+      },
+      {
+        "step": 2,
+        "year": 1913,
+        "dateKey": "04-29",
+        "displayDate": "Apr 29",
+        "headline": "Gideon Sundbäck perfects the modern tooth-and-slider",
+        "detail": "Increasing hooks to ten per inch creates the smooth interlocking 'hookless fastener' still sewn today.",
+        "impactTag": "Breakthrough"
+      },
+      {
+        "step": 3,
+        "year": 1923,
+        "dateKey": "05-12",
+        "displayDate": "May 12",
+        "headline": "B.F. Goodrich names it 'Zipper' for its sound",
+        "detail": "Adding quick-close fasteners to winter rubber boots sparks an instant slang sensation.",
+        "impactTag": "Name"
+      },
+      {
+        "step": 4,
+        "year": 1937,
+        "dateKey": "06-05",
+        "displayDate": "Jun 5",
+        "headline": "French designers replace button flies on men's trousers",
+        "detail": "Schiaparelli and tailored wool slacks seal the zipper's takeover of everyday apparel.",
+        "impactTag": "Fashion"
+      },
+      {
+        "step": 5,
+        "year": 1955,
+        "dateKey": "10-18",
+        "displayDate": "Oct 18",
+        "headline": "YKK automates precision brass tooth stamping",
+        "detail": "One Japanese maker rises to supply roughly half of every zipper zipped on planet Earth.",
+        "impactTag": "Scale"
+      }
+    ]
+  },
+  {
+    "slug": "matchstick",
+    "name": "Safety Match",
+    "icon": "match",
+    "theme": "Tech & Tools",
+    "era": "1826 – Modern",
+    "accentColor": "#b91c1c",
+    "tagline": "Portable friction fire ended hours spent striking flint sparks onto damp tinderboxes.",
+    "summary": "Early white-phosphorus matches poisoned factory workers until Swedish chemists separated the striking strip onto the side of the box.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1826,
+        "dateKey": "11-27",
+        "displayDate": "Nov 27",
+        "headline": "John Walker scrapes a chemical stick on his hearth",
+        "detail": "Accidentally igniting dried paste on a wooden splint launches the first friction 'Congreve' match.",
+        "impactTag": "Accident"
+      },
+      {
+        "step": 2,
+        "year": 1844,
+        "dateKey": "03-30",
+        "displayDate": "Mar 30",
+        "headline": "Gustaf Pasch moves red phosphorus to the box strip",
+        "detail": "Separating fuel and igniter stops matches from self-igniting inside pockets or luggage.",
+        "impactTag": "Safety"
+      },
+      {
+        "step": 3,
+        "year": 1855,
+        "dateKey": "05-25",
+        "displayDate": "May 25",
+        "headline": "Lundström brothers mass-produce Swedish safety matches",
+        "detail": "Non-toxic matches sweep kitchens, stoves, lanterns, and campfires across continents.",
+        "impactTag": "Export"
+      },
+      {
+        "step": 4,
+        "year": 1910,
+        "dateKey": "10-15",
+        "displayDate": "Oct 15",
+        "headline": "Diamond Match waives its non-toxic formula patent",
+        "detail": "President Taft brokers sharing the safe sesquisulfide recipe to end brutal 'phossy jaw' disease.",
+        "impactTag": "Public Good"
+      },
+      {
+        "step": 5,
+        "year": 1925,
+        "dateKey": "04-12",
+        "displayDate": "Apr 12",
+        "headline": "Advertising matchbooks turn bars and hotels iconic",
+        "detail": "Free cardboard books pack tiny sparks—and mid-century typography—into billions of pockets.",
+        "impactTag": "Culture"
+      }
+    ]
+  },
+  {
+    "slug": "camera",
+    "name": "Box Camera",
+    "icon": "camera",
+    "theme": "Tech & Tools",
+    "era": "1888 – Modern",
+    "accentColor": "#141413",
+    "tagline": "'You press the button, we do the rest'—putting frozen memories into ordinary hands.",
+    "summary": "Before George Eastman rolled flexible celluloid film, capturing one photo meant hauling darkroom tents and glass plates in a wagon.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1839,
+        "dateKey": "08-19",
+        "displayDate": "Aug 19",
+        "headline": "France gifts the daguerreotype process to the world",
+        "detail": "Silver-plated copper sheets capture razor-sharp portraits—requiring 15-minute rigid poses.",
+        "impactTag": "Birth"
+      },
+      {
+        "step": 2,
+        "year": 1888,
+        "dateKey": "06-01",
+        "displayDate": "Jun 1",
+        "headline": "Kodak launches a pre-loaded 100-shot box camera",
+        "detail": "Families mail the whole camera back to Rochester to develop prints and reload fresh film.",
+        "impactTag": "Snapshot"
+      },
+      {
+        "step": 3,
+        "year": 1900,
+        "dateKey": "02-01",
+        "displayDate": "Feb 1",
+        "headline": "The $1 Brownie puts photography in kids' hands",
+        "detail": "Cardboard boxes make birthdays, vacations, and everyday life permanent visual history.",
+        "impactTag": "Mass Media"
+      },
+      {
+        "step": 4,
+        "year": 1925,
+        "dateKey": "03-14",
+        "displayDate": "Mar 14",
+        "headline": "Leica adopts 35mm movie film for compact street cameras",
+        "detail": "Lightweight rangefinders unlock fast photojournalism from wars to jazz clubs.",
+        "impactTag": "Reportage"
+      },
+      {
+        "step": 5,
+        "year": 2000,
+        "dateKey": "06-15",
+        "displayDate": "Jun 15",
+        "headline": "First camera phones arrive in Japan",
+        "detail": "Merging pocket lenses with internet connectivity sparks trillions of photos shared yearly.",
+        "impactTag": "Digital"
+      }
+    ]
+  },
+  {
+    "slug": "telephone",
+    "name": "Telephone",
+    "icon": "telephone",
+    "theme": "Tech & Tools",
+    "era": "1876 – Modern",
+    "accentColor": "#1d4ed8",
+    "tagline": "Turning vocal vibrations into rippling electrical waves shrank distance to a ring.",
+    "summary": "For the first time in history, human tone, laughter, and urgency crossed miles instantly without being translated into dots and dashes.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1876,
+        "dateKey": "03-10",
+        "displayDate": "Mar 10",
+        "headline": "Bell spills acid—and speaks the first phone call",
+        "detail": "'Mr. Watson, come here, I want to see you' proves speech rides cleanly over copper wire.",
+        "impactTag": "First Call"
+      },
+      {
+        "step": 2,
+        "year": 1878,
+        "dateKey": "01-28",
+        "displayDate": "Jan 28",
+        "headline": "First commercial switchboard opens in New Haven",
+        "detail": "21 subscribers talk directly across town—spawning human switchboard operators worldwide.",
+        "impactTag": "Network"
+      },
+      {
+        "step": 3,
+        "year": 1915,
+        "dateKey": "01-25",
+        "displayDate": "Jan 25",
+        "headline": "Bell and Watson speak across 3,400 miles coast to coast",
+        "detail": "Vacuum-tube repeaters boost faint voices from New York straight into San Francisco.",
+        "impactTag": "Long Haul"
+      },
+      {
+        "step": 4,
+        "year": 1963,
+        "dateKey": "11-18",
+        "displayDate": "Nov 18",
+        "headline": "Push-button Touch-Tone replaces spinning rotary dials",
+        "detail": "Dual musical tones pave the way for voicemails, banking menus, and early modems.",
+        "impactTag": "Tones"
+      },
+      {
+        "step": 5,
+        "year": 1973,
+        "dateKey": "04-03",
+        "displayDate": "Apr 3",
+        "headline": "Martin Cooper makes the first handheld cell call",
+        "detail": "Phoning his rival at Bell Labs from a Manhattan sidewalk launches wireless pocket life.",
+        "impactTag": "Mobile"
+      }
+    ]
+  },
+  {
+    "slug": "radio-tube",
+    "name": "Radio Receiver",
+    "icon": "radio",
+    "theme": "Tech & Tools",
+    "era": "1920 – Modern",
+    "accentColor": "#b45309",
+    "tagline": "A glowing wooden box that brought orchestras, presidents, and breaking news straight home.",
+    "summary": "Before television, families gathered nightly around vacuum tubes—forging shared national culture, soap operas, and live sports.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1906,
+        "dateKey": "12-24",
+        "displayDate": "Dec 24",
+        "headline": "Fessenden airs violin music over open Atlantic airwaves",
+        "detail": "Shocked ship telegraphers hear 'O Holy Night' instead of Morse clicks on Christmas Eve.",
+        "impactTag": "Broadcast"
+      },
+      {
+        "step": 2,
+        "year": 1920,
+        "dateKey": "11-02",
+        "displayDate": "Nov 2",
+        "headline": "KDKA Pittsburgh broadcasts live election returns",
+        "detail": "Regular scheduled programming turns hobbyist receivers into must-have living-room furniture.",
+        "impactTag": "Station"
+      },
+      {
+        "step": 3,
+        "year": 1933,
+        "dateKey": "03-12",
+        "displayDate": "Mar 12",
+        "headline": "FDR delivers the first 'Fireside Chat'",
+        "detail": "Calm conversational radio steadies a panicked nation during the Great Depression banking crisis.",
+        "impactTag": "Politics"
+      },
+      {
+        "step": 4,
+        "year": 1954,
+        "dateKey": "10-18",
+        "displayDate": "Oct 18",
+        "headline": "Regency TR-1 debuts the pocket transistor radio",
+        "detail": "Teens carry rock-and-roll to beaches, backyards, and diners outside parents' living rooms.",
+        "impactTag": "Portable"
+      },
+      {
+        "step": 5,
+        "year": 2004,
+        "dateKey": "02-12",
+        "displayDate": "Feb 12",
+        "headline": "RSS audio feeds coin 'podcasting'",
+        "detail": "On-demand spoken storytelling revives intimate voice broadcasting across billions of earbuds.",
+        "impactTag": "Revival"
+      }
+    ]
+  },
+  {
+    "slug": "laser",
+    "name": "Laser",
+    "icon": "laser",
+    "theme": "Tech & Tools",
+    "era": "1960 – Modern",
+    "accentColor": "#dc2626",
+    "tagline": "'A solution looking for a problem'—now driving eye surgery, fiber internet, and chip making.",
+    "summary": "Coherent light waves march perfectly in step like disciplined soldiers, letting beams slice steel or carry petabytes under oceans.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1917,
+        "dateKey": "03-14",
+        "displayDate": "Mar 14",
+        "headline": "Einstein predicts stimulated light emission",
+        "detail": "Decades of pure quantum math lay the quiet blueprint for amplifying pure light.",
+        "impactTag": "Theory"
+      },
+      {
+        "step": 2,
+        "year": 1960,
+        "dateKey": "05-16",
+        "displayDate": "May 16",
+        "headline": "Theodore Maiman fires the first ruby laser pulse",
+        "detail": "Malibu lab reporters snap a pink flash lasting milliseconds—joking it needs a problem to solve.",
+        "impactTag": "First Light"
+      },
+      {
+        "step": 3,
+        "year": 1974,
+        "dateKey": "06-26",
+        "displayDate": "Jun 26",
+        "headline": "Supermarket laser scanners beep grocery aisles",
+        "detail": "Everyday shoppers see red beams become routine at every checkout lane.",
+        "impactTag": "Retail"
+      },
+      {
+        "step": 4,
+        "year": 1982,
+        "dateKey": "10-01",
+        "displayDate": "Oct 1",
+        "headline": "Sony CDP-101 reads music off shiny Compact Discs",
+        "detail": "Microscopic pits spun beneath diode lasers end vinyl crackle for a generation.",
+        "impactTag": "Audio"
+      },
+      {
+        "step": 5,
+        "year": 1998,
+        "dateKey": "03-27",
+        "displayDate": "Mar 27",
+        "headline": "LASIK eye reshaping clears millions of blurred corneas",
+        "detail": "Precision ultraviolet pulses liberate wearers from glasses in under five minutes per eye.",
+        "impactTag": "Medicine"
+      }
+    ]
+  },
+  {
+    "slug": "gps-satellite",
+    "name": "GPS Navigation",
+    "icon": "satellite",
+    "theme": "Tech & Tools",
+    "era": "1978 – Modern",
+    "accentColor": "#0284c7",
+    "tagline": "Atomic clocks orbiting 12,500 miles overhead—so precise Einstein's relativity keeps your dot on the road.",
+    "summary": "Measuring billionth-of-a-second radio delays from four satellites triangulates every delivery truck, jetliner, farm tractor, and phone.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1957,
+        "dateKey": "10-07",
+        "displayDate": "Oct 7",
+        "headline": "Johns Hopkins physicists track Sputnik by Doppler shift",
+        "detail": "Realizing satellites can locate Earth receivers flips space tracking upside down.",
+        "impactTag": "Insight"
+      },
+      {
+        "step": 2,
+        "year": 1978,
+        "dateKey": "02-22",
+        "displayDate": "Feb 22",
+        "headline": "First Navstar GPS satellite reaches orbit",
+        "detail": "Space-hardened atomic clocks require relativistic tweaks to stay accurate within feet.",
+        "impactTag": "Orbit"
+      },
+      {
+        "step": 3,
+        "year": 1983,
+        "dateKey": "09-16",
+        "displayDate": "Sep 16",
+        "headline": "Reagan pledges free civilian GPS after KAL 007 tragedy",
+        "detail": "Opening military navigation to commercial airliners prevents tragic course drifts.",
+        "impactTag": "Open Access"
+      },
+      {
+        "step": 4,
+        "year": 2000,
+        "dateKey": "05-02",
+        "displayDate": "May 2",
+        "headline": "U.S. switches off 'Selective Availability' scrambling",
+        "detail": "Overnight, consumer accuracy jumps 10×—birthing Geocaching, Garmin dashboards, and Uber.",
+        "impactTag": "Precision"
+      },
+      {
+        "step": 5,
+        "year": 2025,
+        "dateKey": "06-01",
+        "displayDate": "Jun 1",
+        "headline": "Multi-constellation GNSS guides autonomous precision farms",
+        "detail": "Combining GPS, Galileo, and BeiDou directs tractors and rescue beacons down to centimeters.",
+        "impactTag": "Global"
+      }
+    ]
+  },
+  {
+    "slug": "velcro",
+    "name": "Velcro Fastener",
+    "icon": "velcro",
+    "theme": "Tech & Tools",
+    "era": "1941 – Modern",
+    "accentColor": "#7c2d12",
+    "tagline": "Burdock burrs stuck inside a hunting dog's fur inspired the rip that holds astronauts' tools.",
+    "summary": "Peering at hooked seed pods under a microscope turned an annoying trail weed into biomimicry's most famous invention.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1941,
+        "dateKey": "10-12",
+        "displayDate": "Oct 12",
+        "headline": "George de Mestral plucks burrs off his dog Milka",
+        "detail": "Magnifying tiny curved spines clinging to wool loops sparks the idea for reusable fabric hooks.",
+        "impactTag": "Spark"
+      },
+      {
+        "step": 2,
+        "year": 1955,
+        "dateKey": "09-13",
+        "displayDate": "Sep 13",
+        "headline": "Swiss patent locks in nylon hook-and-loop weaving",
+        "detail": "Fusing 'velours' (velvet) and 'crochet' (hook) coins the trademarked name Velcro.",
+        "impactTag": "Patent"
+      },
+      {
+        "step": 3,
+        "year": 1969,
+        "dateKey": "07-20",
+        "displayDate": "Jul 20",
+        "headline": "Apollo 11 astronauts strap tools down in zero-G",
+        "detail": "NASA's embrace turns quirky nylon strips into futuristic space-age tech overnight.",
+        "impactTag": "Space"
+      },
+      {
+        "step": 4,
+        "year": 1981,
+        "dateKey": "08-22",
+        "displayDate": "Aug 22",
+        "headline": "Kids' sneakers swap knotted laces for fast straps",
+        "detail": "Parents rejoice as playgrounds adopt rip-and-stick shoes across every continent.",
+        "impactTag": "Everyday"
+      },
+      {
+        "step": 5,
+        "year": 2010,
+        "dateKey": "04-15",
+        "displayDate": "Apr 15",
+        "headline": "Biomimicry engineers copy gecko pads and shark skin",
+        "detail": "Velcro's success spawns a modern wave of nature-inspired adhesives and drag-free hulls.",
+        "impactTag": "Legacy"
+      }
+    ]
+  },
+  {
+    "slug": "alphabet",
+    "name": "Phoenician Alphabet",
+    "icon": "alphabet",
+    "theme": "Culture & Ideas",
+    "era": "1050 BCE – Modern",
+    "accentColor": "#9a3412",
+    "tagline": "Twenty-two crisp sound symbols killed memorizing thousands of complex pictures.",
+    "summary": "Merchants needed fast receipts on ships. Stripping writing down to reusable consonants let ordinary people learn to read in weeks.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -1050,
+        "dateKey": "05-14",
+        "displayDate": "May 14",
+        "headline": "Phoenician traders standardize 22 phonetic letters",
+        "detail": "Drawn from Sinai scripts, 'aleph' (ox) and 'beth' (house) evolve directly into Greek alpha/beta and English A/B.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": -800,
+        "dateKey": "09-08",
+        "displayDate": "Sep 8",
+        "headline": "Greeks add dedicated vowel symbols",
+        "detail": "Making exact spoken pronunciation unmistakable unlocks Homer, philosophy, and written democracy.",
+        "impactTag": "Vowels"
+      },
+      {
+        "step": 3,
+        "year": -500,
+        "dateKey": "04-19",
+        "displayDate": "Apr 19",
+        "headline": "Etruscans and Romans adapt the Latin alphabet",
+        "detail": "Carved across stone arches, Roman capitals become Europe's lasting visual skeleton.",
+        "impactTag": "Empire"
+      },
+      {
+        "step": 4,
+        "year": 789,
+        "dateKey": "03-23",
+        "displayDate": "Mar 23",
+        "headline": "Charlemagne's scholars invent clear lowercase letters",
+        "detail": "Carolingian minuscule adds spaces and rounded strokes—creating modern book readability.",
+        "impactTag": "Lowercase"
+      },
+      {
+        "step": 5,
+        "year": 1963,
+        "dateKey": "06-17",
+        "displayDate": "Jun 17",
+        "headline": "ASCII encodes Latin letters as 7-bit computer numbers",
+        "detail": "Phoenician merchant shorthand now underpins every email, URL, and program on Earth.",
+        "impactTag": "Digital"
+      }
+    ]
+  },
+  {
+    "slug": "zero-numeral",
+    "name": "The Number Zero",
+    "icon": "zero",
+    "theme": "Culture & Ideas",
+    "era": "628 CE – Modern",
+    "accentColor": "#4f46e5",
+    "tagline": "A modest dot representing 'nothing' unlocked algebra, calculus, bookkeeping, and binary code.",
+    "summary": "Roman numerals couldn't easily multiply big numbers. Once India gave empty columns a real symbol, human math exploded.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 200,
+        "dateKey": "07-04",
+        "displayDate": "Jul 4",
+        "headline": "Bakhshali manuscript uses black placeholder dots",
+        "detail": "Indian scribes mark empty place values inside decimal arithmetic long before formal rules arrive.",
+        "impactTag": "Placeholder"
+      },
+      {
+        "step": 2,
+        "year": 628,
+        "dateKey": "03-01",
+        "displayDate": "Mar 1",
+        "headline": "Brahmagupta defines zero's math rules",
+        "detail": "Zero stops being mere absence and becomes a full number you can add, subtract, and multiply.",
+        "impactTag": "Rules"
+      },
+      {
+        "step": 3,
+        "year": 825,
+        "dateKey": "08-19",
+        "displayDate": "Aug 19",
+        "headline": "Al-Khwarizmi carries Hindu-Arabic numerals to Baghdad",
+        "detail": "His name spawns 'algorithm,' and his book title births 'algebra.'",
+        "impactTag": "Bridge"
+      },
+      {
+        "step": 4,
+        "year": 1202,
+        "dateKey": "10-11",
+        "displayDate": "Oct 11",
+        "headline": "Fibonacci's Liber Abaci teaches Europe decimal zero",
+        "detail": "Merchants ditch clunky Roman XVIs once double-entry banking proves zero speeds profits.",
+        "impactTag": "Commerce"
+      },
+      {
+        "step": 5,
+        "year": 1946,
+        "dateKey": "02-14",
+        "displayDate": "Feb 14",
+        "headline": "ENIAC runs on strings of 1s and 0s",
+        "detail": "Every image, song, and AI model today dances on Brahmagupta's revolutionary empty circle.",
+        "impactTag": "Computing"
+      }
+    ]
+  },
+  {
+    "slug": "abacus",
+    "name": "Abacus",
+    "icon": "abacus",
+    "theme": "Culture & Ideas",
+    "era": "2400 BCE – Modern",
+    "accentColor": "#b45309",
+    "tagline": "Wooden beads sliding on bamboo rods—still faster than cashiers in mental math drills.",
+    "summary": "For four thousand years before silicon chips, the abacus handled tax ledgers, astronomy, and merchant empires effortlessly.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -2400,
+        "dateKey": "06-06",
+        "displayDate": "Jun 6",
+        "headline": "Sumerian counting boards calculate grain taxes",
+        "detail": "Pebbles pushed inside clay grooves give scribes instant place-value arithmetic.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": -300,
+        "dateKey": "04-25",
+        "displayDate": "Apr 25",
+        "headline": "Salamis tablet preserves Greek marble counting lines",
+        "detail": "Discovered near Athens, etched stone grooves handle drachma sums quickly.",
+        "impactTag": "Classical"
+      },
+      {
+        "step": 3,
+        "year": 1200,
+        "dateKey": "09-12",
+        "displayDate": "Sep 12",
+        "headline": "Chinese suanpan introduces 2-over-5 bead rods",
+        "detail": "Compact wooden frames compute square roots, decimals, and even base-16 ounces.",
+        "impactTag": "Peak Tool"
+      },
+      {
+        "step": 4,
+        "year": 1946,
+        "dateKey": "11-12",
+        "displayDate": "Nov 12",
+        "headline": "Japanese soroban master beats U.S. electric calculator",
+        "detail": "Kiyoshi Matsuzaki wins 4 of 5 speed-math rounds live in Tokyo before stunned reporters.",
+        "impactTag": "Showdown"
+      },
+      {
+        "step": 5,
+        "year": 2013,
+        "dateKey": "12-04",
+        "displayDate": "Dec 4",
+        "headline": "UNESCO honors traditional abacus math as living heritage",
+        "detail": "Millions of students still train mental visualization using 'invisible' bead frames.",
+        "impactTag": "Mind"
+      }
+    ]
+  },
+  {
+    "slug": "quill-pen",
+    "name": "Quill & Fountain Pen",
+    "icon": "quill",
+    "theme": "Culture & Ideas",
+    "era": "600 CE – Modern",
+    "accentColor": "#57534e",
+    "tagline": "Cut goose feathers turned ink into crisp cursive—and later led to clean refillable ballpoints.",
+    "summary": "Hardened wingtips flexed under gentle pressure, creating thick-and-thin calligraphy that shaped treaties, novels, and constitutions.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 600,
+        "dateKey": "05-09",
+        "displayDate": "May 9",
+        "headline": "Seville bishop praises goose quills over stiff reeds",
+        "detail": "Flexible feathered nibs handle smooth parchment without tearing delicate animal-skin pages.",
+        "impactTag": "Shift"
+      },
+      {
+        "step": 2,
+        "year": 1776,
+        "dateKey": "07-04",
+        "displayDate": "Jul 4",
+        "headline": "Declaration of Independence signed with dipped quills",
+        "detail": "Constant blotting and sharpening punctuated every historic manuscript before steel nibs.",
+        "impactTag": "Icon"
+      },
+      {
+        "step": 3,
+        "year": 1884,
+        "dateKey": "02-12",
+        "displayDate": "Feb 12",
+        "headline": "Lewis Waterman patents capillary fountain-pen feed",
+        "detail": "Air grooves stop ink blotches from ruining signed insurance contracts.",
+        "impactTag": "Clean Flow"
+      },
+      {
+        "step": 4,
+        "year": 1938,
+        "dateKey": "06-15",
+        "displayDate": "Jun 15",
+        "headline": "László Bíró adapts fast-drying newspaper ink",
+        "detail": "A rolling steel ball inside a brass cone ends smeared left-handed notebooks forever.",
+        "impactTag": "Ballpoint"
+      },
+      {
+        "step": 5,
+        "year": 1950,
+        "dateKey": "12-01",
+        "displayDate": "Dec 1",
+        "headline": "Marcel Bich launches the clear disposable Bic Cristal",
+        "detail": "Selling over 100 billion pens makes it history's single most manufactured writing object.",
+        "impactTag": "Billions"
+      }
+    ]
+  },
+  {
+    "slug": "violin",
+    "name": "Violin",
+    "icon": "violin",
+    "theme": "Culture & Ideas",
+    "era": "1550 – Modern",
+    "accentColor": "#7c2d12",
+    "tagline": "Carved spruce and maple shaped in Cremona—still unmatched after 300 years of acoustics.",
+    "summary": "Four tuned strings bowed by horsehair imitate the nuance of human singing, anchoring symphonies, bluegrass porches, and film scores.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1555,
+        "dateKey": "04-18",
+        "displayDate": "Apr 18",
+        "headline": "Andrea Amati builds the earliest modern violins",
+        "detail": "Commissioned by French royalty, Cremona's balanced curves boost resonance across concert halls.",
+        "impactTag": "Craft"
+      },
+      {
+        "step": 2,
+        "year": 1715,
+        "dateKey": "09-22",
+        "displayDate": "Sep 22",
+        "headline": "Antonio Stradivari finishes his 'Golden Period' instruments",
+        "detail": "Dense Little Ice Age spruce trees give surviving Strads legendary brightness and seven-figure values.",
+        "impactTag": "Peak"
+      },
+      {
+        "step": 3,
+        "year": 1820,
+        "dateKey": "03-11",
+        "displayDate": "Mar 11",
+        "headline": "Niccolò Paganini dazzles Europe with rock-star virtuosity",
+        "detail": "Blistering solo concertos spark modern touring-celebrity culture a century before electric guitars.",
+        "impactTag": "Fame"
+      },
+      {
+        "step": 4,
+        "year": 1936,
+        "dateKey": "08-03",
+        "displayDate": "Aug 3",
+        "headline": "Suzuki method puts tiny violins in toddlers' hands",
+        "detail": "Treating music like learning a mother tongue spreads classical training across Japan and worldwide.",
+        "impactTag": "Education"
+      },
+      {
+        "step": 5,
+        "year": 2011,
+        "dateKey": "11-28",
+        "displayDate": "Nov 28",
+        "headline": "Blind tests show top modern violins rival 300-year icons",
+        "detail": "Acoustic science decodes varnish, arching, and wood density without breaking museum pieces.",
+        "impactTag": "Acoustics"
+      }
+    ]
+  },
+  {
+    "slug": "piano",
+    "name": "Piano",
+    "icon": "piano",
+    "theme": "Culture & Ideas",
+    "era": "1700 – Modern",
+    "accentColor": "#141413",
+    "tagline": "Felt hammers unleashed loud and soft volume—giving solo players an entire orchestra.",
+    "summary": "Harpsichords plucked strings at one flat volume. Cristofori's 'pianoforte' let gentle whispers roar into thunder under ten fingers.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1700,
+        "dateKey": "05-06",
+        "displayDate": "May 6",
+        "headline": "Bartolomeo Cristofori builds a 'gravicembalo' in Florence",
+        "detail": "Adding tiny leather-capped escapement hammers invents touch-sensitive dynamic music.",
+        "impactTag": "Invention"
+      },
+      {
+        "step": 2,
+        "year": 1801,
+        "dateKey": "04-28",
+        "displayDate": "Apr 28",
+        "headline": "Beethoven composes the Moonlight Sonata",
+        "detail": "Heavy rising frames push romantic expression across thunderous bass octaves.",
+        "impactTag": "Masterwork"
+      },
+      {
+        "step": 3,
+        "year": 1859,
+        "dateKey": "12-20",
+        "displayDate": "Dec 20",
+        "headline": "Steinway patents the overstrung cast-iron grand frame",
+        "detail": "Crossing strings diagonally locks 20 tons of tension cleanly—defining the modern concert grand.",
+        "impactTag": "Blueprint"
+      },
+      {
+        "step": 4,
+        "year": 1899,
+        "dateKey": "09-18",
+        "displayDate": "Sep 18",
+        "headline": "Scott Joplin's 'Maple Leaf Rag' sells a million sheet copies",
+        "detail": "Parlor uprights become the home entertainment hub across America before radio.",
+        "impactTag": "Home Hub"
+      },
+      {
+        "step": 5,
+        "year": 1983,
+        "dateKey": "05-20",
+        "displayDate": "May 20",
+        "headline": "Yamaha DX7 introduces MIDI digital keyboards",
+        "detail": "Connecting keys straight to computers shapes 1980s pop and modern music production.",
+        "impactTag": "Digital"
+      }
+    ]
+  },
+  {
+    "slug": "newspaper",
+    "name": "Newspaper",
+    "icon": "newspaper",
+    "theme": "Culture & Ideas",
+    "era": "1605 – Modern",
+    "accentColor": "#44403c",
+    "tagline": "Cheap folded newsprint turned private rumors into shared daily citizenship.",
+    "summary": "Once Johann Carolus began printing regular weekly news, stock prices, wars, and public debates reached cafés and kitchens simultaneously.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1605,
+        "dateKey": "10-15",
+        "displayDate": "Oct 15",
+        "headline": "Strasbourg prints Relation—first modern newspaper",
+        "detail": "Moving news from costly letters to printed weekly issues births regular journalism.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": 1833,
+        "dateKey": "09-03",
+        "displayDate": "Sep 3",
+        "headline": "The New York Sun debuts the 1-cent 'Penny Press'",
+        "detail": "Funded by display ads rather than political parties, everyday workers can finally afford daily news.",
+        "impactTag": "Ad Model"
+      },
+      {
+        "step": 3,
+        "year": 1884,
+        "dateKey": "07-03",
+        "displayDate": "Jul 3",
+        "headline": "Ottmar Mergenthaler demonstrates the Linotype machine",
+        "detail": "Typing hot lead lines five times faster transforms newsrooms into overnight publishing factories.",
+        "impactTag": "Speed"
+      },
+      {
+        "step": 4,
+        "year": 1911,
+        "dateKey": "10-29",
+        "displayDate": "Oct 29",
+        "headline": "Joseph Pulitzer leaves funds for the Pulitzer Prizes",
+        "detail": "Rewarding accuracy and investigative reporting raises editorial standards across democracies.",
+        "impactTag": "Accountability"
+      },
+      {
+        "step": 5,
+        "year": 1996,
+        "dateKey": "01-17",
+        "displayDate": "Jan 17",
+        "headline": "Major dailies migrate online—and rewrite ad economics",
+        "detail": "Instant web breaking news slashes print classifieds while expanding readership worldwide.",
+        "impactTag": "Digital"
+      }
+    ]
+  },
+  {
+    "slug": "photograph",
+    "name": "Printed Photograph",
+    "icon": "camera",
+    "theme": "Culture & Ideas",
+    "era": "1861 – Modern",
+    "accentColor": "#57534e",
+    "tagline": "Once silver halide met newspaper halftones, eyewitness history stopped relying on painters.",
+    "summary": "Civil War battlefield prints, lunar footprints, and earthrise posters proved a single shutter click can bend public conscience overnight.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1826,
+        "dateKey": "06-15",
+        "displayDate": "Jun 15",
+        "headline": "Niépce captures View from the Window at Le Gras",
+        "detail": "An eight-hour exposure on bitumen-coated pewter fixes the world's oldest surviving photograph.",
+        "impactTag": "First Frame"
+      },
+      {
+        "step": 2,
+        "year": 1862,
+        "dateKey": "10-20",
+        "displayDate": "Oct 20",
+        "headline": "Mathew Brady exhibits Antietam battlefield images",
+        "detail": "New Yorkers see war's stark reality directly—ending romantic painted myths forever.",
+        "impactTag": "Shock"
+      },
+      {
+        "step": 3,
+        "year": 1880,
+        "dateKey": "03-04",
+        "displayDate": "Mar 4",
+        "headline": "First halftone photo prints in the Daily Graphic",
+        "detail": "Breaking gray tones into tiny ink dots lets high-speed presses print real photos cheaply.",
+        "impactTag": "Print"
+      },
+      {
+        "step": 4,
+        "year": 1936,
+        "dateKey": "11-23",
+        "displayDate": "Nov 23",
+        "headline": "LIFE magazine launches photo-essay storytelling",
+        "detail": "Full-page pictures make Dorothea Lange and Margaret Bourke-White household names.",
+        "impactTag": "Golden Age"
+      },
+      {
+        "step": 5,
+        "year": 1990,
+        "dateKey": "02-19",
+        "displayDate": "Feb 19",
+        "headline": "Adobe Photoshop 1.0 ships on floppy disk",
+        "detail": "Digital pixel editing transforms magazines, visual art, and modern media literacy.",
+        "impactTag": "Editing"
+      }
+    ]
+  },
+  {
+    "slug": "cinema-film",
+    "name": "Cinema Film",
+    "icon": "film",
+    "theme": "Culture & Ideas",
+    "era": "1895 – Modern",
+    "accentColor": "#991b1b",
+    "tagline": "Twenty-four still frames flashed every second tricked the human brain into smooth motion.",
+    "summary": "What began as a 50-second shot of a train pulling into a station grew into a global storytelling language spanning every culture.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1895,
+        "dateKey": "12-28",
+        "displayDate": "Dec 28",
+        "headline": "Lumière brothers screen films inside a Paris café",
+        "detail": "Paying crowds watch workers leave a factory—launching public moviegoing forever.",
+        "impactTag": "Premiere"
+      },
+      {
+        "step": 2,
+        "year": 1927,
+        "dateKey": "10-06",
+        "displayDate": "Oct 6",
+        "headline": "The Jazz Singer sparks synchronized sound 'talkies'",
+        "detail": "Silent orchestra pits vanish across thousands of theaters inside three short years.",
+        "impactTag": "Sound"
+      },
+      {
+        "step": 3,
+        "year": 1939,
+        "dateKey": "08-25",
+        "displayDate": "Aug 25",
+        "headline": "Technicolor sweeps audiences into Oz and Atlanta",
+        "detail": "Rich three-strip dye projection turns dreary Depression escapes into radiant dreams.",
+        "impactTag": "Color"
+      },
+      {
+        "step": 4,
+        "year": 1975,
+        "dateKey": "06-20",
+        "displayDate": "Jun 20",
+        "headline": "Jaws invents the modern summer blockbuster",
+        "detail": "Simultaneous nationwide openings paired with TV spots change Hollywood economics.",
+        "impactTag": "Blockbuster"
+      },
+      {
+        "step": 5,
+        "year": 1995,
+        "dateKey": "11-22",
+        "displayDate": "Nov 22",
+        "headline": "Toy Story opens as first fully computer-animated feature",
+        "detail": "Replacing hand-inked cels with rendered pixels opens modern 3D storytelling.",
+        "impactTag": "CGI Era"
+      }
+    ]
+  },
+  {
+    "slug": "comic-strip",
+    "name": "Comic Strip",
+    "icon": "comic",
+    "theme": "Culture & Ideas",
+    "era": "1895 – Modern",
+    "accentColor": "#d97706",
+    "tagline": "Words tucked inside rounded speech bubbles forged visual shorthand still read on phones.",
+    "summary": "Pioneered to sell Sunday newspapers, sequential panel art evolved into manga, graphic novels, and blockbuster movie universes.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1895,
+        "dateKey": "02-17",
+        "displayDate": "Feb 17",
+        "headline": "The Yellow Kid debuts inside Pulitzer's Sunday color page",
+        "detail": "A bald tenement kid sparks massive newspaper circulation wars—and the term 'yellow journalism.'",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": 1938,
+        "dateKey": "04-18",
+        "displayDate": "Apr 18",
+        "headline": "Action Comics #1 introduces Superman for 10 cents",
+        "detail": "A flying alien in red boots invents the superhero archetype read worldwide.",
+        "impactTag": "Icon"
+      },
+      {
+        "step": 3,
+        "year": 1947,
+        "dateKey": "04-12",
+        "displayDate": "Apr 12",
+        "headline": "Osamu Tezuka's New Treasure Island sparks modern manga",
+        "detail": "Cinematic pacing and expressive eyes transform Japanese youth publishing into a global force.",
+        "impactTag": "Manga"
+      },
+      {
+        "step": 4,
+        "year": 1950,
+        "dateKey": "10-02",
+        "displayDate": "Oct 2",
+        "headline": "Charles Schulz debuts Peanuts in seven papers",
+        "detail": "Quiet everyday humor carried Snoopy and Charlie Brown into 2,600 newspapers.",
+        "impactTag": "Global"
+      },
+      {
+        "step": 5,
+        "year": 1992,
+        "dateKey": "04-13",
+        "displayDate": "Apr 13",
+        "headline": "Art Spiegelman's Maus wins a Pulitzer Prize",
+        "detail": "Honoring a graphic memoir cements sequential art alongside classic literary fiction.",
+        "impactTag": "Literature"
+      }
+    ]
+  },
+  {
+    "slug": "dice",
+    "name": "Six-Sided Dice",
+    "icon": "dice",
+    "theme": "Culture & Ideas",
+    "era": "3000 BCE – Modern",
+    "accentColor": "#7e22ce",
+    "tagline": "Carved knucklebones and ivory cubes quietly sparked board games and risk mathematics.",
+    "summary": "Rolling fair random numbers turned destiny into entertainment—and pushed mathematicians to formalize insurance, finance, and science.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -3000,
+        "dateKey": "03-09",
+        "displayDate": "Mar 9",
+        "headline": "Burnt City tomb in Iran yields oldest known dice",
+        "detail": "Hand-carved wooden cubes accompanied a 60-square board game 5,000 years ago.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": 49,
+        "dateKey": "01-10",
+        "displayDate": "Jan 10",
+        "headline": "Caesar crosses the Rubicon crying 'Alea iacta est'",
+        "detail": "'The die is cast' cements dice as humanity's lasting metaphor for irreversible chance.",
+        "impactTag": "Idiom"
+      },
+      {
+        "step": 3,
+        "year": 1654,
+        "dateKey": "08-24",
+        "displayDate": "Aug 24",
+        "headline": "Pascal and Fermat formalize dice odds",
+        "detail": "Calculating fair stakes unlocks probability math used today in weather and medicine.",
+        "impactTag": "Odds"
+      },
+      {
+        "step": 4,
+        "year": 1974,
+        "dateKey": "01-26",
+        "displayDate": "Jan 26",
+        "headline": "Dungeons & Dragons brings 20-sided polyhedral dice home",
+        "detail": "Tabletop storytelling fuels modern fantasy fiction and early computer RPG design.",
+        "impactTag": "Polyhedral"
+      },
+      {
+        "step": 5,
+        "year": 1996,
+        "dateKey": "07-04",
+        "displayDate": "Jul 4",
+        "headline": "Hardware randomizers secure encrypted web traffic",
+        "detail": "Digital dice inside chips keep passwords, banking keys, and chats unpredictable.",
+        "impactTag": "Crypto"
+      }
+    ]
+  },
+  {
+    "slug": "umbrella",
+    "name": "Collapsible Umbrella",
+    "icon": "umbrella",
+    "theme": "Culture & Ideas",
+    "era": "1750 – Modern",
+    "accentColor": "#0369a1",
+    "tagline": "Once carried exclusively to block sun—one Englishman made rain gear respectable.",
+    "summary": "When Jonas Hanway braved mocking cab drivers in London rain, waterproof canopies shed royal status symbols to join everyday commutes.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 21,
+        "dateKey": "06-11",
+        "displayDate": "Jun 11",
+        "headline": "Wang Mang's court installs collapsible bamboo struts",
+        "detail": "Ancient Chinese carriages fold oiled-paper canopies smoothly against summer downpours.",
+        "impactTag": "Mechanics"
+      },
+      {
+        "step": 2,
+        "year": 1750,
+        "dateKey": "10-08",
+        "displayDate": "Oct 8",
+        "headline": "Jonas Hanway walks London streets under rain ribs",
+        "detail": "Carrying one daily for thirty years braves taunts until men everywhere ditch soggy cloaks.",
+        "impactTag": "Trend"
+      },
+      {
+        "step": 3,
+        "year": 1852,
+        "dateKey": "04-06",
+        "displayDate": "Apr 6",
+        "headline": "Samuel Fox invents lightweight U-shaped steel ribs",
+        "detail": "Recycled corset wire cuts umbrella weight in half and keeps spokes flipping strong in gales.",
+        "impactTag": "Steel"
+      },
+      {
+        "step": 4,
+        "year": 1928,
+        "dateKey": "02-14",
+        "displayDate": "Feb 14",
+        "headline": "Hans Haupt patents the telescopic pocket 'Knirps'",
+        "detail": "Collapsing shafts into handbags makes emergency rain shelter truly portable.",
+        "impactTag": "Compact"
+      },
+      {
+        "step": 5,
+        "year": 1999,
+        "dateKey": "05-19",
+        "displayDate": "May 19",
+        "headline": "Aerodynamic Senz wings survive 60 mph winds",
+        "detail": "Wind-tunnel shaping reinvents one of humanity's oldest daily accessories.",
+        "impactTag": "Design"
+      }
+    ]
+  },
+  {
+    "slug": "perfume",
+    "name": "Perfume",
+    "icon": "perfume",
+    "theme": "Culture & Ideas",
+    "era": "1200 BCE – Modern",
+    "accentColor": "#9d174d",
+    "tagline": "Bottled memory forged from steam stills, ancient trade routes, and synthetic chemistry.",
+    "summary": "From Mesopotamian royal chemists to Chanel No. 5's laboratory aldehydes, scent preservation helped launch modern chemical engineering.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": -1200,
+        "dateKey": "04-29",
+        "displayDate": "Apr 29",
+        "headline": "Babylonian tablet names Tapputi—first recorded chemist",
+        "detail": "A royal perfume maker distills flowers, oil, and myrrh inside clay stills 3,200 years ago.",
+        "impactTag": "Pioneer"
+      },
+      {
+        "step": 2,
+        "year": 1370,
+        "dateKey": "06-24",
+        "displayDate": "Jun 24",
+        "headline": "Hungary Water blends rosemary into distilled alcohol",
+        "detail": "Swapping heavy oils for grape spirits invents Europe's first modern light perfume spray.",
+        "impactTag": "Alcohol Base"
+      },
+      {
+        "step": 3,
+        "year": 1709,
+        "dateKey": "07-13",
+        "displayDate": "Jul 13",
+        "headline": "Farina crafts Eau de Cologne in Germany",
+        "detail": "Crisp citrus notes become so prized Napoleon reportedly bathed in bottles during campaigns.",
+        "impactTag": "Icon"
+      },
+      {
+        "step": 4,
+        "year": 1921,
+        "dateKey": "05-05",
+        "displayDate": "May 5",
+        "headline": "Chanel No. 5 pairs jasmine with synthetic aldehydes",
+        "detail": "Lab-born molecules free perfumery from strict flower imitations and turn scents abstract.",
+        "impactTag": "Chemistry"
+      },
+      {
+        "step": 5,
+        "year": 1980,
+        "dateKey": "10-03",
+        "displayDate": "Oct 3",
+        "headline": "Gas chromatography unlocks exact nature-scent blueprints",
+        "detail": "Chemists analyze orchids without picking petals—protecting rare plants while crafting new notes.",
+        "impactTag": "Science"
+      }
+    ]
   }
 ]

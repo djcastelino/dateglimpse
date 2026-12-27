@@ -475,6 +475,427 @@ function ObjectShelfIcon({icon, color, name}: {icon: string; color: string; name
           <text x="40" y="53" textAnchor="middle" fontFamily="IBM Plex Mono, monospace" fontSize="16" fontWeight="700" fill="#141413">15</text>
         </svg>
       );
+    case 'spice-bark':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="16" y="34" width="48" height="12" rx="6" transform="rotate(-24 40 40)" fill={color} opacity="0.24" stroke={color} strokeWidth="2.6" />
+          <rect x="16" y="34" width="48" height="12" rx="6" transform="rotate(18 40 40)" fill={color} opacity="0.18" stroke="#141413" strokeWidth="2.2" />
+          <circle cx="56" cy="24" r="4" fill="#daaf4c" />
+        </svg>
+      );
+    case 'saffron':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M40 60 C24 52, 22 30, 40 20 C58 30, 56 52, 40 60 Z" fill={color} opacity="0.14" stroke={color} strokeWidth="2.2" />
+          <path d="M40 58 C36 42, 30 30, 24 18 M40 58 C40 42, 40 28, 40 14 M40 58 C44 42, 50 30, 56 18" stroke="#b91c1c" strokeWidth="2.8" fill="none" strokeLinecap="round" />
+          <circle cx="24" cy="18" r="2.5" fill="#daaf4c" />
+          <circle cx="40" cy="14" r="2.5" fill="#daaf4c" />
+          <circle cx="56" cy="18" r="2.5" fill="#daaf4c" />
+        </svg>
+      );
+    case 'garlic':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M40 16 C40 24, 18 32, 18 48 C18 60, 28 64, 40 64 C52 64, 62 60, 62 48 C62 32, 40 24, 40 16 Z" fill={color} opacity="0.14" stroke={color} strokeWidth="2.5" strokeLinejoin="round" />
+          <path d="M40 24 C34 36, 32 50, 34 62 M40 24 C46 36, 48 50, 46 62" stroke={color} strokeWidth="2" fill="none" />
+          <line x1="36" y1="64" x2="44" y2="64" stroke="#141413" strokeWidth="3" strokeLinecap="round" />
+        </svg>
+      );
+    case 'grain':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M40 66 V18" stroke="#141413" strokeWidth="2.6" strokeLinecap="round" />
+          {[24, 35, 46].map((y) => (
+            <g key={y}>
+              <ellipse cx="32" cy={y} rx="8" ry="4.5" transform={`rotate(-30 32 ${y})`} fill={color} opacity="0.32" stroke={color} strokeWidth="2" />
+              <ellipse cx="48" cy={y} rx="8" ry="4.5" transform={`rotate(30 48 ${y})`} fill={color} opacity="0.32" stroke={color} strokeWidth="2" />
+            </g>
+          ))}
+        </svg>
+      );
+    case 'cheese':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <polygon points="14,52 54,22 66,52" fill={color} opacity="0.22" stroke={color} strokeWidth="2.5" strokeLinejoin="round" />
+          <rect x="14" y="52" width="52" height="12" rx="2" fill={color} opacity="0.3" stroke={color} strokeWidth="2.4" />
+          <circle cx="38" cy="46" r="4" fill="#faf9f7" stroke={color} strokeWidth="1.6" />
+          <circle cx="52" cy="48" r="2.8" fill="#faf9f7" stroke={color} strokeWidth="1.6" />
+          <circle cx="28" cy="58" r="2.4" fill="#faf9f7" />
+        </svg>
+      );
+    case 'wine':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M26 16 H54 V34 C54 44 48 50 40 50 C32 50 26 44 26 34 Z" fill={color} opacity="0.16" stroke={color} strokeWidth="2.5" />
+          <path d="M28 34 H52 C52 42 47 48 40 48 C33 48 28 42 28 34 Z" fill={color} opacity="0.65" />
+          <line x1="40" y1="50" x2="40" y2="66" stroke="#141413" strokeWidth="2.8" strokeLinecap="round" />
+          <line x1="28" y1="66" x2="52" y2="66" stroke="#141413" strokeWidth="2.8" strokeLinecap="round" />
+        </svg>
+      );
+    case 'beer':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="20" y="28" width="32" height="36" rx="4" fill={color} opacity="0.24" stroke={color} strokeWidth="2.6" />
+          <path d="M52 34 H58 C64 34 64 52 58 52 H52" fill="none" stroke={color} strokeWidth="2.6" strokeLinecap="round" />
+          <circle cx="28" cy="24" r="6" fill="#faf9f7" stroke="#daaf4c" strokeWidth="2" />
+          <circle cx="38" cy="21" r="7" fill="#faf9f7" stroke="#daaf4c" strokeWidth="2" />
+          <circle cx="48" cy="25" r="5.5" fill="#faf9f7" stroke="#daaf4c" strokeWidth="2" />
+        </svg>
+      );
+    case 'chili':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M20 56 C38 60, 56 48, 56 26 C46 28, 36 42, 20 56 Z" fill={color} opacity="0.28" stroke={color} strokeWidth="2.6" strokeLinejoin="round" />
+          <path d="M54 27 C58 18, 62 16, 66 16" fill="none" stroke="#4d7c0f" strokeWidth="3" strokeLinecap="round" />
+        </svg>
+      );
+    case 'tomato':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <circle cx="40" cy="44" r="21" fill={color} opacity="0.26" stroke={color} strokeWidth="2.6" />
+          <path d="M32 24 L40 16 L48 24 L42 26 L40 32 L38 26 Z" fill="#4d7c0f" stroke="#141413" strokeWidth="1.6" strokeLinejoin="round" />
+          <path d="M28 40 Q32 34 38 36" fill="none" stroke="#faf9f7" strokeWidth="2.4" strokeLinecap="round" opacity="0.8" />
+        </svg>
+      );
+    case 'ice-cream':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <polygon points="28,38 52,38 40,68" fill="#daaf4c" opacity="0.3" stroke="#b45309" strokeWidth="2.4" strokeLinejoin="round" />
+          <circle cx="40" cy="28" r="14" fill={color} opacity="0.24" stroke={color} strokeWidth="2.5" />
+          <circle cx="40" cy="18" r="4" fill="#b91c1c" />
+        </svg>
+      );
+    case 'honey':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <polygon points="40,14 56,23 56,41 40,50 24,41 24,23" fill={color} opacity="0.28" stroke={color} strokeWidth="2.4" />
+          <polygon points="28,44 40,51 40,65 28,70 16,65 16,51" fill="#daaf4c" opacity="0.24" stroke={color} strokeWidth="2" />
+          <polygon points="52,44 64,51 64,65 52,70 40,65 40,51" fill={color} opacity="0.18" stroke={color} strokeWidth="2" />
+        </svg>
+      );
+    case 'wheel':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <circle cx="40" cy="40" r="24" fill={color} opacity="0.1" stroke={color} strokeWidth="4" />
+          <circle cx="40" cy="40" r="6" fill="#daaf4c" stroke="#141413" strokeWidth="2" />
+          <line x1="40" y1="16" x2="40" y2="64" stroke="#141413" strokeWidth="2" />
+          <line x1="16" y1="40" x2="64" y2="40" stroke="#141413" strokeWidth="2" />
+          <line x1="23" y1="23" x2="57" y2="57" stroke={color} strokeWidth="2" />
+          <line x1="57" y1="23" x2="23" y2="57" stroke={color} strokeWidth="2" />
+        </svg>
+      );
+    case 'sail':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <line x1="36" y1="12" x2="36" y2="56" stroke="#141413" strokeWidth="2.8" strokeLinecap="round" />
+          <path d="M36 16 Q64 34 58 50 H36 Z" fill={color} opacity="0.2" stroke={color} strokeWidth="2.4" strokeLinejoin="round" />
+          <path d="M16 56 H64 L56 66 H24 Z" fill={color} opacity="0.3" stroke="#141413" strokeWidth="2.4" strokeLinejoin="round" />
+        </svg>
+      );
+    case 'horseshoe':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M22 20 V42 C22 56 30 64 40 64 C50 64 58 56 58 42 V20" fill="none" stroke={color} strokeWidth="9" strokeLinecap="round" />
+          <circle cx="22" cy="28" r="2" fill="#faf9f7" />
+          <circle cx="58" cy="28" r="2" fill="#faf9f7" />
+          <circle cx="40" cy="64" r="2" fill="#daaf4c" />
+        </svg>
+      );
+    case 'road':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <polygon points="28,16 52,16 68,64 12,64" fill={color} opacity="0.18" stroke={color} strokeWidth="2.5" strokeLinejoin="round" />
+          <line x1="40" y1="22" x2="40" y2="30" stroke="#daaf4c" strokeWidth="3" strokeLinecap="round" />
+          <line x1="40" y1="38" x2="40" y2="47" stroke="#daaf4c" strokeWidth="3.2" strokeLinecap="round" />
+          <line x1="40" y1="54" x2="40" y2="61" stroke="#daaf4c" strokeWidth="3.6" strokeLinecap="round" />
+        </svg>
+      );
+    case 'canal':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="12" y="42" width="26" height="22" fill={color} opacity="0.22" stroke={color} strokeWidth="2" />
+          <rect x="42" y="28" width="26" height="36" fill={color} opacity="0.34" stroke={color} strokeWidth="2" />
+          <line x1="40" y1="18" x2="40" y2="64" stroke="#141413" strokeWidth="4" strokeLinecap="round" />
+          <path d="M18 38 H32 L29 33 H21 Z" fill="#daaf4c" stroke="#141413" strokeWidth="1.6" />
+        </svg>
+      );
+    case 'anchor':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <circle cx="40" cy="20" r="6" fill="none" stroke={color} strokeWidth="3" />
+          <line x1="40" y1="26" x2="40" y2="62" stroke={color} strokeWidth="3.5" strokeLinecap="round" />
+          <line x1="26" y1="34" x2="54" y2="34" stroke="#141413" strokeWidth="3.2" strokeLinecap="round" />
+          <path d="M18 48 C18 60, 28 64, 40 64 C52 64, 62 60, 62 48" fill="none" stroke={color} strokeWidth="3.5" strokeLinecap="round" />
+        </svg>
+      );
+    case 'balloon':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M40 12 C22 12 16 26 24 42 L34 52 H46 L56 42 C64 26 58 12 40 12 Z" fill={color} opacity="0.22" stroke={color} strokeWidth="2.5" />
+          <path d="M40 12 V52 M30 15 Q34 34 36 52 M50 15 Q46 34 44 52" fill="none" stroke="#daaf4c" strokeWidth="1.8" />
+          <rect x="33" y="58" width="14" height="10" rx="2" fill="#78350f" />
+          <line x1="35" y1="52" x2="35" y2="58" stroke="#141413" strokeWidth="1.8" />
+          <line x1="45" y1="52" x2="45" y2="58" stroke="#141413" strokeWidth="1.8" />
+        </svg>
+      );
+    case 'airplane':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M14 42 L68 38 C70 38 70 42 66 43 L46 46 L36 62 H30 L36 46 L20 47 L14 54 H10 L14 42 Z" fill={color} opacity="0.22" stroke={color} strokeWidth="2.4" strokeLinejoin="round" />
+          <path d="M38 39 L28 20 H34 L48 39 Z" fill="#daaf4c" stroke={color} strokeWidth="2" strokeLinejoin="round" />
+        </svg>
+      );
+    case 'passport':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="20" y="14" width="40" height="52" rx="5" fill={color} opacity="0.22" stroke={color} strokeWidth="2.6" />
+          <circle cx="40" cy="36" r="11" fill="none" stroke="#daaf4c" strokeWidth="2.2" />
+          <ellipse cx="40" cy="36" rx="5" ry="11" fill="none" stroke="#daaf4c" strokeWidth="1.6" />
+          <line x1="29" y1="36" x2="51" y2="36" stroke="#daaf4c" strokeWidth="1.8" />
+          <line x1="30" y1="54" x2="50" y2="54" stroke="#141413" strokeWidth="2.6" strokeLinecap="round" />
+        </svg>
+      );
+    case 'credit-card':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="12" y="22" width="56" height="36" rx="5" fill={color} opacity="0.16" stroke={color} strokeWidth="2.6" />
+          <rect x="12" y="30" width="56" height="8" fill="#141413" />
+          <rect x="20" y="44" width="12" height="8" rx="1.5" fill="#daaf4c" />
+          <line x1="38" y1="48" x2="58" y2="48" stroke={color} strokeWidth="2.5" strokeLinecap="round" />
+        </svg>
+      );
+    case 'barcode':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          {[16, 22, 28, 34, 40, 46, 52, 58, 63].map((x, idx) => (
+            <line key={x} x1={x} y1="20" x2={x} y2="60" stroke={idx === 4 ? '#9a3412' : '#141413'} strokeWidth={idx % 3 === 0 ? 4 : 2} />
+          ))}
+          <line x1="12" y1="40" x2="68" y2="40" stroke="#b91c1c" strokeWidth="2" />
+        </svg>
+      );
+    case 'microscope':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="34" y="14" width="10" height="30" rx="2" transform="rotate(-24 39 29)" fill={color} opacity="0.25" stroke={color} strokeWidth="2.4" />
+          <path d="M46 32 C58 34, 58 54, 44 60" fill="none" stroke="#141413" strokeWidth="3.2" strokeLinecap="round" />
+          <line x1="22" y1="62" x2="58" y2="62" stroke="#141413" strokeWidth="4" strokeLinecap="round" />
+          <line x1="22" y1="48" x2="40" y2="48" stroke="#daaf4c" strokeWidth="3" strokeLinecap="round" />
+        </svg>
+      );
+    case 'telescope':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <polygon points="16,38 56,18 62,30 22,46" fill={color} opacity="0.24" stroke={color} strokeWidth="2.5" strokeLinejoin="round" />
+          <line x1="40" y1="40" x2="26" y2="64" stroke="#141413" strokeWidth="2.8" strokeLinecap="round" />
+          <line x1="40" y1="40" x2="54" y2="64" stroke="#141413" strokeWidth="2.8" strokeLinecap="round" />
+          <circle cx="62" cy="14" r="3" fill="#daaf4c" />
+        </svg>
+      );
+    case 'sewing':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="14" y="54" width="52" height="10" rx="3" fill={color} opacity="0.25" stroke={color} strokeWidth="2.4" />
+          <path d="M54 54 V24 H22 V36" fill="none" stroke="#141413" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+          <line x1="22" y1="36" x2="22" y2="52" stroke="#daaf4c" strokeWidth="2.2" />
+          <circle cx="54" cy="36" r="5" fill={color} />
+        </svg>
+      );
+    case 'stethoscope':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M22 18 V32 C22 42 30 48 40 48 C50 48 58 42 58 32 V18" fill="none" stroke={color} strokeWidth="3.2" strokeLinecap="round" />
+          <path d="M40 48 V54 C40 62 54 64 56 54 V46" fill="none" stroke="#141413" strokeWidth="2.8" strokeLinecap="round" />
+          <circle cx="56" cy="42" r="6" fill="#daaf4c" stroke="#141413" strokeWidth="2" />
+        </svg>
+      );
+    case 'zipper':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <line x1="36" y1="14" x2="36" y2="66" stroke={color} strokeWidth="3" strokeDasharray="4 4" />
+          <line x1="44" y1="14" x2="44" y2="66" stroke={color} strokeWidth="3" strokeDasharray="4 4" />
+          <rect x="31" y="28" width="18" height="14" rx="3" fill="#141413" />
+          <rect x="36" y="42" width="8" height="12" rx="2" fill="#daaf4c" stroke="#141413" strokeWidth="1.6" />
+        </svg>
+      );
+    case 'match':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <line x1="22" y1="64" x2="50" y2="28" stroke="#78350f" strokeWidth="4.5" strokeLinecap="round" />
+          <ellipse cx="52" cy="25" rx="6" ry="8" transform="rotate(36 52 25)" fill={color} />
+          <path d="M54 14 C62 18, 62 28, 56 32 C50 26, 50 18, 54 14 Z" fill="#daaf4c" opacity="0.65" />
+        </svg>
+      );
+    case 'camera':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="14" y="24" width="52" height="36" rx="5" fill={color} opacity="0.16" stroke={color} strokeWidth="2.6" />
+          <rect x="28" y="18" width="16" height="6" rx="2" fill="#141413" />
+          <circle cx="40" cy="42" r="11" fill="#ffffff" stroke="#141413" strokeWidth="2.6" />
+          <circle cx="40" cy="42" r="5" fill="#daaf4c" />
+        </svg>
+      );
+    case 'telephone':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M22 30 C22 20, 58 20, 58 30 L56 34 H46 L45 28 H35 L34 34 H24 Z" fill="#141413" />
+          <rect x="22" y="38" width="36" height="24" rx="6" fill={color} opacity="0.18" stroke={color} strokeWidth="2.5" />
+          <circle cx="40" cy="50" r="8" fill="#ffffff" stroke="#daaf4c" strokeWidth="2.4" />
+        </svg>
+      );
+    case 'radio':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="14" y="26" width="52" height="36" rx="5" fill={color} opacity="0.18" stroke={color} strokeWidth="2.6" />
+          <line x1="26" y1="26" x2="54" y2="12" stroke="#141413" strokeWidth="2.6" strokeLinecap="round" />
+          <circle cx="30" cy="44" r="9" fill="none" stroke={color} strokeWidth="2.4" />
+          <circle cx="54" cy="40" r="4" fill="#daaf4c" />
+          <circle cx="54" cy="52" r="3" fill="#141413" />
+        </svg>
+      );
+    case 'laser':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="12" y="32" width="24" height="16" rx="3" fill="#141413" />
+          <line x1="36" y1="40" x2="66" y2="40" stroke={color} strokeWidth="4" strokeLinecap="round" />
+          <circle cx="66" cy="40" r="7" fill="#daaf4c" opacity="0.4" />
+          <circle cx="66" cy="40" r="3.5" fill={color} />
+        </svg>
+      );
+    case 'satellite':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="33" y="31" width="14" height="18" rx="2" fill="#141413" />
+          <rect x="12" y="33" width="18" height="14" rx="1.5" fill={color} opacity="0.3" stroke={color} strokeWidth="2" />
+          <rect x="50" y="33" width="18" height="14" rx="1.5" fill={color} opacity="0.3" stroke={color} strokeWidth="2" />
+          <path d="M32 56 Q40 62 48 56 M26 62 Q40 70 54 62" fill="none" stroke="#daaf4c" strokeWidth="2.2" strokeLinecap="round" />
+        </svg>
+      );
+    case 'velcro':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M16 28 C28 18, 52 18, 64 28" fill="none" stroke={color} strokeWidth="3.5" strokeLinecap="round" />
+          <path d="M16 54 C28 64, 52 64, 64 54" fill="none" stroke="#141413" strokeWidth="3.5" strokeLinecap="round" />
+          {[24, 34, 44, 54].map((x) => (
+            <path key={x} d={`M${x} 26 V36 C${x} 40, ${x + 5} 40, ${x + 5} 36`} fill="none" stroke="#daaf4c" strokeWidth="2.2" strokeLinecap="round" />
+          ))}
+        </svg>
+      );
+    case 'alphabet':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="14" y="18" width="52" height="44" rx="8" fill={color} opacity="0.14" stroke={color} strokeWidth="2.4" />
+          <text x="40" y="49" textAnchor="middle" fontFamily="Fraunces, Georgia, serif" fontSize="26" fontWeight="700" fill={color}>ΑΒ</text>
+        </svg>
+      );
+    case 'zero':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <ellipse cx="40" cy="40" rx="18" ry="24" fill={color} opacity="0.12" stroke={color} strokeWidth="4" />
+          <circle cx="40" cy="40" r="4.5" fill="#daaf4c" />
+        </svg>
+      );
+    case 'abacus':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="14" y="20" width="52" height="40" rx="4" fill="none" stroke="#141413" strokeWidth="3" />
+          {[30, 40, 50].map((y, idx) => (
+            <g key={y}>
+              <line x1="16" y1={y} x2="64" y2={y} stroke="#d6d3cd" strokeWidth="2" />
+              <circle cx={26 + idx * 8} cy={y} r="4.2" fill={color} />
+              <circle cx={54 - idx * 6} cy={y} r="4.2" fill="#daaf4c" />
+            </g>
+          ))}
+        </svg>
+      );
+    case 'quill':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M58 14 C36 20, 26 36, 22 62 C38 56, 52 44, 58 14 Z" fill={color} opacity="0.22" stroke={color} strokeWidth="2.4" strokeLinejoin="round" />
+          <line x1="20" y1="64" x2="54" y2="20" stroke="#141413" strokeWidth="2.4" strokeLinecap="round" />
+          <circle cx="20" cy="64" r="2.6" fill="#daaf4c" />
+        </svg>
+      );
+    case 'violin':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M40 14 V66" stroke="#141413" strokeWidth="2.5" strokeLinecap="round" />
+          <path d="M32 32 C26 34 26 42 32 46 C24 50 24 62 40 62 C56 62 56 50 48 46 C54 42 54 34 48 32 Z" fill={color} opacity="0.26" stroke={color} strokeWidth="2.4" strokeLinejoin="round" />
+          <circle cx="40" cy="14" r="3" fill="#daaf4c" />
+        </svg>
+      );
+    case 'piano':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="12" y="22" width="56" height="36" rx="4" fill="#ffffff" stroke="#141413" strokeWidth="2.6" />
+          {[24, 36, 48, 60].map((x) => (
+            <line key={x} x1={x} y1="22" x2={x} y2="58" stroke="#d6d3cd" strokeWidth="2" />
+          ))}
+          {[20, 32, 56].map((x) => (
+            <rect key={x} x={x} y="22" width="8" height="22" rx="1" fill="#141413" />
+          ))}
+        </svg>
+      );
+    case 'newspaper':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="14" y="18" width="52" height="44" rx="3" fill={color} opacity="0.1" stroke={color} strokeWidth="2.5" />
+          <rect x="20" y="24" width="40" height="8" rx="1" fill="#141413" />
+          <rect x="20" y="38" width="18" height="18" fill="#daaf4c" opacity="0.45" />
+          <line x1="44" y1="40" x2="59" y2="40" stroke={color} strokeWidth="2.4" strokeLinecap="round" />
+          <line x1="44" y1="48" x2="59" y2="48" stroke={color} strokeWidth="2.4" strokeLinecap="round" />
+          <line x1="44" y1="55" x2="54" y2="55" stroke={color} strokeWidth="2.4" strokeLinecap="round" />
+        </svg>
+      );
+    case 'film':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="12" y="22" width="56" height="36" rx="3" fill={color} opacity="0.16" stroke={color} strokeWidth="2.5" />
+          <rect x="24" y="22" width="32" height="36" fill="#ffffff" stroke="#141413" strokeWidth="2.2" />
+          <polygon points="36,33 48,40 36,47" fill={color} />
+          {[28, 40, 52].map((y) => (
+            <g key={y}>
+              <circle cx="18" cy={y} r="2.2" fill="#141413" />
+              <circle cx="62" cy={y} r="2.2" fill="#141413" />
+            </g>
+          ))}
+        </svg>
+      );
+    case 'comic':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M16 20 H64 V48 H36 L22 60 V48 H16 Z" fill={color} opacity="0.18" stroke={color} strokeWidth="2.6" strokeLinejoin="round" />
+          <circle cx="30" cy="34" r="3" fill="#141413" />
+          <circle cx="40" cy="34" r="3" fill="#141413" />
+          <circle cx="50" cy="34" r="3" fill="#141413" />
+        </svg>
+      );
+    case 'dice':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="18" y="18" width="44" height="44" rx="9" fill={color} opacity="0.16" stroke={color} strokeWidth="2.8" />
+          <circle cx="30" cy="30" r="3.6" fill="#141413" />
+          <circle cx="50" cy="30" r="3.6" fill="#141413" />
+          <circle cx="40" cy="40" r="3.6" fill="#daaf4c" />
+          <circle cx="30" cy="50" r="3.6" fill="#141413" />
+          <circle cx="50" cy="50" r="3.6" fill="#141413" />
+        </svg>
+      );
+    case 'umbrella':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M14 40 C14 20, 66 20, 66 40 Z" fill={color} opacity="0.22" stroke={color} strokeWidth="2.6" strokeLinejoin="round" />
+          <path d="M40 40 V58 C40 64, 32 64, 32 58" fill="none" stroke="#141413" strokeWidth="3" strokeLinecap="round" />
+          <line x1="40" y1="18" x2="40" y2="24" stroke="#daaf4c" strokeWidth="3" strokeLinecap="round" />
+        </svg>
+      );
+    case 'perfume':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="33" y="16" width="14" height="10" rx="2" fill="#daaf4c" stroke="#141413" strokeWidth="2" />
+          <rect x="22" y="28" width="36" height="36" rx="10" fill={color} opacity="0.2" stroke={color} strokeWidth="2.6" />
+          <circle cx="40" cy="46" r="7" fill="#faf9f7" stroke="#daaf4c" strokeWidth="2" />
+        </svg>
+      );
     default:
       return (
         <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">

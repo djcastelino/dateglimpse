@@ -2818,5 +2818,2255 @@
         "align": "system"
       }
     ]
+  },
+  {
+    "slug": "lincoln-assassination-wire-1865",
+    "title": "Lincoln Assassination War Dept. Wire",
+    "dateKey": "04-14",
+    "displayDate": "April 14, 1865",
+    "year": 1865,
+    "channelType": "telegraph",
+    "channelLabel": "War Dept. Cipher Wire · Washington, D.C.",
+    "summary": "Minutes after shots rang out at Ford's Theatre, Secretary of War Edwin Stanton flashed urgent dispatches across a stunned nation.",
+    "sourceCredit": "Public Domain · Library of Congress Stanton Dispatches (1865)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Assassination_of_Abraham_Lincoln",
+    "accentColor": "#57534e",
+    "messages": [
+      {
+        "id": "lincoln-assassination-wire-1865-1",
+        "timestamp": "10:45 PM EST",
+        "sender": "War Dept. Wire",
+        "role": "Washington → New York",
+        "text": "This evening at about 9:30 P.M., at Ford's Theatre, the President was shot by an assassin.",
+        "hiddenContext": "Stanton sent terse factual bulletins to Union commanders while fearing a wider plot across Washington.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "lincoln-assassination-wire-1865-2",
+        "timestamp": "1:30 AM EST",
+        "sender": "Edwin Stanton",
+        "role": "Petersen House",
+        "text": "The President continues insensible and is sinking. Secretary Seward was also wounded at his home.",
+        "hiddenContext": "From a cramped boardinghouse bedroom across the street, Stanton effectively ran the entire government overnight.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "lincoln-assassination-wire-1865-3",
+        "timestamp": "7:30 AM EST",
+        "sender": "Edwin Stanton",
+        "role": "Official Bulletin",
+        "text": "Abraham Lincoln died this morning at twenty-two minutes past seven o'clock.",
+        "hiddenContext": "Telegraph wires carried the news west by breakfast—closing church doors and draping black cloth across every city.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "krakatoa-batavia-wire-1883",
+    "title": "Krakatoa Eruption Telegraph",
+    "dateKey": "08-27",
+    "displayDate": "August 27, 1883",
+    "year": 1883,
+    "channelType": "telegraph",
+    "channelLabel": "Eastern Extension Cable · Batavia (Jakarta)",
+    "summary": "Earth's loudest recorded sound ruptured eardrums 40 miles away and traveled four times around the globe before fading from barographs.",
+    "sourceCredit": "Public Domain · 1883 Batavia/Lloyds Cable Reports",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa",
+    "accentColor": "#9a3412",
+    "messages": [
+      {
+        "id": "krakatoa-batavia-wire-1883-1",
+        "timestamp": "08:00 AM Local",
+        "sender": "Batavia Operator",
+        "role": "Java → Singapore",
+        "text": "Darkness thick as midnight at noon. Fine ash falling steadily; cannon-like booms shake glass.",
+        "hiddenContext": "Batavia sat 100 miles east—yet daylight vanished under a 50-mile ash umbrella.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "krakatoa-batavia-wire-1883-2",
+        "timestamp": "10:02 AM Local",
+        "sender": "Lloyd's Agent",
+        "role": "Urgent Wire",
+        "text": "Terrific explosion just heard. Line to Anjer dead. Sea retreating sharply from shoreline.",
+        "hiddenContext": "Four colossal blasts blew two-thirds of the volcanic island into the sky, launching 100-foot tsunamis.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "krakatoa-batavia-wire-1883-3",
+        "timestamp": "Aug 28 · Wire",
+        "sender": "London Press",
+        "role": "Submarine Relay",
+        "text": "Krakatoa has vanished. Over 36,000 feared lost along Sunda Strait coasts.",
+        "hiddenContext": "Thanks to new submarine cables, Krakatoa became the first global disaster news story followed live worldwide.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "galveston-hurricane-1900",
+    "title": "Galveston Hurricane Final Wire",
+    "dateKey": "09-08",
+    "displayDate": "September 8, 1900",
+    "year": 1900,
+    "channelType": "telegraph",
+    "channelLabel": "Weather Bureau Wire · Galveston, TX",
+    "summary": "Before the lines snapped beneath a 15-foot storm surge, meteorologist Isaac Cline warned Washington that a booming island city was going under.",
+    "sourceCredit": "Public Domain · U.S. Weather Bureau Storm Archive (1900)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1900_Galveston_hurricane",
+    "accentColor": "#0369a1",
+    "messages": [
+      {
+        "id": "galveston-hurricane-1900-1",
+        "timestamp": "3:30 PM CST",
+        "sender": "Isaac Cline",
+        "role": "Weather Bureau Office",
+        "text": "Gulf rising rapidly; water already four feet deep over low streets. Winds past 80 mph.",
+        "hiddenContext": "Telegraph lines to the mainland dropped right after this dispatch, isolating 38,000 residents completely.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "galveston-hurricane-1900-2",
+        "timestamp": "9:00 PM CST",
+        "sender": "Houston Desk",
+        "role": "Open Wire Check",
+        "text": "No answer from Galveston. Barometer last reported plunging below 28.5 inches.",
+        "hiddenContext": "By midnight, Category 4 waves flattened thousands of wooden houses—America's deadliest natural disaster.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "galveston-hurricane-1900-3",
+        "timestamp": "Sep 09 · Noon",
+        "sender": "Survivor Courier",
+        "role": "Mainland Boat → Wire",
+        "text": "Galveston devastated. Urgent plea to President McKinley for tents, water, and troops.",
+        "hiddenContext": "Following the tragedy, Galveston jacked up 2,000 buildings on stilts and erected a 17-foot concrete seawall.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "peary-north-pole-wire-1909",
+    "title": "Peary's 'Stars and Stripes Nailed to the Pole'",
+    "dateKey": "09-06",
+    "displayDate": "September 6, 1909",
+    "year": 1909,
+    "channelType": "telegraph",
+    "channelLabel": "Atlantic Cable · Indian Harbour, Labrador",
+    "summary": "Five months after trekking across drifting Arctic pack ice, Robert Peary finally reached a radio station and fired one triumphal sentence to New York.",
+    "sourceCredit": "Public Domain · New York Times Cable (1909)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Robert_Peary",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "peary-north-pole-wire-1909-1",
+        "timestamp": "Sep 06 · 1909",
+        "sender": "Robert Peary",
+        "role": "To New York Times",
+        "text": "Stars and Stripes nailed to the Pole.",
+        "hiddenContext": "His brief cable landed just five days after rival Frederick Cook claimed he had reached the Pole a year earlier!",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "peary-north-pole-wire-1909-2",
+        "timestamp": "Sep 06 · Evening",
+        "sender": "Herbert Bridgman",
+        "role": "Coded Family Wire",
+        "text": "SUN — Peary reached the Pole safely on April 6.",
+        "hiddenContext": "Peary kept a pre-arranged one-word code so journalists couldn't scoop his expedition syndicate.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "peary-north-pole-wire-1909-3",
+        "timestamp": "Sep 08 · 1909",
+        "sender": "Global Press",
+        "role": "Front Pages",
+        "text": "Rival Arctic claims spark century-long navigation debate.",
+        "hiddenContext": "Modern GPS-era reanalysis still debates how close either team actually stood to 90°00'N.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "archduke-sarajevo-wire-1914",
+    "title": "Sarajevo Assassination Flash Wire",
+    "dateKey": "06-28",
+    "displayDate": "June 28, 1914",
+    "year": 1914,
+    "channelType": "telegraph",
+    "channelLabel": "Imperial Telegraph · Sarajevo → Vienna",
+    "summary": "A wrong turn down a narrow cobblestone street put Archduke Franz Ferdinand's open car straight in front of a startled assassin—igniting World War I.",
+    "sourceCredit": "Public Domain · Austro-Hungarian Official Dispatch (1914)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
+    "accentColor": "#7f1d1d",
+    "messages": [
+      {
+        "id": "archduke-sarajevo-wire-1914-1",
+        "timestamp": "10:45 AM",
+        "sender": "Sarajevo Gov.",
+        "role": "First Flash",
+        "text": "Bomb hurled at Archduke's motorcade; bounced off car. Royal couple unhurt, proceeding to City Hall.",
+        "hiddenContext": "If the driver had simply left Sarajevo cleanly afterward, the twentieth century might have unfolded completely differently.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "archduke-sarajevo-wire-1914-2",
+        "timestamp": "11:15 AM",
+        "sender": "Governor Potiorek",
+        "role": "Urgent Vienna Wire",
+        "text": "Tragedy at Latin Bridge! Archduke Franz Ferdinand and Duchess Sophie fatally shot.",
+        "hiddenContext": "Confusion over route changes stopped the car stalled in reverse just five feet from Gavrilo Princip.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "archduke-sarajevo-wire-1914-3",
+        "timestamp": "Jul 28 · 1914",
+        "sender": "Foreign Ministry",
+        "role": "Telegraph Notice",
+        "text": "Declaration of war wired to Serbia—first ever delivered by telegram.",
+        "hiddenContext": "Alliance dominoes pulled Europe's great powers into a catastrophic four-year global conflict within weeks.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "halifax-vince-coleman-1917",
+    "title": "Vince Coleman's Final Halifax Telegraph",
+    "dateKey": "12-06",
+    "displayDate": "December 6, 1917",
+    "year": 1917,
+    "channelType": "telegraph",
+    "channelLabel": "Railway Wire · Richmond Station, Halifax",
+    "summary": "Spotting a burning munitions ship drifting toward the pier, a 45-year-old dispatcher stayed at his key long enough to stop an incoming passenger train.",
+    "sourceCredit": "Public Domain · Canadian Railway Archive (1917)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Vince_Coleman_(train_dispatcher)",
+    "accentColor": "#991b1b",
+    "messages": [
+      {
+        "id": "halifax-vince-coleman-1917-1",
+        "timestamp": "8:55 AM AST",
+        "sender": "Pier 6 Lookout",
+        "role": "Running Into Office",
+        "text": "Munitions ship Mont-Blanc is ablaze—get out now, she's packed with TNT!",
+        "hiddenContext": "Coleman initially grabbed his coat to flee, then remembered Train #10 carrying 300 passengers straight toward the harbor.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "halifax-vince-coleman-1917-2",
+        "timestamp": "9:02 AM AST",
+        "sender": "Vince Coleman",
+        "role": "Last Key Taps",
+        "text": "Hold up the train. Ammunition ship afire in harbor making for Pier 6 and will explode. Guess this will be my last message. Good-bye boys.",
+        "hiddenContext": "His calm warning halted incoming trains across the entire rail corridor just seconds before the blast.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "halifax-vince-coleman-1917-3",
+        "timestamp": "9:04:35 AM AST",
+        "sender": "Harbor Impact",
+        "role": "Blast Record",
+        "text": "Largest pre-atomic man-made explosion flattens north Halifax.",
+        "hiddenContext": "Coleman died at his desk, yet every passenger aboard Train #10 survived safely outside the blast zone.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "balfour-wire-1917",
+    "title": "The Balfour Declaration Letter-Wire",
+    "dateKey": "11-02",
+    "displayDate": "November 2, 1917",
+    "year": 1917,
+    "channelType": "telegraph",
+    "channelLabel": "Foreign Office Dispatch · London",
+    "summary": "Sixty-seven carefully hedged words drafted in London reverberated across a century of Middle Eastern diplomacy.",
+    "sourceCredit": "Public Domain · British Library Add MS 41178",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Balfour_Declaration",
+    "accentColor": "#475569",
+    "messages": [
+      {
+        "id": "balfour-wire-1917-1",
+        "timestamp": "Nov 02 · 1917",
+        "sender": "Arthur Balfour",
+        "role": "To Lord Rothschild",
+        "text": "His Majesty's Government view with favour the establishment in Palestine of a national home for the Jewish people...",
+        "hiddenContext": "Debated through four cabinet drafts over months of World War I tension.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "balfour-wire-1917-2",
+        "timestamp": "Nov 02 · 1917",
+        "sender": "Arthur Balfour",
+        "role": "Closing Clause",
+        "text": "...it being clearly understood that nothing shall be done which may prejudice the civil and religious rights of existing non-Jewish communities.",
+        "hiddenContext": "Balancing conflicting wartime pledges set the stage for decades of complex diplomacy.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "balfour-wire-1917-3",
+        "timestamp": "Nov 09 · 1917",
+        "sender": "The Times",
+        "role": "Wire Release",
+        "text": "Brief letter printed publicly across global newspapers—sparking immediate worldwide debate.",
+        "hiddenContext": "Few single-paragraph dispatches ever carried heavier historical consequences.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "tutankhamun-carter-wire-1922",
+    "title": "Howard Carter's 'Wonderful Things' Wire",
+    "dateKey": "11-06",
+    "displayDate": "November 6, 1922",
+    "year": 1922,
+    "channelType": "telegraph",
+    "channelLabel": "Egyptian Telegraph · Luxor → London",
+    "summary": "After six fruitless seasons digging through Valley of the Kings rubble, a water boy uncovered a stone step—and history's richest intact tomb.",
+    "sourceCredit": "Public Domain · Griffith Institute Archive (1922)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun",
+    "accentColor": "#b45309",
+    "messages": [
+      {
+        "id": "tutankhamun-carter-wire-1922-1",
+        "timestamp": "Nov 06 · 1922",
+        "sender": "Howard Carter",
+        "role": "To Lord Carnarvon",
+        "text": "At last have made wonderful discovery in Valley; a magnificent tomb with seals intact; re-covered same for your arrival; congratulations.",
+        "hiddenContext": "Carter waited three agonizing weeks for his sponsor to steam across the Mediterranean before breaking the inner seal.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "tutankhamun-carter-wire-1922-2",
+        "timestamp": "Nov 26 · 1922",
+        "sender": "Lord Carnarvon",
+        "role": "Candlelit Threshold",
+        "text": "Can you see anything?",
+        "hiddenContext": "Carter poked a trembling candle through the plaster crack into 3,200-year-old air.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "tutankhamun-carter-wire-1922-3",
+        "timestamp": "Nov 26 · 1922",
+        "sender": "Howard Carter",
+        "role": "Antechamber",
+        "text": "Yes, wonderful things!",
+        "hiddenContext": "Over 5,300 golden artifacts ignited global 'Tutmania' across architecture, fashion, and museums.",
+        "isKeyMoment": true,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "slug": "wall-street-crash-ticker-1929",
+    "title": "Black Tuesday Stock Ticker Tape",
+    "dateKey": "10-29",
+    "displayDate": "October 29, 1929",
+    "year": 1929,
+    "channelType": "telegraph",
+    "channelLabel": "NYSE Western Union Ticker · Wall Street",
+    "summary": "A record 16.4 million shares poured across brokers' desks so furiously the electric ticker machine fell two and a half hours behind reality.",
+    "sourceCredit": "Public Domain · NYSE Archive Summary (1929)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929",
+    "accentColor": "#7f1d1d",
+    "messages": [
+      {
+        "id": "wall-street-crash-ticker-1929-1",
+        "timestamp": "10:00 AM EST",
+        "sender": "Floor Bell",
+        "role": "Opening Trade",
+        "text": "Heavy sell orders swamp trading posts at opening gong—bids vanishing below yesterday's close.",
+        "hiddenContext": "Crowds packed Broad Street outside as rumor fed panic faster than paper slips could print.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "wall-street-crash-ticker-1929-2",
+        "timestamp": "1:30 PM EST",
+        "sender": "Ticker Tape",
+        "role": "Running 150 Mins Late",
+        "text": "US Steel plunging. RCA tumbling. Margin calls hitting thousands of retail accounts simultaneously.",
+        "hiddenContext": "Brokers sold blind, never knowing how much lower stocks had actually fallen inside the pit.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "wall-street-crash-ticker-1929-3",
+        "timestamp": "5:32 PM EST",
+        "sender": "NYSE Close",
+        "role": "Final Print",
+        "text": "16,410,030 shares traded—a volume record unbroken for nearly 40 years.",
+        "hiddenContext": "The crash heralded the Great Depression and birthed modern market circuit breakers and the SEC.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "dunkirk-dynamo-wire-1940",
+    "title": "Operation Dynamo Dunkirk Signal",
+    "dateKey": "05-26",
+    "displayDate": "May 26, 1940",
+    "year": 1940,
+    "channelType": "telegraph",
+    "channelLabel": "Admiralty Signal · Dover Castle Tunnels",
+    "summary": "Trapped against the French surf by advancing armies, commanders hoped to rescue 45,000 troops—instead, 850 'little ships' pulled off a miracle.",
+    "sourceCredit": "Public Domain · Admiralty Operation Dynamo Signals (1940)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dunkirk_evacuation",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "dunkirk-dynamo-wire-1940-1",
+        "timestamp": "6:57 PM BST",
+        "sender": "Admiralty Dover",
+        "role": "Code Word Issued",
+        "text": "Operation Dynamo is to commence.",
+        "hiddenContext": "Vice-Admiral Bertram Ramsay gave the order from chalk tunnels beneath Dover Castle.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "dunkirk-dynamo-wire-1940-2",
+        "timestamp": "May 29 · Wire",
+        "sender": "BBC Shipping Call",
+        "role": "All Small Craft",
+        "text": "All shallow-draft pleasure yachts, lifeboats, and fishing trawlers report immediately to Ramsgate.",
+        "hiddenContext": "Ordinary civilians ferried soldiers straight from waist-deep surf out to waiting destroyers.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "dunkirk-dynamo-wire-1940-3",
+        "timestamp": "Jun 04 · 1940",
+        "sender": "Final Tally",
+        "role": "Admiralty Report",
+        "text": "338,226 Allied soldiers landed safely in Britain—over seven times early estimates.",
+        "hiddenContext": "That night Winston Churchill declared: 'We shall fight on the beaches... we shall never surrender.'",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "trinity-babies-wire-1945",
+    "title": "Trinity Test 'Babies Satisfactorily Born' Wire",
+    "dateKey": "07-16",
+    "displayDate": "July 16, 1945",
+    "year": 1945,
+    "channelType": "telegraph",
+    "channelLabel": "Potsdam Coded Dispatch · New Mexico → Germany",
+    "summary": "Using playful maternity code words, Secretary of War Stimson slipped President Truman news of the world's first nuclear detonation.",
+    "sourceCredit": "Public Domain · U.S. National Archives Potsdam File (1945)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Trinity_(nuclear_test)",
+    "accentColor": "#44403c",
+    "messages": [
+      {
+        "id": "trinity-babies-wire-1945-1",
+        "timestamp": "5:29 AM MDT",
+        "sender": "Jornada del Muerto",
+        "role": "Site Log",
+        "text": "Gadget fired. Desert mountains lit brighter than midday sun; glass sand fused green across crater.",
+        "hiddenContext": "A silent flash illuminated clouds 200 miles away before the rolling shockwave arrived.",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "trinity-babies-wire-1945-2",
+        "timestamp": "Jul 16 · Wire",
+        "sender": "George Harrison",
+        "role": "Coded to Stimson",
+        "text": "Operated on this morning. Diagnosis not yet complete but results seem satisfactory and already exceed expectations.",
+        "hiddenContext": "Doctors-and-babies metaphors kept sensitive Manhattan Project news safe over standard cable routes.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "trinity-babies-wire-1945-3",
+        "timestamp": "Jul 21 · Follow-up",
+        "sender": "Leslie Groves",
+        "role": "Potsdam Report",
+        "text": "Doctor has just returned most enthusiastic and confident that the little boy is as husky as his big brother.",
+        "hiddenContext": "Days later, the Potsdam Declaration demanded unconditional surrender—inaugurating the atomic age.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "korea-armistice-wire-1953",
+    "title": "Korean Armistice Ceasefire Wire",
+    "dateKey": "07-27",
+    "displayDate": "July 27, 1953",
+    "year": 1953,
+    "channelType": "telegraph",
+    "channelLabel": "UN Command Teletype · Panmunjom",
+    "summary": "After 575 negotiation meetings across two exhausting years, a single twelve-hour countdown silenced guns across the 38th parallel.",
+    "sourceCredit": "Public Domain · UN Command Armistice Transcript (1953)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Korean_Armistice_Agreement",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "korea-armistice-wire-1953-1",
+        "timestamp": "10:00 AM KST",
+        "sender": "Panmunjom Hall",
+        "role": "Signing Complete",
+        "text": "Generals sign 18 copies of the Armistice Agreement in complete silence—takes barely 12 minutes.",
+        "hiddenContext": "No formal peace treaty was ever signed, making this ceasefire one of modern history's longest-lasting truces.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "korea-armistice-wire-1953-2",
+        "timestamp": "10:01 AM KST",
+        "sender": "Field Teletype",
+        "role": "All-Unit Flash",
+        "text": "Hostilities terminate strictly at 2200 hours Korea time tonight. Hold defensive positions.",
+        "hiddenContext": "Sporadic artillery duels kept booming across ridges right up until the final minute.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "korea-armistice-wire-1953-3",
+        "timestamp": "10:00 PM KST",
+        "sender": "Frontline Log",
+        "role": "38th Parallel",
+        "text": "Silence falls along the entire 155-mile Demilitarized Zone.",
+        "hiddenContext": "The DMZ unintentionally grew into one of East Asia's wildest protected wildlife sanctuaries.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "fessenden-christmas-1906",
+    "title": "First Voice & Music Radio Broadcast",
+    "dateKey": "12-24",
+    "displayDate": "December 24, 1906",
+    "year": 1906,
+    "channelType": "radio",
+    "channelLabel": "AM Voice Test · Brant Rock, MA",
+    "summary": "Expecting only dry Morse clicks on Christmas Eve, stunned ship wireless operators suddenly heard a violin singing through their headphones.",
+    "sourceCredit": "Public Domain · Reginald Fessenden Historical Accounts",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Reginald_Fessenden",
+    "accentColor": "#b45309",
+    "messages": [
+      {
+        "id": "fessenden-christmas-1906-1",
+        "timestamp": "9:00 PM EST",
+        "sender": "Brant Rock Tower",
+        "role": "420-Foot Antenna",
+        "text": "CQ CQ CQ — calling all ships! This is Brant Rock speaking in voice.",
+        "hiddenContext": "For the first time, continuous sine-wave AM radio carried human speech and music instead of spark dots.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "fessenden-christmas-1906-2",
+        "timestamp": "9:05 PM EST",
+        "sender": "Reginald Fessenden",
+        "role": "Live Violin Solo",
+        "text": "[Playing 'O Holy Night' followed by Handel's Largo on phonograph]",
+        "hiddenContext": "Sailors woke sleeping captains across the Atlantic yelling that angels were singing inside the radio shack!",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "fessenden-christmas-1906-3",
+        "timestamp": "Dec 25 · Logs",
+        "sender": "United Fruit Ships",
+        "role": "Confirmation Notes",
+        "text": "Heard clear speech and holiday music hundreds of miles offshore!",
+        "hiddenContext": "Modern commercial broadcasting was quietly born fourteen years before licensed stations.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "byrd-south-pole-radio-1929",
+    "title": "First Flight Over the South Pole Radio",
+    "dateKey": "11-29",
+    "displayDate": "November 29, 1929",
+    "year": 1929,
+    "channelType": "radio",
+    "channelLabel": "Shortwave HF · Antarctica → New York",
+    "summary": "Dumping precious emergency food bags overboard to clear an icy mountain pass, Richard Byrd radioed the world from above the bottom of Earth.",
+    "sourceCredit": "Public Domain · Little America Expedition Log (1929)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Richard_E._Byrd",
+    "accentColor": "#0369a1",
+    "messages": [
+      {
+        "id": "byrd-south-pole-radio-1929-1",
+        "timestamp": "1:14 PM",
+        "sender": "Floyd Bennett Plane",
+        "role": "Over Axel Heiberg Glacier",
+        "text": "Too heavy to clear the ridge! Throw out 250 lbs of emergency rations—now climbing!",
+        "hiddenContext": "Dropping two weeks of food gave the overloaded Ford Trimotor just enough altitude to scrape past jagged peaks.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "byrd-south-pole-radio-1929-2",
+        "timestamp": "1:25 AM GMT",
+        "sender": "Richard Byrd",
+        "role": "To New York Times",
+        "text": "My calculations indicate we have reached the vicinity of the South Pole.",
+        "hiddenContext": "Shortwave relays bounced Byrd's voice straight into Times Square loudspeakers halfway up the planet.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "byrd-south-pole-radio-1929-3",
+        "timestamp": "10:08 AM",
+        "sender": "Little America Base",
+        "role": "Safe Landing",
+        "text": "Back on the ice after 18 hours and 41 minutes—historic polar flight complete.",
+        "hiddenContext": "Aerial mapping reshaped blank white patches of Antarctic charts into real mountain ranges.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "earhart-itasca-1937",
+    "title": "Amelia Earhart's Final Howland Radio Calls",
+    "dateKey": "07-02",
+    "displayDate": "July 2, 1937",
+    "year": 1937,
+    "channelType": "radio",
+    "channelLabel": "HF Voice · Electra NR16020 ↔ USCGC Itasca",
+    "summary": "Cruising on nearly empty fuel tanks toward a two-mile coral speck in the vast Pacific, Earhart's voice boomed clear—yet she couldn't hear the ship replying.",
+    "sourceCredit": "Public Domain · U.S. Coast Guard Itasca Radio Log (1937)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "accentColor": "#9a3412",
+    "messages": [
+      {
+        "id": "earhart-itasca-1937-1",
+        "timestamp": "7:42 AM",
+        "sender": "KHAQQ (Earhart)",
+        "role": "Above Cloud Layer",
+        "text": "We must be on you, but cannot see you—gas is running low. Have been unable to reach you by radio.",
+        "hiddenContext": "Her signal hit S5 strength aboard the cutter, proving she flew agonizingly close to tiny Howland Island.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "earhart-itasca-1937-2",
+        "timestamp": "7:58 AM",
+        "sender": "USCGC Itasca",
+        "role": "Continuous Dash Tone",
+        "text": "Sending A-N Morse beacon and billowing thick black funnel smoke—cannot confirm she receives!",
+        "hiddenContext": "Mismatched frequencies and likely a damaged trailing antenna left Earhart flying blind.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "earhart-itasca-1937-3",
+        "timestamp": "8:43 AM",
+        "sender": "KHAQQ (Earhart)",
+        "role": "Last Verified Call",
+        "text": "We are on the line 157 337. We will repeat this message... we are running on line north and south.",
+        "hiddenContext": "Silence followed—launching aviation's most enduring mystery across 250,000 square miles of ocean.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "war-of-the-worlds-1938",
+    "title": "Orson Welles' 'War of the Worlds' Broadcast",
+    "dateKey": "10-30",
+    "displayDate": "October 30, 1938",
+    "year": 1938,
+    "channelType": "radio",
+    "channelLabel": "CBS Mercury Theatre · Live Network Drama",
+    "summary": "Playing fake breaking-news bulletins with uncanny realism, 23-year-old Orson Welles terrified listeners tuned in late to a Halloween sci-fi play.",
+    "sourceCredit": "Public Domain Summary · Mercury Theatre Broadcast (1938)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)",
+    "accentColor": "#7e22ce",
+    "messages": [
+      {
+        "id": "war-of-the-worlds-1938-1",
+        "timestamp": "8:00 PM EST",
+        "sender": "CBS Announcer",
+        "role": "Intro Disclaimer",
+        "text": "The Columbia Broadcasting System presents Orson Welles in The War of the Worlds by H.G. Wells.",
+        "hiddenContext": "Millions missed this opening because they were listening to Edgar Bergen's hit comedy on NBC!",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "war-of-the-worlds-1938-2",
+        "timestamp": "8:12 PM EST",
+        "sender": "Carl Phillips (Actor)",
+        "role": "Grover's Mill NJ",
+        "text": "Ladies and gentlemen, this is the most terrifying thing I have ever witnessed... flames springing from the cylinder!",
+        "hiddenContext": "Realistic dance-music interruptions mimicked real breaking European crisis bulletins from 1938.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "war-of-the-worlds-1938-3",
+        "timestamp": "8:45 PM EST",
+        "sender": "New Jersey Police",
+        "role": "Switchboards Jammed",
+        "text": "Calls pouring in asking where to evacuate! Station issues urgent reminder: it is fiction.",
+        "hiddenContext": "Later surveys showed press exaggeration magnified panic—yet media literacy courses still teach the night.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "fdr-infamy-radio-1941",
+    "title": "FDR's 'Day of Infamy' Address",
+    "dateKey": "12-08",
+    "displayDate": "December 8, 1941",
+    "year": 1941,
+    "channelType": "radio",
+    "channelLabel": "Combined U.S. Networks · Capitol Chamber",
+    "summary": "Six minutes and thirty seconds long, Franklin D. Roosevelt's crisp edit—changing 'world history' to 'infamy'—drew the largest radio audience in U.S. history.",
+    "sourceCredit": "Public Domain · FDR Presidential Library Recording (1941)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Day_of_Infamy_speech",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "fdr-infamy-radio-1941-1",
+        "timestamp": "12:30 PM EST",
+        "sender": "FDR",
+        "role": "Joint Session of Congress",
+        "text": "Yesterday, December 7, 1941—a date which will live in infamy—the United States of America was suddenly and deliberately attacked.",
+        "hiddenContext": "81% of American homes sat hushed around wooden console radios listening live at midday.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "fdr-infamy-radio-1941-2",
+        "timestamp": "12:35 PM EST",
+        "sender": "FDR",
+        "role": "Request to Congress",
+        "text": "I ask that the Congress declare that since the unprovoked and dastardly attack... a state of war has existed.",
+        "hiddenContext": "Thunderous cheers shook the chamber while Jeannette Rankin cast the lone dissenting House vote hours later.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "fdr-infamy-radio-1941-3",
+        "timestamp": "4:10 PM EST",
+        "sender": "White House",
+        "role": "Official Signature",
+        "text": "Resolution signed—America formally enters World War II.",
+        "hiddenContext": "Mobilizing farms, factories, and millions of citizens flipped the global war's industrial balance.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "king-george-1939",
+    "title": "King George VI's Wartime Radio Speech",
+    "dateKey": "09-03",
+    "displayDate": "September 3, 1939",
+    "year": 1939,
+    "channelType": "radio",
+    "channelLabel": "BBC Empire Service · Buckingham Palace",
+    "summary": "Confronting a lifelong stammer alone inside a quiet palace studio, the reluctant monarch steadied millions across Britain and the Commonwealth.",
+    "sourceCredit": "Public Domain Archive Summary · BBC Broadcast (1939)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_King%27s_Speech",
+    "accentColor": "#475569",
+    "messages": [
+      {
+        "id": "king-george-1939-1",
+        "timestamp": "6:00 PM BST",
+        "sender": "King George VI",
+        "role": "Buckingham Palace",
+        "text": "In this grave hour, perhaps the most fateful in our history, I send to every household of my peoples this message.",
+        "hiddenContext": "Coached by Australian speech therapist Lionel Logue, the king paused calmly around tricky consonants.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "king-george-1939-2",
+        "timestamp": "6:04 PM BST",
+        "sender": "King George VI",
+        "role": "Closing Call",
+        "text": "I ask you to stand calm and firm and united in this time of trial.",
+        "hiddenContext": "The six-minute address turned radio into an intimate morale shield through years of blackouts and rationing.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "king-george-1939-3",
+        "timestamp": "6:07 PM BST",
+        "sender": "BBC Switchboard",
+        "role": "Global Echo",
+        "text": "Transmitted live to Canada, Australia, India, and ships across every ocean.",
+        "hiddenContext": "Decades later, the broadcast inspired the Oscar-winning film The King's Speech.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "telstar-first-relay-1962",
+    "title": "Telstar 1 First Transatlantic Live TV",
+    "dateKey": "07-11",
+    "displayDate": "July 11, 1962",
+    "year": 1962,
+    "channelType": "radio",
+    "channelLabel": "Microwave Space Relay · Maine ↔ France",
+    "summary": "A beach-ball-sized aluminum sphere spun overhead for just 20 minutes per orbit—beaming live television directly across the Atlantic for the first time.",
+    "sourceCredit": "Public Domain · Bell Labs / NASA Telstar Log (1962)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Telstar",
+    "accentColor": "#0284c7",
+    "messages": [
+      {
+        "id": "telstar-first-relay-1962-1",
+        "timestamp": "Jul 11 · Early",
+        "sender": "Andover Dish, Maine",
+        "role": "Beam Uplink",
+        "text": "Locking onto Telstar 1 passing 3,000 miles high—transmitting American flag flapping live.",
+        "hiddenContext": "Until Telstar, transatlantic video had to fly across oceans slowly on physical cargo jets!",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "telstar-first-relay-1962-2",
+        "timestamp": "Jul 11 · Relay",
+        "sender": "Pleumeur-Bodou",
+        "role": "Brittany, France",
+        "text": "Loud and clear! French singer Yves Montand beams live back to North America.",
+        "hiddenContext": "Over 200 million viewers watched the birth of instant global satellite television.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "telstar-first-relay-1962-3",
+        "timestamp": "1963 · Legacy",
+        "sender": "Bell Labs",
+        "role": "Milestone",
+        "text": "A decade later, geostationary satellites kept live feeds running 24/7 worldwide.",
+        "hiddenContext": "Telstar even inspired a futuristic instrumental hit that topped the U.S. Billboard chart.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "apollo-17-last-moon-1972",
+    "title": "Apollo 17 Final Words From the Moon",
+    "dateKey": "12-14",
+    "displayDate": "December 14, 1972",
+    "year": 1972,
+    "channelType": "radio",
+    "channelLabel": "NASA S-Band · Taurus-Littrow Valley",
+    "summary": "Standing dust-covered beside the lunar rover after snapping 'The Blue Marble,' Gene Cernan paused to deliver humanity's farewell to the Moon.",
+    "sourceCredit": "Public Domain · NASA Apollo 17 Flight Journal",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_17",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "apollo-17-last-moon-1972-1",
+        "timestamp": "05:37 UTC",
+        "sender": "Gene Cernan",
+        "role": "Last Footprints",
+        "text": "As I take man's last step from the surface, back home for some time to come—we leave as we came and, God willing, as we shall return.",
+        "hiddenContext": "He left his young daughter Tracy's initials traced gently inside undisturbed lunar dust.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "apollo-17-last-moon-1972-2",
+        "timestamp": "05:40 UTC",
+        "sender": "Harrison Schmitt",
+        "role": "Lunar Module Hatch",
+        "text": "See you later, Moon!",
+        "hiddenContext": "Geologist Jack Schmitt remains the only scientist ever to walk on another planetary body.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "apollo-17-last-moon-1972-3",
+        "timestamp": "22:54 UTC",
+        "sender": "Challenger Ascent",
+        "role": "Liftoff Confirmed",
+        "text": "LIFTOFF! We're on our way, Houston!",
+        "hiddenContext": "Over half a century later, Cernan still holds the bittersweet title of 'last human on the Moon.'",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "viking-1-mars-1976",
+    "title": "Viking 1 First Surface Photo From Mars",
+    "dateKey": "07-20",
+    "displayDate": "July 20, 1976",
+    "year": 1976,
+    "channelType": "radio",
+    "channelLabel": "Deep Space S-Band · Chryse Planitia",
+    "summary": "Seven years to the exact day after Apollo 11 walked on the Moon, a robotic photographer beamed Earth's first postcard straight from Martian dirt.",
+    "sourceCredit": "Public Domain · NASA JPL Viking 1 Archive (1976)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Viking_1",
+    "accentColor": "#b45309",
+    "messages": [
+      {
+        "id": "viking-1-mars-1976-1",
+        "timestamp": "11:53 UTC",
+        "sender": "Viking 1 Lander",
+        "role": "Touchdown Telemetry",
+        "text": "Contact light! All three legs steady on Chryse Planitia—212 million miles from California.",
+        "hiddenContext": "Because Mars sat 19 light-minutes away, engineers cheered long after touchdown actually occurred.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "viking-1-mars-1976-2",
+        "timestamp": "12:18 UTC",
+        "sender": "JPL Monitor",
+        "role": "Line-by-Line Scan",
+        "text": "First crisp vertical strip appears: a clean footpad resting atop dusty rust pebbles!",
+        "hiddenContext": "Initial mistaken color balance briefly showed a blue sky—until engineers calibrated it to true dusty butterscotch.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "viking-1-mars-1976-3",
+        "timestamp": "1982 · Record",
+        "sender": "NASA Log",
+        "role": "Six-Year Run",
+        "text": "Designed for 90 days, Viking 1 sent back daily Martian weather for over six years.",
+        "hiddenContext": "It set the blueprint for every Mars rover from Sojourner to Perseverance.",
+        "isKeyMoment": false,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "mir-space-station-1986",
+    "title": "Mir Space Station First Crew Arrival",
+    "dateKey": "03-13",
+    "displayDate": "March 13, 1986",
+    "year": 1986,
+    "channelType": "radio",
+    "channelLabel": "VHF Orbital Loop · Baikonur ↔ Mir",
+    "summary": "Docking smoothly inside humanity's first modular orbital home, two cosmonauts inaugurated fifteen unbroken years of continuous research in space.",
+    "sourceCredit": "Public Domain Summary · Roscosmos Mir Historical Log",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mir",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "mir-space-station-1986-1",
+        "timestamp": "Mar 13 · 1986",
+        "sender": "Leonid Kizim",
+        "role": "Soyuz T-15 Dock",
+        "text": "Soft capture confirmed! Entering the base block of Mir ('Peace').",
+        "hiddenContext": "Unlike one-piece stations, Mir's six docking ports let engineers snap science labs on like LEGO bricks.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "mir-space-station-1986-2",
+        "timestamp": "May 1986",
+        "sender": "Solovyov & Kizim",
+        "role": "Orbital Transfer",
+        "text": "Undocked, flew to old Salyut 7 to salvage gear, then flew straight BACK to Mir!",
+        "hiddenContext": "It remains the only crewed station-to-station ferry flight ever performed in space history.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "mir-space-station-1986-3",
+        "timestamp": "2001 · Deorbit",
+        "sender": "Mission Control",
+        "role": "86,331 Orbits",
+        "text": "Over 104 astronauts from 12 nations lived aboard—forging International Space Station teamwork.",
+        "hiddenContext": "Its peaceful joint Shuttle-Mir docks bridged former Cold War rivals.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "curiosity-seven-minutes-2012",
+    "title": "Curiosity 'Seven Minutes of Terror' Landing",
+    "dateKey": "08-06",
+    "displayDate": "August 6, 2012",
+    "year": 2012,
+    "channelType": "radio",
+    "channelLabel": "UHF Relay · Gale Crater, Mars",
+    "summary": "Too heavy for airbags, NASA lowered a 1-ton nuclear SUV straight onto Mars using a hovering rocket-powered sky crane—autonomously.",
+    "sourceCredit": "Public Domain · NASA JPL Mars Science Lab Transcript (2012)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Curiosity_(rover)",
+    "accentColor": "#b91c1c",
+    "messages": [
+      {
+        "id": "curiosity-seven-minutes-2012-1",
+        "timestamp": "05:10 UTC",
+        "sender": "Allen Chen",
+        "role": "Landing Lead, JPL",
+        "text": "We are at entry interface—13,000 mph! Completely on its own now.",
+        "hiddenContext": "Every split-second maneuver had to execute inside Curiosity's brain 14 light-minutes ahead of human confirmation.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "curiosity-seven-minutes-2012-2",
+        "timestamp": "05:17 UTC",
+        "sender": "Allen Chen",
+        "role": "Touchdown Call",
+        "text": "Touchdown confirmed! We are safe on Mars. Time to see where Curiosity will take us.",
+        "hiddenContext": "JPL's packed blue-shirted room erupted—blue-mohawk Bobak Ferdowsi became an instant internet icon.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "curiosity-seven-minutes-2012-3",
+        "timestamp": "05:20 UTC",
+        "sender": "Hazcam Image",
+        "role": "First Thumbnail",
+        "text": "Shadow of a wheel resting flat against ancient Gale Crater pebbles!",
+        "hiddenContext": "Curiosity went on to prove ancient Mars once held habitable freshwater lakes.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "perseverance-ingenuity-2021",
+    "title": "Ingenuity First Powered Flight on Another Planet",
+    "dateKey": "04-19",
+    "displayDate": "April 19, 2021",
+    "year": 2021,
+    "channelType": "radio",
+    "channelLabel": "UHF Relay · Jezero Crater, Mars",
+    "summary": "Carrying a postage-stamp swatch from the 1903 Wright Flyer, a 4-pound solar helicopter spun up to 2,500 rpm inside paper-thin Martian air.",
+    "sourceCredit": "Public Domain · NASA JPL Ingenuity Log (2021)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "perseverance-ingenuity-2021-1",
+        "timestamp": "10:46 UTC",
+        "sender": "JPL Flight Room",
+        "role": "Data Download",
+        "text": "Receiving altimeter plot from Perseverance relay... spinning up rotors!",
+        "hiddenContext": "Mars's atmosphere is barely 1% as thick as Earth's—equivalent to flying 100,000 feet high above Earth.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "perseverance-ingenuity-2021-2",
+        "timestamp": "10:52 UTC",
+        "sender": "MiMi Aung",
+        "role": "Project Manager",
+        "text": "Ingenuity has performed its first flight—the flight of a powered aircraft on another planet!",
+        "hiddenContext": "A 39-second hover just ten feet up made a brand-new Wright Brothers moment for the 21st century.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "perseverance-ingenuity-2021-3",
+        "timestamp": "2024 · Final Tally",
+        "sender": "Mission Summary",
+        "role": "72 Flights Complete",
+        "text": "Built for 5 test hops, the tiny drone flew 72 times over nearly three years!",
+        "hiddenContext": "It blazed the aerial scouting playbook for future Titan Dragonfly and Mars chopper missions.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "rosetta-champollion-1822",
+    "title": "Champollion: 'Je Tiens l'Affaire!'",
+    "dateKey": "09-14",
+    "displayDate": "September 14, 1822",
+    "year": 1822,
+    "channelType": "letter",
+    "channelLabel": "Scholar's Note · Paris Institute",
+    "summary": "Staring at copied cartouches from the Rosetta Stone, 31-year-old Jean-François Champollion cracked three thousand years of silent Egyptian hieroglyphs.",
+    "sourceCredit": "Public Domain Summary · Bibliothèque Nationale Archive",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion",
+    "accentColor": "#78350f",
+    "messages": [
+      {
+        "id": "rosetta-champollion-1822-1",
+        "timestamp": "Sep 14 · Noon",
+        "sender": "Champollion",
+        "role": "Bursting Into Brother's Office",
+        "text": "Je tiens l'affaire! (I've got it!)",
+        "hiddenContext": "Realizing hieroglyphs mixed sound letters AND symbolic pictures broke a centuries-old dead end.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "rosetta-champollion-1822-2",
+        "timestamp": "Sep 14 · 12:05",
+        "sender": "Historical Witness",
+        "role": "Family Account",
+        "text": "Exhausted from sleepless obsession, he collapsed unconscious on the floor for five straight days.",
+        "hiddenContext": "Decoding 'Ramesses' and 'Thutmose' proved phonetics reached far earlier than Greek-era rulers.",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "rosetta-champollion-1822-3",
+        "timestamp": "Sep 27 · 1822",
+        "sender": "French Academy",
+        "role": "Public Reading",
+        "text": "Reading the Lettre à M. Dacier unlocks Egyptian poetry, science, and royal history for humanity.",
+        "hiddenContext": "Rival Thomas Young even sat inside the auditorium witnessing the breakthrough firsthand.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "columbus-santangel-1493",
+    "title": "Columbus's First Letter Home",
+    "dateKey": "02-15",
+    "displayDate": "February 15, 1493",
+    "year": 1493,
+    "channelType": "letter",
+    "channelLabel": "Shipboard Folio · Off the Azores",
+    "summary": "Tossed in a fierce Atlantic gale aboard the tiny Niña, Columbus penned the viral 15th-century dispatch announcing lands across the ocean.",
+    "sourceCredit": "Public Domain · Biblioteca Colombina (1493)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbus%27s_letter_on_the_first_voyage",
+    "accentColor": "#9a3412",
+    "messages": [
+      {
+        "id": "columbus-santangel-1493-1",
+        "timestamp": "Feb 15 · 1493",
+        "sender": "Christopher Columbus",
+        "role": "To Luis de Santángel",
+        "text": "Thirty-three days after departing the Canaries, I reached the Indies... where I found very many islands.",
+        "hiddenContext": "He sealed duplicate copies inside wooden barrels tossed overboard just in case the storm sank them.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "columbus-santangel-1493-2",
+        "timestamp": "Mar 04 · 1493",
+        "sender": "Lisbon Harbor",
+        "role": "First Arrival",
+        "text": "Letter rushed to Barcelona court and straight onto newly invented printing presses!",
+        "hiddenContext": "Within a year, eleven Latin editions swept Europe—history's first instant continental media storm.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "columbus-santangel-1493-3",
+        "timestamp": "1493 · Impact",
+        "sender": "European Scholars",
+        "role": "Cartography Shock",
+        "text": "Still believing he reached Asia, Columbus sparked a race that connected both hemispheres permanently.",
+        "hiddenContext": "The Columbian Exchange reshaped crops, animals, wealth, and human history forever.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "da-vinci-sforza-1482",
+    "title": "Leonardo da Vinci's Famous Job Letter",
+    "dateKey": "06-01",
+    "displayDate": "June 1, 1482",
+    "year": 1482,
+    "channelType": "letter",
+    "channelLabel": "Cover Letter · Milan Court",
+    "summary": "Applying for work with the Duke of Milan at age 30, Leonardo listed nine military inventions—and tucked painting politely at the very bottom.",
+    "sourceCredit": "Public Domain · Codex Atlanticus Folio 1082r",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "accentColor": "#78350f",
+    "messages": [
+      {
+        "id": "da-vinci-sforza-1482-1",
+        "timestamp": "1482 · Milan",
+        "sender": "Leonardo da Vinci",
+        "role": "To Ludovico Sforza",
+        "text": "I have plans for light bridges, portable siege ladders, and covered chariots safe against enemy artillery.",
+        "hiddenContext": "Instead of boasting about beauty, he pitched practical engineering skills to a nervous Renaissance ruler.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "da-vinci-sforza-1482-2",
+        "timestamp": "Paragraph 10",
+        "sender": "Leonardo da Vinci",
+        "role": "Closing Footnote",
+        "text": "Also, in painting, I can do anything as well as any other man, whoever he may be.",
+        "hiddenContext": "That modest postscript landed him the studio commission for The Last Supper!",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "da-vinci-sforza-1482-3",
+        "timestamp": "1482–1499",
+        "sender": "Milan Result",
+        "role": "17-Year Tenure",
+        "text": "He spent nearly two decades in Milan sketching helicopters, anatomy, and stage machines.",
+        "hiddenContext": "Still celebrated today as the boldest job application letter ever written.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "newton-hooke-giants-1675",
+    "title": "Newton: 'On the Shoulders of Giants'",
+    "dateKey": "02-05",
+    "displayDate": "February 5, 1675",
+    "year": 1675,
+    "channelType": "letter",
+    "channelLabel": "Royal Society Correspondence · Cambridge",
+    "summary": "Replying to fierce rival Robert Hooke over light and prisms, Isaac Newton dropped science's most famous sentence—possibly with a subtle sly grin.",
+    "sourceCredit": "Public Domain · Historical Society of Pennsylvania MS",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Standing_on_the_shoulders_of_giants",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "newton-hooke-giants-1675-1",
+        "timestamp": "Feb 05 · 1675",
+        "sender": "Isaac Newton",
+        "role": "Letter to Hooke",
+        "text": "What Descartes did was a good step. You have added much several ways.",
+        "hiddenContext": "Both men fiercely disputed who discovered colors of light—yet momentarily exchanged polite praise.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "newton-hooke-giants-1675-2",
+        "timestamp": "Feb 05 · 1675",
+        "sender": "Isaac Newton",
+        "role": "Famous Line",
+        "text": "If I have seen further it is by standing on the shoulders of Giants.",
+        "hiddenContext": "Some historians note Hooke was short and hunched—making the compliment double-edged!",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "newton-hooke-giants-1675-3",
+        "timestamp": "1687 · Impact",
+        "sender": "Principia Era",
+        "role": "Cumulative Science",
+        "text": "The quote became an enduring motto for open scientific collaboration across centuries.",
+        "hiddenContext": "Even Google Scholar places the phrase right beneath its search bar today.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "jefferson-lewis-1803",
+    "title": "Jefferson's Orders to Lewis & Clark",
+    "dateKey": "06-20",
+    "displayDate": "June 20, 1803",
+    "year": 1803,
+    "channelType": "letter",
+    "channelLabel": "Presidential Instructions · Washington, D.C.",
+    "summary": "Handing Meriwether Lewis a scientific wishlist spanning plants, stars, rivers, and diplomacy, Thomas Jefferson quietly expected to meet woolly mammoths.",
+    "sourceCredit": "Public Domain · Library of Congress Jefferson Papers",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewis_and_Clark_Expedition",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "jefferson-lewis-1803-1",
+        "timestamp": "Jun 20 · 1803",
+        "sender": "Thomas Jefferson",
+        "role": "To Meriwether Lewis",
+        "text": "The object of your mission is to explore the Missouri River... and find the most direct water route to the Pacific.",
+        "hiddenContext": "Weeks later, news of the Louisiana Purchase doubled America's size overnight.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "jefferson-lewis-1803-2",
+        "timestamp": "Scientific Note",
+        "sender": "Thomas Jefferson",
+        "role": "Wildlife Memo",
+        "text": "Record latitudes, soils, animals, minerals, and Native languages with unfailing respect and curiosity.",
+        "hiddenContext": "Fascinated by mammoth fossils, Jefferson genuinely hoped living giants roamed the western plains.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "jefferson-lewis-1803-3",
+        "timestamp": "Sep 1806",
+        "sender": "St. Louis Return",
+        "role": "Corps of Discovery",
+        "text": "Returned with 178 new plant species, 122 animals, and accurate maps spanning 8,000 miles.",
+        "hiddenContext": "Only one expedition member died along the entire two-year trek—from a burst appendix.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "beethoven-heiligenstadt-1802",
+    "title": "Beethoven's Heiligenstadt Testament",
+    "dateKey": "10-06",
+    "displayDate": "October 6, 1802",
+    "year": 1802,
+    "channelType": "letter",
+    "channelLabel": "Unsent Letter · Vienna Suburb",
+    "summary": "Terrified that growing deafness would destroy his career, 31-year-old Ludwig van Beethoven poured out despair—before choosing to stay alive solely for music.",
+    "sourceCredit": "Public Domain · Hamburg State Library MS (1802)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Heiligenstadt_Testament",
+    "accentColor": "#44403c",
+    "messages": [
+      {
+        "id": "beethoven-heiligenstadt-1802-1",
+        "timestamp": "Oct 06 · 1802",
+        "sender": "Beethoven",
+        "role": "To His Brothers",
+        "text": "How could I possibly admit an infirmity in the one sense which ought to be more perfect in me than in others!",
+        "hiddenContext": "He kept the sealed letter hidden inside a secret drawer until friends found it after his death in 1827.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "beethoven-heiligenstadt-1802-2",
+        "timestamp": "Oct 06 · 1802",
+        "sender": "Beethoven",
+        "role": "Turning Point",
+        "text": "Only Art held me back. It seemed impossible to leave the world before producing all I felt within me.",
+        "hiddenContext": "Out of that darkest autumn poured the heroic Third, Fifth, and eventually Ninth Symphonies.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "beethoven-heiligenstadt-1802-3",
+        "timestamp": "1824 · Finale",
+        "sender": "Vienna Premiere",
+        "role": "Ninth Symphony",
+        "text": "Completely deaf at the premiere, Beethoven had to be turned around to see the roaring applause.",
+        "hiddenContext": "One of humanity's most triumphant creative acts against physical adversity.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "faraday-davy-1812",
+    "title": "Faraday's Hand-Bound Lab Application",
+    "dateKey": "12-21",
+    "displayDate": "December 21, 1812",
+    "year": 1812,
+    "channelType": "letter",
+    "channelLabel": "Bookbinder's Note · London",
+    "summary": "A 21-year-old bookbinder's apprentice with almost zero formal schooling mailed his own stitched lecture notes to Britain's greatest chemist—and rewired physics.",
+    "sourceCredit": "Public Domain · Royal Institution Archive (1812)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Faraday",
+    "accentColor": "#b45309",
+    "messages": [
+      {
+        "id": "faraday-davy-1812-1",
+        "timestamp": "Dec 21 · 1812",
+        "sender": "Michael Faraday",
+        "role": "To Humphry Davy",
+        "text": "Sir, I enclose 386 pages of notes from your four lectures—humbly hoping to leave trade for science.",
+        "hiddenContext": "Faraday illustrated and leather-bound the entire gift himself after working long shifts.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "faraday-davy-1812-2",
+        "timestamp": "Mar 01 · 1813",
+        "sender": "Humphry Davy",
+        "role": "Hiring Memo",
+        "text": "An assistant was just dismissed after a brawl—bring young Faraday in to wash glassware!",
+        "hiddenContext": "That humble entry job launched electric motors, generators, and electromagnetic field theory.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "faraday-davy-1812-3",
+        "timestamp": "1831 · Legacy",
+        "sender": "Discovery",
+        "role": "Faraday's Law",
+        "text": "Moving a magnet through a copper coil created the exact spark powering modern electric grids.",
+        "hiddenContext": "Einstein hung Faraday's portrait on his wall beside Newton and Maxwell.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "nightingale-scutar-1854",
+    "title": "Florence Nightingale's Crimean Ward Report",
+    "dateKey": "11-14",
+    "displayDate": "November 14, 1854",
+    "year": 1854,
+    "channelType": "letter",
+    "channelLabel": "Field Dispatch · Scutari Hospital",
+    "summary": "Shocked that filthy sewers—not bullets—killed most British soldiers, Nightingale pioneered both modern nursing and persuasive statistical data charts.",
+    "sourceCredit": "Public Domain · British Library Nightingale Papers",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "nightingale-scutar-1854-1",
+        "timestamp": "Nov 14 · 1854",
+        "sender": "Florence Nightingale",
+        "role": "Letter to London",
+        "text": "Ten times more men die from fever and dirt inside these hospital walls than from battlefield wounds.",
+        "hiddenContext": "Arriving with 38 volunteer nurses, she ordered hundreds of scrub brushes before touching bandages.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "nightingale-scutar-1854-2",
+        "timestamp": "Mar 1855",
+        "sender": "Sanitary Commission",
+        "role": "Flushed Sewers",
+        "text": "Death rate plunges from 42% down toward 2% after fresh ventilation and clean water arrive.",
+        "hiddenContext": "Nightingale walked dark hallways nightly by lantern—earning the nickname 'Lady with the Lamp.'",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "nightingale-scutar-1854-3",
+        "timestamp": "1858 · Data Viz",
+        "sender": "Rose Diagram",
+        "role": "Graphic Revolution",
+        "text": "Her colorful radial charts convinced Parliament to overhaul public hospitals nationwide.",
+        "hiddenContext": "She became the first woman ever elected to Britain's Royal Statistical Society.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "emancipation-lincoln-1863",
+    "title": "Emancipation Proclamation Enactment",
+    "dateKey": "01-01",
+    "displayDate": "January 1, 1863",
+    "year": 1863,
+    "channelType": "letter",
+    "channelLabel": "Executive Order · White House",
+    "summary": "After greeting New Year's visitors for three hours, Abraham Lincoln steadied his shaking hand and signed freedom for millions of enslaved Americans.",
+    "sourceCredit": "Public Domain · U.S. National Archives (1863)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Emancipation_Proclamation",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "emancipation-lincoln-1863-1",
+        "timestamp": "Jan 01 · 1863",
+        "sender": "Abraham Lincoln",
+        "role": "Signing Desk",
+        "text": "If my name ever goes into history it will be for this act, and my whole soul is in it.",
+        "hiddenContext": "He waited briefly so his hand wouldn't tremble from shaking thousands of guests' hands all morning.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "emancipation-lincoln-1863-2",
+        "timestamp": "Jan 01 · 1863",
+        "sender": "Official Text",
+        "role": "Core Decree",
+        "text": "All persons held as slaves within any State in rebellion shall be then, thenceforward, and forever free.",
+        "hiddenContext": "It also formally welcomed Black soldiers and sailors into the Union Army—nearly 200,000 served.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "emancipation-lincoln-1863-3",
+        "timestamp": "1865 · Legacy",
+        "sender": "13th Amendment",
+        "role": "Constitutional Lock",
+        "text": "Two years later, the 13th Amendment abolished slavery permanently across the entire nation.",
+        "hiddenContext": "Turning a war to preserve the Union into a struggle for human liberty.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "bell-watson-notebook-1876",
+    "title": "Alexander Graham Bell's First Call Entry",
+    "dateKey": "03-10",
+    "displayDate": "March 10, 1876",
+    "year": 1876,
+    "channelType": "letter",
+    "channelLabel": "Lab Notebook · Boston, MA",
+    "summary": "Three days after winning his patent, Bell scribbled down the frantic ten-word accident that launched a planet of instant voice calls.",
+    "sourceCredit": "Public Domain · Library of Congress Bell Papers",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+    "accentColor": "#1d4ed8",
+    "messages": [
+      {
+        "id": "bell-watson-notebook-1876-1",
+        "timestamp": "Mar 10 · 1876",
+        "sender": "Bell Lab Entry",
+        "role": "Liquid Transmitter",
+        "text": "I then shouted into M the following sentence: 'Mr. Watson—come here—I want to see you.'",
+        "hiddenContext": "Battery acid had just splashed onto his trousers—urgency made his voice louder and crisper!",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "bell-watson-notebook-1876-2",
+        "timestamp": "Next Room",
+        "sender": "Thomas Watson",
+        "role": "Running Down Hall",
+        "text": "To my delight, Watson burst in declaring he had heard every single syllable distinctly!",
+        "hiddenContext": "They spent the entire evening taking turns reading books across two floors of Boston apartments.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "bell-watson-notebook-1876-3",
+        "timestamp": "Jun 1876",
+        "sender": "Centennial Fair",
+        "role": "Emperor Pedro II",
+        "text": "Hearing a voice from a metal disk, Brazil's Emperor dropped it gasping: 'My God, it talks!'",
+        "hiddenContext": "That amazed shout put the telephone on front pages around the world.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "roentgen-xray-1895",
+    "title": "Röntgen's First X-Ray Hand Print",
+    "dateKey": "12-22",
+    "displayDate": "December 22, 1895",
+    "year": 1895,
+    "channelType": "letter",
+    "channelLabel": "Physics Note · Würzburg, Germany",
+    "summary": "Peering at her own translucent skeleton and floating wedding ring, Anna Bertha Röntgen cried out in shock—before doctors realized surgery had changed forever.",
+    "sourceCredit": "Public Domain · Würzburg Physics Archive (1895)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+    "accentColor": "#475569",
+    "messages": [
+      {
+        "id": "roentgen-xray-1895-1",
+        "timestamp": "Nov 08 · 1895",
+        "sender": "Wilhelm Röntgen",
+        "role": "Dark Lab",
+        "text": "A glowing cardboard screen across the room lights up straight through sealed black paper!",
+        "hiddenContext": "He called the mysterious invisible rays 'X' for the unknown algebraic variable.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "roentgen-xray-1895-2",
+        "timestamp": "Dec 22 · 1895",
+        "sender": "Anna Bertha Röntgen",
+        "role": "Looking at Plate",
+        "text": "I have seen my death!",
+        "hiddenContext": "Her 15-minute exposure photographed bones and ring cleanly without slicing a millimeter of skin.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "roentgen-xray-1895-3",
+        "timestamp": "1901 · Honor",
+        "sender": "First Nobel Prize",
+        "role": "Medicine Transformed",
+        "text": "Röntgen refused to patent X-rays so hospitals everywhere could use them free immediately.",
+        "hiddenContext": "Within weeks, clinics from London to New York located bullets and broken bones inside seconds.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "fleming-penicillin-1928",
+    "title": "Fleming's Messy Petri Dish Note",
+    "dateKey": "09-28",
+    "displayDate": "September 28, 1928",
+    "year": 1928,
+    "channelType": "letter",
+    "channelLabel": "Lab Entry · St Mary's Hospital, London",
+    "summary": "Returning from a Scottish holiday to unwashed glass dishes, Alexander Fleming almost tossed a moldy plate—until he noticed a spotless bacteria-free halo.",
+    "sourceCredit": "Public Domain · St Mary's Archive Summary (1928)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Penicillin",
+    "accentColor": "#047857",
+    "messages": [
+      {
+        "id": "fleming-penicillin-1928-1",
+        "timestamp": "Sep 03 · 1928",
+        "sender": "Alexander Fleming",
+        "role": "Casual Remark",
+        "text": "That's funny...",
+        "hiddenContext": "A stray green Penicillium spore drifted in and dissolved lethal Staphylococcus colonies around it.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "fleming-penicillin-1928-2",
+        "timestamp": "Sep 28 · 1928",
+        "sender": "Lab Note",
+        "role": "Early Name",
+        "text": "Filtered broth dubbed 'mold juice,' then renamed penicillin—though purifying it proves frustrating.",
+        "hiddenContext": "Fleming initially shelved mass production because tiny yields vanished quickly in lab flasks.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "fleming-penicillin-1928-3",
+        "timestamp": "1941–1944",
+        "sender": "Florey & Chain",
+        "role": "Mass Miracle",
+        "text": "Oxford scientists and U.S. fermentation tanks scaled penicillin in time for D-Day wounds.",
+        "hiddenContext": "Saving an estimated 200 million lives—turning scraped knees from fatal to trivial.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "crick-dna-letter-1953",
+    "title": "Francis Crick's DNA Letter to His Son",
+    "dateKey": "03-19",
+    "displayDate": "March 19, 1953",
+    "year": 1953,
+    "channelType": "letter",
+    "channelLabel": "Handwritten Letter · Cambridge → School",
+    "summary": "Five weeks before Nature published the iconic one-page paper, Francis Crick sketched a wobbly double helix for his twelve-year-old son Michael.",
+    "sourceCredit": "Public Domain Summary · Crick Family Archive (1953)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Double_helix",
+    "accentColor": "#7e22ce",
+    "messages": [
+      {
+        "id": "crick-dna-letter-1953-1",
+        "timestamp": "Mar 19 · 1953",
+        "sender": "Francis Crick",
+        "role": "To Michael Crick",
+        "text": "Jim Watson and I have probably made a most important discovery—a structure for DNA that is very beautiful.",
+        "hiddenContext": "The seven-page affectionate letter sold at auction in 2013 for over $6 million!",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "crick-dna-letter-1953-2",
+        "timestamp": "Letter Sketch",
+        "sender": "Crick",
+        "role": "Simple Explanation",
+        "text": "We think we have found the basic copying mechanism by which life comes from life.",
+        "hiddenContext": "Built directly on Rosalind Franklin's razor-sharp X-ray 'Photo 51' diffraction ring.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "crick-dna-letter-1953-3",
+        "timestamp": "Apr 25 · 1953",
+        "sender": "Nature Journal",
+        "role": "900-Word Paper",
+        "text": "Ended with science's greatest understatement: 'It has not escaped our notice that the specific pairing suggests a copying mechanism.'",
+        "hiddenContext": "Unlocking modern genetics, DNA testing, mRNA vaccines, and cancer biology.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "spartan-scytale-404bce",
+    "title": "Spartan Scytale Leather Belt Cipher",
+    "dateKey": "04-12",
+    "displayDate": "April 12, 404 BCE",
+    "year": 404,
+    "channelType": "cipher",
+    "channelLabel": "Transposition Rod · Sparta / Athens",
+    "summary": "Wrapping a narrow strip of leather around an identical wooden baton let Spartan generals pass secret invasion warnings under enemy noses.",
+    "sourceCredit": "Public Domain · Plutarch's Life of Lysander",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Scytale",
+    "accentColor": "#7f1d1d",
+    "messages": [
+      {
+        "id": "spartan-scytale-404bce-1",
+        "timestamp": "404 BCE",
+        "sender": "Spartan Ephors",
+        "role": "Wooden Baton Key",
+        "text": "Wind parchment tightly around rod of exact radius—write vertically across seams, then unwind.",
+        "hiddenContext": "Laid flat, letters appeared scrambled completely; only an identical sister rod restored words.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "spartan-scytale-404bce-2",
+        "timestamp": "Intercept Check",
+        "sender": "Messenger",
+        "role": "Worn as Belt",
+        "text": "Carried openly around the waist as a plain stitched strip of leather.",
+        "hiddenContext": "Hiding ciphertext inside ordinary clothing blended steganography with geometry.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "spartan-scytale-404bce-3",
+        "timestamp": "Modern Root",
+        "sender": "Crypto History",
+        "role": "Transposition Birth",
+        "text": "Ancient scytales pioneered shuffling letter positions—still half of every modern encryption algorithm.",
+        "hiddenContext": "The other half—substitution—joined centuries later inside Caesar's camps.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "al-kindi-frequency-850",
+    "title": "Al-Kindi Breaks Monoalphabetic Ciphers",
+    "dateKey": "06-15",
+    "displayDate": "June 15, 850 CE",
+    "year": 850,
+    "channelType": "cipher",
+    "channelLabel": "Mathematical Treatise · Baghdad House of Wisdom",
+    "summary": "Six centuries before Europe's Renaissance, an Arab polymath realized every language has a statistical fingerprint—and killed simple secret alphabets forever.",
+    "sourceCredit": "Public Domain · Al-Kindi's Manuscript (c. 850)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Frequency_analysis",
+    "accentColor": "#b45309",
+    "messages": [
+      {
+        "id": "al-kindi-frequency-850-1",
+        "timestamp": "c. 850 CE",
+        "sender": "Al-Kindi",
+        "role": "House of Wisdom",
+        "text": "Count the symbols inside any secret message—the most frequent sign hides the most frequent letter!",
+        "hiddenContext": "In English, 'E' always leads; in Arabic, 'alif' and 'lam' jump straight off the page.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "al-kindi-frequency-850-2",
+        "timestamp": "Method Shift",
+        "sender": "Cryptanalysis",
+        "role": "First Codebreaker Tool",
+        "text": "Statistics replaced blind guessing—forcing spies toward complex multi-alphabet wheels.",
+        "hiddenContext": "His treatise literally coined the science of systematic codebreaking.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "al-kindi-frequency-850-3",
+        "timestamp": "1586–1940",
+        "sender": "Long Echo",
+        "role": "Used Everywhere",
+        "text": "Frequency counting cracked Mary Queen of Scots' letters and helped test early Enigma traffic.",
+        "hiddenContext": "Data analysis beating secrecy a thousand years before computers.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "alberti-cipher-disk-1467",
+    "title": "Alberti's Rotating Brass Cipher Disk",
+    "dateKey": "05-01",
+    "displayDate": "May 1, 1467",
+    "year": 1467,
+    "channelType": "cipher",
+    "channelLabel": "Polyalphabetic Wheel · Renaissance Rome",
+    "summary": "Hired by the Vatican to defeat frequency codebreakers, architect Leon Battista Alberti stacked two spinning metal rings to shift alphabets mid-sentence.",
+    "sourceCredit": "Public Domain · De Componendis Cifris (1467)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alberti_cipher_disk",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "alberti-cipher-disk-1467-1",
+        "timestamp": "1467 · Rome",
+        "sender": "Leon Alberti",
+        "role": "Inner & Outer Rings",
+        "text": "Rotate the inner wheel every few words so 'E' never turns into the same letter twice!",
+        "hiddenContext": "This single gadget invented polyalphabetic encryption—beating Al-Kindi's simple letter count.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "alberti-cipher-disk-1467-2",
+        "timestamp": "Design Leap",
+        "sender": "Papal Curia",
+        "role": "Key Indicator",
+        "text": "Embedded uppercase letters quietly told the reader when to twist the ring one notch.",
+        "hiddenContext": "The direct mechanical great-grandfather of WWII's spinning Enigma rotors!",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "alberti-cipher-disk-1467-3",
+        "timestamp": "Modern Echo",
+        "sender": "Legacy",
+        "role": "Father of Western Crypto",
+        "text": "His short Latin essay transformed secret writing from court trickery into rigorous engineering.",
+        "hiddenContext": "Vigenère, Jefferson, and rotor machines all built straight atop his twin discs.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "chappe-semaphore-1794",
+    "title": "Chappe Optical Telegraph Towers",
+    "dateKey": "08-15",
+    "displayDate": "August 15, 1794",
+    "year": 1794,
+    "channelType": "cipher",
+    "channelLabel": "Semaphore Hilltops · Lille → Paris",
+    "summary": "Pivoting giant wooden arms atop French church steeples flashed coded military victories 120 miles in under ten minutes—fifty years before electric wires.",
+    "sourceCredit": "Public Domain · French Revolutionary Dispatch (1794)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Claude_Chappe",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "chappe-semaphore-1794-1",
+        "timestamp": "Aug 15 · 1794",
+        "sender": "Lille Tower",
+        "role": "Wooden Signal Arms",
+        "text": "Codebook angle #42-18: Condé-sur-l'Escaut is retaken from Austria!",
+        "hiddenContext": "Operators peering through brass spyglasses mimicked arm shapes down a chain of fifteen hilltops.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "chappe-semaphore-1794-2",
+        "timestamp": "10 Min Later",
+        "sender": "Paris Convention",
+        "role": "Live Announcement",
+        "text": "Deputies stunned as news arrives 100× faster than galloping relay horses!",
+        "hiddenContext": "Coined the word 'télégraphe' ('far writer') long before electricity crossed copper wires.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "chappe-semaphore-1794-3",
+        "timestamp": "1805 · Peak",
+        "sender": "556 Towers",
+        "role": "Continental Grid",
+        "text": "Spanned 3,000 miles across Europe—even hijacked once by clever bond scammers in 1834!",
+        "hiddenContext": "Alexandre Dumas put that real semaphore hack straight into The Count of Monte Cristo.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "great-cipher-louis-1691",
+    "title": "Louis XIV's 200-Year 'Great Cipher'",
+    "dateKey": "05-12",
+    "displayDate": "May 12, 1691",
+    "year": 1691,
+    "channelType": "cipher",
+    "channelLabel": "Syllabic Number Code · Versailles",
+    "summary": "So tough it stayed completely unread for two full centuries, French numbers finally cracked in 1893—revealing who the 'Man in the Iron Mask' really was!",
+    "sourceCredit": "Public Domain · French Military Archive / Bazeries (1893)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Cipher",
+    "accentColor": "#44403c",
+    "messages": [
+      {
+        "id": "great-cipher-louis-1691-1",
+        "timestamp": "1691 · Court",
+        "sender": "Rossignol & Son",
+        "role": "587-Number Code",
+        "text": "Each number stands for a French syllable—plus clever 'trap' numbers deleting the previous word!",
+        "hiddenContext": "Even Versailles ministers forgot how to read old letters once Rossignol died.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "great-cipher-louis-1691-2",
+        "timestamp": "1893 · Break",
+        "sender": "Étienne Bazeries",
+        "role": "3 Years of Work",
+        "text": "Spotting repeated sequence '124-22-125-46-345' cracked 'les ennemis' ('the enemies')!",
+        "hiddenContext": "One clue dissolved 200 years of archival mystery across dusty War Ministry folders.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "great-cipher-louis-1691-3",
+        "timestamp": "Secret Clue",
+        "sender": "Iron Mask Letter",
+        "role": "1691 Order",
+        "text": "A decoded dispatch mentioned jailed general Vivien de Bulonde—offering one famous Iron Mask suspect.",
+        "hiddenContext": "Still celebrated as one of history's greatest delayed cryptanalysis triumphs.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "room40-magdeburg-1914",
+    "title": "SMS Magdeburg Codebook Rescue",
+    "dateKey": "08-26",
+    "displayDate": "August 26, 1914",
+    "year": 1914,
+    "channelType": "cipher",
+    "channelLabel": "Captured Signalbook · Baltic Sea",
+    "summary": "When a German cruiser ran aground in thick fog, Russian divers recovered a dead officer still clutching the lead-bound naval codebook—handing Britain Room 40.",
+    "sourceCredit": "Public Domain · Admiralty Room 40 History (1914)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/SMS_Magdeburg",
+    "accentColor": "#0369a1",
+    "messages": [
+      {
+        "id": "room40-magdeburg-1914-1",
+        "timestamp": "Aug 26 · 1914",
+        "sender": "Baltic Fog",
+        "role": "Grounded Cruiser",
+        "text": "SMS Magdeburg strikes rocks off Estonia; crew scuttles ship with charges too weak to destroy books.",
+        "hiddenContext": "Divers fished Germany's top-secret SKM signalbook right out of icy shallow water.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "room40-magdeburg-1914-2",
+        "timestamp": "Oct 1914",
+        "sender": "London Admiralty",
+        "role": "Room 40 Opened",
+        "text": "Russian gift lets British clerks read German fleet sorties straight from radio static!",
+        "hiddenContext": "Later helped decode the Zimmermann Telegram—bringing America into World War I.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "room40-magdeburg-1914-3",
+        "timestamp": "Lesson Learned",
+        "sender": "Naval Security",
+        "role": "Weighted Covers",
+        "text": "Ever since, military codebooks drop in perforated lead-lined bags built to sink instantly.",
+        "hiddenContext": "One foggy grounding tilted an entire ocean war.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "purple-magic-decrypt-1940",
+    "title": "America's 'MAGIC' Break Into PURPLE",
+    "dateKey": "09-25",
+    "displayDate": "September 25, 1940",
+    "year": 1940,
+    "channelType": "cipher",
+    "channelLabel": "Stepping-Switch Machine · Arlington, VA",
+    "summary": "Never once laying eyes on Japan's diplomatic cipher machine, Genevieve Grier and William Friedman rebuilt an exact twin purely from radio intercepts.",
+    "sourceCredit": "Public Domain · NSA Declassified PURPLE Monograph",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Purple_(cipher_machine)",
+    "accentColor": "#7e22ce",
+    "messages": [
+      {
+        "id": "purple-magic-decrypt-1940-1",
+        "timestamp": "Sep 25 · 1940",
+        "sender": "SIS Lab Team",
+        "role": "First Pure Break",
+        "text": "Building spare telephone switches into a clicking twin unlocked Japan's highest-level 'PURPLE' code!",
+        "hiddenContext": "Dubbed MAGIC, decrypted diplomatic cables flowed straight onto President Roosevelt's desk.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "purple-magic-decrypt-1940-2",
+        "timestamp": "Warning Clue",
+        "sender": "Dec 1941",
+        "role": "14-Part Message",
+        "text": "MAGIC cracked Tokyo's break-off note hours before Pearl Harbor—yet slow routing delayed Honolulu!",
+        "hiddenContext": "Proved intelligence only saves lives when decoded words move rapidly to field commanders.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "purple-magic-decrypt-1940-3",
+        "timestamp": "1945 · Impact",
+        "sender": "Allied Victory",
+        "role": "European Intel",
+        "text": "Ironically, Japanese diplomats inside Berlin sent MAGIC crystal-clear reports on Hitler's Atlantic defenses!",
+        "hiddenContext": "Helping Allied planners map Normandy fortifications months before D-Day.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "colossus-lorenz-1944",
+    "title": "Colossus Cracks Hitler's Lorenz Cipher",
+    "dateKey": "02-05",
+    "displayDate": "February 5, 1944",
+    "year": 1944,
+    "channelType": "cipher",
+    "channelLabel": "Programmable Vacuum Tubes · Bletchley Park",
+    "summary": "Kept secret for thirty years after World War II, Tommy Flowers's glowing wall of 1,500 glass tubes became the world's first programmable electronic computer.",
+    "sourceCredit": "Public Domain · Bletchley Park Archive Summary",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Colossus_computer",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "colossus-lorenz-1944-1",
+        "timestamp": "Feb 05 · 1944",
+        "sender": "Colossus Mark 1",
+        "role": "Bletchley Block F",
+        "text": "Paper tape rockets through optical readers at 5,000 characters a second—breaking German High Command 'Tunny'!",
+        "hiddenContext": "Cracking Lorenz handed Eisenhower confirmation that Hitler fell for the D-Day Calais fake army.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "colossus-lorenz-1944-2",
+        "timestamp": "Impact",
+        "sender": "Gen. Eisenhower",
+        "role": "War Shortened",
+        "text": "Historians estimate Colossus and Ultra intelligence shaved up to two years off World War II.",
+        "hiddenContext": "Saving countless lives across both sides of the English Channel.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "colossus-lorenz-1944-3",
+        "timestamp": "1975 · Reveal",
+        "sender": "Declassified",
+        "role": "Hidden Genesis",
+        "text": "Because Colossus was smashed to scrap for secrecy, early ENIAC got computing headlines for decades.",
+        "hiddenContext": "Tommy Flowers finally received public credit three decades after changing the world.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "operation-mincemeat-1943",
+    "title": "Operation Mincemeat Fake Briefcase",
+    "dateKey": "04-30",
+    "displayDate": "April 30, 1943",
+    "year": 1943,
+    "channelType": "cipher",
+    "channelLabel": "Submarine Drop · Huelva Coast, Spain",
+    "summary": "Dressing a homeless Welshman as 'Major William Martin' with fake love letters and theater stubs tricked Hitler into moving tanks away from Sicily.",
+    "sourceCredit": "Public Domain · British National Archives (1943)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Operation_Mincemeat",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "operation-mincemeat-1943-1",
+        "timestamp": "Apr 30 · 1943",
+        "sender": "HMS Seraph",
+        "role": "4:30 AM Surf",
+        "text": "Locked leather briefcase floated ashore off Spain carrying bogus letters naming Greece & Sardinia targets.",
+        "hiddenContext": "Real pocket lint—receipts, photo of fiancée 'Pam,' overdraft warning—sold the persona completely.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "operation-mincemeat-1943-2",
+        "timestamp": "May 1943",
+        "sender": "Ultra Intercept",
+        "role": "Confirmed Bite",
+        "text": "Berlin bought the bait! Panzer divisions ordered east from Sicily toward Greece!",
+        "hiddenContext": "Bletchley sent Churchill one triumphant three-word cable: 'MINCEMEAT SWALLOWED ROD, LINE, AND SINKER.'",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "operation-mincemeat-1943-3",
+        "timestamp": "Jul 1943",
+        "sender": "Sicily Landing",
+        "role": "Allied Advance",
+        "text": "Allies liberated Sicily rapidly with far fewer casualties than feared.",
+        "hiddenContext": "Co-mastermind Ewen Montagu kept secret files silent until the bestselling book revealed all.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "u110-enigma-capture-1941",
+    "title": "HMS Bulldog Captures U-110 Enigma",
+    "dateKey": "05-09",
+    "displayDate": "May 9, 1941",
+    "year": 1941,
+    "channelType": "cipher",
+    "channelLabel": "At-Sea Boarding · North Atlantic",
+    "summary": "Depth-charged U-boat sailors jumped overboard assuming their sub was sinking—forgetting to shred the intact Naval Enigma sitting right inside the radio room.",
+    "sourceCredit": "Public Domain · Imperial War Museum / Bletchley Archive",
+    "sourceUrl": "https://en.wikipedia.org/wiki/German_submarine_U-110",
+    "accentColor": "#57534e",
+    "messages": [
+      {
+        "id": "u110-enigma-capture-1941-1",
+        "timestamp": "May 09 · 1941",
+        "sender": "HMS Bulldog",
+        "role": "Boarding Party",
+        "text": "Sub-Lt. David Balme lowers into the dripping dark hull—grabbing the Enigma machine and full monthly keybooks!",
+        "hiddenContext": "The sub sank while towed secretly, guaranteeing Germany never realized its U-boats were compromised!",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "u110-enigma-capture-1941-2",
+        "timestamp": "Jun 1941",
+        "sender": "Alan Turing",
+        "role": "Hut 8 Breakthrough",
+        "text": "Atlantic convoy losses plunged from 325,000 tons in May to under 95,000 by summer!",
+        "hiddenContext": "Keeping food and supplies flowing across the ocean into Britain.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "u110-enigma-capture-1941-3",
+        "timestamp": "Secrecy",
+        "sender": "30-Year Vault",
+        "role": "Silent Heroes",
+        "text": "Crew swore lifelong silence—receiving public thanks only decades later.",
+        "hiddenContext": "One fearless boarding jump turned the Battle of the Atlantic.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "one-time-pad-vernam-1917",
+    "title": "Gilbert Vernam's Unbreakable Key",
+    "dateKey": "12-22",
+    "displayDate": "December 22, 1917",
+    "year": 1917,
+    "channelType": "cipher",
+    "channelLabel": "Teleprinter Tape · AT&T Bell Lab",
+    "summary": "Mixing teleprinter dots with truly random punched paper loops invented the only encryption system mathematically proven impossible to break.",
+    "sourceCredit": "Public Domain · Patent US 1,310,719 (1919)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/One-time_pad",
+    "accentColor": "#4f46e5",
+    "messages": [
+      {
+        "id": "one-time-pad-vernam-1917-1",
+        "timestamp": "1917 · AT&T",
+        "sender": "Gilbert Vernam",
+        "role": "Paper-Tape XOR",
+        "text": "Combine each message character with a random key strip—use once, then burn instantly!",
+        "hiddenContext": "Later Claude Shannon mathematically proved zero clues leak without the matching pad.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "one-time-pad-vernam-1917-2",
+        "timestamp": "Cold War Rule",
+        "sender": "Hotline Link",
+        "role": "Washington ↔ Moscow",
+        "text": "Even the famous 1963 White House–Kremlin red hotline relied on one-time pad encryption tapes!",
+        "hiddenContext": "Because absolute secrecy mattered more than convenience for heads of state.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "one-time-pad-vernam-1917-3",
+        "timestamp": "Weak Link",
+        "sender": "Only Flaw",
+        "role": "Never Reuse",
+        "text": "Reusing just one sheet—as happened in Venona—shatters perfection instantly.",
+        "hiddenContext": "Still taught day one inside every cybersecurity classroom on Earth.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "diffie-hellman-1976",
+    "title": "Diffie-Hellman Public Key Breakthrough",
+    "dateKey": "11-01",
+    "displayDate": "November 1, 1976",
+    "year": 1976,
+    "channelType": "cipher",
+    "channelLabel": "IEEE Paper · Stanford University",
+    "summary": "How do two strangers who've never met swap a secret lock key across a crowded room while spies listen to every word? Paint-mixing math solved the internet.",
+    "sourceCredit": "Public Domain Summary · IEEE Trans. Information Theory (1976)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange",
+    "accentColor": "#0369a1",
+    "messages": [
+      {
+        "id": "diffie-hellman-1976-1",
+        "timestamp": "1976 · Stanford",
+        "sender": "Diffie & Hellman",
+        "role": "'New Directions'",
+        "text": "Publish a public half-key openly; combine privately with your own secret color—both sides land on the exact same shared key!",
+        "hiddenContext": "Ending 3,000 years of needing couriers carrying locked codebooks before speaking secretly.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "diffie-hellman-1976-2",
+        "timestamp": "1997 · Reveal",
+        "sender": "GCHQ History",
+        "role": "Parallel Genius",
+        "text": "Britain's Malcolm Williamson and James Ellis had quietly discovered the same trick years earlier in secret.",
+        "hiddenContext": "Diffie and Hellman freed it publicly so commercial web banking could exist.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "diffie-hellman-1976-3",
+        "timestamp": "Today · HTTPS",
+        "sender": "Every Website",
+        "role": "Padlock Icon",
+        "text": "Every credit-card checkout and private message app invokes their 1976 math billions of times hourly.",
+        "hiddenContext": "The invisible foundation of trust across modern life.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "rsa-paper-1977",
+    "title": "RSA Encryption Launches Secure E-Commerce",
+    "dateKey": "04-04",
+    "displayDate": "April 4, 1977",
+    "year": 1977,
+    "channelType": "cipher",
+    "channelLabel": "MIT Lab Memo · Cambridge, MA",
+    "summary": "Multiplying two giant prime numbers takes microseconds—factoring the product back apart takes billions of years. Three MIT professors sealed the digital padlock.",
+    "sourceCredit": "Public Domain Summary · MIT LCS Tech Memo 82 (1977)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/RSA_(cryptosystem)",
+    "accentColor": "#141413",
+    "messages": [
+      {
+        "id": "rsa-paper-1977-1",
+        "timestamp": "Apr 1977",
+        "sender": "Rivest, Shamir, Adleman",
+        "role": "Passover Night Puzzle",
+        "text": "After months hunting a trapdoor function, Ron Rivest sketched modular prime math on a sleepless April night!",
+        "hiddenContext": "Adding Shamir and Adleman's checks finalized RSA before sunrise.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "rsa-paper-1977-2",
+        "timestamp": "Aug 1977",
+        "sender": "Scientific American",
+        "role": "$100 Challenge",
+        "text": "Martin Gardner printed a 129-digit puzzle predicting it would take 40 quadrillion years to crack!",
+        "hiddenContext": "Internet volunteers broke RSA-129 in 1994—forcing today's far stronger 2048-bit keys.",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "rsa-paper-1977-3",
+        "timestamp": "Modern Web",
+        "sender": "Global Standard",
+        "role": "HTTPS & Signatures",
+        "text": "Digital signatures, software updates, and online banking still ride on Rivest, Shamir, and Adleman's breakthrough.",
+        "hiddenContext": "Winning all three the 2002 Turing Award.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
   }
 ]

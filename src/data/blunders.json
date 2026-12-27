@@ -2794,5 +2794,2805 @@
         "feedback": "Zero commutes hurt—yet even pre-COVID users wanted TV apps and sharing."
       }
     ]
+  },
+  {
+    "slug": "tay-bridge-wind-1879",
+    "title": "Tay Bridge Gale Collapse",
+    "dateKey": "12-28",
+    "displayDate": "December 28, 1879",
+    "year": 1879,
+    "category": "Engineering",
+    "tagline": "Designer Thomas Bouch forgot to factor fierce horizontal storm winds—sending an express train into Scotland's icy firth.",
+    "disasterScore": 92,
+    "disasterLabel": "Structural Collapse · 75 Dead",
+    "diagramType": "bridge",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "75 killed · Entire iron bridge replaced",
+    "fatalFlawSummary": "Bouch assumed 10 lbs/sq ft of mild breeze on hollow cast-iron columns poured with defective brittle lugs—snapping sideways during a hurricane gust.",
+    "whatHappened": "At 7:15 PM, sparks lit the winter dark as the central High Girders rolled off their piers straight beneath a packed Dundee train.",
+    "whatAlmostHappened": "Standard wind-load engineering (56 lbs/sq ft, adopted instantly across Britain afterward!) and wrought-iron piers would have kept the crossing safe.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tay_Bridge_disaster",
+    "hotspots": [
+      {
+        "id": "tay-bridge-wind-1879-1",
+        "x": 150,
+        "y": 150,
+        "r": 26,
+        "label": "Brick Stone Piers",
+        "isFatalFlaw": false,
+        "feedback": "Stone piers below water survived cleanly."
+      },
+      {
+        "id": "tay-bridge-wind-1879-2",
+        "x": 300,
+        "y": 220,
+        "r": 28,
+        "label": "Cast-Iron Lugs & No Wind Math",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Brittle cast-iron lugs snapped under uncalculated gale-force sideways wind pressure."
+      },
+      {
+        "id": "tay-bridge-wind-1879-3",
+        "x": 430,
+        "y": 190,
+        "r": 26,
+        "label": "Track Deck Rails",
+        "isFatalFlaw": false,
+        "feedback": "Rails fell only when the entire iron truss rolled over."
+      },
+      {
+        "id": "tay-bridge-wind-1879-4",
+        "x": 300,
+        "y": 130,
+        "r": 26,
+        "label": "Signal Cabin Alert",
+        "isFatalFlaw": false,
+        "feedback": "Signalmen cleared the train under normal operating rules."
+      }
+    ]
+  },
+  {
+    "slug": "johnstown-dam-1889",
+    "title": "Johnstown Flood Dam Failure",
+    "dateKey": "05-31",
+    "displayDate": "May 31, 1889",
+    "year": 1889,
+    "category": "Engineering",
+    "tagline": "A private fishing club lowered an earth dam to widen a carriage road and bolted iron screens across its spillway to keep bass inside.",
+    "disasterScore": 97,
+    "disasterLabel": "Catastrophic Flood · 2,209 Dead",
+    "diagramType": "dam",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "2,209 killed · $17M damage (1889)",
+    "fatalFlawSummary": "Owners stripped drainage valves, lowered the crest 3 feet, and blocked the spillway with fish-saving mesh—trapping ferocious spring rain behind wet clay.",
+    "whatHappened": "Floodwater chewed straight across the earthen crest, unleashing a 40-foot wall of mud and locomotives through Johnstown in 45 minutes.",
+    "whatAlmostHappened": "Keeping working bottom sluices and clear spillways would have vented Lake Conemaugh safely—saving over two thousand lives.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Johnstown_Flood",
+    "hotspots": [
+      {
+        "id": "johnstown-dam-1889-1",
+        "x": 175,
+        "y": 215,
+        "r": 26,
+        "label": "Blocked Fish-Trap Spillway",
+        "isFatalFlaw": false,
+        "feedback": "Fish screens jammed solid with floating tree trunks right before failure!"
+      },
+      {
+        "id": "johnstown-dam-1889-2",
+        "x": 320,
+        "y": 165,
+        "r": 28,
+        "label": "Lowered Clay Crest & Removed Valves",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Zero bottom drains plus a lowered crest let storm runoff erode the earthen wall straight through."
+      },
+      {
+        "id": "johnstown-dam-1889-3",
+        "x": 445,
+        "y": 220,
+        "r": 26,
+        "label": "Stone Masonry Base",
+        "isFatalFlaw": false,
+        "feedback": "The dam was earthen clay—not solid concrete."
+      },
+      {
+        "id": "johnstown-dam-1889-4",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "Valley Warning Wire",
+        "isFatalFlaw": false,
+        "feedback": "Telegraph warnings reached town too late and were dismissed after years of false alarms."
+      }
+    ]
+  },
+  {
+    "slug": "r101-airship-1930",
+    "title": "British Airship R101 Launch",
+    "dateKey": "10-05",
+    "displayDate": "October 5, 1930",
+    "year": 1930,
+    "category": "Engineering",
+    "tagline": "Political deadlines forced an overweight, leaking hydrogen giant to fly across France into a gale—before completing endurance trials.",
+    "disasterScore": 88,
+    "disasterLabel": "End of British Airships · 48 Dead",
+    "diagramType": "aircraft",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "48 killed · Ended UK rigid airship program",
+    "fatalFlawSummary": "R101's heavy diesel engines and experimental outer skin sagged under weight; rushed splices left fragile gas-bag valves chafing against metal girders.",
+    "whatHappened": "Barely five hours into its maiden voyage to India, leaking forward gas dropped R101 nose-first onto a hillside outside Beauvais, bursting into flame.",
+    "whatAlmostHappened": "Respecting chief inspector warnings and holding the flight for proper gale trials would have caught the torn outer cover on home soil.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/R101",
+    "hotspots": [
+      {
+        "id": "r101-airship-1930-1",
+        "x": 160,
+        "y": 185,
+        "r": 26,
+        "label": "Heavy Diesel Engines",
+        "isFatalFlaw": false,
+        "feedback": "Heavy powerplants hurt lift margin—yet the tear in the nose envelope triggered the fatal dive."
+      },
+      {
+        "id": "r101-airship-1930-2",
+        "x": 305,
+        "y": 175,
+        "r": 28,
+        "label": "Chafing Gas Bags & Rushed Skin",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Unproven outer cover tore in storm wind, spilling forward lifting gas until the nose pitched down."
+      },
+      {
+        "id": "r101-airship-1930-3",
+        "x": 465,
+        "y": 155,
+        "r": 26,
+        "label": "Tail Control Fins",
+        "isFatalFlaw": false,
+        "feedback": "Crew fought hard on full elevator, unable to lift a flooded bow."
+      },
+      {
+        "id": "r101-airship-1930-4",
+        "x": 295,
+        "y": 265,
+        "r": 26,
+        "label": "Ministerial Deadline Pressure",
+        "isFatalFlaw": false,
+        "feedback": "Political urgency overrode safety inspectors' red flags."
+      }
+    ]
+  },
+  {
+    "slug": "aloha-243-fatigue-1988",
+    "title": "Aloha Airlines Flight 243 Convertible Roof",
+    "dateKey": "04-28",
+    "displayDate": "April 28, 1988",
+    "year": 1988,
+    "category": "Engineering",
+    "tagline": "Salt-air corrosion and 89,000 short island flights popped open a seam—peeling 18 feet of cabin ceiling off at 24,000 feet!",
+    "disasterScore": 76,
+    "disasterLabel": "Airframe Failure · 1 Dead / 94 Saved",
+    "diagramType": "aircraft",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "94 survived landing · Global aging-jet rules",
+    "fatalFlawSummary": "Microscopic cracks linked along bonded lap-joint rivets weakened by humid salt air—unzipping the fuselage crown violently at cruising pressure.",
+    "whatHappened": "Instantly turned into an open-air convertible over Maui, Capt. Bob Schornstheimer coaxed the shuddering Boeing 737 down cleanly in 13 minutes.",
+    "whatAlmostHappened": "Routine ultrasonic eddy-current inspections of lap joints—now mandatory globally—spot hidden hairline cracks long before tearing.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Aloha_Airlines_Flight_243",
+    "hotspots": [
+      {
+        "id": "aloha-243-fatigue-1988-1",
+        "x": 135,
+        "y": 190,
+        "r": 26,
+        "label": "Cockpit Windshield",
+        "isFatalFlaw": false,
+        "feedback": "Cockpit bulkhead stayed intact, letting pilots fly normally."
+      },
+      {
+        "id": "aloha-243-fatigue-1988-2",
+        "x": 285,
+        "y": 150,
+        "r": 28,
+        "label": "Corroded Lap-Joint Rivet Seam",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Multi-site fatigue cracks linked across bonded salt-exposed rivets, ripping 18 feet of roof clean away."
+      },
+      {
+        "id": "aloha-243-fatigue-1988-3",
+        "x": 385,
+        "y": 235,
+        "r": 26,
+        "label": "Twin Wing Engines",
+        "isFatalFlaw": false,
+        "feedback": "Both turbofans absorbed debris yet delivered steady thrust to Kahului."
+      },
+      {
+        "id": "aloha-243-fatigue-1988-4",
+        "x": 475,
+        "y": 165,
+        "r": 26,
+        "label": "Vertical Tail Stabilizer",
+        "isFatalFlaw": false,
+        "feedback": "Tail control held steady despite extreme drag from open cabin air."
+      }
+    ]
+  },
+  {
+    "slug": "exxon-valdez-radar-1989",
+    "title": "Exxon Valdez Broken Radar",
+    "dateKey": "03-24",
+    "displayDate": "March 24, 1989",
+    "year": 1989,
+    "category": "Engineering",
+    "tagline": "A supertanker sailed outside shipping lanes at night with its collision-avoidance radar switched off because it had been broken for a year.",
+    "disasterScore": 94,
+    "disasterLabel": "Ecological Disaster · 11M Gal",
+    "diagramType": "ship",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "11 million gal crude · $4B+ cleanup",
+    "fatalFlawSummary": "To save repair money, the owner left the ship's Raycas ice radar inoperable while an exhausted, unlicensed third mate missed Bligh Reef markers.",
+    "whatHappened": "At 12:04 AM, single-hull steel plates sliced open across Alaska's pristine Prince William Sound, coating 1,300 miles of wild shoreline.",
+    "whatAlmostHappened": "A working radar alarm—plus modern double-hull tanker rules enacted right afterward—would have caught the drift miles before impact.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill",
+    "hotspots": [
+      {
+        "id": "exxon-valdez-radar-1989-1",
+        "x": 165,
+        "y": 195,
+        "r": 26,
+        "label": "Ship Rudder Steering",
+        "isFatalFlaw": false,
+        "feedback": "Crew ordered hard right—too late once over shallow reef rock."
+      },
+      {
+        "id": "exxon-valdez-radar-1989-2",
+        "x": 305,
+        "y": 155,
+        "r": 28,
+        "label": "Inoperable Ice Radar & Single Hull",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Broken Raycas radar blinded crew to reef danger, and single-hull steel tore straight into oil tanks."
+      },
+      {
+        "id": "exxon-valdez-radar-1989-3",
+        "x": 460,
+        "y": 210,
+        "r": 26,
+        "label": "Aft Engine Room",
+        "isFatalFlaw": false,
+        "feedback": "Propulsion ran smoothly—at 12 knots straight onto Bligh Reef."
+      },
+      {
+        "id": "exxon-valdez-radar-1989-4",
+        "x": 240,
+        "y": 255,
+        "r": 26,
+        "label": "Coast Guard Lane Beacon",
+        "isFatalFlaw": false,
+        "feedback": "Vessel left the standard lane purposely to dodge floating icebergs."
+      }
+    ]
+  },
+  {
+    "slug": "columbia-foam-2003",
+    "title": "Space Shuttle Columbia Foam Strike",
+    "dateKey": "02-01",
+    "displayDate": "February 1, 2003",
+    "year": 2003,
+    "category": "Engineering",
+    "tagline": "A briefcase-sized chunk of orange insulation foam broke free 81 seconds after launch—punching an unseen hole into the left wing.",
+    "disasterScore": 98,
+    "disasterLabel": "Orbiter Lost · 7 Astronauts",
+    "diagramType": "shuttle",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "7 killed · Ended Shuttle program in 2011",
+    "fatalFlawSummary": "Repeated harmless foam strikes had normalized danger at NASA. This time, 530 mph foam shattered fragile carbon-carbon wing leading-edge panel #8.",
+    "whatHappened": "Sixteen days later, 3,000 °F reentry plasma poured inside the left wing over Texas, tearing Columbia apart minutes before touchdown.",
+    "whatAlmostHappened": "Approving engineers' requests for spy-satellite wing photos could have spotted the breach—enabling a daring Atlantis orbital rescue mission.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Space_Shuttle_Columbia_disaster",
+    "hotspots": [
+      {
+        "id": "columbia-foam-2003-1",
+        "x": 160,
+        "y": 165,
+        "r": 26,
+        "label": "Flight Deck Windows",
+        "isFatalFlaw": false,
+        "feedback": "Cabin crew stayed unaware until hydraulics dropped sharply over California."
+      },
+      {
+        "id": "columbia-foam-2003-2",
+        "x": 305,
+        "y": 225,
+        "r": 28,
+        "label": "External Tank Foam → Wing Panel 8",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! A 1.7-lb insulation block slammed at 530 mph, cracking the carbon heat shield on the left wing."
+      },
+      {
+        "id": "columbia-foam-2003-3",
+        "x": 420,
+        "y": 175,
+        "r": 26,
+        "label": "Cargo Bay Doors",
+        "isFatalFlaw": false,
+        "feedback": "Research payloads inside operated smoothly throughout orbit."
+      },
+      {
+        "id": "columbia-foam-2003-4",
+        "x": 315,
+        "y": 290,
+        "r": 26,
+        "label": "Vertical Tail Fin",
+        "isFatalFlaw": false,
+        "feedback": "Aerodynamic yaw sensors fought bravely until structural breakup."
+      }
+    ]
+  },
+  {
+    "slug": "i35w-gusset-plate-2007",
+    "title": "I-35W Bridge Half-Inch Gusset Plates",
+    "dateKey": "08-01",
+    "displayDate": "August 1, 2007",
+    "year": 2007,
+    "category": "Engineering",
+    "tagline": "Steel connector plates bolted in 1967 were accidentally built half as thick as required—waiting forty years under rush-hour cars to fold.",
+    "disasterScore": 90,
+    "disasterLabel": "Rush-Hour Collapse · 13 Dead",
+    "diagramType": "bridge",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "13 killed · 145 injured in Minneapolis",
+    "fatalFlawSummary": "Engineers drew U10 steel gusset plates at 0.5 inches instead of 1.0 inch. Later repaving added 20% extra concrete weight—plus parked construction gravel!",
+    "whatHappened": "At 6:05 PM on a warm Wednesday evening, 1,000 feet of interstate crashed 115 feet straight into the Mississippi River.",
+    "whatAlmostHappened": "Double-checking gusset thickness during the 1967 blueprint review—or photographing bowed plates flagged in 2003—would have triggered easy steel stiffening.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/I-35W_Mississippi_River_bridge",
+    "hotspots": [
+      {
+        "id": "i35w-gusset-plate-2007-1",
+        "x": 160,
+        "y": 185,
+        "r": 26,
+        "label": "Riverbank Abutments",
+        "isFatalFlaw": false,
+        "feedback": "End piers stayed firmly anchored while the center truss buckled."
+      },
+      {
+        "id": "i35w-gusset-plate-2007-2",
+        "x": 310,
+        "y": 210,
+        "r": 28,
+        "label": "Undersized 0.5-in Gusset Plate U10",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Half-thickness steel connector plates quietly buckled under extra repaving and construction loads."
+      },
+      {
+        "id": "i35w-gusset-plate-2007-3",
+        "x": 450,
+        "y": 195,
+        "r": 26,
+        "label": "Steel Deck Guardrails",
+        "isFatalFlaw": false,
+        "feedback": "Guardrails rode downward with the falling concrete roadway."
+      },
+      {
+        "id": "i35w-gusset-plate-2007-4",
+        "x": 295,
+        "y": 125,
+        "r": 26,
+        "label": "Overhead Lighting Poles",
+        "isFatalFlaw": false,
+        "feedback": "Utility fixtures played zero role in the structural fold."
+      }
+    ]
+  },
+  {
+    "slug": "fukushima-seawall-2011",
+    "title": "Fukushima Low Seawall & Basement Generators",
+    "dateKey": "03-11",
+    "displayDate": "March 11, 2011",
+    "year": 2011,
+    "category": "Engineering",
+    "tagline": "The reactors survived a historic magnitude-9.0 earthquake flawlessly—only for backup diesel generators in low basements to drown an hour later.",
+    "disasterScore": 98,
+    "disasterLabel": "Level-7 Nuclear Crisis",
+    "diagramType": "reactor",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$200B+ cleanup · Zero immediate rad deaths",
+    "fatalFlawSummary": "Built atop a lowered bluff behind a 5.7m seawall, Fukushima placed emergency cooling generators below ground level—ignoring earlier tsunami research.",
+    "whatHappened": "A 14-meter wave swamped electrical switchgear, cutting core cooling and causing three hydrogen-gas meltdowns despite heroic 'Fukushima 50' crews.",
+    "whatAlmostHappened": "Relocating backup diesels uphill inside watertight vaults—just like nearby Onagawa plant did—would have kept every reactor cool safely!",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fukushima_nuclear_accident",
+    "hotspots": [
+      {
+        "id": "fukushima-seawall-2011-1",
+        "x": 220,
+        "y": 165,
+        "r": 26,
+        "label": "Seismic Reactor Scram",
+        "isFatalFlaw": false,
+        "feedback": "Control rods slammed shut automatically seconds after shaking began!"
+      },
+      {
+        "id": "fukushima-seawall-2011-2",
+        "x": 385,
+        "y": 245,
+        "r": 28,
+        "label": "Flooded Basement Generators",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Low seawall and basement-level diesels drowned under a 14m tsunami, killing cooling pumps."
+      },
+      {
+        "id": "fukushima-seawall-2011-3",
+        "x": 305,
+        "y": 125,
+        "r": 26,
+        "label": "Upper Vent Stack",
+        "isFatalFlaw": false,
+        "feedback": "Station blackout left valves impossible to vent without batteries."
+      },
+      {
+        "id": "fukushima-seawall-2011-4",
+        "x": 165,
+        "y": 250,
+        "r": 26,
+        "label": "Offsite Grid Towers",
+        "isFatalFlaw": false,
+        "feedback": "Quake toppled incoming wires, leaving everything dependent on backup diesels."
+      }
+    ]
+  },
+  {
+    "slug": "costa-concordia-2012",
+    "title": "Costa Concordia 'Salute' Reef Strike",
+    "dateKey": "01-13",
+    "displayDate": "January 13, 2012",
+    "year": 2012,
+    "category": "Engineering",
+    "tagline": "Turning off paper-chart distance alarms to wave close past a friend's island tore a 170-foot gash across a floating hotel.",
+    "disasterScore": 87,
+    "disasterLabel": "Capsized Liner · 32 Dead",
+    "diagramType": "ship",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "32 killed · $2B salvage & wreck removal",
+    "fatalFlawSummary": "Switching to a non-approved decorative sail-by route at 15 knots—and relying on an outdated zoomed-out screen—steered straight onto granite rocks off Giglio.",
+    "whatHappened": "Sea water flooded three engine compartments instantly, knocking out power before the 114,000-ton ship rolled sideways right outside harbor.",
+    "whatAlmostHappened": "Sticking to the approved bridge route with dual-check ECDIS alarms would have kept 4,200 guests kilometers away from submerged granite.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Costa_Concordia_disaster",
+    "hotspots": [
+      {
+        "id": "costa-concordia-2012-1",
+        "x": 170,
+        "y": 190,
+        "r": 26,
+        "label": "Upper Deck Lifeboats",
+        "isFatalFlaw": false,
+        "feedback": "Late abandon-ship order tilted the hull too far for starboard boats to launch."
+      },
+      {
+        "id": "costa-concordia-2012-2",
+        "x": 315,
+        "y": 245,
+        "r": 28,
+        "label": "Disabled Route Check & Reef Strike",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Steering off-chart past Giglio at 15 knots ripped a 170-ft hole across three flooded hull rooms."
+      },
+      {
+        "id": "costa-concordia-2012-3",
+        "x": 465,
+        "y": 180,
+        "r": 26,
+        "label": "Bridge Navigation Radar",
+        "isFatalFlaw": false,
+        "feedback": "Alarms worked—human pride overrode safe passage planning."
+      },
+      {
+        "id": "costa-concordia-2012-4",
+        "x": 295,
+        "y": 125,
+        "r": 26,
+        "label": "Starboard Stabilizer Fins",
+        "isFatalFlaw": false,
+        "feedback": "Hull steel never stood a chance against solid Mediterranean granite."
+      }
+    ]
+  },
+  {
+    "slug": "boeing-737max-mcas-2019",
+    "title": "Boeing 737 MAX Single-Sensor MCAS",
+    "dateKey": "03-10",
+    "displayDate": "March 10, 2019",
+    "year": 2019,
+    "category": "Engineering",
+    "tagline": "A hidden flight-control app shoved the jet's nose down again and again—relying on just ONE tiny wind vane outside the fuselage.",
+    "disasterScore": 95,
+    "disasterLabel": "Global Grounding · 346 Dead",
+    "diagramType": "aircraft",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "346 killed · $20B+ grounding loss",
+    "fatalFlawSummary": "To trim pilot simulator costs, software MCAS took readings from a single Angle-of-Attack sensor with zero redundancy and omitted mention from pilot manuals.",
+    "whatHappened": "Two tragic crashes inside five months forced the longest commercial airliner grounding in aviation history.",
+    "whatAlmostHappened": "Polling BOTH left and right AoA vanes—and capping automatic nose-down authority cleanly—would have prevented both losses instantly.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boeing_737_MAX_groundings",
+    "hotspots": [
+      {
+        "id": "boeing-737max-mcas-2019-1",
+        "x": 140,
+        "y": 185,
+        "r": 26,
+        "label": "Single AoA Vane → MCAS Bug",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Relying on one sensor without cross-check let faulty readings repeatedly force the jet nose-down."
+      },
+      {
+        "id": "boeing-737max-mcas-2019-2",
+        "x": 285,
+        "y": 235,
+        "r": 26,
+        "label": "Oversized LEAP Engines",
+        "isFatalFlaw": false,
+        "feedback": "New engines shifted pitch slightly—MCAS software failed to manage it safely."
+      },
+      {
+        "id": "boeing-737max-mcas-2019-3",
+        "x": 410,
+        "y": 195,
+        "r": 26,
+        "label": "Cabin Pressurization",
+        "isFatalFlaw": false,
+        "feedback": "Airframe systems functioned cleanly throughout both flights."
+      },
+      {
+        "id": "boeing-737max-mcas-2019-4",
+        "x": 480,
+        "y": 155,
+        "r": 26,
+        "label": "Tail Trim Wheel",
+        "isFatalFlaw": false,
+        "feedback": "Extreme aerodynamic load locked pilots out from cranking manual trim back."
+      }
+    ]
+  },
+  {
+    "slug": "arecibo-cable-2020",
+    "title": "Arecibo Telescope Socket Corrosion",
+    "dateKey": "12-01",
+    "displayDate": "December 1, 2020",
+    "year": 2020,
+    "category": "Engineering",
+    "tagline": "Slow zinc slippage inside 57-year-old steel sockets finally dropped 900 tons of electronics straight into the world's iconic alien-hunting dish.",
+    "disasterScore": 79,
+    "disasterLabel": "Icon Lost · 0 Casualties",
+    "diagramType": "telescope",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Iconic 1,000-ft dish destroyed forever",
+    "fatalFlawSummary": "Heavy tropical humidity, hurricanes, and deferred maintenance weakened cast-zinc sockets gripping steel suspension cables built in 1963.",
+    "whatHappened": "After one cable snapped in August and another in November, drone footage caught wires popping one-by-one before the entire suspended dome plunged 450 feet.",
+    "whatAlmostHappened": "Regular socket re-potting and replacing aging auxiliary cables before 2020 could have preserved the legendary dish for decades more radar science.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arecibo_Observatory",
+    "hotspots": [
+      {
+        "id": "arecibo-cable-2020-1",
+        "x": 165,
+        "y": 165,
+        "r": 26,
+        "label": "Tower #4 Zinc Cable Socket",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Slipping zinc inside 1963 steel sockets snapped cables sequentially under 900 tons of weight."
+      },
+      {
+        "id": "arecibo-cable-2020-2",
+        "x": 305,
+        "y": 250,
+        "r": 26,
+        "label": "1,000-ft Dish Reflector Panels",
+        "isFatalFlaw": false,
+        "feedback": "Panels simply absorbed the catastrophic impact from overhead."
+      },
+      {
+        "id": "arecibo-cable-2020-3",
+        "x": 445,
+        "y": 180,
+        "r": 26,
+        "label": "Dome Electronics Receiver",
+        "isFatalFlaw": false,
+        "feedback": "Hardware had recently mapped near-Earth asteroids cleanly."
+      },
+      {
+        "id": "arecibo-cable-2020-4",
+        "x": 305,
+        "y": 120,
+        "r": 26,
+        "label": "Hurricane Winds",
+        "isFatalFlaw": false,
+        "feedback": "No storm hit Dec 1—quiet fatigue finally exceeded steel grip."
+      }
+    ]
+  },
+  {
+    "slug": "ever-given-suez-2021",
+    "title": "Ever Given Wedged Across Suez Canal",
+    "dateKey": "03-23",
+    "displayDate": "March 23, 2021",
+    "year": 2021,
+    "category": "Engineering",
+    "tagline": "A 1,300-foot wall of stacked steel boxes caught desert crosswinds like a giant sail—blocking $9 billion a day in world trade for six straight days!",
+    "disasterScore": 71,
+    "disasterLabel": "Global Supply Jam · 6 Days",
+    "diagramType": "ship",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$54B+ delayed global cargo",
+    "fatalFlawSummary": "High sandstorm gusts pushed the ship sideways inside a narrow channel; shallow-water 'bank suction' slammed bow and stern into opposite clay banks.",
+    "whatHappened": "Over 400 ships stacked up across the Red Sea and Mediterranean until tugboats and a lucky full-moon super-tide popped the keel free.",
+    "whatAlmostHappened": "Using escort tugs during 40-knot dust storms—or cutting speed earlier—would have prevented history's most viral traffic jam.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction",
+    "hotspots": [
+      {
+        "id": "ever-given-suez-2021-1",
+        "x": 160,
+        "y": 185,
+        "r": 26,
+        "label": "Stacked Container Sail Area",
+        "isFatalFlaw": false,
+        "feedback": "High boxes caught desert wind—yet canal bank suction sealed the trap."
+      },
+      {
+        "id": "ever-given-suez-2021-2",
+        "x": 315,
+        "y": 215,
+        "r": 28,
+        "label": "Crosswind + Bank Suction Wedge",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Sandstorm gusts plus narrow shallow-water suction twisted bow and stern tightly into opposite banks."
+      },
+      {
+        "id": "ever-given-suez-2021-3",
+        "x": 465,
+        "y": 180,
+        "r": 26,
+        "label": "Aft Rudder & Prop",
+        "isFatalFlaw": false,
+        "feedback": "Crew reversed hard—too much momentum inside a narrow trench."
+      },
+      {
+        "id": "ever-given-suez-2021-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Suez Dredge Fleet",
+        "isFatalFlaw": false,
+        "feedback": "Dredgers actually saved the day by digging out 30,000 cubic meters of sand!"
+      }
+    ]
+  },
+  {
+    "slug": "titan-submersible-2023",
+    "title": "Titan Submersible Carbon Hull",
+    "dateKey": "06-18",
+    "displayDate": "June 18, 2023",
+    "year": 2023,
+    "category": "Engineering",
+    "tagline": "Using non-certified carbon fiber instead of spherical titanium ignored every warning from veteran deep-sea engineers.",
+    "disasterScore": 96,
+    "disasterLabel": "Instant Implosion · 5 Dead",
+    "diagramType": "submarine",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "5 killed · 3,800m North Atlantic",
+    "fatalFlawSummary": "Carbon fibers shine under outward pulling tension—not crushing 5,500 psi deep-ocean squeezing. Repeated dives silently delaminated glue seams inside the hull.",
+    "whatHappened": "Two hours into a Titanic dive, acoustic sensors caught an instantaneous implosion lasting less than 20 milliseconds.",
+    "whatAlmostHappened": "Building a standard certified spherical titanium hull—backed by independent pressure-tank certification—has achieved 100% safety across thousands of dives.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Titan_submersible_implosion",
+    "hotspots": [
+      {
+        "id": "titan-submersible-2023-1",
+        "x": 145,
+        "y": 205,
+        "r": 26,
+        "label": "Rear Titanium Tail Fairing",
+        "isFatalFlaw": false,
+        "feedback": "Non-pressurized cone held electronics outside the crush zone."
+      },
+      {
+        "id": "titan-submersible-2023-2",
+        "x": 300,
+        "y": 195,
+        "r": 28,
+        "label": "Uncertified Carbon-Fiber Cylinder",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Repeated deep-pressure cycles weakened bonded carbon fibers poorly suited to extreme compression."
+      },
+      {
+        "id": "titan-submersible-2023-3",
+        "x": 450,
+        "y": 205,
+        "r": 26,
+        "label": "Forward Acrylic Viewport",
+        "isFatalFlaw": false,
+        "feedback": "Actually tested weaker than requested—yet cylinder failure hit first."
+      },
+      {
+        "id": "titan-submersible-2023-4",
+        "x": 300,
+        "y": 115,
+        "r": 26,
+        "label": "Acoustic Hull Monitor",
+        "isFatalFlaw": false,
+        "feedback": "A loud 'crack' appeared on dive 80—and was tragically brushed off!"
+      }
+    ]
+  },
+  {
+    "slug": "crowdstrike-channel291-2024",
+    "title": "CrowdStrike Update File Crash",
+    "dateKey": "07-19",
+    "displayDate": "July 19, 2024",
+    "year": 2024,
+    "category": "Engineering",
+    "tagline": "One mismatched config file pushed simultaneously to 8.5 million Windows computers froze airports, banks, and hospitals worldwide.",
+    "disasterScore": 84,
+    "disasterLabel": "Largest IT Outage in History",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$5B+ estimated business losses",
+    "fatalFlawSummary": "A rapid-response Content File shipped with 21 input fields where the kernel driver expected strictly 20—triggering an instant null-pointer blue screen across machines.",
+    "whatHappened": "Skipping staged canary rollouts pushed the bad file globally in minutes, grounding 10,000+ flights until staff hand-deleted one file in Safe Mode.",
+    "whatAlmostHappened": "Automated field-count validation AND gradual canary rings (1% → 5% → 100%) would have caught the typo before hitting a single major airport.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages",
+    "hotspots": [
+      {
+        "id": "crowdstrike-channel291-2024-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Windows OS Kernel",
+        "isFatalFlaw": false,
+        "feedback": "Windows simply crashed safely when fed invalid memory from a privileged driver."
+      },
+      {
+        "id": "crowdstrike-channel291-2024-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "21-vs-20 Field Bug & No Canary",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! One unchecked config update pushed globally at once crashed 8.5M PCs simultaneously."
+      },
+      {
+        "id": "crowdstrike-channel291-2024-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Airport Check-In Displays",
+        "isFatalFlaw": false,
+        "feedback": "Screens went blue purely as victims of the pushed security update."
+      },
+      {
+        "id": "crowdstrike-channel291-2024-4",
+        "x": 305,
+        "y": 270,
+        "r": 26,
+        "label": "Safe-Mode BitLocker Fix",
+        "isFatalFlaw": false,
+        "feedback": "Manual deletion fixed each PC—just agonizingly slow across thousands of terminals!"
+      }
+    ]
+  },
+  {
+    "slug": "y2k-two-digit-year-1999",
+    "title": "Y2K Two-Digit Date Shortcut",
+    "dateKey": "01-01",
+    "displayDate": "January 1, 2000",
+    "year": 2000,
+    "category": "Engineering",
+    "tagline": "Saving two tiny bytes of 1960s punch-card memory by writing '99' instead of '1999' triggered a $300B global software rewrite!",
+    "disasterScore": 48,
+    "disasterLabel": "Disaster Averted by Engineers",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$300B+ spent · Smooth midnight rollover",
+    "fatalFlawSummary": "Early programmers assumed their COBOL bank and power-grid code would be retired decades before 2000—making '00' look like the year 1900.",
+    "whatHappened": "Because unsung engineers spent years patching billions of lines ahead of midnight, clocks flipped past Dec 31, 1999 with only tiny glitches.",
+    "whatAlmostHappened": "Writing four-digit ISO years from day one would have spared an entire generation of frantic millennium bug hunts.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Year_2000_problem",
+    "hotspots": [
+      {
+        "id": "y2k-two-digit-year-1999-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Wall Street Mainframes",
+        "isFatalFlaw": false,
+        "feedback": "Massive testing kept banking switches running seamlessly."
+      },
+      {
+        "id": "y2k-two-digit-year-1999-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Two-Digit 'YY' Year Field",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Storing '00' instead of '2000' threatened interest math, schedules, and age checks worldwide."
+      },
+      {
+        "id": "y2k-two-digit-year-1999-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Air Traffic Displays",
+        "isFatalFlaw": false,
+        "feedback": "Pre-remediated cleanly well ahead of December 1999."
+      },
+      {
+        "id": "y2k-two-digit-year-1999-4",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "Consumer Home PCs",
+        "isFatalFlaw": false,
+        "feedback": "Home desktops handled midnight mostly fine—critical COBOL stayed behind banks!"
+      }
+    ]
+  },
+  {
+    "slug": "pentium-fdiv-bug-1994",
+    "title": "Intel Pentium FDIV Lookup Error",
+    "dateKey": "11-22",
+    "displayDate": "November 22, 1994",
+    "year": 1994,
+    "category": "Engineering",
+    "tagline": "Five missing numbers inside a chip lookup table gave slightly wrong long division—and cost Intel nearly half a billion dollars to replace!",
+    "disasterScore": 63,
+    "disasterLabel": "Iconic Chip Recall · $475M",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$475M write-off · Free chip swap",
+    "fatalFlawSummary": "During hurried chip layout, a script omitted five entries inside a division table; rare inputs returned results off in the fifth decimal place.",
+    "whatHappened": "Math professor Thomas Nicely spotted the glitch hunting twin primes; mocking jokes online forced Intel to offer unconditional replacements.",
+    "whatAlmostHappened": "Automated formal-verification scripts on arithmetic tables now guarantee zero dropped rows before silicon enters fabs.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pentium_FDIV_bug",
+    "hotspots": [
+      {
+        "id": "pentium-fdiv-bug-1994-1",
+        "x": 175,
+        "y": 180,
+        "r": 26,
+        "label": "CPU Clock Circuit",
+        "isFatalFlaw": false,
+        "feedback": "Pentium speed worked flawlessly—just rare floating-point math drifted."
+      },
+      {
+        "id": "pentium-fdiv-bug-1994-2",
+        "x": 315,
+        "y": 195,
+        "r": 28,
+        "label": "5 Missing Division Table Entries",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Omitting 5 cells inside the divider array corrupted rare calculations like 4195835 / 3145727."
+      },
+      {
+        "id": "pentium-fdiv-bug-1994-3",
+        "x": 450,
+        "y": 185,
+        "r": 26,
+        "label": "Intel PR Response",
+        "isFatalFlaw": false,
+        "feedback": "Initially refusing free swaps blew a tiny math flaw into a massive headline storm!"
+      },
+      {
+        "id": "pentium-fdiv-bug-1994-4",
+        "x": 305,
+        "y": 270,
+        "r": 26,
+        "label": "Memory Cache",
+        "isFatalFlaw": false,
+        "feedback": "Caches fetched bits cleanly without corrupting values."
+      }
+    ]
+  },
+  {
+    "slug": "patriot-clock-drift-1991",
+    "title": "Patriot Missile 0.34-Second Drift",
+    "dateKey": "02-25",
+    "displayDate": "February 25, 1991",
+    "year": 1991,
+    "category": "Engineering",
+    "tagline": "Chopping a repeating binary decimal off at 24 bits left a radar clock lagging one-third of a second—missing an incoming Scud by 600 meters.",
+    "disasterScore": 93,
+    "disasterLabel": "Deadly Rounding Error · 28 Dead",
+    "diagramType": "radar",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "28 soldiers killed · Dhahran, Saudi Arabia",
+    "fatalFlawSummary": "The fraction 1/10 repeats forever in binary (0.000110011...). Truncated inside a 24-bit register, error piled up over 100 hours without rebooting.",
+    "whatHappened": "Tracking software looked half a kilometer away from the actual supersonic warhead, failing to fire an interceptor.",
+    "whatAlmostHappened": "Re-zeroing elapsed timer drift or multiplying with 48-bit precision—fixed in a patch that arrived one day later!—would have caught the missile.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/MIM-104_Patriot#Failure_at_Dhahran",
+    "hotspots": [
+      {
+        "id": "patriot-clock-drift-1991-1",
+        "x": 170,
+        "y": 190,
+        "r": 26,
+        "label": "Interceptor Rocket Engine",
+        "isFatalFlaw": false,
+        "feedback": "The missile itself never even launched—radar looked in the wrong patch of sky."
+      },
+      {
+        "id": "patriot-clock-drift-1991-2",
+        "x": 315,
+        "y": 185,
+        "r": 28,
+        "label": "24-Bit Binary 0.1s Rounding Drift",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Chopping binary 1/10th drifted 0.34s after 100 straight hours, shifting target box 600 meters off."
+      },
+      {
+        "id": "patriot-clock-drift-1991-3",
+        "x": 455,
+        "y": 195,
+        "r": 26,
+        "label": "Ground Antenna Dish",
+        "isFatalFlaw": false,
+        "feedback": "Detected the Scud first—software tracking threw the echo out as noise!"
+      },
+      {
+        "id": "patriot-clock-drift-1991-4",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "100-Hour Continuous Uptime",
+        "isFatalFlaw": false,
+        "feedback": "Designed originally for short mobile bursts—never rebooted inside fixed base."
+      }
+    ]
+  },
+  {
+    "slug": "morris-worm-1988",
+    "title": "The Morris Worm Runaway Loop",
+    "dateKey": "11-02",
+    "displayDate": "November 2, 1988",
+    "year": 1988,
+    "category": "Engineering",
+    "tagline": "Trying simply to count how big the early internet was, a grad student's tiny math mistake jammed 10% of the entire network overnight.",
+    "disasterScore": 68,
+    "disasterLabel": "First Major Internet Worm",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "~6,000 Unix hosts paralyzed · $10M+ fix",
+    "fatalFlawSummary": "Fearing admins would fake 'already infected' flags, Robert Tappan Morris told his worm to re-infect 1 out of 7 times—multiplying copies endlessly!",
+    "whatHappened": "Within hours, MIT, NASA, and university servers slowed to a crawl, sparking the birth of CERT cybersecurity response teams.",
+    "whatAlmostHappened": "Leaving out the re-infection dice roll—or simply running an authorized survey—would have kept the fledgling internet humming peacefully.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morris_worm",
+    "hotspots": [
+      {
+        "id": "morris-worm-1988-1",
+        "x": 175,
+        "y": 185,
+        "r": 26,
+        "label": "Email Sendmail Gateway",
+        "isFatalFlaw": false,
+        "feedback": "Sendmail provided one entry door—the endless copy loop caused the real crash."
+      },
+      {
+        "id": "morris-worm-1988-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "1-in-7 Re-Infection Bug",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Stacking dozens of duplicate worm copies per server drained every drop of CPU and memory."
+      },
+      {
+        "id": "morris-worm-1988-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Early ARPANET Backbone",
+        "isFatalFlaw": false,
+        "feedback": "Email disconnects forced campuses onto paper faxes for two straight days."
+      },
+      {
+        "id": "morris-worm-1988-4",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "Default Weak Passwords",
+        "isFatalFlaw": false,
+        "feedback": "Password guessing spread the worm—modern MFA stops this class cold."
+      }
+    ]
+  },
+  {
+    "slug": "heartbleed-openssl-2014",
+    "title": "Heartbleed 1-Line Missing Check",
+    "dateKey": "04-07",
+    "displayDate": "April 7, 2014",
+    "year": 2014,
+    "category": "Engineering",
+    "tagline": "For two years, a single missing length check let strangers politely ask half the web's HTTPS servers to mail back 64 KB of secret RAM.",
+    "disasterScore": 82,
+    "disasterLabel": "Half-Million Sites Exposed",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Passwords & TLS keys leaked worldwide",
+    "fatalFlawSummary": "OpenSSL's 'Heartbeat' ping echoed back whatever byte count the caller claimed—never checking if the caller actually sent that many bytes!",
+    "whatHappened": "Over-reading adjacent memory handed attackers raw user passwords, cookies, and private server certificates with zero trace in logs.",
+    "whatAlmostHappened": "One single bounds-check `if` statement (`if (1 + 2 + payload + 16 > s->s3->rrec.length) return 0;`) closed the entire hole forever.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Heartbleed",
+    "hotspots": [
+      {
+        "id": "heartbleed-openssl-2014-1",
+        "x": 175,
+        "y": 185,
+        "r": 26,
+        "label": "HTTPS Padlock Cipher",
+        "isFatalFlaw": false,
+        "feedback": "AES/RSA encryption math stayed rock solid—servers spilled memory directly!"
+      },
+      {
+        "id": "heartbleed-openssl-2014-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Missing Payload Bounds Check",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Trusting a caller's fake length field let attackers read 64 KB chunks of live server passwords."
+      },
+      {
+        "id": "heartbleed-openssl-2014-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Tiny Underfunded Maintainer Team",
+        "isFatalFlaw": false,
+        "feedback": "Almost all of the internet leaned on an unpaid open-source library!"
+      },
+      {
+        "id": "heartbleed-openssl-2014-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Zero Audit Log Trace",
+        "isFatalFlaw": false,
+        "feedback": "Made detecting past theft virtually impossible across affected hosts."
+      }
+    ]
+  },
+  {
+    "slug": "three-mile-island-valve-1979",
+    "title": "Three Mile Island Indicator Light",
+    "dateKey": "03-28",
+    "displayDate": "March 28, 1979",
+    "year": 1979,
+    "category": "Engineering",
+    "tagline": "A single dashboard bulb labeled 'CLOSED' actually only meant 'we sent the power-off signal'—hiding a stuck-open valve draining cooling water!",
+    "disasterScore": 89,
+    "disasterLabel": "Partial Meltdown · 0 Immediate Deaths",
+    "diagramType": "reactor",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$1B cleanup · US nuclear freeze for decades",
+    "fatalFlawSummary": "Relief valve PORV jammed open while an ambiguous panel bulb tricked operators into throttling emergency water pumps dry for over two hours.",
+    "whatHappened": "Half the reactor core melted safely inside thick containment walls, releasing tiny radiation yet freezing American nuclear construction for thirty years.",
+    "whatAlmostHappened": "Wiring a direct flow/position sensor straight onto the valve—standard human-factors design today!—would have stopped the loss in seconds.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Three_Mile_Island_accident",
+    "hotspots": [
+      {
+        "id": "three-mile-island-valve-1979-1",
+        "x": 180,
+        "y": 190,
+        "r": 26,
+        "label": "Thick Containment Dome",
+        "isFatalFlaw": false,
+        "feedback": "Concrete dome held up heroically, preventing wide off-site fallout."
+      },
+      {
+        "id": "three-mile-island-valve-1979-2",
+        "x": 320,
+        "y": 165,
+        "r": 28,
+        "label": "Stuck Valve + Misleading Bulb",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Dashboard lamp showed 'command sent,' not 'actually shut'—masking water pouring out of the core!"
+      },
+      {
+        "id": "three-mile-island-valve-1979-3",
+        "x": 445,
+        "y": 225,
+        "r": 26,
+        "label": "Backup Feedwater Pumps",
+        "isFatalFlaw": false,
+        "feedback": "Two closed maintenance tags hid behind hanging yellow warning stickers."
+      },
+      {
+        "id": "three-mile-island-valve-1979-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Operator Training Manuals",
+        "isFatalFlaw": false,
+        "feedback": "Procedures omitted loss-of-coolant clues while alarms flashed simultaneously."
+      }
+    ]
+  },
+  {
+    "slug": "galileo-antenna-1991",
+    "title": "Galileo Spacecraft Sticky Umbrella",
+    "dateKey": "04-11",
+    "displayDate": "April 11, 1991",
+    "year": 1991,
+    "category": "Engineering",
+    "tagline": "Cross-country truck vibrations rubbed dry lubricant off three tiny pins—leaving Jupiter's flagship dish half-stuck like a jammed umbrella.",
+    "disasterScore": 62,
+    "disasterLabel": "Rescued by Ingenious Code",
+    "diagramType": "orbiter",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "1000× slower bandwidth · Still succeeded!",
+    "fatalFlawSummary": "Delayed by Challenger, Galileo rode flatbed trailers between California and Florida three times, scraping protective coating off its main antenna ribs.",
+    "whatHappened": "Three of eighteen titanium ribs refused to unhook in deep space, slashing radio bandwidth from 134,000 bps down to barely 16 bps!",
+    "whatAlmostHappened": "Clever JPL engineers uploaded fresh compression software onto backup tiny omni antennas—delivering over 70% of all planned Jupiter science!",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)",
+    "hotspots": [
+      {
+        "id": "galileo-antenna-1991-1",
+        "x": 140,
+        "y": 175,
+        "r": 26,
+        "label": "RTG Nuclear Power Boom",
+        "isFatalFlaw": false,
+        "feedback": "Plutonium power flowed steadily for fourteen years around Jupiter."
+      },
+      {
+        "id": "galileo-antenna-1991-2",
+        "x": 310,
+        "y": 95,
+        "r": 28,
+        "label": "3 Jammed Umbrella Dish Ribs",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Truck-trip vibration wore off pin lubricant, trapping the main high-gain dish half-closed."
+      },
+      {
+        "id": "galileo-antenna-1991-3",
+        "x": 475,
+        "y": 205,
+        "r": 26,
+        "label": "Flight Computer Memory",
+        "isFatalFlaw": false,
+        "feedback": "Ironically, NASA used that tiny spare computer to rescue the entire mission!"
+      },
+      {
+        "id": "galileo-antenna-1991-4",
+        "x": 315,
+        "y": 270,
+        "r": 26,
+        "label": "Atmospheric Entry Probe",
+        "isFatalFlaw": false,
+        "feedback": "Dropped cleanly into Jupiter's clouds at 106,000 mph!"
+      }
+    ]
+  },
+  {
+    "slug": "genesis-gravity-switch-2004",
+    "title": "Genesis Probe Upside-Down Switch",
+    "dateKey": "09-08",
+    "displayDate": "September 8, 2004",
+    "year": 2004,
+    "category": "Engineering",
+    "tagline": "A tiny deceleration switch mounted upside-down caused a NASA solar-wind capsule to skip its parachute and slam straight into Utah mud.",
+    "disasterScore": 72,
+    "disasterLabel": "Zero Parachute · 193 mph Crash",
+    "diagramType": "spacecraft",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$264M mission · Wafers partially salvaged",
+    "fatalFlawSummary": "Engineers flipped the gravity-sensor drawing 180 degrees during assembly—and skipped a simple drop-test verification that would have spotted it instantly.",
+    "whatHappened": "Believing it had never hit Earth's atmosphere, Genesis plunged without a chute before Hollywood helicopter stunt pilots watched it crater live.",
+    "whatAlmostHappened": "Running a $100 centrifuge polarity check—or checking drawing flips during review—would have kept the delicate gold solar wafers spotless.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Genesis_(spacecraft)",
+    "hotspots": [
+      {
+        "id": "genesis-gravity-switch-2004-1",
+        "x": 165,
+        "y": 180,
+        "r": 26,
+        "label": "Gold Solar Collector Wafers",
+        "isFatalFlaw": false,
+        "feedback": "Brittle collectors shattered on impact—miraculously labs salvaged key atoms anyway!"
+      },
+      {
+        "id": "genesis-gravity-switch-2004-2",
+        "x": 310,
+        "y": 190,
+        "r": 28,
+        "label": "Upside-Down G-Switch Sensor",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Mounting the deceleration switch backward prevented parachute deployment completely."
+      },
+      {
+        "id": "genesis-gravity-switch-2004-3",
+        "x": 450,
+        "y": 185,
+        "r": 26,
+        "label": "Hollywood Rescue Choppers",
+        "isFatalFlaw": false,
+        "feedback": "Stunt pilots stood ready in mid-air to snag the chute—never got the chance!"
+      },
+      {
+        "id": "genesis-gravity-switch-2004-4",
+        "x": 305,
+        "y": 270,
+        "r": 26,
+        "label": "Heat Shield Entry",
+        "isFatalFlaw": false,
+        "feedback": "Protected the capsule cleanly down to Mach 1 before gravity took over."
+      }
+    ]
+  },
+  {
+    "slug": "noaa-n-prime-bolts-2003",
+    "title": "NOAA-N Prime Missing 24 Bolts",
+    "dateKey": "09-06",
+    "displayDate": "September 6, 2003",
+    "year": 2003,
+    "category": "Engineering",
+    "tagline": "Technicians wheeled a $239 million weather satellite sideways—forgetting nobody had checked if 24 floor bolts were installed first.",
+    "disasterScore": 75,
+    "disasterLabel": "Floor Drop · $135M Repair",
+    "diagramType": "spacecraft",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$135M repair cost · 0 injuries",
+    "fatalFlawSummary": "Another crew had unbolted the Turn-Over Cart adapter plate the day before without updating the paper sign-off sheet.",
+    "whatHappened": "Tilting the satellite tipped it straight off its cradle onto the cleanroom floor in a famous heartbreaking NASA photograph.",
+    "whatAlmostHappened": "A mandatory tactile tug-test plus updated digital work-log checklist would have caught all 24 empty bolt holes in five seconds.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/NOAA-19",
+    "hotspots": [
+      {
+        "id": "noaa-n-prime-bolts-2003-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Solar Array Mounting Hinge",
+        "isFatalFlaw": false,
+        "feedback": "Bent cleanly during the fall and had to be remanufactured."
+      },
+      {
+        "id": "noaa-n-prime-bolts-2003-2",
+        "x": 310,
+        "y": 225,
+        "r": 28,
+        "label": "24 Missing Cart Tie-Down Bolts",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Unrecorded bolt removal let the entire $239M spacecraft slide straight onto the cleanroom floor."
+      },
+      {
+        "id": "noaa-n-prime-bolts-2003-3",
+        "x": 450,
+        "y": 180,
+        "r": 26,
+        "label": "Cleanroom Crane Rig",
+        "isFatalFlaw": false,
+        "feedback": "Hadn't hooked on yet—crews were rotating horizontally by hand."
+      },
+      {
+        "id": "noaa-n-prime-bolts-2003-4",
+        "x": 305,
+        "y": 120,
+        "r": 26,
+        "label": "Weather Radiometers",
+        "isFatalFlaw": false,
+        "feedback": "Thankfully rebuilt—NOAA-19 launched safely in 2009!"
+      }
+    ]
+  },
+  {
+    "slug": "sampoong-rooftop-ac-1995",
+    "title": "Sampoong Store Rooftop AC Drag",
+    "dateKey": "06-29",
+    "displayDate": "June 29, 1995",
+    "year": 1995,
+    "category": "Engineering",
+    "tagline": "Dragging 45-ton cooling towers across a department-store roof—instead of lifting them by crane—cracked concrete columns down five floors.",
+    "disasterScore": 97,
+    "disasterLabel": "Deadliest Peacetime Collapse",
+    "diagramType": "tower",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "502 killed · Overhaul of South Korean safety",
+    "fatalFlawSummary": "Owners added an extra fifth floor of heavy restaurant soup pots, shaved support columns thinner to make room for escalators, and slid giant AC chillers on rollers.",
+    "whatHappened": "Even as five-inch ceiling cracks poured plaster onto shoppers that morning, executives held an evacuation meeting—without alerting the public floor.",
+    "whatAlmostHappened": "Using a rooftop crane AND honoring structural column loads (never turning a 4-floor office into a 5-floor mall!) would have prevented every loss.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sampoong_Department_Store_collapse",
+    "hotspots": [
+      {
+        "id": "sampoong-rooftop-ac-1995-1",
+        "x": 170,
+        "y": 190,
+        "r": 26,
+        "label": "Basement Food Court",
+        "isFatalFlaw": false,
+        "feedback": "Filled smoothly until five floors pancaked straight downward in 20 seconds."
+      },
+      {
+        "id": "sampoong-rooftop-ac-1995-2",
+        "x": 305,
+        "y": 135,
+        "r": 28,
+        "label": "Dragged AC Units & Shaved Columns",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Sliding 45-ton chillers across thinned columns punched clean through concrete roof slabs."
+      },
+      {
+        "id": "sampoong-rooftop-ac-1995-3",
+        "x": 445,
+        "y": 215,
+        "r": 26,
+        "label": "Escalator Cut-Out Well",
+        "isFatalFlaw": false,
+        "feedback": "Slicing steel rebar away left zero safety factor around center pillars."
+      },
+      {
+        "id": "sampoong-rooftop-ac-1995-4",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "Ignored Morning Cracks",
+        "isFatalFlaw": false,
+        "feedback": "Executives evacuated their own wing without ringing floor alarms."
+      }
+    ]
+  },
+  {
+    "slug": "london-walkie-talkie-glare-2013",
+    "title": "London 'Walkie-Talkie' Death Ray",
+    "dateKey": "09-02",
+    "displayDate": "September 2, 2013",
+    "year": 2013,
+    "category": "Engineering",
+    "tagline": "A curved glass skyscraper focused midday sunlight straight onto the street—melting a parked Jaguar's mirror and frying an egg on the sidewalk!",
+    "disasterScore": 54,
+    "disasterLabel": "Solar Glare Fix · £10M Shade",
+    "diagramType": "tower",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "£10M retrofitted louver fins",
+    "fatalFlawSummary": "Architect Rafael Viñoly designed a concave south-facing glass wall acting like a giant magnifying mirror—accidentally reaching 242 °F along Eastcheap.",
+    "whatHappened": "For two scorching hours every September day, heat warped plastic trim, scorched doormats, and turned reporters' sidewalk skillets sizzling hot.",
+    "whatAlmostHappened": "Installing angled matte sunshade louvers before glass went up—now modeled routinely in solar-ray CAD—would have diffused the beam cleanly.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/20_Fenchurch_Street",
+    "hotspots": [
+      {
+        "id": "london-walkie-talkie-glare-2013-1",
+        "x": 185,
+        "y": 195,
+        "r": 26,
+        "label": "Sky Garden Rooftop",
+        "isFatalFlaw": false,
+        "feedback": "Still one of London's favorite free panoramic decks!"
+      },
+      {
+        "id": "london-walkie-talkie-glare-2013-2",
+        "x": 320,
+        "y": 165,
+        "r": 28,
+        "label": "Concave Reflective Glass Wall",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Curved mirrored windows focused noon sun rays into a 242 °F street-level magnifying beam."
+      },
+      {
+        "id": "london-walkie-talkie-glare-2013-3",
+        "x": 445,
+        "y": 225,
+        "r": 26,
+        "label": "Parked Jaguar Sedan",
+        "isFatalFlaw": false,
+        "feedback": "Innocent victim—building owners paid the melted-mirror repair bill."
+      },
+      {
+        "id": "london-walkie-talkie-glare-2013-4",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "Street Shading Umbrellas",
+        "isFatalFlaw": false,
+        "feedback": "Temporary black scaffolding kept pedestrians safe until permanent louvers arrived."
+      }
+    ]
+  },
+  {
+    "slug": "hannibal-alps-rome-216bce",
+    "title": "Hannibal Stops Short of Rome",
+    "dateKey": "08-02",
+    "displayDate": "August 2, 216 BCE",
+    "year": -216,
+    "category": "Strategy",
+    "tagline": "After pulling off history's greatest ambush at Cannae, Carthage's general famously paused—sparring his cavalry's famous rebuke.",
+    "disasterScore": 86,
+    "disasterLabel": "Lost War After Epic Win",
+    "diagramType": "tank",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Carthage destroyed 70 years later",
+    "fatalFlawSummary": "Hannibal lacked siege towers and fresh Italian allies—letting resilient Rome rebuild fresh citizen legions from scratch without suing for peace.",
+    "whatHappened": "Even losing 50,000 soldiers in one afternoon, Rome simply refused to surrender, eventually invading Africa and defeating Hannibal at Zama.",
+    "whatAlmostHappened": "Immediate blockade of Roman ports—or sustained supply convoys from Carthage—might have toppled the Republic right at its weakest hour.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Cannae",
+    "hotspots": [
+      {
+        "id": "hannibal-alps-rome-216bce-1",
+        "x": 165,
+        "y": 190,
+        "r": 26,
+        "label": "Double-Envelopment Pincer",
+        "isFatalFlaw": false,
+        "feedback": "Tactically spotless—military academies still teach Cannae today!"
+      },
+      {
+        "id": "hannibal-alps-rome-216bce-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "No Siege Plan or Supply Line",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Mastering battlefield tactics without siege gear or reinforcements left Rome free to recover."
+      },
+      {
+        "id": "hannibal-alps-rome-216bce-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Alpine War Elephants",
+        "isFatalFlaw": false,
+        "feedback": "Iconic crossing—yet nearly all elephants died in Italy's winter."
+      },
+      {
+        "id": "hannibal-alps-rome-216bce-4",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "Roman Stubbornness",
+        "isFatalFlaw": false,
+        "feedback": "Refusing peace talks surprised every Hellenistic king watching."
+      }
+    ]
+  },
+  {
+    "slug": "spanish-armada-1588",
+    "title": "Spanish Armada Rigid Formation",
+    "dateKey": "07-29",
+    "displayDate": "July 29, 1588",
+    "year": 1588,
+    "category": "Strategy",
+    "tagline": "Giant floating castles packed with soldiers met nimble English long-range cannons—and howling North Atlantic fire-ships.",
+    "disasterScore": 89,
+    "disasterLabel": "Imperial Shift · ~60 Ships Lost",
+    "diagramType": "warship",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Handed Atlantic rise to England",
+    "fatalFlawSummary": "Philip II ordered his fleet to link up mechanically with troops in shallow Flanders—ignoring zero deep-water ports and slow reloading guns.",
+    "whatHappened": "Midnight English burning 'hellburner' ships shattered formation off Calais, pushing half the Armada onto rocky Irish coasts during storms.",
+    "whatAlmostHappened": "Flexible maneuvering and faster wheeled cannons—plus abandoning the fixed rendezvous—could have preserved Spain's unmatched naval core.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spanish_Armada",
+    "hotspots": [
+      {
+        "id": "spanish-armada-1588-1",
+        "x": 165,
+        "y": 205,
+        "r": 26,
+        "label": "Heavy Boarding Galleons",
+        "isFatalFlaw": false,
+        "feedback": "Great for close hand combat—English ships simply stayed out of grappling range!"
+      },
+      {
+        "id": "spanish-armada-1588-2",
+        "x": 315,
+        "y": 180,
+        "r": 28,
+        "label": "Rigid Plan & No Deep Port",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Trying to meet land troops without a safe harbor left the fleet trapped against burning fire-ships."
+      },
+      {
+        "id": "spanish-armada-1588-3",
+        "x": 455,
+        "y": 215,
+        "r": 26,
+        "label": "Slow Single-Shot Guns",
+        "isFatalFlaw": false,
+        "feedback": "Heavy wooden carriages blocked rapid reloading during Channel skirmishes."
+      },
+      {
+        "id": "spanish-armada-1588-4",
+        "x": 305,
+        "y": 120,
+        "r": 26,
+        "label": "North Sea Storms",
+        "isFatalFlaw": false,
+        "feedback": "The famous 'Protestant Wind' smashed retreating ships onto Scottish & Irish rocks."
+      }
+    ]
+  },
+  {
+    "slug": "darien-scheme-1698",
+    "title": "Scotland's Darien Colony Gamble",
+    "dateKey": "11-02",
+    "displayDate": "November 2, 1698",
+    "year": 1698,
+    "category": "Strategy",
+    "tagline": "Scotland bet roughly a fifth of its entire national cash on an uncharted mosquito-ridden Panama swamp—triggering union with England!",
+    "disasterScore": 88,
+    "disasterLabel": "National Bankruptcy · 2,000 Dead",
+    "diagramType": "ship",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "~20% of Scotland's circulating wealth lost",
+    "fatalFlawSummary": "Hoping to dig a shortcut trade hub, backers packed woolen wigs and combs into tropical rainforest while banning trade with neighboring Spanish forts.",
+    "whatHappened": "Malaria, monsoon rot, and naval blockades wiped out two expeditions—forcing Scotland's indebted parliament toward the 1707 Acts of Union.",
+    "whatAlmostHappened": "Surveying climate and European treaties first would have spared thousands of lives—and rewritten British political geography completely.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Darien_scheme",
+    "hotspots": [
+      {
+        "id": "darien-scheme-1698-1",
+        "x": 165,
+        "y": 195,
+        "r": 26,
+        "label": "Wigs & Woolen Cargo",
+        "isFatalFlaw": false,
+        "feedback": "Comically unsuited for equatorial jungle barter!"
+      },
+      {
+        "id": "darien-scheme-1698-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Zero Survey & All-In National Bet",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Pouring 20% of national savings into malarial territory claimed by Spain bankrupted Scotland."
+      },
+      {
+        "id": "darien-scheme-1698-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Rival Trade Blockade",
+        "isFatalFlaw": false,
+        "feedback": "English king barred colonies from reselling food to starving Scots."
+      },
+      {
+        "id": "darien-scheme-1698-4",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "1707 Act of Union",
+        "isFatalFlaw": false,
+        "feedback": "Bailout clauses literally folded Scotland and England into Great Britain."
+      }
+    ]
+  },
+  {
+    "slug": "tulip-mania-1637",
+    "title": "Dutch Tulip Mania Peak",
+    "dateKey": "02-03",
+    "displayDate": "February 3, 1637",
+    "year": 1637,
+    "category": "Strategy",
+    "tagline": "At peak euphoria in Haarlem, a single striped tulip bulb traded for the price of a luxury canal house before plunging 95% in one afternoon.",
+    "disasterScore": 66,
+    "disasterLabel": "History's Iconic Speculative Bubble",
+    "diagramType": "storefront",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Single bulb = 10× a craftsman's yearly pay",
+    "fatalFlawSummary": "Buyers stopped purchasing flowers to plant—instead flipping paper futures contracts endlessly assuming 'a greater fool' would pay higher tomorrow.",
+    "whatHappened": "When one ordinary Tuesday auction drew zero bidders, panic cascaded instantly across Dutch taverns—immortalizing bubble psychology forever.",
+    "whatAlmostHappened": "Price discovery anchored to real harvest supply—and banning unbacked tavern margin promises—would have kept ornamental tulips grounded.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tulip_mania",
+    "hotspots": [
+      {
+        "id": "tulip-mania-1637-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Striped Mosaic Virus",
+        "isFatalFlaw": false,
+        "feedback": "A plant virus actually created those rare prized 'broken' flame patterns!"
+      },
+      {
+        "id": "tulip-mania-1637-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Zero-Bidder Futures Bubble",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Trading leveraged paper IOUs divorced completely from real flower value collapsed instantly."
+      },
+      {
+        "id": "tulip-mania-1637-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Dutch Golden Age Wealth",
+        "isFatalFlaw": false,
+        "feedback": "Ironically, the real Dutch economy stayed mostly strong despite tavern losses."
+      },
+      {
+        "id": "tulip-mania-1637-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Haarlem Tavern Auctions",
+        "isFatalFlaw": false,
+        "feedback": "Informal rules turned futures into frantic overnight bets."
+      }
+    ]
+  },
+  {
+    "slug": "south-sea-bubble-1720",
+    "title": "South Sea Bubble & Isaac Newton",
+    "dateKey": "09-14",
+    "displayDate": "September 14, 1720",
+    "year": 1720,
+    "category": "Strategy",
+    "tagline": "Genius physicist Isaac Newton cashed out rich—then FOMO'd right back in and lost a modern multi-million fortune!",
+    "disasterScore": 78,
+    "disasterLabel": "Financial Crash · Britain 1720",
+    "diagramType": "storefront",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Newton lost ~£20,000 (~$4M today)",
+    "fatalFlawSummary": "Lending its own soaring share price to investors buying more shares inflated the South Sea Company sky-high despite owning almost zero real trade ships.",
+    "whatHappened": "When insiders quietly dumped shares, stocks cratered 85%—prompting Newton to sigh he could calculate heavenly motions, not human madness.",
+    "whatAlmostHappened": "Transparent audited balance sheets (later born inside modern securities law!) would have exposed an empty shell long before peak mania.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Sea_Bubble",
+    "hotspots": [
+      {
+        "id": "south-sea-bubble-1720-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Spanish Trade Monopoly",
+        "isFatalFlaw": false,
+        "feedback": "Spain only granted one trading ship per year—profits were pure fantasy!"
+      },
+      {
+        "id": "south-sea-bubble-1720-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Company Lending Money to Buy Own Stock",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Circular financing masked near-zero earnings, blowing a self-feeding crash."
+      },
+      {
+        "id": "south-sea-bubble-1720-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Isaac Newton's FOMO",
+        "isFatalFlaw": false,
+        "feedback": "Even Earth's greatest genius got swept up watching neighbors double their money!"
+      },
+      {
+        "id": "south-sea-bubble-1720-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Parliament Bailout",
+        "isFatalFlaw": false,
+        "feedback": "Robert Walpole rose to become Britain's first de facto Prime Minister cleaning up the mess."
+      }
+    ]
+  },
+  {
+    "slug": "charge-light-brigade-1854",
+    "title": "Charge of the Light Brigade",
+    "dateKey": "10-25",
+    "displayDate": "October 25, 1854",
+    "year": 1854,
+    "category": "Strategy",
+    "tagline": "One vague scribbled sentence from a hilltop sent 670 British horsemen galloping straight down a valley ringed by cannons on three sides.",
+    "disasterScore": 87,
+    "disasterLabel": "Classic Command Miscommunication",
+    "diagramType": "tank",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "278 casualties in 20 minutes",
+    "fatalFlawSummary": "High atop the ridge, Lord Raglan saw captured guns at the side ridge; riders below saw only the main Russian battery straight ahead—and obeyed literally.",
+    "whatHappened": "Immortalized by Tennyson's poem, horsemen rode bravely into crossfire before retreating empty-handed with zero tactical gain.",
+    "whatAlmostHappened": "A single clear map coordinate—or Captain Nolan clarifying which ridge before yelling 'There!'—would have spared the entire brigade.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charge_of_the_Light_Brigade",
+    "hotspots": [
+      {
+        "id": "charge-light-brigade-1854-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Courageous Cavalry Charge",
+        "isFatalFlaw": false,
+        "feedback": "Russian gunners marveled at the discipline—strategy failed, not soldiers."
+      },
+      {
+        "id": "charge-light-brigade-1854-2",
+        "x": 315,
+        "y": 195,
+        "r": 28,
+        "label": "Ambiguous Ridge Order ('The Guns')",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Poor line-of-sight plus zero clarification turned a flanking order into a frontal trap."
+      },
+      {
+        "id": "charge-light-brigade-1854-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Valley Crossfire Batteries",
+        "isFatalFlaw": false,
+        "feedback": "Cannons lined both hills AND dead center ahead."
+      },
+      {
+        "id": "charge-light-brigade-1854-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Feuding Generals",
+        "isFatalFlaw": false,
+        "feedback": "Lord Lucan and Lord Cardigan barely spoke—killing common-sense verification."
+      }
+    ]
+  },
+  {
+    "slug": "alaska-sale-1867",
+    "title": "Russia Sells Alaska for 2¢ an Acre",
+    "dateKey": "03-30",
+    "displayDate": "March 30, 1867",
+    "year": 1867,
+    "category": "Strategy",
+    "tagline": "Mocked by American papers as 'Seward's Folly' and a giant icebox—until gold, oil, salmon, and strategic air routes proved it Earth's biggest bargain!",
+    "disasterScore": 74,
+    "disasterLabel": "Historic Real-Estate Miscalculation",
+    "diagramType": "storefront",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$7.2M sale (~$150M today) → Trillions",
+    "fatalFlawSummary": "Short on cash after the Crimean War and fearing Britain would seize undefended territory from Canada, Tsar Alexander II unloaded 586,000 square miles cheap.",
+    "whatHappened": "Just thirty years later, Klondike gold alone repaid the purchase price tenfold—followed by North Slope oil worth hundreds of billions.",
+    "whatAlmostHappened": "Retaining the territory or leasing mineral rights would have reshaped North Pacific trade and Cold War geography unrecognizably.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alaska_Purchase",
+    "hotspots": [
+      {
+        "id": "alaska-sale-1867-1",
+        "x": 165,
+        "y": 190,
+        "r": 26,
+        "label": "Critics' 'Icebox' Headlines",
+        "isFatalFlaw": false,
+        "feedback": "Press laughed at Seward initially—time proved him a visionary!"
+      },
+      {
+        "id": "alaska-sale-1867-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Selling Unexplored Land Cheap",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Dumping 586,000 square miles for 2¢/acre forfeited gold, oil, fisheries, and Arctic reach."
+      },
+      {
+        "id": "alaska-sale-1867-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Over-Hunted Sea Otters",
+        "isFatalFlaw": false,
+        "feedback": "Russia only priced short-term fur decline, ignoring deep mineral wealth."
+      },
+      {
+        "id": "alaska-sale-1867-4",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "Post-Crimea Debt Pressure",
+        "isFatalFlaw": false,
+        "feedback": "War expenses hurried Moscow into accepting the first cash bid."
+      }
+    ]
+  },
+  {
+    "slug": "edison-dc-vs-ac-1888",
+    "title": "Edison Fights AC Power (War of the Currents)",
+    "dateKey": "05-16",
+    "displayDate": "May 16, 1888",
+    "year": 1888,
+    "category": "Strategy",
+    "tagline": "Stubbornly defending low-voltage direct current limited to one mile, Edison lost the global electric grid to Westinghouse and Nikola Tesla.",
+    "disasterScore": 76,
+    "disasterLabel": "Standard-War Defeat",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "AC powers 99%+ of modern home outlets",
+    "fatalFlawSummary": "DC couldn't easily step voltage up or down—forcing a noisy coal power plant on nearly every square mile of city blocks.",
+    "whatHappened": "High-voltage AC swept Niagara Falls (1895), turning Edison's scare campaigns into a cautionary PR tale—even forcing General Electric to pivot.",
+    "whatAlmostHappened": "Embracing Tesla's polyphase transformers early would have preserved Edison's undisputed leadership over America's national grid.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/War_of_the_currents",
+    "hotspots": [
+      {
+        "id": "edison-dc-vs-ac-1888-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Incandescent Lightbulb",
+        "isFatalFlaw": false,
+        "feedback": "Bulb patents made Edison immortal—long-distance power transmission chose AC!"
+      },
+      {
+        "id": "edison-dc-vs-ac-1888-2",
+        "x": 315,
+        "y": 195,
+        "r": 28,
+        "label": "Clinging to 1-Mile DC Grid",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Refusing transformer-friendly AC trapped Edison's system inside tiny local blocks."
+      },
+      {
+        "id": "edison-dc-vs-ac-1888-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Niagara Falls Contract",
+        "isFatalFlaw": false,
+        "feedback": "Westinghouse & Tesla lit Buffalo 22 miles away—ending the debate forever."
+      },
+      {
+        "id": "edison-dc-vs-ac-1888-4",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "Scare PR Stunts",
+        "isFatalFlaw": false,
+        "feedback": "Negative stunts backfired while homeowners simply wanted cheaper electricity."
+      }
+    ]
+  },
+  {
+    "slug": "ford-edsel-1957",
+    "title": "The Ford Edsel Launch Flop",
+    "dateKey": "09-04",
+    "displayDate": "September 4, 1957",
+    "year": 1957,
+    "category": "Strategy",
+    "tagline": "Hype teased a revolutionary space-age car—and unveiled an overpriced, quirky sedan right as America dipped into recession.",
+    "disasterScore": 69,
+    "disasterLabel": "$350M Automotive Punchline",
+    "diagramType": "tank",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$350M lost (~$3.8B today) · Killed in 2 yrs",
+    "fatalFlawSummary": "Teasers promised a miracle no sheet metal could deliver, while odd steering-wheel push-buttons and a controversial vertical grille turned off families.",
+    "whatHappened": "Arriving precisely as buyers pivoted to compact fuel-sipping imports, Edsel sold barely a third of projections before dying quietly in 1959.",
+    "whatAlmostHappened": "Realistic teasers and launching an agile mid-size car—lessons Ford immediately nailed with the 1964 Mustang!—would have won huge share.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Edsel",
+    "hotspots": [
+      {
+        "id": "ford-edsel-1957-1",
+        "x": 170,
+        "y": 190,
+        "r": 26,
+        "label": "Heavy V8 Engine",
+        "isFatalFlaw": false,
+        "feedback": "Engines were actually brisk—marketing expectations sunk the car."
+      },
+      {
+        "id": "ford-edsel-1957-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Overhyped Teasers + Odd Grille",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Year-long secrecy promised magic, making an expensive, quirky sedan feel like a huge letdown."
+      },
+      {
+        "id": "ford-edsel-1957-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "1958 Economic Recession",
+        "isFatalFlaw": false,
+        "feedback": "Tightened budgets punished thirsty mid-luxury launches."
+      },
+      {
+        "id": "ford-edsel-1957-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Mustang Pivot (1964)",
+        "isFatalFlaw": false,
+        "feedback": "Ford turned Edsel's sting into America's wildest sales smash five years later!"
+      }
+    ]
+  },
+  {
+    "slug": "rca-videodisc-1981",
+    "title": "RCA SelectaVision Vinyl Movie Disc",
+    "dateKey": "03-22",
+    "displayDate": "March 22, 1981",
+    "year": 1981,
+    "category": "Strategy",
+    "tagline": "Spending 17 years perfecting a giant groove-needle movie disc—only to launch AFTER cheap, recordable VHS VCRs were already in homes!",
+    "disasterScore": 74,
+    "disasterLabel": "$580M Write-Off · 3 Yrs",
+    "diagramType": "camera",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$580M lost · Destroyed RCA independence",
+    "fatalFlawSummary": "SelectaVision used physical needles scratching plastic grooves—it couldn't record TV shows, wore out over time, and offered zero rewind flexibility.",
+    "whatHappened": "Families happily chose VCRs to tape Sunday sports and rent movies at corner shops—wiping out RCA and speeding its sale to General Electric.",
+    "whatAlmostHappened": "Killing the needle-disc project in 1977 once VHS hit shelves would have saved RCA half a billion dollars and its legendary brand.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Capacitance_Electronic_Disc",
+    "hotspots": [
+      {
+        "id": "rca-videodisc-1981-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Hollywood Movie Catalog",
+        "isFatalFlaw": false,
+        "feedback": "RCA actually licensed great films—formats killed it, not titles!"
+      },
+      {
+        "id": "rca-videodisc-1981-2",
+        "x": 315,
+        "y": 195,
+        "r": 28,
+        "label": "Non-Recordable Grooves vs VCR",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Launching a needle-read-only disc after VCRs could record live TV killed demand instantly."
+      },
+      {
+        "id": "rca-videodisc-1981-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "17-Year R&D Drag",
+        "isFatalFlaw": false,
+        "feedback": "Internal pride made executives refuse to cancel a late sunken investment."
+      },
+      {
+        "id": "rca-videodisc-1981-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "VHS Rental Stores",
+        "isFatalFlaw": false,
+        "feedback": "Flexible magnetic tapes conquered living rooms cleanly."
+      }
+    ]
+  },
+  {
+    "slug": "osborne-effect-1983",
+    "title": "The Osborne Computer Premature Tease",
+    "dateKey": "03-01",
+    "displayDate": "March 1, 1983",
+    "year": 1983,
+    "category": "Strategy",
+    "tagline": "Proudly bragging about next year's far better laptop before clearing existing inventory wiped out sales overnight—coining a business-school rule!",
+    "disasterScore": 77,
+    "disasterLabel": "Bankrupt in 6 Months",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Coined the famous 'Osborne Effect'",
+    "fatalFlawSummary": "CEO Adam Osborne told reporters his upcoming Executive and Vixen models would crush his current suitcase-sized Osborne 1.",
+    "whatHappened": "Customers immediately paused orders waiting for the shiny new box—starving cash flow completely until the company collapsed in September 1983.",
+    "whatAlmostHappened": "Keeping future specs secret until warehouses are nearly cleared protects bridge revenue—a rule Apple later mastered obsessively.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Osborne_effect",
+    "hotspots": [
+      {
+        "id": "osborne-effect-1983-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Osborne 1 Software Bundle",
+        "isFatalFlaw": false,
+        "feedback": "Bundling WordStar and VisiCalc had made it a smash hit first!"
+      },
+      {
+        "id": "osborne-effect-1983-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Pre-Announcing Next-Gen Models",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Bragged about unreleased successors so early that current buyers froze orders overnight."
+      },
+      {
+        "id": "osborne-effect-1983-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Sewing-Machine Size Weight",
+        "isFatalFlaw": false,
+        "feedback": "Portable 24-lb luggable sold briskly until the teaser leak killed it."
+      },
+      {
+        "id": "osborne-effect-1983-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Cash-Flow Crunch",
+        "isFatalFlaw": false,
+        "feedback": "Zero reserves left no cushion during the sales freeze."
+      }
+    ]
+  },
+  {
+    "slug": "atari-et-cartridge-1983",
+    "title": "Atari's 5-Week E.T. Cartridge Rush",
+    "dateKey": "12-15",
+    "displayDate": "December 15, 1982",
+    "year": 1982,
+    "category": "Strategy",
+    "tagline": "To catch Christmas stockings, Atari forced one coder to build a blockbuster game in five weeks—and dumped millions of unsold copies in New Mexico desert!",
+    "disasterScore": 80,
+    "disasterLabel": "1983 Video Game Crash",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Millions buried in Alamogordo landfill",
+    "fatalFlawSummary": "Paying $20M+ for Spielberg movie rights left just 35 days to design and code. Atari pressed 4 million cartridges—assuming fans would buy anything.",
+    "whatHappened": "Confused players hated falling endlessly into pits; returns flooded retailers, helping collapse U.S. console revenue by 97% until Nintendo arrived.",
+    "whatAlmostHappened": "Waiting a single season for proper QA—exactly Nintendo's Seal of Quality rule!—would have preserved consumer trust.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial_(video_game)",
+    "hotspots": [
+      {
+        "id": "atari-et-cartridge-1983-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Howard Warshaw (Solo Coder)",
+        "isFatalFlaw": false,
+        "feedback": "Remarkably, pulling off ANY playable game in 5 weeks was heroic!"
+      },
+      {
+        "id": "atari-et-cartridge-1983-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "5-Week Rush & 4M Over-Print",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Shipping an untested holiday rush job flooded shelves with unplayable returns."
+      },
+      {
+        "id": "atari-et-cartridge-1983-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Alamogordo Desert Landfill",
+        "isFatalFlaw": false,
+        "feedback": "Documentary crews actually dug those buried cartridges up in 2014!"
+      },
+      {
+        "id": "atari-et-cartridge-1983-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Nintendo Rescue (1985)",
+        "isFatalFlaw": false,
+        "feedback": "Strict game quality seals rebuilt trust and birthed modern gaming."
+      }
+    ]
+  },
+  {
+    "slug": "next-cube-pricing-1988",
+    "title": "Steve Jobs's $6,500 NeXT Cube",
+    "dateKey": "10-12",
+    "displayDate": "October 12, 1988",
+    "year": 1988,
+    "category": "Strategy",
+    "tagline": "Building an obsessive matte-black magnesium sculpture priced way above college budgets—yet its software quietly became macOS and the iPhone!",
+    "disasterScore": 61,
+    "disasterLabel": "Hardware Flop / Software Legend",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Sold only ~50K units · Saved Apple later",
+    "fatalFlawSummary": "Aimed strictly at universities, NeXT shipped with pricey optical drives and zero floppy drive at a jaw-dropping $6,500–$10,000 tag.",
+    "whatHappened": "Sales stalled hard—ironically forcing Apple to buy NeXT in 1997 purely for its brilliant NeXTSTEP OS (and bringing Steve Jobs home!).",
+    "whatAlmostHappened": "Pairing Jobs's software genius with an affordable $2,500 machine could have threatened Silicon Valley workstations a decade sooner.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/NeXT_Computer",
+    "hotspots": [
+      {
+        "id": "next-cube-pricing-1988-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Matte-Black Magnesium Cube",
+        "isFatalFlaw": false,
+        "feedback": "Gorgeous industrial art—just too expensive to mold for modest budgets!"
+      },
+      {
+        "id": "next-cube-pricing-1988-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "$6,500 Price & Optical Drive",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Over-engineered hardware priced out the very college students Jobs targeted."
+      },
+      {
+        "id": "next-cube-pricing-1988-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "World's First Web Server",
+        "isFatalFlaw": false,
+        "feedback": "Tim Berners-Lee literally invented the World Wide Web on a NeXT Cube!"
+      },
+      {
+        "id": "next-cube-pricing-1988-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "NeXTSTEP Software Core",
+        "isFatalFlaw": false,
+        "feedback": "Directly underpins every Mac, iPhone, and iPad running today."
+      }
+    ]
+  },
+  {
+    "slug": "iridium-satellite-1998",
+    "title": "Iridium's $5 Billion Brick Phone",
+    "dateKey": "11-01",
+    "displayDate": "November 1, 1998",
+    "year": 1998,
+    "category": "Strategy",
+    "tagline": "Launching 66 real satellites into orbit worked brilliantly—except cheap cell towers swept Earth while Iridium phones couldn't work indoors!",
+    "disasterScore": 83,
+    "disasterLabel": "$5B Bankruptcy in 9 Months",
+    "diagramType": "spacecraft",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$5B build · Sold out of bankruptcy for $25M",
+    "fatalFlawSummary": "Designed in the late 1980s when cell phones seemed niche, Iridium sold $3,000 brick-sized handsets demanding clear sky sightlines at $7/minute.",
+    "whatHappened": "By launch day in 1998, sleek pocket GSM phones already worked inside subways and bedrooms—bankrupting Iridium inside 270 days.",
+    "whatAlmostHappened": "Focusing strictly on maritime, aviation, polar rescue, and military niche users from day one—its profitable model today!—would have scaled cleanly.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Iridium_Communications",
+    "hotspots": [
+      {
+        "id": "iridium-satellite-1998-1",
+        "x": 165,
+        "y": 185,
+        "r": 26,
+        "label": "66-Satellite Constellation",
+        "isFatalFlaw": false,
+        "feedback": "Engineering marvel—still provides polar satellite links today!"
+      },
+      {
+        "id": "iridium-satellite-1998-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "$3K Brick + No Indoor Signal",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Priced and built for 1987 assumptions right after cheap terrestrial towers blanketed cities."
+      },
+      {
+        "id": "iridium-satellite-1998-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "$7/Min Calling Rates",
+        "isFatalFlaw": false,
+        "feedback": "Mass consumers skipped sky-high bills effortlessly."
+      },
+      {
+        "id": "iridium-satellite-1998-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "DoD Bailout & Reboot",
+        "isFatalFlaw": false,
+        "feedback": "Saved from fiery deorbit—now thrives serving ships, planes, and adventurers."
+      }
+    ]
+  },
+  {
+    "slug": "aol-time-warner-2000",
+    "title": "AOL–Time Warner $182B Merger",
+    "dateKey": "01-10",
+    "displayDate": "January 10, 2000",
+    "year": 2000,
+    "category": "Strategy",
+    "tagline": "Fusing dial-up America Online with HBO and Warner Bros right at peak dot-com euphoria created history's biggest corporate write-down!",
+    "disasterScore": 91,
+    "disasterLabel": "$99B Single-Year Loss",
+    "diagramType": "storefront",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$99B goodwill write-down (2002)",
+    "fatalFlawSummary": "Broadband cable rapidly erased AOL's dial-up subscription moat while bitter legacy turf wars blocked teams from collaborating across ads or streaming.",
+    "whatHappened": "Just two years later, the company posted the largest annual loss in corporate history before painfully splitting back apart in 2009.",
+    "whatAlmostHappened": "Acquiring nimble broadband/search assets—or staying unmerged partners—would have avoided burning nearly $100 billion of shareholder value.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/AOL#Merger_with_Time_Warner",
+    "hotspots": [
+      {
+        "id": "aol-time-warner-2000-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "HBO & Warner Bros Library",
+        "isFatalFlaw": false,
+        "feedback": "Elite timeless content—still drives Hollywood value today!"
+      },
+      {
+        "id": "aol-time-warner-2000-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Peak Bubble Timing & Dial-Up Cliff",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Paying peak dot-com stock for a dial-up business weeks before broadband killed it."
+      },
+      {
+        "id": "aol-time-warner-2000-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Culture Clash Wars",
+        "isFatalFlaw": false,
+        "feedback": "Rival print and web divisions literally refused to share subscriber leads."
+      },
+      {
+        "id": "aol-time-warner-2000-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "2009 Quiet Split",
+        "isFatalFlaw": false,
+        "feedback": "AOL later sold to Verizon for $4.4B—barely 2% of the merger peak!"
+      }
+    ]
+  },
+  {
+    "slug": "webvan-warehouses-2001",
+    "title": "Webvan $1B Grocery Warehouses",
+    "dateKey": "07-09",
+    "displayDate": "July 9, 2001",
+    "year": 2001,
+    "category": "Strategy",
+    "tagline": "Instead of testing one city profitably first, Webvan poured a billion dollars into 26 giant robot warehouses simultaneously—and burned dry.",
+    "disasterScore": 81,
+    "disasterLabel": "$1.2B Burned in 2 Years",
+    "diagramType": "storefront",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "2,000 laid off · Assets sold for pennies",
+    "fatalFlawSummary": "Grocery margins sit at barely 2%. Building custom automated distribution centers before proving neighborhood delivery economics drained $830M fast.",
+    "whatHappened": "Liquidating in 2001 left colorful delivery vans auctioned off—ironically, ex-Webvan engineers helped design Amazon Fresh years later!",
+    "whatAlmostHappened": "Mastering single-zip-code density first—and partnering with existing supermarkets like Instacart did—would have saved the war chest.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Webvan",
+    "hotspots": [
+      {
+        "id": "webvan-warehouses-2001-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Customer Convenience Love",
+        "isFatalFlaw": false,
+        "feedback": "Shoppers adored 30-minute doorstep drop-offs—unit cost killed it!"
+      },
+      {
+        "id": "webvan-warehouses-2001-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "26-City Giant Buildout Too Early",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Pouring $1B into custom warehouses before turning one single route profitable drained cash."
+      },
+      {
+        "id": "webvan-warehouses-2001-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Thin 2% Grocery Margins",
+        "isFatalFlaw": false,
+        "feedback": "Zero room to subsidize costly refrigerated van runs."
+      },
+      {
+        "id": "webvan-warehouses-2001-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Amazon Fresh Revival",
+        "isFatalFlaw": false,
+        "feedback": "Broadband smartphones finally made delivery viable 15 years later."
+      }
+    ]
+  },
+  {
+    "slug": "segway-hype-2001",
+    "title": "Segway 'Bigger Than the PC' Hype",
+    "dateKey": "12-03",
+    "displayDate": "December 3, 2001",
+    "year": 2001,
+    "category": "Strategy",
+    "tagline": "Insiders promised a secret invention cities would rebuild around—then rolled out a $5,000 standing scooter banned on half of all sidewalks.",
+    "disasterScore": 58,
+    "disasterLabel": "Expectation Gap · Retired 2020",
+    "diagramType": "tank",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Sold ~140K total vs 10K/WEEK goal",
+    "fatalFlawSummary": "Before launch, Steve Jobs and Jeff Bezos hyped 'Ginger' as bigger than the internet; sticker shock and awkward helmet optics chilled commuters cold.",
+    "whatHappened": "Segways survived happily for mall cops and fun tourist tours—while lightweight e-bikes and rental scooters quietly won the real commute!",
+    "whatAlmostHappened": "Pitching a nimble $500 urban micromobility gadget with zero secrecy hype would have hit the sweet spot decades early.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Segway",
+    "hotspots": [
+      {
+        "id": "segway-hype-2001-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Gyroscope Balance Tech",
+        "isFatalFlaw": false,
+        "feedback": "Self-balancing sensors worked miraculously smoothly!"
+      },
+      {
+        "id": "segway-hype-2001-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "$5K Price + 'PC-Level' Hype",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Wild pre-launch hype plus sidewalk bans left consumers laughing at a $5,000 tag."
+      },
+      {
+        "id": "segway-hype-2001-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "100-lb Trunk Weight",
+        "isFatalFlaw": false,
+        "feedback": "Impossible to carry up apartment stairs unlike today's folding e-scooters."
+      },
+      {
+        "id": "segway-hype-2001-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "City Tour Niche",
+        "isFatalFlaw": false,
+        "feedback": "Found genuine charm carrying sightseeing groups safely."
+      }
+    ]
+  },
+  {
+    "slug": "myspace-clutter-2008",
+    "title": "MySpace Clutter & Ad Overload",
+    "dateKey": "04-01",
+    "displayDate": "April 1, 2008",
+    "year": 2008,
+    "category": "Strategy",
+    "tagline": "Ruling global social media at $580M valuation, MySpace stuffed blinking pop-ups onto every band page while Facebook quietly offered clean speed.",
+    "disasterScore": 79,
+    "disasterLabel": "Social Crown Lost",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Sold for $35M (2011) — 94% drop",
+    "fatalFlawSummary": "Pressured by corporate parent News Corp to hit $900M ad targets fast, MySpace crammed intrusive banners onto slow custom HTML pages.",
+    "whatHappened": "Users fleeing messy auto-play songs landed on Facebook's crisp uniform blue-and-white feed—passing MySpace globally in April 2008 forever.",
+    "whatAlmostHappened": "Investing in mobile apps, clean speed, and creator tools over short-term banner ads might have held the social graph.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Myspace",
+    "hotspots": [
+      {
+        "id": "myspace-clutter-2008-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Indie Music Discovery",
+        "isFatalFlaw": false,
+        "feedback": "MySpace gave Arctic Monkeys and Adele early rocket fuel!"
+      },
+      {
+        "id": "myspace-clutter-2008-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Aggressive Ads & Slow Clutter",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Short-term ad quotas buried pages in pop-ups right as Facebook shipped fast clean feeds."
+      },
+      {
+        "id": "myspace-clutter-2008-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Custom Glitter HTML",
+        "isFatalFlaw": false,
+        "feedback": "Fun self-expression—yet crippled mobile load times and browser reliability."
+      },
+      {
+        "id": "myspace-clutter-2008-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Late Mobile Pivot",
+        "isFatalFlaw": false,
+        "feedback": "Missed smartphones entirely while competitors built native apps."
+      }
+    ]
+  },
+  {
+    "slug": "hp-autonomy-2011",
+    "title": "HP's $11B Autonomy Deal Write-Down",
+    "dateKey": "11-20",
+    "displayDate": "November 20, 2012",
+    "year": 2012,
+    "category": "Strategy",
+    "tagline": "Rushing an $11.1 billion software acquisition with barely a few weeks of deep accounting checks forced HP to wipe off $8.8 billion a year later!",
+    "disasterScore": 85,
+    "disasterLabel": "$8.8B Write-Down Shock",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$8.8B erased in 12 months",
+    "fatalFlawSummary": "Eager to pivot swiftly out of PC hardware, HP ignored internal CFO objections and signed a rich premium before inspecting revenue recognition tightly.",
+    "whatHappened": "The deal plunged HP into a decade of bitter London court battles and leadership churn.",
+    "whatAlmostHappened": "Slow, independent third-party forensic auditing—never letting deal momentum bully the CFO!—would have halted or slashed the price.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/HP_Autonomy_acquisition",
+    "hotspots": [
+      {
+        "id": "hp-autonomy-2011-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Enterprise Search Tech",
+        "isFatalFlaw": false,
+        "feedback": "Autonomy owned capable data software—just drastically overpriced."
+      },
+      {
+        "id": "hp-autonomy-2011-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Rushed Due Diligence at 79% Premium",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Pushing past CFO warnings to buy quickly erased $8.8B in a single year."
+      },
+      {
+        "id": "hp-autonomy-2011-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Hardware Pivot Panic",
+        "isFatalFlaw": false,
+        "feedback": "Chasing quick cloud-era optics trumped disciplined valuation."
+      },
+      {
+        "id": "hp-autonomy-2011-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "CEO Turnover",
+        "isFatalFlaw": false,
+        "feedback": "New leadership inherited an instant multi-billion-dollar crisis."
+      }
+    ]
+  },
+  {
+    "slug": "jcpenney-no-coupons-2012",
+    "title": "JCPenney Kills All Sales & Coupons",
+    "dateKey": "02-01",
+    "displayDate": "February 1, 2012",
+    "year": 2012,
+    "category": "Strategy",
+    "tagline": "Replacing fake 50%-off coupons overnight with 'fair honest prices' sounded smart—until shoppers stopped walking through the door completely!",
+    "disasterScore": 75,
+    "disasterLabel": "Sales Plunged 25% in 1 Yr",
+    "diagramType": "storefront",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$4.3B annual sales vanished · CEO ousted",
+    "fatalFlawSummary": "Apple retail star Ron Johnson skipped customer pilot tests and erased the thrilling bargain-hunt dopamine JCPenney families loved for decades.",
+    "whatHappened": "Revenue collapsed 25% in a single year, forcing panicked executives to restore red-tag coupons and apologize publicly on TV.",
+    "whatAlmostHappened": "Testing honest pricing inside ten pilot stores first—instead of flipping 1,100 locations overnight!—would have saved billions.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/JCPenney#2012%E2%80%932013:_Rebranding",
+    "hotspots": [
+      {
+        "id": "jcpenney-no-coupons-2012-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Store Boutique Remodels",
+        "isFatalFlaw": false,
+        "feedback": "Bright open layouts actually looked cleaner—missing coupons hurt!"
+      },
+      {
+        "id": "jcpenney-no-coupons-2012-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Zero Pilot Test + Deleted Coupons",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Erasing sale-hunt excitement across 1,100 stores overnight alienated loyal shoppers instantly."
+      },
+      {
+        "id": "jcpenney-no-coupons-2012-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Ron Johnson Apple Playbook",
+        "isFatalFlaw": false,
+        "feedback": "Luxury electronics buyers don't shop like discount apparel families."
+      },
+      {
+        "id": "jcpenney-no-coupons-2012-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Apology Ads (2013)",
+        "isFatalFlaw": false,
+        "feedback": "Brought coupons straight back—damage to trust lingered years."
+      }
+    ]
+  },
+  {
+    "slug": "google-glass-2013",
+    "title": "Google Glass Social Backlash",
+    "dateKey": "04-15",
+    "displayDate": "April 15, 2013",
+    "year": 2013,
+    "category": "Strategy",
+    "tagline": "Putting an always-facing camera prism directly above strangers' dinner tables at $1,500 sparked bans from bars and the blunt nickname 'Glasshole.'",
+    "disasterScore": 60,
+    "disasterLabel": "Consumer Pullback · Enterprise Pivot",
+    "diagramType": "camera",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Consumer Explorer pulled 2015",
+    "fatalFlawSummary": "Launching a geek-beta prototype on red carpets turned an exciting wearable into a creepy privacy symbol long before battery life or stylish frames existed.",
+    "whatHappened": "Critics banned Glass from movie theaters and cafés overnight—yet quietly, surgeons and factory workers adored Glass Enterprise for hands-free checklists!",
+    "whatAlmostHappened": "Launching discreet audio/camera-free stylish eyewear—like modern Meta Ray-Bans or warehouse HUDs—sidesteps social creepiness.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Google_Glass",
+    "hotspots": [
+      {
+        "id": "google-glass-2013-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Tiny Head-Up Prism",
+        "isFatalFlaw": false,
+        "feedback": "Seeing directions floating in-lens was genuinely cool tech!"
+      },
+      {
+        "id": "google-glass-2013-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Visible Face Camera + $1.5K Beta",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Testing obvious recording optics in restaurants sparked instant privacy backlash."
+      },
+      {
+        "id": "google-glass-2013-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Short 45-Min Video Battery",
+        "isFatalFlaw": false,
+        "feedback": "Heated temples quickly under real camera workloads."
+      },
+      {
+        "id": "google-glass-2013-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Warehouse Pivot",
+        "isFatalFlaw": false,
+        "feedback": "Found quiet real value guiding Boeing & DHL hands-free crews."
+      }
+    ]
+  },
+  {
+    "slug": "microsoft-zune-2006",
+    "title": "Microsoft Zune Arrives 5 Years Late",
+    "dateKey": "11-14",
+    "displayDate": "November 14, 2006",
+    "year": 2006,
+    "category": "Strategy",
+    "tagline": "Offering a sharp screen, FM radio, and brown casing—five years AFTER iPod locked every buyer's music library inside iTunes—proved hopeless.",
+    "disasterScore": 64,
+    "disasterLabel": "Peak ~2% Market Share",
+    "diagramType": "camera",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Discontinued 2011 · Classic brown icon",
+    "fatalFlawSummary": "With hundreds of millions invested inside DRM iTunes tracks and white earbuds, switching to a thicker 'me-too' player made zero sense for shoppers.",
+    "whatHappened": "Funny twist: Zune's gorgeous typography design language inspired Windows Phone, Metro UI, and clean modern flat interfaces!",
+    "whatAlmostHappened": "Launching right alongside iPod in 2002—or focusing straight on cloud streaming Spotify-style!—would have rewritten music history.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zune",
+    "hotspots": [
+      {
+        "id": "microsoft-zune-2006-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Sharp OLED Screen & FM Radio",
+        "isFatalFlaw": false,
+        "feedback": "Zune HD actually won rave hardware reviews among audiophiles!"
+      },
+      {
+        "id": "microsoft-zune-2006-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "5-Year Late Arrival vs iTunes Lock",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Copying iPod five years late—after iTunes owned playlists and iPhone loomed—capped share."
+      },
+      {
+        "id": "microsoft-zune-2006-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Wi-Fi 'Squirting' Song Share",
+        "isFatalFlaw": false,
+        "feedback": "Songs auto-expired after 3 plays/3 days—too restrictive to go viral."
+      },
+      {
+        "id": "microsoft-zune-2006-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Zune Pass Subscription",
+        "isFatalFlaw": false,
+        "feedback": "Ironically pioneered $15/mo all-you-can-eat music before Spotify!"
+      }
+    ]
+  },
+  {
+    "slug": "amazon-fire-phone-2014",
+    "title": "Amazon Fire Phone 3D Gimmick",
+    "dateKey": "07-25",
+    "displayDate": "July 25, 2014",
+    "year": 2014,
+    "category": "Strategy",
+    "tagline": "Packing four infrared face-tracking cameras to tilt fake 3D menus—while charging iPhone prices without Google Play apps—bombed fast.",
+    "disasterScore": 67,
+    "disasterLabel": "$170M Write-Down · 1 Yr",
+    "diagramType": "camera",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$170M unsold inventory · Dropped to 99¢",
+    "fatalFlawSummary": "Jeff Bezos prioritized 'Dynamic Perspective' tilt effects and Firefly store scanning—features shoppers viewed purely as clever shopping ads!",
+    "whatHappened": "Locked onto AT&T with zero Gmail or YouTube apps, Fire Phone collapsed to 99¢ deals within six weeks before vanishing completely.",
+    "whatAlmostHappened": "Skipping 3D gimmicks—and launching a low-cost value phone cleanly like Amazon's hit Kindle tablets!—would have sold millions.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fire_Phone",
+    "hotspots": [
+      {
+        "id": "amazon-fire-phone-2014-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Firefly Barcode Scanner",
+        "isFatalFlaw": false,
+        "feedback": "Fast product lookup felt more like an Amazon cash register than a user perk!"
+      },
+      {
+        "id": "amazon-fire-phone-2014-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "4-Cam 3D Gimmick & Missing Google Apps",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Charging $650 for gimmicky head tracking without YouTube or Maps sank sales instantly."
+      },
+      {
+        "id": "amazon-fire-phone-2014-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "AT&T Carrier Exclusivity",
+        "isFatalFlaw": false,
+        "feedback": "Shut out Verizon and T-Mobile customers right at launch."
+      },
+      {
+        "id": "amazon-fire-phone-2014-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Alexa Spin-Off Win",
+        "isFatalFlaw": false,
+        "feedback": "Amazon immediately turned lessons into the smash-hit Echo smart speaker!"
+      }
+    ]
+  },
+  {
+    "slug": "moviepass-unlimited-2018",
+    "title": "MoviePass $9.95 Unlimited Math",
+    "dateKey": "07-26",
+    "displayDate": "July 26, 2018",
+    "year": 2018,
+    "category": "Strategy",
+    "tagline": "Selling unlimited $14 movie tickets for $9.95 a month thrilled 3 million fans—and ran the company out of cash in less than one summer!",
+    "disasterScore": 72,
+    "disasterLabel": "Lost $150M+ in 11 Months",
+    "diagramType": "storefront",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Stock dropped 99.99% · Shut down 2019",
+    "fatalFlawSummary": "Every time a happy subscriber saw just ONE film, MoviePass literally swiped a debit card paying full theater price—while losing money faster as it grew!",
+    "whatHappened": "On July 26, 2018, its debit processor declined Mission: Impossible—forcing an emergency $5M payday loan simply to turn app cards back on!",
+    "whatAlmostHappened": "Capping visits at 2–3 off-peak movies—or locking wholesale theater splits BEFORE cutting prices like AMC A-List!—made math work.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/MoviePass",
+    "hotspots": [
+      {
+        "id": "moviepass-unlimited-2018-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "3 Million Loyal Subscribers",
+        "isFatalFlaw": false,
+        "feedback": "Explosive signups simply multiplied every losing ticket transaction!"
+      },
+      {
+        "id": "moviepass-unlimited-2018-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "Paying $14 Retail for $9.95 Flat Pass",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Zero theater discounts meant every single ticket redeemed drained cash straight out."
+      },
+      {
+        "id": "moviepass-unlimited-2018-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Hoped-For Data Sales",
+        "isFatalFlaw": false,
+        "feedback": "Movie-habit data was worth pennies compared to billions in ticket subsidies."
+      },
+      {
+        "id": "moviepass-unlimited-2018-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "AMC A-List Winner",
+        "isFatalFlaw": false,
+        "feedback": "Theaters copied the subscription idea themselves—with actual ticket margins!"
+      }
+    ]
+  },
+  {
+    "slug": "cnn-plus-2022",
+    "title": "CNN+ Shuts Down in 32 Days",
+    "dateKey": "04-21",
+    "displayDate": "April 21, 2022",
+    "year": 2022,
+    "category": "Strategy",
+    "tagline": "Pouring $300 million into a standalone paid news streamer—without live breaking CNN inside—ended barely a month after launch!",
+    "disasterScore": 68,
+    "disasterLabel": "Closed in 32 Days · $300M",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "~$300M investment · Shut April 28",
+    "fatalFlawSummary": "Cable contracts barred CNN+ from carrying CNN's live TV feed, leaving viewers asked to pay extra for lifestyle talk shows amid streaming fatigue.",
+    "whatHappened": "New corporate owner Warner Bros. Discovery killed the app just three weeks after taking over—creating television's shortest-lived major launch.",
+    "whatAlmostHappened": "Folding exclusive journalism directly inside Max (its eventual landing spot!) avoids double-billing weary audiences.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/CNN%2B",
+    "hotspots": [
+      {
+        "id": "cnn-plus-2022-1",
+        "x": 170,
+        "y": 185,
+        "r": 26,
+        "label": "Big-Name Host Hiring",
+        "isFatalFlaw": false,
+        "feedback": "Chris Wallace & Audie Cornish drew buzz—viewers wanted live news!"
+      },
+      {
+        "id": "cnn-plus-2022-2",
+        "x": 315,
+        "y": 190,
+        "r": 28,
+        "label": "No Live News + Merger Collision",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Spending $300M on a standalone app without breaking live CNN—right before a merger—doomed it."
+      },
+      {
+        "id": "cnn-plus-2022-3",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Streaming Fatigue",
+        "isFatalFlaw": false,
+        "feedback": "Households already juggled Netflix, Disney+, HBO, and Spotify."
+      },
+      {
+        "id": "cnn-plus-2022-4",
+        "x": 300,
+        "y": 270,
+        "r": 26,
+        "label": "Eventual Max Bundle",
+        "isFatalFlaw": false,
+        "feedback": "Folding news cleanly inside an existing giant fixed distribution instantly."
+      }
+    ]
   }
 ]
