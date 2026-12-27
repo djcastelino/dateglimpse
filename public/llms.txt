@@ -35,6 +35,29 @@
 - [Barbed Wire](https://dateglimpse.com/objects/barbed-wire): The $2 twisted fence that closed the Wild West and defined World War I.
 - [Sheet Music](https://dateglimpse.com/objects/musical-notation): How five ink lines turned fleeting songs into software anyone could play centuries later.
 - [The Dictionary](https://dateglimpse.com/objects/dictionary): How alphabetized word lists froze spelling, split dialects, and taught computers to read.
+- [Refined Sugar](https://dateglimpse.com/objects/sugar): A sweet crystal that reshaped Atlantic empires, shipping, and modern diets.
+- [Black Pepper](https://dateglimpse.com/objects/black-pepper): The 'black gold' berry that lured European fleets around Africa.
+- [Olive Oil](https://dateglimpse.com/objects/olive-oil): Liquid gold that fueled lamps, soap, athletes, and Mediterranean civilization.
+- [Vanilla Bean](https://dateglimpse.com/objects/vanilla): A stubborn orchid unlocked by a 12-year-old botanist with a bamboo needle.
+- [Bread & Yeast](https://dateglimpse.com/objects/bread-yeast): Microscopic fungi that turned wild grass into cities, rations, and revolution.
+- [Corn (Maize)](https://dateglimpse.com/objects/corn-maize): A wild Mexican grass re-engineered into the planet's most harvested grain.
+- [Steam Engine](https://dateglimpse.com/objects/steam-engine): Coal and boiling water broke humanity free from muscle, wind, and rivers.
+- [Standard Rail Gauge](https://dateglimpse.com/objects/railway-gauge): How four feet eight-and-a-half inches between rails unified continents.
+- [Postage Stamp](https://dateglimpse.com/objects/postage-stamp): A sticky penny square that ended unpaid letters and wired a mass public.
+- [Fresnel Lighthouse](https://dateglimpse.com/objects/lighthouse): Stepped glass rings that turned flickering oil lamps into 20-mile ocean beacons.
+- [Mercator Map Atlas](https://dateglimpse.com/objects/map-atlas): A clever cylindrical stretch that let sailors plot straight lines—and skewed our worldview.
+- [Iron Stirrup](https://dateglimpse.com/objects/stirrup): A simple foot loop that locked riders to horses—and reshaped kingdoms.
+- [Stamped Coins](https://dateglimpse.com/objects/coinage): Tiny metal discs stamped with trust that replaced weighing raw silver lumps.
+- [Eyeglasses](https://dateglimpse.com/objects/eyeglasses): Two curved pieces of glass that doubled skilled artisans' working lives.
+- [Safety Elevator](https://dateglimpse.com/objects/elevator): A spring-loaded brake flipped skyscrapers upside down—making penthouses priceless.
+- [Electric Battery](https://dateglimpse.com/objects/battery): Stacked zinc and copper discs that bottled steady lightning for the first time.
+- [Lightbulb](https://dateglimpse.com/objects/lightbulb): A glowing thread inside a vacuum that broke humanity's ancient bedtime.
+- [Silvered Mirror](https://dateglimpse.com/objects/mirror): Clear reflections that changed self-portraits, perspective art, and human ego.
+- [Graphite Pencil](https://dateglimpse.com/objects/pencil): A sheep-marking stone tucked inside cedar that became humanity's eraser-friendly draft tool.
+- [Porcelain](https://dateglimpse.com/objects/porcelain): 'White gold' so thin light passed through it—driving trade secrets and chemistry.
+- [Chess](https://dateglimpse.com/objects/chess): An ancient 64-square strategy game that evolved into AI's proving ground.
+- [Playing Cards](https://dateglimpse.com/objects/playing-cards): Thin painted paper slips that taught Europe to print books, tax vice, and model probability.
+- [Gregorian Calendar](https://dateglimpse.com/objects/gregorian-calendar): Ten vanished days in October 1582 that aligned Earth's orbit with your phone.
 
 ## 2. Live Dispatches (Primary-Source Inbox Replay)
 - [RMS Titanic Marconi Wireless Log (April 14–15, 1912)](https://dateglimpse.com/dispatches/titanic-marconi): Verbatim distress signals tapped across the freezing North Atlantic as radio operators summoned help through the night.
@@ -65,6 +88,28 @@
 - [Midway 'AF' Water-Shortage Trap (May 20–21, 1942)](https://dateglimpse.com/dispatches/midway-af-cipher-1942): How a fake radio complaint about a broken freshwater pipe tricked Japan into confirming its secret target—Midway Atoll.
 - [Iwo Jima Navajo Code Signal (February 23, 1945)](https://dateglimpse.com/dispatches/navajo-code-talkers-iwo-jima-1945): The unbroken spoken cipher that relayed over 800 battlefield messages during the first 48 hours of Iwo Jima without a single mistake.
 - [The Babington Plot Beer-Barrel Cipher (July 17, 1586)](https://dateglimpse.com/dispatches/babington-mary-cipher-1586): Coded letters smuggled inside hollow beer-keg stoppers—intercepted, decrypted, and sealed with a tiny sketched gallows.
+- [First Transatlantic Cable Message (August 16, 1858)](https://dateglimpse.com/dispatches/transatlantic-cable-1858): After sailing across the Atlantic hauling 2,500 miles of copper wire, Queen Victoria and President Buchanan exchanged the first instant words between continents.
+- [Golden Spike 'DONE' Dispatch (May 10, 1869)](https://dateglimpse.com/dispatches/golden-spike-1869): Wired directly to a silver sledgehammer and iron rail, a single four-letter word told every American city from Boston to San Francisco that the continent was linked.
+- [RMS Lusitania Final SOS Log (May 7, 1915)](https://dateglimpse.com/dispatches/lusitania-sos-1915): Eighteen minutes after a German U-boat torpedo struck off southern Ireland, the great ocean liner's wireless operators tapped urgent distress calls before losing power.
+- [Marconi's Three Dots Across the Atlantic (December 12, 1901)](https://dateglimpse.com/dispatches/marconi-transatlantic-s-1901): Critics insisted radio waves would shoot straight into space past Earth's curve. In a freezing stone barracks, a kite antenna caught three faint clicks.
+- [Hindenburg Live Broadcast (May 6, 1937)](https://dateglimpse.com/dispatches/hindenburg-broadcast-1937): Recording routine docking color for Chicago radio, Herb Morrison suddenly witnessed the giant airship ignite in 32 seconds flat.
+- [Edward R. Murrow: 'This Is London' (September 21, 1940)](https://dateglimpse.com/dispatches/murrow-london-blitz-1940): Holding a microphone down toward a rain-slick sidewalk while bombers droned overhead, Murrow brought World War II directly into American living rooms.
+- [Apollo 8 'Earthrise' Broadcast (December 24, 1968)](https://dateglimpse.com/dispatches/apollo8-christmas-1968): Orbiting the far side of the Moon on Christmas Eve, three astronauts snapped the most famous photo of Earth—and addressed a billion listeners live.
+- [Voyager 2 Reaches Neptune (August 25, 1989)](https://dateglimpse.com/dispatches/voyager2-neptune-1989): After a twelve-year Grand Tour past Jupiter, Saturn, and Uranus, a tiny 23-watt whisper crossed four hours of light-time to reveal cobalt-blue Neptune.
+- [Miracle on the Hudson ATC Audio (January 15, 2009)](https://dateglimpse.com/dispatches/hudson-flight-1549-2009): Ninety seconds after takeoff, Canada geese silenced both engines over Manhattan. What followed was 208 seconds of unforgettable calm.
+- [Galileo's Moons of Jupiter Notebook (January 7, 1610)](https://dateglimpse.com/dispatches/galileo-starry-messenger-1610): Aiming a hand-ground 20x spyglass at Jupiter on a crisp winter night, Galileo sketched three 'little stars' that quietly shattered the Earth-centered universe.
+- [Darwin's Galápagos Field Notes (September 17, 1835)](https://dateglimpse.com/dispatches/darwin-galapagos-1835): Stepping onto volcanic black lava crawling with marine iguanas and giant tortoises, 26-year-old Charles Darwin nearly missed the clue hiding inside mockingbird beaks.
+- [Ada Lovelace's 'Note G' Letter (July 5, 1843)](https://dateglimpse.com/dispatches/lovelace-note-g-1843): Translating a lecture on Babbage's unbuilt Analytical Engine, Ada Lovelace appended seven notes three times longer—containing the world's first computer algorithm.
+- [Lincoln's Letter to Mrs. Bixby (November 21, 1864)](https://dateglimpse.com/dispatches/lincoln-bixby-letter-1864): Believing a Boston widow had lost all five sons fighting for the Union, Abraham Lincoln penned one of the most quoted letters of condolence in the English language.
+- [Pasteur's First Rabies Vaccine Log (July 6, 1885)](https://dateglimpse.com/dispatches/pasteur-rabies-1885): When a nine-year-old Alsatian boy arrived bitten fourteen times by a rabid dog, Louis Pasteur risked his career—and criminal liability—on an untested human vaccine.
+- [Marie & Pierre Curie's Radium Paper (December 26, 1898)](https://dateglimpse.com/dispatches/curie-radium-1898): Stirring tons of boiling uranium ore inside a leaky wooden shed, the Curies reported a faint blue glow that turned modern physics and medicine upside down.
+- [Einstein-Szilárd Warning Letter (August 2, 1939)](https://dateglimpse.com/dispatches/einstein-szilard-1939): Four weeks before World War II ignited in Poland, Albert Einstein signed a two-page warning urging President Roosevelt to investigate uranium chain reactions.
+- [Caesar's Spear-Message in Gaul (September 20, 54 BCE)](https://dateglimpse.com/dispatches/caesar-cipher-gaul-54bce): With Roman legionaries besieged inside a timber camp, Julius Caesar wrote in Greek letters and tied the parchment to a javelin tossed straight over enemy walls.
+- [Culper Spy Ring Code 727 (July 2, 1779)](https://dateglimpse.com/dispatches/culper-ring-1779): Hidden between boring merchant orders for 'fine broadcloth,' George Washington's secret Long Island ring mapped British troop ships with numeric codebooks.
+- [Civil War Cipher Disc Intercept (May 27, 1863)](https://dateglimpse.com/dispatches/vigenere-confederate-1863): Confederate commanders relied on a 300-year-old brass cipher wheel using poetic keywords—never realizing Union clerks cracked it straight from context.
+- [Poland's First Enigma Crack (December 9, 1932)](https://dateglimpse.com/dispatches/polish-enigma-bomba-1932): Seven years before Alan Turing arrived at Bletchley Park, three young Polish mathematicians cracked Germany's 'unbreakable' Enigma machine using pure group theory.
+- [Operation Fortitude Ghost Army (June 5, 1944)](https://dateglimpse.com/dispatches/fortitude-dday-1944): To trick German intelligence into guarding the wrong beach on D-Day, Allied double agents broadcast thousands of scripted messages from a completely imaginary army.
+- [Venona Project One-Time Pad Slip (December 20, 1946)](https://dateglimpse.com/dispatches/venona-decrypt-1946): A one-time pad is mathematically unbreakable—unless somebody prints the same sheet twice. That tiny clerical shortcut exposed Cold War espionage.
 
 ## 3. Rise & Fall Races (Interactive Historical Data Races)
 - [Largest Cities on Earth](https://dateglimpse.com/races/largest-cities): From Babylon and Rome to Tokyo and Delhi—3,000 years of urban rise and collapse.
@@ -95,6 +140,28 @@
 - [Longest Tunnels Ever Bored](https://dateglimpse.com/races/longest-tunnels-history): How engineers moved from black-powder picks under the Alps to laser-guided machines 35 miles deep.
 - [Largest Hydroelectric Dams](https://dateglimpse.com/races/largest-dams-hydro-power): Peak generating capacity (GW) of humanity’s biggest river-taming concrete giants.
 - [Marathon Speed Climbers](https://dateglimpse.com/races/fastest-marathon-records): Average cruising pace (km/h) sustained across all 42.195 km by history’s fastest runners.
+- [Largest Forest Areas by Country](https://dateglimpse.com/races/largest-forests-nations): Million hectares of forest cover, from Soviet taiga expansion to Amazon conservation shifts.
+- [Most Visited Countries (International Arrivals)](https://dateglimpse.com/races/most-visited-countries): How cheap jetliners, Eurail passes, and heritage landmarks turned travel into a global boom.
+- [Largest Merchant Shipping Fleets](https://dateglimpse.com/races/largest-merchant-fleets): Flag-state deadweight tonnage (million DWT) hauling 80% of world merchandise by sea.
+- [Age of the World's Oldest Continuous Universities](https://dateglimpse.com/races/oldest-universities-timeline): Years operating continuously since founding—proving scholarship outlasts empires.
+- [Share of Humanity Living in Cities](https://dateglimpse.com/races/highest-urbanization-nations): Percent of population living in urban areas across major world regions (1800–2025).
+- [All-Time Winter Olympics Gold Medals](https://dateglimpse.com/races/olympic-winter-gold-leaders): Cumulative gold medals won across a century of ice, snow, and alpine speed.
+- [Largest Central Bank Gold Reserves](https://dateglimpse.com/races/largest-gold-reserves): Metric tons held in underground vaults—from Bretton Woods peaks to modern diversification.
+- [Top Oil-Producing Countries](https://dateglimpse.com/races/top-oil-producing-nations): Million barrels per day—tracing Texas wildcatters, Gulf supergiants, and the shale revolution.
+- [Largest Stock Exchanges by Market Cap](https://dateglimpse.com/races/largest-stock-exchanges): Trillions of dollars in listed company value—from Tokyo's 1989 bubble to Big Tech's surge.
+- [Largest Passenger Ships Ever Built](https://dateglimpse.com/races/largest-passenger-ships): Gross tonnage from Brunel's iron giant to modern floating resort cities.
+- [Tallest Statues on Earth](https://dateglimpse.com/races/tallest-statues-world): Statue height in meters (excluding pedestal), from ancient Rhodes to modern monuments.
+- [World's Busiest Airports by Passengers](https://dateglimpse.com/races/busiest-airports-passengers): Annual millions of travelers—showing how hub-and-spoke aviation reshaped cities.
+- [Fastest Commercial & Record Trains](https://dateglimpse.com/races/fastest-trains-history): Top speed (km/h) from Stephenson's Rocket to bullet trains and floating maglevs.
+- [Programming Language Mindshare](https://dateglimpse.com/races/popular-programming-languages): Approximate share of developer usage/interest from punch-card Fortran to Python & AI.
+- [Global Smartphone Market Share](https://dateglimpse.com/races/global-smartphone-leaders): How Nokia and BlackBerry fell—and Apple, Samsung, and Android makers took over.
+- [Microchip Transistor Explosion (Log Milestones)](https://dateglimpse.com/races/microchip-transistor-counts): Million transistors on flagship processors—Moore's Law reshaping civilization.
+- [Best-Selling Music Artists (Certified Units)](https://dateglimpse.com/races/best-selling-music-artists): Million certified album-equivalent units from vinyl mania to global streaming.
+- [Most Translated Individual Authors](https://dateglimpse.com/races/most-translated-authors): Total recorded translations indexed globally across languages and decades.
+- [World's Most Visited Art Museums](https://dateglimpse.com/races/most-visited-museums): Million annual visitors—from Paris's pyramid expansion to Vatican masterpieces.
+- [Cumulative Nobel Prizes by Country](https://dateglimpse.com/races/nobel-prizes-by-country): Total laureates affiliated with nations—tracking scientific migration across the 20th century.
+- [Largest Optical Telescopes by Mirror Diameter](https://dateglimpse.com/races/largest-optical-telescopes): Primary mirror width (meters)—from Galileo's palm-sized lens to mountain-top giants.
+- [Farthest Human-Made Objects from Earth](https://dateglimpse.com/races/farthest-space-probes): Astronomical Units (AU = Earth–Sun distance, ~93M miles) out into interstellar space.
 
 ## 4. Near-Misses & Flops (Spot the Fatal Flaw Museum)
 - [NASA Mars Climate Orbiter (1999)](https://dateglimpse.com/blunders/mars-climate-orbiter): A $327 million spacecraft vanished because one team wrote pounds instead of newtons.
@@ -126,6 +193,27 @@
 - [Decca Rejects The Beatles (1962)](https://dateglimpse.com/blunders/decca-rejects-beatles-1962): Record executives passed on four kids from Liverpool because "guitar groups are on the way out."
 - [Excite Passes on Google ($750K) (1999)](https://dateglimpse.com/blunders/excite-rejects-google-1999): A giant web portal refused to buy Google for $750,000—because its search worked too fast.
 - [BlackBerry Dismisses the iPhone (2007)](https://dateglimpse.com/blunders/blackberry-ignores-iphone-2007): The smartphone king owned half the U.S. market—then laughed off a phone with no keyboard.
+- [Quebec Bridge Collapse (1907)](https://dateglimpse.com/blunders/quebec-bridge-1907): An engineer under-calculated dead weight by 8 million pounds—and a 19,000-ton span twisted into the river.
+- [St. Francis Dam Collapse (1928)](https://dateglimpse.com/blunders/st-francis-dam-1928): William Mulholland declared the dam 'safe' twelve hours before a 12-story wall of water burst out.
+- [Silver Bridge Collapse (1967)](https://dateglimpse.com/blunders/silver-bridge-eyebar-1967): A microscopic 0.1-inch crack inside a single steel link plunged rush-hour traffic into the Ohio River.
+- [Skylab Sunshield Tear-Off (1973)](https://dateglimpse.com/blunders/skylab-shield-1973): Sixty-three seconds after launch, aerodynamic wind ripped off America's first space station's sun umbrella.
+- [Banqiao Dam Failure (1975)](https://dateglimpse.com/blunders/banqiao-dam-1975): A stalled super-typhoon dumped a year's rain in 24 hours—overtopping a dam built with half the recommended sluice gates.
+- [Gimli Glider Fuel Conversion Error (1983)](https://dateglimpse.com/blunders/gimli-glider-fuel-1983): A brand-new Boeing 767 ran completely out of jet fuel at 41,000 feet because crew mixed up pounds and kilograms.
+- [Bhopal Gas Plant Valve Failure (1984)](https://dateglimpse.com/blunders/bhopal-valve-1984): Disabled alarms, an empty scrubber, and water leaking through one corroded valve unleashed a deadly cloud overnight.
+- [Therac-25 Radiation Race Condition (1985)](https://dateglimpse.com/blunders/therac25-race-1985): Fast typing triggered a hidden software bug inside a cancer-therapy machine—removing physical safety locks proved fatal.
+- [Concorde Flight 4590 Tire Burst (2000)](https://dateglimpse.com/blunders/concorde-tire-2000): A single 17-inch strip of titanium metal left on a Paris runway doomed the supersonic jet age.
+- [Deepwater Horizon Blowout Preventer (2010)](https://dateglimpse.com/blunders/deepwater-horizon-bop-2010): A mile underwater, the last-resort steel guillotine meant to shear the pipe bent instead—releasing 4.9 million barrels.
+- [Schiaparelli Mars Lander 1-Second Glitch (2016)](https://dateglimpse.com/blunders/schiaparelli-mars-2016): A single saturated spin sensor told Europe's Mars lander it was already underground—so it switched off its rockets at 2.3 miles up.
+- [The Gates of Troy & the Wooden Horse (-1184)](https://dateglimpse.com/blunders/trojan-horse-gate-1184bce): After a ten-year siege failed, Greeks turned confirmation bias into history's most famous trap.
+- [Napoleon's Overextended 1812 Campaign (1812)](https://dateglimpse.com/blunders/napoleon-russia-winter-1812): The Grande Armée entered Russia 600,000 strong—and barely a tenth walked back because of supply lines, mud, and typhus.
+- [Western Union Passes on the Telephone (1876)](https://dateglimpse.com/blunders/western-union-telephone-1876): Telegraph giant Western Union passed on buying Alexander Graham Bell's patent for $100,000—calling it 'an electrical toy.'
+- [Maginot Line Ardennes Blind Spot (1940)](https://dateglimpse.com/blunders/maginot-line-ardennes-1940): France built an indestructible subterranean fortress wall—and left the wooded hillside next door nearly unguarded.
+- [Sony Betamax 1-Hour Tape Cap (1975)](https://dateglimpse.com/blunders/sony-betamax-1975): Sony built sharper picture quality—yet lost the entire home-video war because a football game wouldn't fit on one tape.
+- [IBM Lets Microsoft Keep MS-DOS (1980)](https://dateglimpse.com/blunders/ibm-msdos-license-1980): Assuming PC profits would always come from hardware boxes, IBM handed a tiny Seattle startup non-exclusive OS rights.
+- [Sears Shuts Down the 'Amazon Before Amazon' (1993)](https://dateglimpse.com/blunders/sears-drops-catalog-1993): One year before Jeff Bezos founded Amazon, Sears killed its century-old mail-order warehouse network.
+- [Pets.com Free-Shipping Math (2000)](https://dateglimpse.com/blunders/pets-com-2000): Selling 40-pound bags of dog food below cost—with free shipping—burned $300 million in 268 days flat.
+- [Nokia Clings to Symbian OS (2007)](https://dateglimpse.com/blunders/nokia-symbian-2007): Hardware king Nokia commanded half of Earth's smartphones—yet internal turf wars stalled its software rewrite for four fatal years.
+- [Quibi Bans Sharing & TV Screens (2020)](https://dateglimpse.com/blunders/quibi-mobile-tv-2020): Raising $1.75 billion for 10-minute 'commute shows'—then blocking screenshots, TV casting, and launching during lockdown.
 
 ## About
 - Cost: 100% free, zero ads, zero logins, zero trackers (privacy-first analytics only).

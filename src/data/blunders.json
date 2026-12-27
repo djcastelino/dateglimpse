@@ -1618,5 +1618,1181 @@
         "feedback": "Carriers worried about data traffic, yet 3G/4G networks scaled far faster than RIM predicted."
       }
     ]
+  },
+  {
+    "slug": "quebec-bridge-1907",
+    "title": "Quebec Bridge Collapse",
+    "dateKey": "08-29",
+    "displayDate": "August 29, 1907",
+    "year": 1907,
+    "category": "Engineering",
+    "tagline": "An engineer under-calculated dead weight by 8 million pounds—and a 19,000-ton span twisted into the river.",
+    "disasterScore": 91,
+    "disasterLabel": "Catastrophic Collapse · 75 Dead",
+    "diagramType": "bridge",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "75 workers killed · $25M rebuild",
+    "fatalFlawSummary": "Chief engineer Theodore Cooper reused preliminary weight estimates without updating the actual steel tonnage added during redesign—leaving lower compression chords buckling under extreme load.",
+    "whatHappened": "Days after inspectors flagged visibly bent lower steel beams, a telegram ordering work halted arrived too late. Seconds before quitting time, the south cantilever dropped 150 feet into the St. Lawrence River.",
+    "whatAlmostHappened": "Updating the weight math would have thickened the steel plates slightly—delivering the world's longest cantilever bridge safely on its first attempt (and sparing a second fatal collapse in 1916). Graduating Canadian engineers still wear an Iron Ring remembering this tragedy.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quebec_Bridge",
+    "hotspots": [
+      {
+        "id": "qb-tower",
+        "x": 150,
+        "y": 145,
+        "r": 26,
+        "label": "North Anchor Pier",
+        "isFatalFlaw": false,
+        "feedback": "The masonry river piers held solid—steel failed far out on the span."
+      },
+      {
+        "id": "qb-deck",
+        "x": 300,
+        "y": 195,
+        "r": 26,
+        "label": "Roadway Track Deck",
+        "isFatalFlaw": false,
+        "feedback": "No train was even on the bridge yet—only steel erectors and tools."
+      },
+      {
+        "id": "qb-chord",
+        "x": 390,
+        "y": 235,
+        "r": 28,
+        "label": "Lower Compression Chord (A9L)",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Under-estimated dead load bowed chord A9L sideways until the entire cantilever snapped downward."
+      },
+      {
+        "id": "qb-pin",
+        "x": 495,
+        "y": 165,
+        "r": 26,
+        "label": "Upper Tension Eyebar",
+        "isFatalFlaw": false,
+        "feedback": "Tension links held until the crushed bottom chord pulled everything down."
+      }
+    ]
+  },
+  {
+    "slug": "st-francis-dam-1928",
+    "title": "St. Francis Dam Collapse",
+    "dateKey": "03-12",
+    "displayDate": "March 12, 1928",
+    "year": 1928,
+    "category": "Engineering",
+    "tagline": "William Mulholland declared the dam 'safe' twelve hours before a 12-story wall of water burst out.",
+    "disasterScore": 95,
+    "disasterLabel": "Deadly Failure · 431+ Dead",
+    "diagramType": "dam",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "431+ killed · 12 billion gal released",
+    "fatalFlawSummary": "The concrete curved dam anchored straight onto ancient landslide schist and water-soluble red conglomerate—which dissolved like wet sugar as the reservoir filled.",
+    "whatHappened": "Three minutes before midnight, the eastern abutment slid out and shattered the dam into giant blocks, sending a 140-foot flood wave 54 miles to the Pacific Ocean.",
+    "whatAlmostHappened": "A single geological core review and uplift-pressure drainage gallery would have moved the dam site or changed its design—preventing California's worst civil engineering disaster after the 1906 quake.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Francis_Dam",
+    "hotspots": [
+      {
+        "id": "sf-crest",
+        "x": 300,
+        "y": 145,
+        "r": 26,
+        "label": "Concrete Spillway Crest",
+        "isFatalFlaw": false,
+        "feedback": "The spillway stayed dry—water never overtopped the dam."
+      },
+      {
+        "id": "sf-gate",
+        "x": 210,
+        "y": 210,
+        "r": 26,
+        "label": "Outlet Control Valves",
+        "isFatalFlaw": false,
+        "feedback": "Release valves operated normally right before midnight."
+      },
+      {
+        "id": "sf-abut",
+        "x": 445,
+        "y": 235,
+        "r": 28,
+        "label": "East Canyon Landslide Rock",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Water soaked into a prehistoric landslide plane beneath the eastern wing, lubricating the rock until it gave way."
+      },
+      {
+        "id": "sf-center",
+        "x": 300,
+        "y": 260,
+        "r": 26,
+        "label": "Center Gravity Block",
+        "isFatalFlaw": false,
+        "feedback": "Ironically, the massive concrete center monolith remained standing upright amid the ruins!"
+      }
+    ]
+  },
+  {
+    "slug": "silver-bridge-eyebar-1967",
+    "title": "Silver Bridge Collapse",
+    "dateKey": "12-15",
+    "displayDate": "December 15, 1967",
+    "year": 1967,
+    "category": "Engineering",
+    "tagline": "A microscopic 0.1-inch crack inside a single steel link plunged rush-hour traffic into the Ohio River.",
+    "disasterScore": 89,
+    "disasterLabel": "Structural Failure · 46 Dead",
+    "diagramType": "bridge",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "46 killed · National bridge inspections born",
+    "fatalFlawSummary": "Instead of multi-strand redundant cables, the bridge hung from a single chain of paired eyebars with zero backup. Stress corrosion cracked eyebar #330—invisible inside its steel joint.",
+    "whatHappened": "Loaded bumper-to-bumper with holiday shoppers, eyebar #330 snapped with a gunshot crack. In under 20 seconds, the entire span twisted sideways into icy water.",
+    "whatAlmostHappened": "Redundant multi-wire suspension cables—already standard on the Golden Gate—or ultrasonic joint inspections would have caught the tiny crack long before failure.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_Bridge",
+    "hotspots": [
+      {
+        "id": "sb-deck",
+        "x": 300,
+        "y": 215,
+        "r": 26,
+        "label": "Asphalt Roadway Deck",
+        "isFatalFlaw": false,
+        "feedback": "Deck beams simply fell when the suspension chain above them vanished."
+      },
+      {
+        "id": "sb-pier",
+        "x": 145,
+        "y": 250,
+        "r": 26,
+        "label": "West River Pier",
+        "isFatalFlaw": false,
+        "feedback": "Concrete foundations remained intact throughout."
+      },
+      {
+        "id": "sb-eye",
+        "x": 240,
+        "y": 125,
+        "r": 28,
+        "label": "Non-Redundant Eyebar #330",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! One hidden 0.1-inch stress-corrosion crack snapped the single non-redundant chain joint."
+      },
+      {
+        "id": "sb-tower",
+        "x": 460,
+        "y": 145,
+        "r": 26,
+        "label": "East Suspension Tower",
+        "isFatalFlaw": false,
+        "feedback": "Both steel towers stood cleanly until unbalanced pull toppled them."
+      }
+    ]
+  },
+  {
+    "slug": "skylab-shield-1973",
+    "title": "Skylab Sunshield Tear-Off",
+    "dateKey": "05-14",
+    "displayDate": "May 14, 1973",
+    "year": 1973,
+    "category": "Engineering",
+    "tagline": "Sixty-three seconds after launch, aerodynamic wind ripped off America's first space station's sun umbrella.",
+    "disasterScore": 64,
+    "disasterLabel": "Near-Loss · Saved by Spacewalk",
+    "diagramType": "spacecraft",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "126 °F cabin · Dramatic EVA rescue",
+    "fatalFlawSummary": "A thin aluminum micrometeoroid/thermal shield wasn't sealed airtight against Mach-1 airflow sneaking underneath. It peeled off during ascent—yanking one solar wing clean away and pinning the other shut.",
+    "whatHappened": "Inside orbit, cabin temperatures spiked past 126 °F with almost zero electricity, threatening to spoil food, film, and toxic-gas insulation before astronauts even arrived.",
+    "whatAlmostHappened": "In just ten frantic days, NASA built a fold-out golden parasol pushed through a tiny science airlock by Pete Conrad's crew—saving America's entire first space station!",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Skylab",
+    "hotspots": [
+      {
+        "id": "sky-dock",
+        "x": 155,
+        "y": 195,
+        "r": 26,
+        "label": "Apollo Docking Port",
+        "isFatalFlaw": false,
+        "feedback": "Docking adapter worked smoothly once the rescue crew arrived."
+      },
+      {
+        "id": "sky-shield",
+        "x": 300,
+        "y": 130,
+        "r": 28,
+        "label": "Unsealed Thermal Sunshield",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Supersonic air sneaked under the gap and blew the shield clean off, ripping solar wing #2 away."
+      },
+      {
+        "id": "sky-tel",
+        "x": 435,
+        "y": 145,
+        "r": 26,
+        "label": "Solar Telescope Mount",
+        "isFatalFlaw": false,
+        "feedback": "Its own four windmill solar panels kept Skylab barely alive!"
+      },
+      {
+        "id": "sky-fin",
+        "x": 455,
+        "y": 255,
+        "r": 26,
+        "label": "Workshop Aft Skirt",
+        "isFatalFlaw": false,
+        "feedback": "The Saturn V upper-stage hull itself stayed airtight and undamaged."
+      }
+    ]
+  },
+  {
+    "slug": "banqiao-dam-1975",
+    "title": "Banqiao Dam Failure",
+    "dateKey": "08-08",
+    "displayDate": "August 8, 1975",
+    "year": 1975,
+    "category": "Engineering",
+    "tagline": "A stalled super-typhoon dumped a year's rain in 24 hours—overtopping a dam built with half the recommended sluice gates.",
+    "disasterScore": 98,
+    "disasterLabel": "Deadliest Dam Failure · Tens of Thousands",
+    "diagramType": "dam",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "62 dams collapsed · Millions flooded",
+    "fatalFlawSummary": "Cost-cutting trimmed the dam's designed 12 drainage sluice gates down to just 5—ignoring a hydrologist's explicit warning against trapping '1-in-2,000-year' typhoon runoff.",
+    "whatHappened": "Silt partially jammed the remaining gates while Typhoon Nina dropped 41 inches of rain. Waves spilled over the clay wall at 1:00 AM, triggering a domino collapse of 61 downstream dams.",
+    "whatAlmostHappened": "Keeping all twelve originally engineered sluice gates—and heeding the fired hydrologist Chen Xing—would have vented floodwaters rapidly enough to save the valley.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1975_Banqiao_Dam_failure",
+    "hotspots": [
+      {
+        "id": "bq-base",
+        "x": 220,
+        "y": 265,
+        "r": 26,
+        "label": "Earth-Fill Foundation",
+        "isFatalFlaw": false,
+        "feedback": "Clay banks held until raging overtopping water eroded the crest backward."
+      },
+      {
+        "id": "bq-gate",
+        "x": 335,
+        "y": 215,
+        "r": 28,
+        "label": "Cut Sluice Gates (5 vs 12)",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Slashing seven spillway gates—plus silt blockage—left zero way to drain Typhoon Nina's historic rain."
+      },
+      {
+        "id": "bq-crest",
+        "x": 300,
+        "y": 130,
+        "r": 26,
+        "label": "Dam Crest Wall",
+        "isFatalFlaw": false,
+        "feedback": "Engineers raised a desperate sandbag wave wall, but the reservoir rose even faster."
+      },
+      {
+        "id": "bq-side",
+        "x": 475,
+        "y": 195,
+        "r": 26,
+        "label": "Downstream Channel",
+        "isFatalFlaw": false,
+        "feedback": "Cascading breach waves overwhelmed 61 smaller reservoirs downstream."
+      }
+    ]
+  },
+  {
+    "slug": "gimli-glider-fuel-1983",
+    "title": "Gimli Glider Fuel Conversion Error",
+    "dateKey": "07-23",
+    "displayDate": "July 23, 1983",
+    "year": 1983,
+    "category": "Engineering",
+    "tagline": "A brand-new Boeing 767 ran completely out of jet fuel at 41,000 feet because crew mixed up pounds and kilograms.",
+    "disasterScore": 58,
+    "disasterLabel": "Zero Fatalities · Miracle Glider",
+    "diagramType": "aircraft",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "0 dead · 69 saved on drag-strip runway",
+    "fatalFlawSummary": "Air Canada's first metric jet used 0.803 kg/L density math, but ground crew entered the old imperial 1.77 lb/L factor—loading barely HALF the fuel needed for Montreal to Edmonton.",
+    "whatHappened": "Both engines flamed out silently over Manitoba. Capt. Bob Pearson—a glider pilot—pulled off a textbook forward-slip maneuver and landed safely on a closed racetrack packed with Sunday drag-racers.",
+    "whatAlmostHappened": "A working fuel-quantity gauge (it had a failed circuit card) or a metric-liter checklist check would have spotted the 20,000-pound shortfall before pushing back from Montreal.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gimli_Glider",
+    "hotspots": [
+      {
+        "id": "gg-nose",
+        "x": 130,
+        "y": 185,
+        "r": 26,
+        "label": "Flight Deck Instruments",
+        "isFatalFlaw": false,
+        "feedback": "The digital cockpit went blank until a tiny drop-down ram-air turbine powered hydraulics."
+      },
+      {
+        "id": "gg-fuel",
+        "x": 295,
+        "y": 190,
+        "r": 28,
+        "label": "Fuel Density Math (lb vs kg)",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Using 1.77 lb/L instead of 0.803 kg/L gave the 767 barely 45% of its required fuel load."
+      },
+      {
+        "id": "gg-eng",
+        "x": 250,
+        "y": 245,
+        "r": 26,
+        "label": "Twin Turbofan Engines",
+        "isFatalFlaw": false,
+        "feedback": "Both engines ran flawlessly—until their tanks ran bone dry at FL410."
+      },
+      {
+        "id": "gg-tail",
+        "x": 465,
+        "y": 150,
+        "r": 26,
+        "label": "Vertical Rudder",
+        "isFatalFlaw": false,
+        "feedback": "Pearson cross-controlled that rudder in a steep glider sideslip to bleed altitude cleanly!"
+      }
+    ]
+  },
+  {
+    "slug": "bhopal-valve-1984",
+    "title": "Bhopal Gas Plant Valve Failure",
+    "dateKey": "12-03",
+    "displayDate": "December 3, 1984",
+    "year": 1984,
+    "category": "Engineering",
+    "tagline": "Disabled alarms, an empty scrubber, and water leaking through one corroded valve unleashed a deadly cloud overnight.",
+    "disasterScore": 99,
+    "disasterLabel": "Worst Industrial Disaster · Thousands Dead",
+    "diagramType": "tank",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "3,787+ immediate deaths · Global safety overhaul",
+    "fatalFlawSummary": "During routine pipe washing without a slip-blind isolation disc, water leaked into tank E610 holding 42 tons of volatile methyl isocyanate—while refrigeration, scrubber, and flare safety systems sat shut down to cut costs.",
+    "whatHappened": "A runaway exothermic reaction blasted the pressure valve open shortly after midnight, blanketing sleeping neighborhoods in dense toxic vapor.",
+    "whatAlmostHappened": "Inserting a simple metal blind plate during flushing—and keeping the tank cooler and flare tower active—would have prevented the runaway completely.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bhopal_disaster",
+    "hotspots": [
+      {
+        "id": "bh-tank",
+        "x": 230,
+        "y": 210,
+        "r": 26,
+        "label": "Storage Tank E610",
+        "isFatalFlaw": false,
+        "feedback": "The tank held over 75% of its volume—above the safe 50% fill guideline."
+      },
+      {
+        "id": "bh-valve",
+        "x": 355,
+        "y": 195,
+        "r": 28,
+        "label": "Missing Slip-Blind Isolation",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Water entered the MIC tank during pipe flushing with no blind plate, while backup safety towers were shut off."
+      },
+      {
+        "id": "bh-flare",
+        "x": 470,
+        "y": 120,
+        "r": 26,
+        "label": "Disabled Flare Tower",
+        "isFatalFlaw": false,
+        "feedback": "Even working alone, it was too small—and a corroded pipe kept it offline that night."
+      },
+      {
+        "id": "bh-vent",
+        "x": 160,
+        "y": 145,
+        "r": 26,
+        "label": "Exhaust Scrubber Unit",
+        "isFatalFlaw": false,
+        "feedback": "Underpowered and switched into standby mode during cost cuts."
+      }
+    ]
+  },
+  {
+    "slug": "therac25-race-1985",
+    "title": "Therac-25 Radiation Race Condition",
+    "dateKey": "06-03",
+    "displayDate": "June 3, 1985",
+    "year": 1985,
+    "category": "Engineering",
+    "tagline": "Fast typing triggered a hidden software bug inside a cancer-therapy machine—removing physical safety locks proved fatal.",
+    "disasterScore": 84,
+    "disasterLabel": "Software Engineering Milestone",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "6 overdoses · 3+ deaths · IEEE safety standard born",
+    "fatalFlawSummary": "Engineers deleted hardware electromechanical interlocks from earlier models, trusting custom software that contained a subtle race condition when operators rapidly typed 'X-ray' then edited to 'Electron' within 8 seconds.",
+    "whatHappened": "An unshielded high-energy electron beam fired 100× the intended dose directly into patients while the terminal flashed cryptic error code 'Malfunction 54.'",
+    "whatAlmostHappened": "Retaining a $50 hardware limit switch—and running independent code review and concurrency tests—would have made every overdose physically impossible.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Therac-25",
+    "hotspots": [
+      {
+        "id": "th-ui",
+        "x": 185,
+        "y": 165,
+        "r": 26,
+        "label": "Terminal Display ('Malfunction 54')",
+        "isFatalFlaw": false,
+        "feedback": "Cryptic messages masked overdoses, prompting operators to press 'P' to proceed."
+      },
+      {
+        "id": "th-code",
+        "x": 315,
+        "y": 195,
+        "r": 28,
+        "label": "Missing Interlock & Race Bug",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Deleting physical hardware interlocks exposed patients to an 8-second keyboard-edit race condition."
+      },
+      {
+        "id": "th-beam",
+        "x": 445,
+        "y": 160,
+        "r": 26,
+        "label": "Linear Accelerator Tube",
+        "isFatalFlaw": false,
+        "feedback": "The beam hardware worked exactly as commanded—just without its metal target plate."
+      },
+      {
+        "id": "th-pwr",
+        "x": 315,
+        "y": 275,
+        "r": 26,
+        "label": "Power Supply Cabinet",
+        "isFatalFlaw": false,
+        "feedback": "Voltage remained stable throughout every accident."
+      }
+    ]
+  },
+  {
+    "slug": "concorde-tire-2000",
+    "title": "Concorde Flight 4590 Tire Burst",
+    "dateKey": "07-25",
+    "displayDate": "July 25, 2000",
+    "year": 2000,
+    "category": "Engineering",
+    "tagline": "A single 17-inch strip of titanium metal left on a Paris runway doomed the supersonic jet age.",
+    "disasterScore": 87,
+    "disasterLabel": "End of Supersonic Travel · 113 Dead",
+    "diagramType": "aircraft",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "113 killed · Concorde retired in 2003",
+    "fatalFlawSummary": "Running over a fallen Continental DC-10 thrust-reverser strip shredded a landing tire, hurling a 10-pound rubber chunk at 300 mph into the thin underside of wing fuel tank #5—rupturing it via shockwave.",
+    "whatHappened": "Gushing kerosene ignited instantly behind the left engines. Unable to retract the gear or climb cleanly, the flaming delta wing stalled into a hotel just two minutes after liftoff.",
+    "whatAlmostHappened": "Routine runway debris sweeps—or Kevlar-lined fuel tanks added later—would have kept the strip harmless or contained the leak cleanly.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Air_France_Flight_4590",
+    "hotspots": [
+      {
+        "id": "co-nose",
+        "x": 130,
+        "y": 185,
+        "r": 26,
+        "label": "Droop-Snoot Cockpit",
+        "isFatalFlaw": false,
+        "feedback": "Nose hydraulics stayed intact during takeoff roll."
+      },
+      {
+        "id": "co-wing",
+        "x": 295,
+        "y": 215,
+        "r": 28,
+        "label": "Debris → Tire → Fuel Tank #5",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! A stray titanium strip burst the tire and sent a pressure shockwave rupturing the wing tank above."
+      },
+      {
+        "id": "co-eng",
+        "x": 405,
+        "y": 235,
+        "r": 26,
+        "label": "Olympus Turbojet Engines",
+        "isFatalFlaw": false,
+        "feedback": "Engines only lost thrust after ingesting hot kerosene flames and tire fragments."
+      },
+      {
+        "id": "co-tail",
+        "x": 480,
+        "y": 155,
+        "r": 26,
+        "label": "Delta Elevons & Tail",
+        "isFatalFlaw": false,
+        "feedback": "Pilots struggled heroically against asymmetric thrust without airspeed."
+      }
+    ]
+  },
+  {
+    "slug": "deepwater-horizon-bop-2010",
+    "title": "Deepwater Horizon Blowout Preventer",
+    "dateKey": "04-20",
+    "displayDate": "April 20, 2010",
+    "year": 2010,
+    "category": "Engineering",
+    "tagline": "A mile underwater, the last-resort steel guillotine meant to shear the pipe bent instead—releasing 4.9 million barrels.",
+    "disasterScore": 96,
+    "disasterLabel": "Largest Marine Spill · 11 Dead",
+    "diagramType": "reactor",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "11 killed · $65B+ cleanup & fines",
+    "fatalFlawSummary": "Faulty cement let methane shoot up the well. When emergency blind shear rams fired on the seafloor, pressure had already buckled the drill pipe slightly off-center—jamming the blades open.",
+    "whatHappened": "Two massive explosions engulfed the rig in fire. Oil gushed unchecked into the Gulf of Mexico for 87 straight days before a relief well finally sealed the reservoir.",
+    "whatAlmostHappened": "Running the skipped cement-bond log—and deploying dual redundant shear rams centered against buckling pipe—would have caught the leak or snapped the well shut in seconds.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Deepwater_Horizon_explosion",
+    "hotspots": [
+      {
+        "id": "dw-rig",
+        "x": 300,
+        "y": 120,
+        "r": 26,
+        "label": "Floating Deck Platform",
+        "isFatalFlaw": false,
+        "feedback": "The rig had passed inspections, though gas alarms were briefly muted."
+      },
+      {
+        "id": "dw-pipe",
+        "x": 300,
+        "y": 195,
+        "r": 26,
+        "label": "Vertical Marine Riser",
+        "isFatalFlaw": false,
+        "feedback": "Methane raced up inside the riser faster than crew could divert it."
+      },
+      {
+        "id": "dw-bop",
+        "x": 300,
+        "y": 270,
+        "r": 28,
+        "label": "Jammed Blind Shear Ram (BOP)",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! High pressure bent the pipe off-center inside the seafloor Blowout Preventer so its steel shears couldn't close."
+      },
+      {
+        "id": "dw-val",
+        "x": 445,
+        "y": 225,
+        "r": 26,
+        "label": "Mud Circulation Pump",
+        "isFatalFlaw": false,
+        "feedback": "Crews spotted weird pressure readings during negative-test checks but misinterpreted them."
+      }
+    ]
+  },
+  {
+    "slug": "schiaparelli-mars-2016",
+    "title": "Schiaparelli Mars Lander 1-Second Glitch",
+    "dateKey": "10-19",
+    "displayDate": "October 19, 2016",
+    "year": 2016,
+    "category": "Engineering",
+    "tagline": "A single saturated spin sensor told Europe's Mars lander it was already underground—so it switched off its rockets at 2.3 miles up.",
+    "disasterScore": 69,
+    "disasterLabel": "Spacecraft Lost · 335 mph Impact",
+    "diagramType": "orbiter",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "€230M probe cratered · Zero parachute fault",
+    "fatalFlawSummary": "Parachute oscillation maxed out the Inertial Measurement Unit for barely one second. Software treated the bad reading as real, calculated negative altitude, jettisoned the chute, and fired thrusters for only 3 seconds instead of 30.",
+    "whatHappened": "Believing it had already touched down safely, Schiaparelli free-fell 3.7 kilometers and slammed into Meridiani Planum at 540 km/h—leaving a dark scorch crater visible from orbit.",
+    "whatAlmostHappened": "Simple sensor sanity bounds ('ignore negative altitude while descending at 100 m/s!') would have turned a 1-second hiccup into a textbook Martian landing.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Schiaparelli_EDM",
+    "hotspots": [
+      {
+        "id": "sch-chute",
+        "x": 140,
+        "y": 175,
+        "r": 26,
+        "label": "Supersonic Parachute",
+        "isFatalFlaw": false,
+        "feedback": "The parachute deployed smoothly—brief wobble simply peaked the spin gyro."
+      },
+      {
+        "id": "sch-dish",
+        "x": 310,
+        "y": 95,
+        "r": 26,
+        "label": "Orbiter Relay Antenna",
+        "isFatalFlaw": false,
+        "feedback": "Telemetry streamed cleanly straight to Mars Express all the way down!"
+      },
+      {
+        "id": "sch-imu",
+        "x": 475,
+        "y": 205,
+        "r": 28,
+        "label": "1-Second Gyro Saturation Bug",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! One saturated IMU spike tricked navigation software into thinking altitude was negative—killing the rockets mid-air."
+      },
+      {
+        "id": "sch-heat",
+        "x": 315,
+        "y": 270,
+        "r": 26,
+        "label": "Atmospheric Heat Shield",
+        "isFatalFlaw": false,
+        "feedback": "Protected the lander through blistering 1,500 °C entry friction."
+      }
+    ]
+  },
+  {
+    "slug": "trojan-horse-gate-1184bce",
+    "title": "The Gates of Troy & the Wooden Horse",
+    "dateKey": "04-24",
+    "displayDate": "April 24, 1184 BCE",
+    "year": -1184,
+    "category": "Strategy",
+    "tagline": "After a ten-year siege failed, Greeks turned confirmation bias into history's most famous trap.",
+    "disasterScore": 93,
+    "disasterLabel": "Legendary Fall of a City",
+    "diagramType": "warship",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Bronze Age Troy sacked (traditional date)",
+    "fatalFlawSummary": "Eager to believe the long war was finally over, Trojans dismantled part of their own impregnable Scaean Gate wall to wheel a giant uninspected wooden 'offering' inside.",
+    "whatHappened": "At nightfall, elite warriors dropped from the hollow belly, unlatched the city gates, and signaled the Greek fleet hiding just behind Tenedos island.",
+    "whatAlmostHappened": "Simply knocking a spear-inspection hatch in the side—or burning the suspicious gift outside the wall as Laocoön warned—would have ended the trick before sunset.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_Horse",
+    "hotspots": [
+      {
+        "id": "tr-bow",
+        "x": 150,
+        "y": 215,
+        "r": 26,
+        "label": "Greek Fleet Withdrawal",
+        "isFatalFlaw": false,
+        "feedback": "Sailing out of sight sold the illusion—the ships waited just around the cape."
+      },
+      {
+        "id": "tr-hull",
+        "x": 310,
+        "y": 175,
+        "r": 28,
+        "label": "Uninspected Hollow Timber Hull",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Trojans hauled the sealed gift straight inside their walls without checking what was hiding within."
+      },
+      {
+        "id": "tr-mast",
+        "x": 360,
+        "y": 115,
+        "r": 26,
+        "label": "Ritual Offering Banner",
+        "isFatalFlaw": false,
+        "feedback": "Framing the decoy as sacred to Athena deterred cautious skeptics from burning it."
+      },
+      {
+        "id": "tr-stern",
+        "x": 470,
+        "y": 225,
+        "r": 26,
+        "label": "Dismantled City Gate",
+        "isFatalFlaw": false,
+        "feedback": "Tearing stones away to fit the horse doubled Troy's vulnerability."
+      }
+    ]
+  },
+  {
+    "slug": "napoleon-russia-winter-1812",
+    "title": "Napoleon's Overextended 1812 Campaign",
+    "dateKey": "06-24",
+    "displayDate": "June 24, 1812",
+    "year": 1812,
+    "category": "Strategy",
+    "tagline": "The Grande Armée entered Russia 600,000 strong—and barely a tenth walked back because of supply lines, mud, and typhus.",
+    "disasterScore": 97,
+    "disasterLabel": "Imperial Collapse · ~500,000 Lost",
+    "diagramType": "tank",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Lost empire dominance · 1814 abdication",
+    "fatalFlawSummary": "Expecting a quick border victory living off farms, Napoleon outran horse-drawn supply wagons by hundreds of miles—right into scorched earth, summer typhus, and brutal winter.",
+    "whatHappened": "By the time he captured an empty, burning Moscow, most of his army had already vanished to disease and starvation—leaving the freezing retreat to shatter the survivors.",
+    "whatAlmostHappened": "Stopping to winter in Smolensk or securing supply depots behind the Niemen River would have preserved the army—instead of handing Europe its decisive turning point.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/French_invasion_of_Russia",
+    "hotspots": [
+      {
+        "id": "np-front",
+        "x": 180,
+        "y": 195,
+        "r": 26,
+        "label": "Combat Tactics at Borodino",
+        "isFatalFlaw": false,
+        "feedback": "French troops actually fought fiercely—the real enemy was logistics, not artillery."
+      },
+      {
+        "id": "np-sup",
+        "x": 315,
+        "y": 200,
+        "r": 28,
+        "label": "Missing Supply Lines & Winter Gear",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Deep mud, scorched farms, and un-shod horses starved 400+ miles past supply depots."
+      },
+      {
+        "id": "np-canon",
+        "x": 440,
+        "y": 175,
+        "r": 26,
+        "label": "Imperial Artillery Reserve",
+        "isFatalFlaw": false,
+        "feedback": "Horses died faster than cannons could be dragged back west."
+      },
+      {
+        "id": "np-coat",
+        "x": 270,
+        "y": 275,
+        "r": 26,
+        "label": "Moscow Occupation Gamble",
+        "isFatalFlaw": false,
+        "feedback": "Waiting five fateful weeks for Tsar Alexander's surrender doomed the retreat timing."
+      }
+    ]
+  },
+  {
+    "slug": "western-union-telephone-1876",
+    "title": "Western Union Passes on the Telephone",
+    "dateKey": "11-01",
+    "displayDate": "November 1, 1876",
+    "year": 1876,
+    "category": "Strategy",
+    "tagline": "Telegraph giant Western Union passed on buying Alexander Graham Bell's patent for $100,000—calling it 'an electrical toy.'",
+    "disasterScore": 82,
+    "disasterLabel": "Classic Missed Monopoly",
+    "diagramType": "storefront",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$100K ask → $100B+ Bell System empire",
+    "fatalFlawSummary": "Western Union executives evaluated the telephone strictly against written telegrams—dismissing voice calls as lacking paper receipts and useful only for short neighborhood chats.",
+    "whatHappened": "Gardiner Hubbard kept the patent, founded Bell Telephone, and within twenty years dwarfed Western Union's entire market value—creating AT&T.",
+    "whatAlmostHappened": "Spending a fraction of one month's telegraph profits would have fused wires, voices, and later coast-to-coast networks inside a single powerhouse.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Western_Union",
+    "hotspots": [
+      {
+        "id": "wu-wire",
+        "x": 170,
+        "y": 165,
+        "r": 26,
+        "label": "Existing Telegraph Poles",
+        "isFatalFlaw": false,
+        "feedback": "Western Union already owned the poles Bell desperately needed!"
+      },
+      {
+        "id": "wu-memo",
+        "x": 315,
+        "y": 195,
+        "r": 28,
+        "label": "Dismissed $100K Bell Patent",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Leadership saw a noisy 'toy' instead of instant human conversation replacing slow typed wires."
+      },
+      {
+        "id": "wu-clerk",
+        "x": 445,
+        "y": 185,
+        "r": 26,
+        "label": "Messenger Boy Network",
+        "isFatalFlaw": false,
+        "feedback": "Relying on paper receipts blinded executives to live voice speed."
+      },
+      {
+        "id": "wu-rev",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "1876 Record Profits",
+        "isFatalFlaw": false,
+        "feedback": "Peak profits made disrupting themselves feel completely unnecessary."
+      }
+    ]
+  },
+  {
+    "slug": "maginot-line-ardennes-1940",
+    "title": "Maginot Line Ardennes Blind Spot",
+    "dateKey": "05-10",
+    "displayDate": "May 10, 1940",
+    "year": 1940,
+    "category": "Strategy",
+    "tagline": "France built an indestructible subterranean fortress wall—and left the wooded hillside next door nearly unguarded.",
+    "disasterScore": 94,
+    "disasterLabel": "Six-Week Fall of France",
+    "diagramType": "radar",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "3B francs spent · Outflanked in 4 days",
+    "fatalFlawSummary": "Commanders assumed the hilly, dense Ardennes forest was 'impassable to tanks.' German armored columns drove straight through it in 48 hours, severing Allied forces behind the Maginot Line.",
+    "whatHappened": "The concrete bunkers actually worked brilliantly—hardly a single fort fell head-on—but panzers racing to the English Channel forced France's surrender in just six weeks.",
+    "whatAlmostHappened": "Mobile armored reserves plus continuous aerial reconnaissance (actually spotting the 100-mile traffic jam!) could have trapped Germany's panzers in narrow forest roads.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Maginot_Line",
+    "hotspots": [
+      {
+        "id": "mg-fort",
+        "x": 170,
+        "y": 210,
+        "r": 26,
+        "label": "Maginot Retractable Turrets",
+        "isFatalFlaw": false,
+        "feedback": "The fortress wall itself never broke—it was simply walked around."
+      },
+      {
+        "id": "mg-ard",
+        "x": 340,
+        "y": 165,
+        "r": 28,
+        "label": "Unguarded Ardennes Forest Gap",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Assuming modern tanks couldn't cross steep woods left France's entire flank wide open."
+      },
+      {
+        "id": "mg-rail",
+        "x": 250,
+        "y": 265,
+        "r": 26,
+        "label": "Underground Troop Railways",
+        "isFatalFlaw": false,
+        "feedback": "Brilliant engineering—just facing the wrong direction."
+      },
+      {
+        "id": "mg-air",
+        "x": 465,
+        "y": 195,
+        "r": 26,
+        "label": "Belgian Border Defense",
+        "isFatalFlaw": false,
+        "feedback": "Allied field armies surged north into Belgium, leaving the center empty."
+      }
+    ]
+  },
+  {
+    "slug": "sony-betamax-1975",
+    "title": "Sony Betamax 1-Hour Tape Cap",
+    "dateKey": "05-10",
+    "displayDate": "May 10, 1975",
+    "year": 1975,
+    "category": "Strategy",
+    "tagline": "Sony built sharper picture quality—yet lost the entire home-video war because a football game wouldn't fit on one tape.",
+    "disasterScore": 65,
+    "disasterLabel": "Classic Format-War Loss",
+    "diagramType": "camera",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "VHS hit 90%+ share · Betamax dropped",
+    "fatalFlawSummary": "Refusing to license openly and capping first-generation Betamax cassettes at 60 minutes gave JVC's rival VHS (2+ hours, open licensing to RCA & Panasonic) an unstoppable head start with movie renters.",
+    "whatHappened": "Video stores stocked VHS shelves 10-to-1 over Betamax, triggering a classic network-effect snowball that wiped Betamax out of living rooms by 1988.",
+    "whatAlmostHappened": "Doubling tape length from day one—and licensing Betamax widely across rival TV makers—could have made Sony's higher-resolution format the global standard.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Videotape_format_war",
+    "hotspots": [
+      {
+        "id": "bm-lens",
+        "x": 165,
+        "y": 190,
+        "r": 26,
+        "label": "Sharp Video Picture Head",
+        "isFatalFlaw": false,
+        "feedback": "Betamax actually offered slightly cleaner early image sharpness—buyers cared more about runtime!"
+      },
+      {
+        "id": "bm-tape",
+        "x": 315,
+        "y": 185,
+        "r": 28,
+        "label": "60-Minute Tape Cap & Closed License",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! One-hour tapes couldn't fit full Hollywood movies or sports games, handing rental stores to VHS."
+      },
+      {
+        "id": "bm-case",
+        "x": 450,
+        "y": 200,
+        "r": 26,
+        "label": "Compact Cassette Shell",
+        "isFatalFlaw": false,
+        "feedback": "Slightly smaller shells were convenient—until video clubs stopped carrying them."
+      },
+      {
+        "id": "bm-btn",
+        "x": 295,
+        "y": 275,
+        "r": 26,
+        "label": "Early Market Launch",
+        "isFatalFlaw": false,
+        "feedback": "Launching a year before VHS didn't save Sony without ecosystem partners."
+      }
+    ]
+  },
+  {
+    "slug": "ibm-msdos-license-1980",
+    "title": "IBM Lets Microsoft Keep MS-DOS",
+    "dateKey": "11-06",
+    "displayDate": "November 6, 1980",
+    "year": 1980,
+    "category": "Strategy",
+    "tagline": "Assuming PC profits would always come from hardware boxes, IBM handed a tiny Seattle startup non-exclusive OS rights.",
+    "disasterScore": 86,
+    "disasterLabel": "Greatest Contract Pivot Ever",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "Spawned trillion-dollar Windows empire",
+    "fatalFlawSummary": "IBM rushed its 1981 PC using off-the-shelf Intel chips and agreed to let Bill Gates's Microsoft license the exact same MS-DOS operating system to every competing clone maker.",
+    "whatHappened": "When Compaq and Dell reverse-engineered IBM's BIOS, Microsoft collected a royalty on virtually every PC sold on Earth—leaving IBM scrambling as hardware commoditized.",
+    "whatAlmostHappened": "Acquiring MS-DOS outright—or locking exclusivity to IBM hardware—might have kept Big Blue dominant through the entire desktop computing era.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/IBM_PC_compatible",
+    "hotspots": [
+      {
+        "id": "ibm-cpu",
+        "x": 170,
+        "y": 175,
+        "r": 26,
+        "label": "Intel 8088 Processor",
+        "isFatalFlaw": false,
+        "feedback": "Off-the-shelf silicon sped up launch—but let rivals copy every circuit."
+      },
+      {
+        "id": "ibm-lic",
+        "x": 315,
+        "y": 195,
+        "r": 28,
+        "label": "Non-Exclusive OS License Clause",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Letting Microsoft sell MS-DOS to clone makers shifted nearly all software profit away from IBM."
+      },
+      {
+        "id": "ibm-case",
+        "x": 455,
+        "y": 195,
+        "r": 26,
+        "label": "Beige Desktop Chassis",
+        "isFatalFlaw": false,
+        "feedback": "IBM's brand gave PCs instant corporate credibility—benefiting clones too!"
+      },
+      {
+        "id": "ibm-key",
+        "x": 310,
+        "y": 275,
+        "r": 26,
+        "label": "Mechanical Keyboard",
+        "isFatalFlaw": false,
+        "feedback": "Still beloved by collectors today—didn't hurt IBM's strategy."
+      }
+    ]
+  },
+  {
+    "slug": "sears-drops-catalog-1993",
+    "title": "Sears Shuts Down the 'Amazon Before Amazon'",
+    "dateKey": "01-25",
+    "displayDate": "January 25, 1993",
+    "year": 1993,
+    "category": "Strategy",
+    "tagline": "One year before Jeff Bezos founded Amazon, Sears killed its century-old mail-order warehouse network.",
+    "disasterScore": 81,
+    "disasterLabel": "Missed Digital Destiny",
+    "diagramType": "storefront",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "1993 shutdown → 2018 bankruptcy",
+    "fatalFlawSummary": "Sears already possessed nationwide fulfillment warehouses, delivery trucks, household trust, and the Discover credit card—yet shuttered its famous 'Big Book' catalog instead of porting it to the emerging web.",
+    "whatHappened": "Just eighteen months later, Amazon launched online selling books from a garage, quietly rebuilding every fulfillment muscle Sears had just dismantled.",
+    "whatAlmostHappened": "Moving the 1,500-page catalog online onto browsers in 1994–1996 could have made Sears—not Amazon—America's default home-delivery store.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sears",
+    "hotspots": [
+      {
+        "id": "sr-mall",
+        "x": 170,
+        "y": 195,
+        "r": 26,
+        "label": "Mall Anchor Department Stores",
+        "isFatalFlaw": false,
+        "feedback": "Clinging exclusively to brick-and-mortar malls left Sears exposed to web shifts."
+      },
+      {
+        "id": "sr-cat",
+        "x": 315,
+        "y": 185,
+        "r": 28,
+        "label": "Terminated Catalog & Fulfillment",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Shutting down the nationwide mail-order machine one year before Amazon arrived squandered a 100-year head start."
+      },
+      {
+        "id": "sr-card",
+        "x": 445,
+        "y": 190,
+        "r": 26,
+        "label": "Discover Credit Network",
+        "isFatalFlaw": false,
+        "feedback": "A massive data advantage Sears spun off instead of integrating online."
+      },
+      {
+        "id": "sr-tool",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "Craftsman & Kenmore Brands",
+        "isFatalFlaw": false,
+        "feedback": "Customers loved those brands—they just wanted one-click delivery."
+      }
+    ]
+  },
+  {
+    "slug": "pets-com-2000",
+    "title": "Pets.com Free-Shipping Math",
+    "dateKey": "11-07",
+    "displayDate": "November 7, 2000",
+    "year": 2000,
+    "category": "Strategy",
+    "tagline": "Selling 40-pound bags of dog food below cost—with free shipping—burned $300 million in 268 days flat.",
+    "disasterScore": 73,
+    "disasterLabel": "Dot-Com Bubble Poster Child",
+    "diagramType": "storefront",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$300M vanished · 9 months post-IPO",
+    "fatalFlawSummary": "Heavy, low-margin kibble cost far more to ship across the country than the retail price charged—so every joyful customer order literally lost cash.",
+    "whatHappened": "Even after a $1.2M Super Bowl sock-puppet ad made the mascot famous nationwide, Pets.com couldn't turn unit economics positive and liquidated nine months after its IPO.",
+    "whatAlmostHappened": "Focusing on lightweight high-margin pet supplies, auto-ship subscriptions, or regional fulfillment (like Chewy nailed a decade later!) could have built a lasting winner.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pets.com",
+    "hotspots": [
+      {
+        "id": "pt-ad",
+        "x": 165,
+        "y": 185,
+        "r": 26,
+        "label": "Super Bowl Sock Puppet Ad",
+        "isFatalFlaw": false,
+        "feedback": "Brand awareness soared—driving even more money-losing heavy deliveries!"
+      },
+      {
+        "id": "pt-ship",
+        "x": 315,
+        "y": 195,
+        "r": 28,
+        "label": "Negative Unit-Shipping Math",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Paying FedEx to haul 40-lb bags below wholesale lost dollars on every single box."
+      },
+      {
+        "id": "pt-web",
+        "x": 455,
+        "y": 180,
+        "r": 26,
+        "label": "Dot-Com Website Traffic",
+        "isFatalFlaw": false,
+        "feedback": "Visitors loved buying online—long before broadband made logistics cheap."
+      },
+      {
+        "id": "pt-ipo",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "Feb 2000 Wall Street IPO",
+        "isFatalFlaw": false,
+        "feedback": "Bubble hype briefly funded losses until investors demanded real margins."
+      }
+    ]
+  },
+  {
+    "slug": "nokia-symbian-2007",
+    "title": "Nokia Clings to Symbian OS",
+    "dateKey": "06-29",
+    "displayDate": "June 29, 2007",
+    "year": 2007,
+    "category": "Strategy",
+    "tagline": "Hardware king Nokia commanded half of Earth's smartphones—yet internal turf wars stalled its software rewrite for four fatal years.",
+    "disasterScore": 85,
+    "disasterLabel": "$100B+ Market Value Erased",
+    "diagramType": "server",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "50% share → under 3% in 5 years",
+    "fatalFlawSummary": "Engineered for tiny keypad screens and dozens of incompatible device buttons, Symbian took months to add a single feature while Apple's iOS and Android built effortless app ecosystems.",
+    "whatHappened": "By the time Nokia admitted its platform was a 'burning platform' in 2011 and pivoted to Windows Phone, developers and shoppers had already locked into iPhone and Android.",
+    "whatAlmostHappened": "Adopting Android cleanly in 2009—leveraging Nokia's legendary Carl Zeiss cameras and battery durability—could have made Nokia Samsung's fiercest rival.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nokia",
+    "hotspots": [
+      {
+        "id": "nk-cam",
+        "x": 170,
+        "y": 190,
+        "r": 26,
+        "label": "Durability & Zeiss Optics",
+        "isFatalFlaw": false,
+        "feedback": "Nokia phones were famously indestructible—hardware was never the problem."
+      },
+      {
+        "id": "nk-os",
+        "x": 315,
+        "y": 195,
+        "r": 28,
+        "label": "Fragmented Symbian Software & Fear",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Clunky code and internal politics delayed touch-first app ecosystems until it was far too late."
+      },
+      {
+        "id": "nk-net",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Global Carrier Sales",
+        "isFatalFlaw": false,
+        "feedback": "Carrier ties were world-class—yet shoppers demanded apps inside the screen."
+      },
+      {
+        "id": "nk-bat",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "Week-Long Battery Life",
+        "isFatalFlaw": false,
+        "feedback": "Consumers happily traded 7-day battery for maps, cameras, and instant apps."
+      }
+    ]
+  },
+  {
+    "slug": "quibi-mobile-tv-2020",
+    "title": "Quibi Bans Sharing & TV Screens",
+    "dateKey": "04-06",
+    "displayDate": "April 6, 2020",
+    "year": 2020,
+    "category": "Strategy",
+    "tagline": "Raising $1.75 billion for 10-minute 'commute shows'—then blocking screenshots, TV casting, and launching during lockdown.",
+    "disasterScore": 71,
+    "disasterLabel": "Shut Down in 6 Months · $1.75B",
+    "diagramType": "camera",
+    "blueprintViewBox": "0 0 600 380",
+    "costStat": "$1.75B raised · 199 days alive",
+    "fatalFlawSummary": "Quibi poured cash into rotating 'Turnstyle' phone tech while forbidding users from casting to living-room TVs or clipping shareable memes—starving word-of-mouth growth completely.",
+    "whatHappened": "Launching in April 2020 as global commutes vanished overnight, paid subscribers stalled far below targets. By October, leadership closed the app and returned leftover funds.",
+    "whatAlmostHappened": "Allowing viral social clips and instant smart-TV streaming—like TikTok, YouTube, and Netflix—would have given star-studded originals a chance to spread.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quibi",
+    "hotspots": [
+      {
+        "id": "qb2-star",
+        "x": 165,
+        "y": 185,
+        "r": 26,
+        "label": "Hollywood A-List Casts",
+        "isFatalFlaw": false,
+        "feedback": "Big-budget shows drew curiosity—viewers simply couldn't share clips with friends!"
+      },
+      {
+        "id": "qb2-lock",
+        "x": 315,
+        "y": 195,
+        "r": 28,
+        "label": "No TV Casting & Blocked Screenshots",
+        "isFatalFlaw": true,
+        "feedback": "Exact fatal flaw! Locking paid video inside vertical phones—with zero meme or clip sharing—killed organic viral growth."
+      },
+      {
+        "id": "qb2-turn",
+        "x": 455,
+        "y": 185,
+        "r": 26,
+        "label": "Turnstyle Rotate Patent",
+        "isFatalFlaw": false,
+        "feedback": "Clever screen rotation couldn't make up for zero TV support during lockdown."
+      },
+      {
+        "id": "qb2-time",
+        "x": 300,
+        "y": 275,
+        "r": 26,
+        "label": "April 2020 Lockdown Timing",
+        "isFatalFlaw": false,
+        "feedback": "Zero commutes hurt—yet even pre-COVID users wanted TV apps and sharing."
+      }
+    ]
   }
 ]

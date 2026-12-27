@@ -1758,5 +1758,1065 @@
         "align": "system"
       }
     ]
+  },
+  {
+    "slug": "transatlantic-cable-1858",
+    "title": "First Transatlantic Cable Message",
+    "dateKey": "08-16",
+    "displayDate": "August 16, 1858",
+    "year": 1858,
+    "channelType": "telegraph",
+    "channelLabel": "Submarine Cable · Ireland ↔ Newfoundland",
+    "summary": "After sailing across the Atlantic hauling 2,500 miles of copper wire, Queen Victoria and President Buchanan exchanged the first instant words between continents.",
+    "sourceCredit": "Public Domain · 1858 Transatlantic Telegraph Archive",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "tac-1",
+        "timestamp": "Aug 16 · 00:00",
+        "sender": "Valentia Station",
+        "role": "Ireland Terminal",
+        "text": "Glory to God in the highest; on earth, peace and good will toward men.",
+        "hiddenContext": "Technicians sent a Bible verse first to confirm coherent pulses were crossing nearly 2,000 miles of dark ocean floor.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "tac-2",
+        "timestamp": "Aug 16 · 10:15",
+        "sender": "Queen Victoria",
+        "role": "London → Washington",
+        "text": "The Queen desires to congratulate the President upon the successful completion of this great international work.",
+        "hiddenContext": "At barely 2 minutes per word, the 98-word royal greeting took over 16 hours to crawl across the undersea wire.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "tac-3",
+        "timestamp": "Aug 17 · 08:30",
+        "sender": "James Buchanan",
+        "role": "U.S. President",
+        "text": "It is a triumph more glorious, because far more useful to mankind, than was ever won by conqueror on the field of battle.",
+        "hiddenContext": "New York erupted with bonfires so bright City Hall briefly caught fire from celebratory fireworks.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "tac-4",
+        "timestamp": "Sep 01 · 19:00",
+        "sender": "Chief Electrician",
+        "role": "Heart's Content, NL",
+        "text": "Insulation failing under 2,000-volt surges. Signal fading into silence.",
+        "hiddenContext": "Wildman Whitehouse blasted excessive voltage to speed transmission, burning out the cable after just three weeks—forcing an 1866 rebuild.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "golden-spike-1869",
+    "title": "Golden Spike 'DONE' Dispatch",
+    "dateKey": "05-10",
+    "displayDate": "May 10, 1869",
+    "year": 1869,
+    "channelType": "telegraph",
+    "channelLabel": "Western Union Wire · Promontory Summit",
+    "summary": "Wired directly to a silver sledgehammer and iron rail, a single four-letter word told every American city from Boston to San Francisco that the continent was linked.",
+    "sourceCredit": "Public Domain · Western Union Telegraph Transcript (1869)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/First_transcontinental_railroad",
+    "accentColor": "#a16207",
+    "messages": [
+      {
+        "id": "gs-1",
+        "timestamp": "12:40 PM MDT",
+        "sender": "Promontory Wire",
+        "role": "Utah Territory",
+        "text": "Hats off! Prayer is being offered. We have got done praying. The spike is about to be presented.",
+        "hiddenContext": "A telegraph operator sat on a wooden box right beside the tracks, relaying live play-by-play to crowds gathered outside newspaper offices.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "gs-2",
+        "timestamp": "12:45 PM MDT",
+        "sender": "Line Operator",
+        "role": "Circuit Warning",
+        "text": "Keep quiet across all circuits. When the last spike is driven at Promontory Point, you will hear the taps directly.",
+        "hiddenContext": "Engineers wrapped copper wire around the spike and hammer so each physical blow clicked bells in Washington and San Francisco.",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "gs-3",
+        "timestamp": "12:47 PM MDT",
+        "sender": "Leland Stanford",
+        "role": "Central Pacific Hammer",
+        "text": "[THUD — missed the spike on the first swing] ... D-O-N-E.",
+        "hiddenContext": "Stanford famously missed the ceremonial gold spike, so operator W.N. Shilling tapped 'DONE' anyway—setting off cannons nationwide.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "gs-4",
+        "timestamp": "12:48 PM MDT",
+        "sender": "Chicago & NYC",
+        "role": "Live Wire Echo",
+        "text": "We understand! Bells ringing, Liberty Bell chiming in Philadelphia, fire-alarm bells struck in San Francisco.",
+        "hiddenContext": "It was the first real-time coast-to-coast media event in American history, shrinking a six-month wagon journey to seven days.",
+        "isKeyMoment": true,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "slug": "lusitania-sos-1915",
+    "title": "RMS Lusitania Final SOS Log",
+    "dateKey": "05-07",
+    "displayDate": "May 7, 1915",
+    "year": 1915,
+    "channelType": "telegraph",
+    "channelLabel": "Marconi Wireless · Old Head of Kinsale",
+    "summary": "Eighteen minutes after a German U-boat torpedo struck off southern Ireland, the great ocean liner's wireless operators tapped urgent distress calls before losing power.",
+    "sourceCredit": "Public Domain · 1915 Mersey Wreck Inquiry Wireless Log",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sinking_of_the_RMS_Lusitania",
+    "accentColor": "#7f1d1d",
+    "messages": [
+      {
+        "id": "lus-1",
+        "timestamp": "2:10 PM",
+        "sender": "Bridge Lookout",
+        "role": "RMS Lusitania",
+        "text": "Torpedo approaching on the starboard side!",
+        "hiddenContext": "Second Officer heard a cry seconds before U-20's single torpedo slammed just below the bridge, followed by a mysterious second explosion.",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "lus-2",
+        "timestamp": "2:12 PM",
+        "sender": "Operator Leith",
+        "role": "Marconi Room (MGF)",
+        "text": "SOS. Come at once. Big list. 10 miles south Old Head of Kinsale.",
+        "hiddenContext": "Senior operator Robert Leith kept sending on emergency batteries while the giant liner tilted sharply to starboard.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "lus-3",
+        "timestamp": "2:14 PM",
+        "sender": "Valencia Station",
+        "role": "Shore Receiving",
+        "text": "SOS received. Broadcasting position to Queenstown naval patrol and all nearby vessels.",
+        "hiddenContext": "Within minutes fishing boats and rescue cutters raced south, but only 6 of 48 lifeboats launched cleanly before the plunge.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "lus-4",
+        "timestamp": "2:28 PM",
+        "sender": "Shore Log",
+        "role": "Queenstown",
+        "text": "Carrier silent. Lusitania vanished from horizon.",
+        "hiddenContext": "1,198 passengers and crew died—including 128 Americans—turning global public opinion sharply against Germany during World War I.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "marconi-transatlantic-s-1901",
+    "title": "Marconi's Three Dots Across the Atlantic",
+    "dateKey": "12-12",
+    "displayDate": "December 12, 1901",
+    "year": 1901,
+    "channelType": "radio",
+    "channelLabel": "Spark-Gap Radio · Cornwall → Newfoundland",
+    "summary": "Critics insisted radio waves would shoot straight into space past Earth's curve. In a freezing stone barracks, a kite antenna caught three faint clicks.",
+    "sourceCredit": "Public Domain · Guglielmo Marconi Lab Diary (1901)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+    "accentColor": "#0369a1",
+    "messages": [
+      {
+        "id": "mar-1",
+        "timestamp": "12:00 PM NST",
+        "sender": "Poldhu Transmitter",
+        "role": "Cornwall, England",
+        "text": "Pre-arranged test signal active: repeat Morse letter 'S' (dot-dot-dot) continuously from 3 PM to 6 PM GMT.",
+        "hiddenContext": "A massive ring of 200-foot wooden masts fed a roaring 25-kilowatt spark transmitter pointing west across 2,100 miles of ocean.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "mar-2",
+        "timestamp": "12:20 PM NST",
+        "sender": "Signal Hill Crew",
+        "role": "St. John's, NL",
+        "text": "Gale winds tore away balloon antenna. Launching backup hexagonal kite to 400 feet.",
+        "hiddenContext": "Ice storms rattled the cliffside hospital room where Marconi listened on a single earphone connected to a mercury coherer.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "mar-3",
+        "timestamp": "12:30 PM NST",
+        "sender": "Guglielmo Marconi",
+        "role": "Handing Earphone to Kemp",
+        "text": "Can you hear anything, Mr. Kemp? Click—click—click. Three faint dots.",
+        "hiddenContext": "Unbeknownst to Marconi, the charged upper-atmosphere ionosphere was bouncing his waves cleanly around Earth's curvature.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "mar-4",
+        "timestamp": "Dec 14 · 09:00",
+        "sender": "Telegraph Cable",
+        "role": "Announcement",
+        "text": "Wireless signals received across the Atlantic. The world enters the radio age.",
+        "hiddenContext": "Within days, the Anglo-American Telegraph Company threatened to sue Marconi for trespassing on their cable monopoly.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "hindenburg-broadcast-1937",
+    "title": "Hindenburg Live Broadcast",
+    "dateKey": "05-06",
+    "displayDate": "May 6, 1937",
+    "year": 1937,
+    "channelType": "radio",
+    "channelLabel": "WLS Transcription Disc · Lakehurst, NJ",
+    "summary": "Recording routine docking color for Chicago radio, Herb Morrison suddenly witnessed the giant airship ignite in 32 seconds flat.",
+    "sourceCredit": "Public Domain · WLS Radio Field Recording (1937)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+    "accentColor": "#9a3412",
+    "messages": [
+      {
+        "id": "hin-1",
+        "timestamp": "7:21 PM EDT",
+        "sender": "Herb Morrison",
+        "role": "WLS Reporter",
+        "text": "It is practically standing still now. The back motors are just holding it back while ground crew takes the ropes.",
+        "hiddenContext": "Engineer Charlie Nehlsen was cutting the audio straight onto spinning lacquer discs because live network feeds weren't allowed for routine arrivals.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "hin-2",
+        "timestamp": "7:25 PM EDT",
+        "sender": "Herb Morrison",
+        "role": "Eyewitness Mic",
+        "text": "It's burst into flames! Get this, Charlie—it's burning, bursting into flames and falling on the mooring mast!",
+        "hiddenContext": "A spark ignited leaking hydrogen near the tail fin. The entire 804-foot airship hit the tarmac in barely half a minute.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "hin-3",
+        "timestamp": "7:26 PM EDT",
+        "sender": "Herb Morrison",
+        "role": "Live On Disc",
+        "text": "Oh, the humanity! And all the passengers screaming around here. I can't even talk to people, their friends are on there.",
+        "hiddenContext": "CBS broke its own ban on recorded broadcasts the very next day to air Morrison's shaken voice nationwide.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "hin-4",
+        "timestamp": "7:40 PM EDT",
+        "sender": "Lakehurst Control",
+        "role": "Rescue Tally",
+        "text": "62 of 97 aboard survived by jumping or running clear as the frame settled.",
+        "hiddenContext": "Miraculously, two-thirds lived—yet the dramatic audio and newsreel footage killed commercial passenger airships forever.",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "murrow-london-blitz-1940",
+    "title": "Edward R. Murrow: 'This Is London'",
+    "dateKey": "09-21",
+    "displayDate": "September 21, 1940",
+    "year": 1940,
+    "channelType": "radio",
+    "channelLabel": "CBS Shortwave · London Rooftop",
+    "summary": "Holding a microphone down toward a rain-slick sidewalk while bombers droned overhead, Murrow brought World War II directly into American living rooms.",
+    "sourceCredit": "Public Domain · CBS World News Roundup Transcript (1940)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Edward_R._Murrow",
+    "accentColor": "#44403c",
+    "messages": [
+      {
+        "id": "mur-1",
+        "timestamp": "11:00 PM BST",
+        "sender": "Edward R. Murrow",
+        "role": "CBS London Bureau",
+        "text": "This is London. I'm standing on a rooftop looking out over Trafalgar Square as the searchlights weave across low clouds.",
+        "hiddenContext": "American listeners had never heard a live war correspondent report unscripted from beneath active falling bombs.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "mur-2",
+        "timestamp": "11:02 PM BST",
+        "sender": "Live Street Mic",
+        "role": "London Blackout",
+        "text": "I'll lay the microphone down on the sidewalk for a moment—you can hear the footsteps of ordinary Londoners walking calmly to shelter.",
+        "hiddenContext": "By letting footsteps, sirens, and distant anti-aircraft thuds speak for themselves, Murrow invented immersive broadcast journalism.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "mur-3",
+        "timestamp": "11:05 PM BST",
+        "sender": "Edward R. Murrow",
+        "role": "Closing Dispatch",
+        "text": "The fires look like orange lakes along the Thames, yet the red buses are still rolling. Good night—and good luck.",
+        "hiddenContext": "His nightly sign-off shaped American sympathy for Britain long before the U.S. entered the war in December 1941.",
+        "isKeyMoment": false,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "slug": "apollo8-christmas-1968",
+    "title": "Apollo 8 'Earthrise' Broadcast",
+    "dateKey": "12-24",
+    "displayDate": "December 24, 1968",
+    "year": 1968,
+    "channelType": "radio",
+    "channelLabel": "NASA Deep Space Network · Lunar Orbit",
+    "summary": "Orbiting the far side of the Moon on Christmas Eve, three astronauts snapped the most famous photo of Earth—and addressed a billion listeners live.",
+    "sourceCredit": "Public Domain · NASA Apollo 8 Flight Journal",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_8",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "ap8-1",
+        "timestamp": "16:40 UTC",
+        "sender": "Bill Anders",
+        "role": "Lunar Module Pilot",
+        "text": "Oh my God, look at that picture over there! There's the Earth coming up. Wow, is that pretty!",
+        "hiddenContext": "As Apollo 8 rolled out of lunar darkness on orbit 4, the fragile blue marble appeared unexpectedly above the gray horizon.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "ap8-2",
+        "timestamp": "16:40 UTC",
+        "sender": "Jim Lovell",
+        "role": "Command Module Pilot",
+        "text": "Hey, don't take that, it's not scheduled! — Just kidding, hand me a roll of color quick!",
+        "hiddenContext": "Anders scrambled for a 70mm color magazine and captured Earthrise—widely credited with sparking the modern environmental movement.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "ap8-3",
+        "timestamp": "02:39 UTC (Dec 25)",
+        "sender": "Frank Borman",
+        "role": "Commander (Live TV)",
+        "text": "Good night, good luck, a Merry Christmas, and God bless all of you—all of you on the good Earth.",
+        "hiddenContext": "An estimated one billion people across 64 countries—a quarter of humanity—watched and listened simultaneously.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "ap8-4",
+        "timestamp": "02:41 UTC",
+        "sender": "CapCom Houston",
+        "role": "Mission Control",
+        "text": "Roger, Apollo 8. That was the best view of home anyone's ever sent back.",
+        "hiddenContext": "A year later, one telegram to Borman simply read: 'Thank you, Apollo 8. You saved 1968.'",
+        "isKeyMoment": false,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "voyager2-neptune-1989",
+    "title": "Voyager 2 Reaches Neptune",
+    "dateKey": "08-25",
+    "displayDate": "August 25, 1989",
+    "year": 1989,
+    "channelType": "radio",
+    "channelLabel": "X-Band Deep Space · 2.8 Billion Miles",
+    "summary": "After a twelve-year Grand Tour past Jupiter, Saturn, and Uranus, a tiny 23-watt whisper crossed four hours of light-time to reveal cobalt-blue Neptune.",
+    "sourceCredit": "Public Domain · NASA JPL Voyager 2 Archive",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Voyager_2",
+    "accentColor": "#0369a1",
+    "messages": [
+      {
+        "id": "v2-1",
+        "timestamp": "03:56 UTC",
+        "sender": "Voyager 2",
+        "role": "3,000 mi Above Clouds",
+        "text": "[Automated telemetry] Closest approach complete. Confirming nitrogen geysers erupting on moon Triton.",
+        "hiddenContext": "Skimming just 3,000 miles over Neptune's north pole, the probe survived supersonic winds blowing over 1,200 mph.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "v2-2",
+        "timestamp": "08:02 UTC",
+        "sender": "Canberra Dish",
+        "role": "Deep Space Network",
+        "text": "Carrier lock solid. Signal strength: roughly 1/20-billionth the power of a wristwatch battery.",
+        "hiddenContext": "Because radio travels at the speed of light, Earth received Neptune's flyby data 4 hours and 6 minutes after it actually occurred.",
+        "isKeyMoment": false,
+        "align": "system"
+      },
+      {
+        "id": "v2-3",
+        "timestamp": "09:15 UTC",
+        "sender": "Ed Stone",
+        "role": "Project Scientist, JPL",
+        "text": "We have completed the first reconnaissance of all four giant outer planets—on a spacecraft designed for only five years.",
+        "hiddenContext": "To this day, Voyager 2 remains the only human spacecraft ever to visit Uranus or Neptune.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "hudson-flight-1549-2009",
+    "title": "Miracle on the Hudson ATC Audio",
+    "dateKey": "01-15",
+    "displayDate": "January 15, 2009",
+    "year": 2009,
+    "channelType": "radio",
+    "channelLabel": "VHF Aviation Band · NY TRACON / LaGuardia",
+    "summary": "Ninety seconds after takeoff, Canada geese silenced both engines over Manhattan. What followed was 208 seconds of unforgettable calm.",
+    "sourceCredit": "Public Domain · FAA NY TRACON ATC Transcript (2009)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "hud-1",
+        "timestamp": "3:27:32 PM EST",
+        "sender": "Cactus 1549",
+        "role": "Capt. Sullenberger",
+        "text": "Mayday, Mayday, Mayday. Cactus fifteen forty-nine, hit birds. We lost thrust in both engines. We're turning back towards LaGuardia.",
+        "hiddenContext": "At just 2,818 feet over the Bronx, the Airbus A320 turned instantly into a 75-ton glider above nine million New Yorkers.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "hud-2",
+        "timestamp": "3:28:11 PM EST",
+        "sender": "Patrick Harten",
+        "role": "NY Departure Controller",
+        "text": "Cactus fifteen forty-nine, turn left heading two two zero. Runway three one is cleared for landing.",
+        "hiddenContext": "Harten cleared every aircraft out of LaGuardia airspace instantly, holding open multiple runways for the disabled jet.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "hud-3",
+        "timestamp": "3:28:31 PM EST",
+        "sender": "Cactus 1549",
+        "role": "Cockpit",
+        "text": "Unable. We may end up in the Hudson.",
+        "hiddenContext": "Sullenberger calculated they lacked enough altitude to clear Harlem rooftops—the wide, flat river offered the only survivable runway.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "hud-4",
+        "timestamp": "3:29:28 PM EST",
+        "sender": "Cactus 1549",
+        "role": "Final Transmission",
+        "text": "We're gonna be in the Hudson.",
+        "hiddenContext": "Touching down smoothly at 125 knots, all 155 passengers and crew stood safely on the floating wings until commuter ferries rescued every last soul.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "galileo-starry-messenger-1610",
+    "title": "Galileo's Moons of Jupiter Notebook",
+    "dateKey": "01-07",
+    "displayDate": "January 7, 1610",
+    "year": 1610,
+    "channelType": "letter",
+    "channelLabel": "Observing Journal · Padua, Italy",
+    "summary": "Aiming a hand-ground 20x spyglass at Jupiter on a crisp winter night, Galileo sketched three 'little stars' that quietly shattered the Earth-centered universe.",
+    "sourceCredit": "Public Domain · Sidereus Nuncius (1610)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Galilean_moons",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "gal-1",
+        "timestamp": "Jan 07 · Evening",
+        "sender": "Galileo Galilei",
+        "role": "Notebook Sketch",
+        "text": "Three little stars, small indeed, but very bright, stand near Jupiter in a perfectly straight line along the ecliptic.",
+        "hiddenContext": "He drew two tiny asterisks east of the planet and one west—initially assuming they were ordinary fixed background stars.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "gal-2",
+        "timestamp": "Jan 08 · Evening",
+        "sender": "Galileo Galilei",
+        "role": "Padua Garden",
+        "text": "How could all three stars now sit west of Jupiter? Surely Jupiter could not have drifted backward overnight!",
+        "hiddenContext": "That sudden contradiction hooked Galileo into checking every clear night through bitter January cold.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "gal-3",
+        "timestamp": "Jan 13 · Evening",
+        "sender": "Galileo Galilei",
+        "role": "Breakthrough Entry",
+        "text": "A fourth star appears! These are not fixed stars—they are four wandering worlds circling Jupiter itself.",
+        "hiddenContext": "Proof that not everything orbited Earth blew open a 1,400-year astronomical consensus and rushed Sidereus Nuncius into print within eight weeks.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "darwin-galapagos-1835",
+    "title": "Darwin's Galápagos Field Notes",
+    "dateKey": "09-17",
+    "displayDate": "September 17, 1835",
+    "year": 1835,
+    "channelType": "letter",
+    "channelLabel": "Beagle Journal · Galápagos Archipelago",
+    "summary": "Stepping onto volcanic black lava crawling with marine iguanas and giant tortoises, 26-year-old Charles Darwin nearly missed the clue hiding inside mockingbird beaks.",
+    "sourceCredit": "Public Domain · Voyage of the Beagle Diary (1835)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Darwin",
+    "accentColor": "#4d7c0f",
+    "messages": [
+      {
+        "id": "dar-1",
+        "timestamp": "Sep 17 · 1835",
+        "sender": "Charles Darwin",
+        "role": "HMS Beagle Log",
+        "text": "Nothing could be less inviting than the first appearance: black porous basalt and stunted leafless brushwood.",
+        "hiddenContext": "Darwin first disliked the stark volcanic islands—though he immediately noticed every creature was unafraid of humans.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "dar-2",
+        "timestamp": "Sep 25 · 1835",
+        "sender": "Nicholas Lawson",
+        "role": "Vice-Governor",
+        "text": "I can tell in a glance which island any tortoise came from simply by the curve of its shell.",
+        "hiddenContext": "Casual dinner conversation planted a seed—yet Darwin initially forgot to label which island some of his finches came from!",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "dar-3",
+        "timestamp": "Jul 1836 · At Sea",
+        "sender": "Charles Darwin",
+        "role": "Ornithology Notes",
+        "text": "If there is the slightest foundation for these island varieties, such facts would undermine the stability of species.",
+        "hiddenContext": "Back in London, ornithologist John Gould confirmed the birds were distinct island species—launching the road to On the Origin of Species.",
+        "isKeyMoment": true,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "slug": "lovelace-note-g-1843",
+    "title": "Ada Lovelace's 'Note G' Letter",
+    "dateKey": "07-05",
+    "displayDate": "July 5, 1843",
+    "year": 1843,
+    "channelType": "letter",
+    "channelLabel": "Mathematical Manuscript · London",
+    "summary": "Translating a lecture on Babbage's unbuilt Analytical Engine, Ada Lovelace appended seven notes three times longer—containing the world's first computer algorithm.",
+    "sourceCredit": "Public Domain · Lovelace Notes (1843)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+    "accentColor": "#7e22ce",
+    "messages": [
+      {
+        "id": "ada-1",
+        "timestamp": "Jul 1843",
+        "sender": "Ada Lovelace",
+        "role": "Letter to Babbage",
+        "text": "I am working very hard for you—like the Devil in fact. I send you the Bernoulli table calculations for inspection.",
+        "hiddenContext": "Her Note G mapped out step-by-step loops, registers, and variables to compute Bernoulli numbers a full century before electronic computers.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "ada-2",
+        "timestamp": "Jul 1843",
+        "sender": "Charles Babbage",
+        "role": "Enchantress of Numbers",
+        "text": "Forget this world and all its troubles. The Analytical Engine could never ask for a more brilliant interpreter.",
+        "hiddenContext": "Babbage focused primarily on crunching artillery and tide tables; Lovelace immediately saw the machine's broader destiny.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "ada-3",
+        "timestamp": "Aug 1843",
+        "sender": "Ada Lovelace",
+        "role": "Published Note A",
+        "text": "The Engine weaves algebraical patterns just as the Jacquard loom weaves flowers and leaves—it could even compose elaborate music.",
+        "hiddenContext": "Predicting general-purpose computing and digital media in 1843 remains one of the greatest leaps of imagination in science.",
+        "isKeyMoment": true,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "slug": "lincoln-bixby-letter-1864",
+    "title": "Lincoln's Letter to Mrs. Bixby",
+    "dateKey": "11-21",
+    "displayDate": "November 21, 1864",
+    "year": 1864,
+    "channelType": "letter",
+    "channelLabel": "Executive Mansion Dispatch · Washington, D.C.",
+    "summary": "Believing a Boston widow had lost all five sons fighting for the Union, Abraham Lincoln penned one of the most quoted letters of condolence in the English language.",
+    "sourceCredit": "Public Domain · Library of Congress (1864)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bixby_letter",
+    "accentColor": "#57534e",
+    "messages": [
+      {
+        "id": "bix-1",
+        "timestamp": "Nov 21 · 1864",
+        "sender": "Abraham Lincoln",
+        "role": "White House Desk",
+        "text": "Dear Madam, I have been shown in the files of the War Department a statement that you are the mother of five sons who have died gloriously on the field of battle.",
+        "hiddenContext": "Historians later learned two of Lydia Bixby's sons actually survived—one deserted, one was honorably discharged—yet the letter's prose became timeless.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "bix-2",
+        "timestamp": "Nov 21 · 1864",
+        "sender": "Abraham Lincoln",
+        "role": "Executive Mansion",
+        "text": "I feel how weak and fruitless must be any word of mine which should attempt to beguile you from the grief of a loss so overwhelming.",
+        "hiddenContext": "Four days later, Massachusetts Adjutant General William Schouler hand-delivered the letter on Thanksgiving Day.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "bix-3",
+        "timestamp": "Nov 21 · 1864",
+        "sender": "Abraham Lincoln",
+        "role": "Closing Line",
+        "text": "I pray that our Heavenly Father may assuage the anguish of your bereavement, and leave you only the cherished memory of the loved and lost.",
+        "hiddenContext": "More than a century later, General George Marshall read the entire letter aloud in Saving Private Ryan.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "pasteur-rabies-1885",
+    "title": "Pasteur's First Rabies Vaccine Log",
+    "dateKey": "07-06",
+    "displayDate": "July 6, 1885",
+    "year": 1885,
+    "channelType": "letter",
+    "channelLabel": "Laboratory Case File · Paris",
+    "summary": "When a nine-year-old Alsatian boy arrived bitten fourteen times by a rabid dog, Louis Pasteur risked his career—and criminal liability—on an untested human vaccine.",
+    "sourceCredit": "Public Domain · Pasteur Institute Archive (1885)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Joseph_Meister",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "pas-1",
+        "timestamp": "Jul 06 · Morning",
+        "sender": "Mme. Meister",
+        "role": "Parent · Alsace",
+        "text": "Please, Monsieur Pasteur. Our doctor said the child is condemned unless your laboratory attempts a cure.",
+        "hiddenContext": "Before 1885, symptomatic rabies was virtually 100% fatal—and Pasteur was a chemist, not a licensed physician.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "pas-2",
+        "timestamp": "Jul 06 · 8:00 PM",
+        "sender": "Louis Pasteur",
+        "role": "Lab Diary",
+        "text": "The death of this child appearing inevitable, I decided—not without deep anxiety—to try on Joseph Meister the method successful on dogs.",
+        "hiddenContext": "Over ten tense days, doctors gave thirteen injections of progressively stronger dried rabbit spinal cord.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "pas-3",
+        "timestamp": "Jul 16 · Evening",
+        "sender": "Louis Pasteur",
+        "role": "Final Dose",
+        "text": "Injected virulent day-old sample. Now we wait in silent dread.",
+        "hiddenContext": "Joseph Meister walked away completely healthy—and later guarded Pasteur's crypt at the Pasteur Institute for life.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "curie-radium-1898",
+    "title": "Marie & Pierre Curie's Radium Paper",
+    "dateKey": "12-26",
+    "displayDate": "December 26, 1898",
+    "year": 1898,
+    "channelType": "letter",
+    "channelLabel": "French Academy Memo · Paris",
+    "summary": "Stirring tons of boiling uranium ore inside a leaky wooden shed, the Curies reported a faint blue glow that turned modern physics and medicine upside down.",
+    "sourceCredit": "Public Domain · Comptes Rendus (1898)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marie_Curie",
+    "accentColor": "#047857",
+    "messages": [
+      {
+        "id": "cur-1",
+        "timestamp": "Jul 1898",
+        "sender": "Marie Curie",
+        "role": "Paris Lab Notebook",
+        "text": "Pitchblende ore emits four times more radiation than pure uranium. An unknown element must be hiding inside.",
+        "hiddenContext": "First she isolated polonium—named for her occupied homeland Poland—then kept boiling ore for a second mystery substance.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "cur-2",
+        "timestamp": "Dec 26 · 1898",
+        "sender": "Curie & Bémont",
+        "role": "Academy of Sciences",
+        "text": "We believe the new radioactive substance contains a metal we propose to call radium.",
+        "hiddenContext": "It took four more exhausting years to isolate just 0.1 grams of pure radium chloride from several tons of rock.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "cur-3",
+        "timestamp": "1903 · Note",
+        "sender": "Marie Curie",
+        "role": "Personal Diary",
+        "text": "Sometimes we crept back into the shed at night simply to admire the faintly luminous fairy silhouettes glowing on every shelf.",
+        "hiddenContext": "Marie Curie became the first woman to win a Nobel Prize—and the only person ever to win Nobel Prizes in two different sciences.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "einstein-szilard-1939",
+    "title": "Einstein-Szilárd Warning Letter",
+    "dateKey": "08-02",
+    "displayDate": "August 2, 1939",
+    "year": 1939,
+    "channelType": "letter",
+    "channelLabel": "Signed Letter · Long Island → White House",
+    "summary": "Four weeks before World War II ignited in Poland, Albert Einstein signed a two-page warning urging President Roosevelt to investigate uranium chain reactions.",
+    "sourceCredit": "Public Domain · FDR Presidential Library (1939)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Einstein%E2%80%93Szilard_letter",
+    "accentColor": "#991b1b",
+    "messages": [
+      {
+        "id": "ein-1",
+        "timestamp": "Aug 02 · 1939",
+        "sender": "Albert Einstein",
+        "role": "Peconic, NY",
+        "text": "Sir: Some recent work leads me to expect that the element uranium may be turned into a new and important source of energy in the immediate future.",
+        "hiddenContext": "Hungarian physicist Leo Szilárd actually drafted the letter; Einstein lent his unmatched global prestige so Washington would take it seriously.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "ein-2",
+        "timestamp": "Aug 02 · 1939",
+        "sender": "Einstein / Szilárd",
+        "role": "Paragraph 2",
+        "text": "It is conceivable—though much less certain—that extremely powerful bombs of a new type may thus be constructed.",
+        "hiddenContext": "Fearful Germany would build one first after halting sales of Czechoslovakian uranium ore, they urged immediate U.S. stockpiling.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "ein-3",
+        "timestamp": "Oct 11 · 1939",
+        "sender": "Franklin D. Roosevelt",
+        "role": "To Aide Pa Watson",
+        "text": "Pa, this requires action!",
+        "hiddenContext": "After reading the summary, FDR formed the Advisory Committee on Uranium—the tiny seed that expanded into the Manhattan Project.",
+        "isKeyMoment": true,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "caesar-cipher-gaul-54bce",
+    "title": "Caesar's Spear-Message in Gaul",
+    "dateKey": "09-20",
+    "displayDate": "September 20, 54 BCE",
+    "year": -54,
+    "channelType": "cipher",
+    "channelLabel": "Letter-Shift Cipher · Roman Gaul",
+    "summary": "With Roman legionaries besieged inside a timber camp, Julius Caesar wrote in Greek letters and tied the parchment to a javelin tossed straight over enemy walls.",
+    "sourceCredit": "Public Domain · Commentarii de Bello Gallico (54 BCE)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Caesar_cipher",
+    "accentColor": "#9a3412",
+    "messages": [
+      {
+        "id": "cae-1",
+        "timestamp": "54 BCE · Dawn",
+        "sender": "Quintus Cicero",
+        "role": "Besieged Camp",
+        "text": "Walls burning, nine in ten soldiers wounded. Can barely hold another night.",
+        "hiddenContext": "Surrounded by tens of thousands of Nervii warriors, Caesar's subordinate couldn't sneak a single Roman courier out until a Gallic ally ran through the dark.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "cae-2",
+        "timestamp": "54 BCE · Night",
+        "sender": "Julius Caesar",
+        "role": "Coded Relief Note",
+        "text": "Encrypted (shift-3 / Greek script): 'Caesar is marching with two legions. Hold fast—help arrives tomorrow.'",
+        "hiddenContext": "Caesar shifted each alphabet letter three places forward (A→D, B→E) so intercepted dispatches looked like gibberish.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "cae-3",
+        "timestamp": "Day +2 · Morning",
+        "sender": "Camp Sentry",
+        "role": "Wooden Tower",
+        "text": "Parchment found dangling on a spear stuck inside the palisade for two days—spotting smoke on the horizon!",
+        "hiddenContext": "Though simple enough for modern kids to break, Caesar's shift cipher stayed effective for centuries against largely illiterate rivals.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "culper-ring-1779",
+    "title": "Culper Spy Ring Code 727",
+    "dateKey": "07-02",
+    "displayDate": "July 2, 1779",
+    "year": 1779,
+    "channelType": "cipher",
+    "channelLabel": "Invisible Ink & Number Book · New York",
+    "summary": "Hidden between boring merchant orders for 'fine broadcloth,' George Washington's secret Long Island ring mapped British troop ships with numeric codebooks.",
+    "sourceCredit": "Public Domain · Library of Congress Washington Papers",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Culper_Ring",
+    "accentColor": "#1e3a8a",
+    "messages": [
+      {
+        "id": "cul-1",
+        "timestamp": "Jul 1779",
+        "sender": "Agent 722 (Woodhull)",
+        "role": "Long Island Farm",
+        "text": "Visible note: 'Please send two yards of linen.' Invisible reagent: '711 reports 725 ships anchored off 727.'",
+        "hiddenContext": "Using Tallmadge's pocket codebook, 711 meant General Washington, 725 meant ships, and 727 stood for New York City.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "cul-2",
+        "timestamp": "Jul 1779",
+        "sender": "Anna Strong",
+        "role": "Clothesline Signal",
+        "text": "Black petticoat hung out on the clothesline with 3 white handkerchiefs—meet Caleb Brewster in Cove #3.",
+        "hiddenContext": "Legendary laundry signals let rowboat couriers pick up ciphered letters right past British harbor patrols without ever speaking.",
+        "isKeyMoment": true,
+        "align": "system"
+      },
+      {
+        "id": "cul-3",
+        "timestamp": "Jul 1780",
+        "sender": "George Washington",
+        "role": "Headquarters",
+        "text": "Intel reached camp in time to alert French allies at Newport—saving Rochambeau's landing force.",
+        "hiddenContext": "Several Culper operatives' real identities stayed completely secret for over 150 years after the Revolution.",
+        "isKeyMoment": false,
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "slug": "vigenere-confederate-1863",
+    "title": "Civil War Cipher Disc Intercept",
+    "dateKey": "05-27",
+    "displayDate": "May 27, 1863",
+    "year": 1863,
+    "channelType": "cipher",
+    "channelLabel": "Vigenère Keyword Cipher · Vicksburg",
+    "summary": "Confederate commanders relied on a 300-year-old brass cipher wheel using poetic keywords—never realizing Union clerks cracked it straight from context.",
+    "sourceCredit": "Public Domain · Official Records of the War of the Rebellion",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher",
+    "accentColor": "#57534e",
+    "messages": [
+      {
+        "id": "vig-1",
+        "timestamp": "May 27 · 1863",
+        "sender": "Signal Intercept",
+        "role": "Raw Ciphertext",
+        "text": "SEFPO URYLX QAMZW — repeating keyword suspected: 'MANCHESTER BLUFF'.",
+        "hiddenContext": "The keyword changed only when Union newspapers accidentally tipped off Confederates that a previous word had been broken.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "vig-2",
+        "timestamp": "May 27 · Afternoon",
+        "sender": "Union Cryptanalyst",
+        "role": "War Dept. Telegraph",
+        "text": "Key unlocked: 'COMPROMISED — Hold river batteries east of Vicksburg until reinforcements cross.'",
+        "hiddenContext": "Re-using predictable English phrases let Washington telegraph offices decrypt battlefield messages within hours.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "vig-3",
+        "timestamp": "Jul 04 · 1863",
+        "sender": "Gen. Ulysses S. Grant",
+        "role": "Vicksburg Dispatch",
+        "text": "The enemy garrison has surrendered. The Father of Waters again goes unvexed to the sea.",
+        "hiddenContext": "Broken ciphers gave Union forces persistent forewarning during the decisive Mississippi campaign.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "polish-enigma-bomba-1932",
+    "title": "Poland's First Enigma Crack",
+    "dateKey": "12-09",
+    "displayDate": "December 9, 1932",
+    "year": 1932,
+    "channelType": "cipher",
+    "channelLabel": "Cipher Bureau · Warsaw, Poland",
+    "summary": "Seven years before Alan Turing arrived at Bletchley Park, three young Polish mathematicians cracked Germany's 'unbreakable' Enigma machine using pure group theory.",
+    "sourceCredit": "Public Domain · Polish Biuro Szyfrów Archive (1932–1939)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marian_Rejewski",
+    "accentColor": "#b91c1c",
+    "messages": [
+      {
+        "id": "pol-1",
+        "timestamp": "Dec 1932",
+        "sender": "Marian Rejewski",
+        "role": "27-Year-Old Mathematician",
+        "text": "Comparing daily double-enciphered message keys reveals repeating algebraic cycles—I have solved the wiring of the Enigma rotors!",
+        "hiddenContext": "Using stolen French spy manuals for just two months of keys, Rejewski mapped Enigma's hidden internal wires mathematically.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "pol-2",
+        "timestamp": "Oct 1938",
+        "sender": "Różycki & Zygalski",
+        "role": "Warsaw Bureau",
+        "text": "Six electro-mechanical 'Bomby' machines online—testing all rotor orders in two hours flat.",
+        "hiddenContext": "When Germany added extra rotors, the team's budgets couldn't keep pace, prompting a desperate pre-war summit.",
+        "isKeyMoment": false,
+        "align": "right"
+      },
+      {
+        "id": "pol-3",
+        "timestamp": "Jul 25 · 1939",
+        "sender": "Polish Cipher Bureau",
+        "role": "Pyry Forest Handover",
+        "text": "Handing two reconstructed Enigma replicas and full blueprints to British and French intelligence.",
+        "hiddenContext": "Bletchley Park later openly credited Poland's gift with jump-starting Turing's Bombe and shortening World War II by years.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "fortitude-dday-1944",
+    "title": "Operation Fortitude Ghost Army",
+    "dateKey": "06-05",
+    "displayDate": "June 5, 1944",
+    "year": 1944,
+    "channelType": "cipher",
+    "channelLabel": "Fake Radio Traffic · Dover / Calais Deception",
+    "summary": "To trick German intelligence into guarding the wrong beach on D-Day, Allied double agents broadcast thousands of scripted messages from a completely imaginary army.",
+    "sourceCredit": "Public Domain · MI5 Double-Cross Declassified Files",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Operation_Fortitude",
+    "accentColor": "#0f766e",
+    "messages": [
+      {
+        "id": "ftd-1",
+        "timestamp": "Jun 04 · 1944",
+        "sender": "FUSAG Radio Net",
+        "role": "Inflatable Tanks · Kent",
+        "text": "Supply convoy requesting 12,000 rations at Dover staging lane. First U.S. Army Group ready for Pas-de-Calais crossing.",
+        "hiddenContext": "General Patton commanded plywood airplanes and rubber tanks while real assault divisions quietly boarded ships 150 miles southwest.",
+        "isKeyMoment": true,
+        "align": "left"
+      },
+      {
+        "id": "ftd-2",
+        "timestamp": "Jun 06 · 01:00",
+        "sender": "Agent GARBO",
+        "role": "MI5 Double Agent",
+        "text": "Encrypted to Berlin: 'Normandy looks like a feint designed to drain reserves away from the true main attack at Calais!'",
+        "hiddenContext": "Juan Pujol García—a chicken-farmer turned master spy—held both the British MBE and Germany's Iron Cross simultaneously.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "ftd-3",
+        "timestamp": "Jun 08 · 1944",
+        "sender": "German High Command",
+        "role": "Intercepted Enigma",
+        "text": "Keep 15th Army Panzer divisions stationed near Calais. Await second landing.",
+        "hiddenContext": "Keeping nineteen German divisions frozen 150 miles away for seven crucial weeks saved thousands of Allied lives in Normandy.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
+  },
+  {
+    "slug": "venona-decrypt-1946",
+    "title": "Venona Project One-Time Pad Slip",
+    "dateKey": "12-20",
+    "displayDate": "December 20, 1946",
+    "year": 1946,
+    "channelType": "cipher",
+    "channelLabel": "Counterintelligence Decrypt · Arlington Hall",
+    "summary": "A one-time pad is mathematically unbreakable—unless somebody prints the same sheet twice. That tiny clerical shortcut exposed Cold War espionage.",
+    "sourceCredit": "Public Domain · NSA Declassified Venona Archive",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Venona_project",
+    "accentColor": "#475569",
+    "messages": [
+      {
+        "id": "ven-1",
+        "timestamp": "1943 · Raw Traffic",
+        "sender": "Soviet Consulate",
+        "role": "NYC → Moscow",
+        "text": "Double-padded telegrams dispatched. Cryptographers assume absolute secrecy.",
+        "hiddenContext": "Wartime paper shortages caused Moscow's cipher center to duplicate 35,000 supposedly unique key pages—breaking the cardinal rule of cryptography.",
+        "isKeyMoment": false,
+        "align": "left"
+      },
+      {
+        "id": "ven-2",
+        "timestamp": "Dec 20 · 1946",
+        "sender": "Meredith Gardner",
+        "role": "U.S. Army Linguist",
+        "text": "Partial decrypt recovered! Line lists scientists working on 'ENORMOZ'—the Manhattan Project atomic program.",
+        "hiddenContext": "Because Gardner solved Russian grammar patterns inside overlapping key sheets, analysts painstakingly decoded thousands of cables over 37 years.",
+        "isKeyMoment": true,
+        "align": "right"
+      },
+      {
+        "id": "ven-3",
+        "timestamp": "Jul 1995",
+        "sender": "NSA Declassification",
+        "role": "Public Release",
+        "text": "Project Venona formally released after 50 years of total secrecy.",
+        "hiddenContext": "It remained one of the longest-running secret codebreaking breakthroughs in intelligence history.",
+        "isKeyMoment": true,
+        "align": "system"
+      }
+    ]
   }
 ]

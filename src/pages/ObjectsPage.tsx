@@ -259,6 +259,222 @@ function ObjectShelfIcon({icon, color, name}: {icon: string; color: string; name
           <line x1="28" y1="43" x2="44" y2="43" stroke="#141413" strokeWidth="2.2" strokeLinecap="round" />
         </svg>
       );
+    case 'sugar':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="18" y="34" width="24" height="24" rx="3" transform="rotate(-10 30 46)" fill="#ffffff" stroke={color} strokeWidth="2.5" />
+          <rect x="38" y="30" width="24" height="24" rx="3" transform="rotate(12 50 42)" fill={color} opacity="0.16" stroke={color} strokeWidth="2.4" />
+          <rect x="28" y="16" width="18" height="18" rx="3" transform="rotate(18 37 25)" fill="#faf9f7" stroke="#daaf4c" strokeWidth="2.2" />
+        </svg>
+      );
+    case 'pepper':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <circle cx="30" cy="48" r="10" fill={color} opacity="0.88" />
+          <circle cx="50" cy="46" r="10" fill="#141413" />
+          <circle cx="40" cy="30" r="10" fill={color} />
+          <circle cx="27" cy="44" r="2.2" fill="#faf9f7" opacity="0.6" />
+          <circle cx="47" cy="42" r="2.2" fill="#faf9f7" opacity="0.6" />
+          <circle cx="37" cy="26" r="2.2" fill="#daaf4c" />
+        </svg>
+      );
+    case 'olive':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M18 58 Q38 38 62 20" stroke="#141413" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+          <path d="M44 33 C42 20, 56 16, 62 20 C56 30, 50 34, 44 33 Z" fill={color} opacity="0.35" stroke={color} strokeWidth="2" />
+          <ellipse cx="32" cy="42" rx="9" ry="12" transform="rotate(-22 32 42)" fill={color} />
+          <ellipse cx="47" cy="51" rx="8" ry="11" transform="rotate(20 47 51)" fill={color} opacity="0.8" />
+          <circle cx="30" cy="39" r="2" fill="#faf9f7" opacity="0.6" />
+        </svg>
+      );
+    case 'vanilla':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M22 60 C28 38, 42 26, 56 16" stroke={color} strokeWidth="5.5" fill="none" strokeLinecap="round" />
+          <path d="M32 62 C40 44, 52 34, 64 24" stroke="#141413" strokeWidth="4.5" fill="none" strokeLinecap="round" />
+          <circle cx="24" cy="26" r="6" fill="#daaf4c" opacity="0.3" stroke="#daaf4c" strokeWidth="2" />
+          <circle cx="24" cy="26" r="2.2" fill="#daaf4c" />
+        </svg>
+      );
+    case 'bread':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M16 48 C16 26, 64 26, 64 48 L60 58 H20 Z" fill={color} opacity="0.2" stroke={color} strokeWidth="2.6" strokeLinejoin="round" />
+          <path d="M28 34 L34 46 M40 31 L44 45 M52 35 L54 45" stroke="#daaf4c" strokeWidth="2.4" strokeLinecap="round" />
+          <line x1="18" y1="58" x2="62" y2="58" stroke="#141413" strokeWidth="2.6" strokeLinecap="round" />
+        </svg>
+      );
+    case 'corn':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <ellipse cx="40" cy="36" rx="13" ry="22" fill={color} opacity="0.28" stroke={color} strokeWidth="2.5" />
+          <path d="M28 28 H52 M27 36 H53 M28 44 H52 M36 16 V56 M44 16 V56" stroke={color} strokeWidth="1.8" opacity="0.7" />
+          <path d="M40 64 C24 58, 22 44, 27 38 C32 48, 36 55, 40 64 Z" fill="#4d7c0f" opacity="0.75" />
+          <path d="M40 64 C56 58, 58 44, 53 38 C48 48, 44 55, 40 64 Z" fill="#4d7c0f" opacity="0.75" />
+        </svg>
+      );
+    case 'steam':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="16" y="34" width="44" height="22" rx="6" fill={color} opacity="0.18" stroke={color} strokeWidth="2.6" />
+          <rect x="22" y="20" width="10" height="14" fill="#141413" />
+          <circle cx="26" cy="14" r="4" fill="#daaf4c" opacity="0.7" />
+          <circle cx="34" cy="11" r="3" fill="#daaf4c" opacity="0.45" />
+          <circle cx="26" cy="58" r="7" fill="#ffffff" stroke="#141413" strokeWidth="2.5" />
+          <circle cx="50" cy="58" r="7" fill="#ffffff" stroke="#141413" strokeWidth="2.5" />
+        </svg>
+      );
+    case 'railway':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <line x1="16" y1="64" x2="34" y2="16" stroke={color} strokeWidth="3.5" strokeLinecap="round" />
+          <line x1="64" y1="64" x2="46" y2="16" stroke={color} strokeWidth="3.5" strokeLinecap="round" />
+          <line x1="16" y1="56" x2="64" y2="56" stroke="#141413" strokeWidth="3" strokeLinecap="round" />
+          <line x1="22" y1="44" x2="58" y2="44" stroke="#141413" strokeWidth="2.6" strokeLinecap="round" />
+          <line x1="27" y1="32" x2="53" y2="32" stroke="#141413" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="31" y1="22" x2="49" y2="22" stroke="#daaf4c" strokeWidth="2" strokeLinecap="round" />
+        </svg>
+      );
+    case 'stamp':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="20" y="14" width="40" height="52" rx="2" fill={color} opacity="0.14" stroke={color} strokeWidth="2.5" strokeDasharray="4 3" />
+          <rect x="26" y="20" width="28" height="40" fill="#ffffff" stroke={color} strokeWidth="2" />
+          <circle cx="40" cy="36" r="8" fill={color} opacity="0.7" />
+          <line x1="30" y1="52" x2="50" y2="52" stroke="#daaf4c" strokeWidth="3" strokeLinecap="round" />
+        </svg>
+      );
+    case 'lighthouse':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <polygon points="32,64 36,24 44,24 48,64" fill={color} opacity="0.18" stroke={color} strokeWidth="2.5" strokeLinejoin="round" />
+          <rect x="34" y="16" width="12" height="8" rx="1" fill="#daaf4c" stroke="#141413" strokeWidth="2" />
+          <polygon points="33,16 40,9 47,16" fill={color} />
+          <line x1="12" y1="16" x2="31" y2="20" stroke="#daaf4c" strokeWidth="2.4" strokeLinecap="round" />
+          <line x1="68" y1="16" x2="49" y2="20" stroke="#daaf4c" strokeWidth="2.4" strokeLinecap="round" />
+          <line x1="18" y1="64" x2="62" y2="64" stroke="#141413" strokeWidth="2.8" strokeLinecap="round" />
+        </svg>
+      );
+    case 'atlas':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <circle cx="40" cy="40" r="24" fill={color} opacity="0.12" stroke={color} strokeWidth="2.5" />
+          <ellipse cx="40" cy="40" rx="11" ry="24" fill="none" stroke={color} strokeWidth="2" />
+          <line x1="16" y1="40" x2="64" y2="40" stroke="#daaf4c" strokeWidth="2.2" />
+          <line x1="20" y1="28" x2="60" y2="28" stroke={color} strokeWidth="1.6" opacity="0.7" />
+          <line x1="20" y1="52" x2="60" y2="52" stroke={color} strokeWidth="1.6" opacity="0.7" />
+        </svg>
+      );
+    case 'stirrup':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="36" y="12" width="8" height="12" rx="2" fill={color} />
+          <path d="M40 24 C24 26, 20 44, 22 60 H58 C60 44, 56 26, 40 24 Z" fill={color} opacity="0.14" stroke={color} strokeWidth="3.2" strokeLinejoin="round" />
+          <line x1="20" y1="60" x2="60" y2="60" stroke="#141413" strokeWidth="4" strokeLinecap="round" />
+        </svg>
+      );
+    case 'coin':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <circle cx="36" cy="42" r="20" fill={color} opacity="0.22" stroke={color} strokeWidth="2.6" />
+          <circle cx="36" cy="42" r="13" fill="none" stroke="#daaf4c" strokeWidth="2" strokeDasharray="3 2" />
+          <circle cx="48" cy="34" r="15" fill="#faf9f7" stroke={color} strokeWidth="2.4" />
+          <text x="48" y="39" textAnchor="middle" fontFamily="Fraunces, Georgia, serif" fontSize="14" fontWeight="700" fill={color}>I</text>
+        </svg>
+      );
+    case 'eyeglasses':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <circle cx="24" cy="42" r="13" fill={color} opacity="0.14" stroke={color} strokeWidth="2.8" />
+          <circle cx="56" cy="42" r="13" fill={color} opacity="0.14" stroke={color} strokeWidth="2.8" />
+          <path d="M37 40 Q40 34 43 40" fill="none" stroke="#141413" strokeWidth="2.8" strokeLinecap="round" />
+          <line x1="11" y1="38" x2="8" y2="30" stroke="#141413" strokeWidth="2.4" strokeLinecap="round" />
+          <line x1="69" y1="38" x2="72" y2="30" stroke="#141413" strokeWidth="2.4" strokeLinecap="round" />
+        </svg>
+      );
+    case 'elevator':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="20" y="16" width="40" height="48" rx="4" fill={color} opacity="0.12" stroke={color} strokeWidth="2.6" />
+          <line x1="40" y1="26" x2="40" y2="64" stroke="#141413" strokeWidth="2.2" />
+          <line x1="20" y1="26" x2="60" y2="26" stroke={color} strokeWidth="2.2" />
+          <path d="M34 21 L40 16 L46 21" fill="none" stroke="#daaf4c" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+          <line x1="40" y1="8" x2="40" y2="16" stroke="#141413" strokeWidth="2.2" />
+        </svg>
+      );
+    case 'battery':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="14" y="26" width="48" height="28" rx="4" fill={color} opacity="0.16" stroke={color} strokeWidth="2.6" />
+          <rect x="62" y="34" width="6" height="12" rx="1.5" fill="#141413" />
+          <rect x="21" y="32" width="14" height="16" rx="2" fill={color} />
+          <rect x="39" y="32" width="14" height="16" rx="2" fill="#daaf4c" />
+        </svg>
+      );
+    case 'lightbulb':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M40 14 C26 14 20 26 24 38 C27 45 31 48 31 54 H49 C49 48 53 45 56 38 C60 26 54 14 40 14 Z" fill={color} opacity="0.2" stroke={color} strokeWidth="2.6" strokeLinejoin="round" />
+          <line x1="32" y1="59" x2="48" y2="59" stroke="#141413" strokeWidth="2.8" strokeLinecap="round" />
+          <line x1="35" y1="65" x2="45" y2="65" stroke="#141413" strokeWidth="2.8" strokeLinecap="round" />
+          <path d="M35 38 L40 28 L45 38" fill="none" stroke="#daaf4c" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      );
+    case 'mirror':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <ellipse cx="40" cy="38" rx="18" ry="24" fill={color} opacity="0.14" stroke={color} strokeWidth="3.2" />
+          <line x1="30" y1="48" x2="48" y2="24" stroke="#faf9f7" strokeWidth="3" strokeLinecap="round" />
+          <line x1="36" y1="54" x2="52" y2="34" stroke="#daaf4c" strokeWidth="2" strokeLinecap="round" />
+          <line x1="28" y1="66" x2="52" y2="66" stroke="#141413" strokeWidth="3" strokeLinecap="round" />
+        </svg>
+      );
+    case 'pencil':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <g transform="rotate(-40 40 40)">
+            <rect x="14" y="33" width="44" height="14" rx="2" fill={color} opacity="0.28" stroke={color} strokeWidth="2.4" />
+            <polygon points="58,33 70,40 58,47" fill="#faf9f7" stroke="#141413" strokeWidth="2.2" strokeLinejoin="round" />
+            <polygon points="65,37 70,40 65,43" fill="#141413" />
+            <rect x="10" y="33" width="8" height="14" rx="2" fill="#daaf4c" stroke="#141413" strokeWidth="2" />
+          </g>
+        </svg>
+      );
+    case 'porcelain':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M32 16 H48 L45 24 C56 30, 58 50, 48 62 H32 C22 50, 24 30, 35 24 Z" fill="#ffffff" stroke={color} strokeWidth="2.5" strokeLinejoin="round" />
+          <path d="M26 42 Q40 48 54 42" fill="none" stroke={color} strokeWidth="2.4" />
+          <circle cx="40" cy="36" r="3" fill={color} opacity="0.7" />
+        </svg>
+      );
+    case 'chess':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <path d="M24 62 H56 L52 54 H28 Z" fill={color} />
+          <path d="M32 54 C30 40, 32 30, 40 20 C48 20, 52 28, 46 36 L52 40 L45 45 C47 48, 48 51, 48 54 Z" fill={color} opacity="0.22" stroke={color} strokeWidth="2.6" strokeLinejoin="round" />
+          <circle cx="42" cy="27" r="2" fill="#daaf4c" />
+        </svg>
+      );
+    case 'cards':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="18" y="18" width="32" height="44" rx="4" transform="rotate(-10 34 40)" fill="#ffffff" stroke="#141413" strokeWidth="2.2" />
+          <rect x="30" y="18" width="32" height="44" rx="4" transform="rotate(8 46 40)" fill={color} opacity="0.12" stroke={color} strokeWidth="2.5" />
+          <polygon points="46,30 53,40 46,50 39,40" fill={color} />
+        </svg>
+      );
+    case 'calendar':
+      return (
+        <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">
+          <rect x="16" y="20" width="48" height="44" rx="5" fill={color} opacity="0.12" stroke={color} strokeWidth="2.5" />
+          <rect x="16" y="20" width="48" height="12" rx="4" fill={color} />
+          <line x1="28" y1="13" x2="28" y2="24" stroke="#141413" strokeWidth="3" strokeLinecap="round" />
+          <line x1="52" y1="13" x2="52" y2="24" stroke="#141413" strokeWidth="3" strokeLinecap="round" />
+          <text x="40" y="53" textAnchor="middle" fontFamily="IBM Plex Mono, monospace" fontSize="16" fontWeight="700" fill="#141413">15</text>
+        </svg>
+      );
     default:
       return (
         <svg viewBox="0 0 80 80" className="w-14 h-14" aria-hidden="true">

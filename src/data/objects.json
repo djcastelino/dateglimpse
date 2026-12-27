@@ -1529,5 +1529,1316 @@
         "impactTag": "Search & AI"
       }
     ]
+  },
+  {
+    "slug": "sugar",
+    "name": "Refined Sugar",
+    "icon": "sugar",
+    "theme": "Food & Spice",
+    "era": "500 CE – Modern",
+    "accentColor": "#b45309",
+    "tagline": "A sweet crystal that reshaped Atlantic empires, shipping, and modern diets.",
+    "summary": "From Indian cane boiling pots to industrial refineries, sucrose turned a rare royal medicine into a global commodity that drove centuries of trade, forced labor, and food science.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1099,
+        "dateKey": "07-15",
+        "displayDate": "Jul 15",
+        "headline": "Crusaders taste 'sweet salt' in the Levant",
+        "detail": "European knights encounter Syrian cane plantations and bring crystallized sugar back west as an exotic spice and pharmacy ingredient.",
+        "impactTag": "Discovery"
+      },
+      {
+        "step": 2,
+        "year": 1493,
+        "dateKey": "11-03",
+        "displayDate": "Nov 3",
+        "headline": "Columbus carries cane cuttings to the Caribbean",
+        "detail": "On his second voyage, Columbus transports sugarcane from the Canary Islands to Hispaniola, launching plantation agriculture across the tropics.",
+        "impactTag": "Transplant"
+      },
+      {
+        "step": 3,
+        "year": 1640,
+        "dateKey": "06-15",
+        "displayDate": "Jun 15",
+        "headline": "Barbados shifts from tobacco to mass sugar",
+        "detail": "Wealthy planters reorganize island estates around boiling houses and windmills, igniting a ruthless expansion of the transatlantic slave trade.",
+        "impactTag": "Empire"
+      },
+      {
+        "step": 4,
+        "year": 1747,
+        "dateKey": "05-11",
+        "displayDate": "May 11",
+        "headline": "Andreas Marggraf extracts sugar from beets",
+        "detail": "A Berlin chemist proves European sugar beets hold the same sucrose as tropical cane, breaking the monopoly of warm-weather colonies.",
+        "impactTag": "Chemistry"
+      },
+      {
+        "step": 5,
+        "year": 1886,
+        "dateKey": "05-08",
+        "displayDate": "May 8",
+        "headline": "Coca-Cola debuts as a sugary fountain tonic",
+        "detail": "In Atlanta, pharmacist John Pemberton sells a carbonated syrup drink, ushering in the era of mass-market packaged sweets and beverages.",
+        "impactTag": "Culture"
+      }
+    ]
+  },
+  {
+    "slug": "black-pepper",
+    "name": "Black Pepper",
+    "icon": "pepper",
+    "theme": "Food & Spice",
+    "era": "3000 BCE – Modern",
+    "accentColor": "#44403c",
+    "tagline": "The 'black gold' berry that lured European fleets around Africa.",
+    "summary": "Before refrigeration or chili peppers, Piper nigrum from India's Malabar Coast was so prized it paid Roman ransoms and financed the Age of Exploration.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1213,
+        "dateKey": "08-22",
+        "displayDate": "Aug 22",
+        "headline": "Peppercorns found in Ramesses II's nostrils",
+        "detail": "Ancient trade networks carried dried Malabar peppercorns across the Arabian Sea to Egypt—even into royal mummification rites (c. 1213 BCE).",
+        "impactTag": "Antiquity"
+      },
+      {
+        "step": 2,
+        "year": 408,
+        "dateKey": "09-24",
+        "displayDate": "Sep 24",
+        "headline": "Alaric demands 3,000 pounds of pepper from Rome",
+        "detail": "When Visigoth armies besiege Rome, black pepper sits right alongside gold and silk on the ransom list required to spare the city.",
+        "impactTag": "Currency"
+      },
+      {
+        "step": 3,
+        "year": 1498,
+        "dateKey": "05-20",
+        "displayDate": "May 20",
+        "headline": "Vasco da Gama lands in Calicut seeking pepper",
+        "detail": "Rounding Africa lets Portugal bypass Venetian and Ottoman middlemen, plugging Europe directly into Indian Ocean spice markets.",
+        "impactTag": "Route"
+      },
+      {
+        "step": 4,
+        "year": 1600,
+        "dateKey": "12-31",
+        "displayDate": "Dec 31",
+        "headline": "East India Company chartered over pepper prices",
+        "detail": "After Dutch merchants hike London pepper prices by five shillings a pound, English traders found a joint-stock company that alters Asian history.",
+        "impactTag": "Corporation"
+      },
+      {
+        "step": 5,
+        "year": 1795,
+        "dateKey": "04-12",
+        "displayDate": "Apr 12",
+        "headline": "Salem captains corner Sumatra's pepper harvest",
+        "detail": "New England clippers sail directly to Aceh, turning tiny Salem, Massachusetts into one of early America's wealthiest ports.",
+        "impactTag": "Global Trade"
+      }
+    ]
+  },
+  {
+    "slug": "olive-oil",
+    "name": "Olive Oil",
+    "icon": "olive",
+    "theme": "Food & Spice",
+    "era": "4000 BCE – Modern",
+    "accentColor": "#4d7c0f",
+    "tagline": "Liquid gold that fueled lamps, soap, athletes, and Mediterranean civilization.",
+    "summary": "Pressed from tough, drought-proof trees, olive oil powered ancient cities' lighting, trade amphorae, cosmetics, and cuisine across three continents.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 2500,
+        "dateKey": "10-15",
+        "displayDate": "Oct 15",
+        "headline": "Minoan Crete stores fortunes in clay oil jars",
+        "detail": "Giant pithoi jars inside the palace at Knossos hold thousands of liters of olive oil—tax revenue, lamp fuel, and luxury export rolled into one.",
+        "impactTag": "Palace Economy"
+      },
+      {
+        "step": 2,
+        "year": 594,
+        "dateKey": "06-01",
+        "displayDate": "Jun 1",
+        "headline": "Solon bans all Athenian food exports except oil",
+        "detail": "Facing famine, Athens doubles down on hillside olive groves, shipping prized oil abroad in painted amphorae to buy Black Sea grain.",
+        "impactTag": "Policy"
+      },
+      {
+        "step": 3,
+        "year": 140,
+        "dateKey": "03-10",
+        "displayDate": "Mar 10",
+        "headline": "Rome builds an artificial mountain of oil jars",
+        "detail": "Monte Testaccio rises over 35 meters tall purely from 53 million shattered Spanish olive-oil amphorae unloaded along the Tiber River.",
+        "impactTag": "Logistics"
+      },
+      {
+        "step": 4,
+        "year": 1769,
+        "dateKey": "07-16",
+        "displayDate": "Jul 16",
+        "headline": "Mission groves plant olives in California",
+        "detail": "Spanish friars establish Mission San Diego and bring resilient Mission olive cuttings that later anchor North America's oil industry.",
+        "impactTag": "Expansion"
+      },
+      {
+        "step": 5,
+        "year": 1958,
+        "dateKey": "09-01",
+        "displayDate": "Sep 1",
+        "headline": "Seven Countries Study spotlights the Mediterranean diet",
+        "detail": "Ancel Keys's long-term health survey connects daily olive-oil consumption to remarkably low heart-disease rates in Crete and southern Italy.",
+        "impactTag": "Nutrition"
+      }
+    ]
+  },
+  {
+    "slug": "vanilla",
+    "name": "Vanilla Bean",
+    "icon": "vanilla",
+    "theme": "Food & Spice",
+    "era": "1400s – Modern",
+    "accentColor": "#78350f",
+    "tagline": "A stubborn orchid unlocked by a 12-year-old botanist with a bamboo needle.",
+    "summary": "Outside Mexico, vanilla vines refused to fruit because their native bee didn't travel. One brilliant teenager cracked hand-pollination and created a global flavor.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1520,
+        "dateKey": "05-15",
+        "displayDate": "May 15",
+        "headline": "Cortés observes Aztecs flavoring cacao with tlilxochitl",
+        "detail": "Totonac growers in Veracruz had cultivated aromatic vanilla orchids for centuries, trading cured black pods to Tenochtitlan's royal court.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": 1602,
+        "dateKey": "02-14",
+        "displayDate": "Feb 14",
+        "headline": "Hugh Morgan isolates vanilla for Queen Elizabeth I",
+        "detail": "The royal apothecary suggests separating vanilla from chocolate, turning it into a standalone luxury perfume and pastry flavoring across Europe.",
+        "impactTag": "Luxury"
+      },
+      {
+        "step": 3,
+        "year": 1841,
+        "dateKey": "06-20",
+        "displayDate": "Jun 20",
+        "headline": "Edmond Albius invents the 'thumb-and-stick' technique",
+        "detail": "At age 12 on Réunion Island, Albius discovers how to lift the orchid's rostellum flap and press pollen into place in seconds—still used worldwide today.",
+        "impactTag": "Breakthrough"
+      },
+      {
+        "step": 4,
+        "year": 1874,
+        "dateKey": "04-28",
+        "displayDate": "Apr 28",
+        "headline": "Chemists synthesize vanillin from pine bark",
+        "detail": "Wilhelm Haarmann and Ferdinand Tiemann patent artificial vanillin, making ice cream, baking, and cola affordable for everyday households.",
+        "impactTag": "Chemistry"
+      },
+      {
+        "step": 5,
+        "year": 1995,
+        "dateKey": "08-18",
+        "displayDate": "Aug 18",
+        "headline": "Madagascar cyclones send global vanilla prices soaring",
+        "detail": "Because roughly 80% of real vanilla grows in northern Madagascar using Albius's method, single storms ripple into bakeries on every continent.",
+        "impactTag": "Supply Chain"
+      }
+    ]
+  },
+  {
+    "slug": "bread-yeast",
+    "name": "Bread & Yeast",
+    "icon": "bread",
+    "theme": "Food & Spice",
+    "era": "10,000 BCE – Modern",
+    "accentColor": "#c2410c",
+    "tagline": "Microscopic fungi that turned wild grass into cities, rations, and revolution.",
+    "summary": "From sourdough starter pits to sliced industrial loaves, fermented grain fed armies, financed pyramid builders, and ignited political uprisings.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 2550,
+        "dateKey": "04-20",
+        "displayDate": "Apr 20",
+        "headline": "Giza bakeries feed 20,000 pyramid workers",
+        "detail": "Excavations near the Great Pyramid uncovered industrial mud-brick bakeries turning out bell-shaped loaves as daily wages for skilled crews.",
+        "impactTag": "Urban Food"
+      },
+      {
+        "step": 2,
+        "year": 1789,
+        "dateKey": "10-05",
+        "displayDate": "Oct 5",
+        "headline": "Women's March on Versailles erupts over bread",
+        "detail": "After crop failures push a four-pound loaf past a day's wages, thousands of Parisian women march twelve miles demanding bread from the king.",
+        "impactTag": "Revolution"
+      },
+      {
+        "step": 3,
+        "year": 1857,
+        "dateKey": "08-03",
+        "displayDate": "Aug 3",
+        "headline": "Louis Pasteur proves yeast is alive",
+        "detail": "Pasteur demonstrates that microscopic living cells—not magic air—drive fermentation, transforming baking, brewing, and modern biology.",
+        "impactTag": "Microbiology"
+      },
+      {
+        "step": 4,
+        "year": 1868,
+        "dateKey": "03-17",
+        "displayDate": "Mar 17",
+        "headline": "Fleischmann introduces commercial compressed yeast",
+        "detail": "Standardized foil-wrapped yeast replaces finicky kitchen starters, delivering reliable, fluffy loaves across rapidly growing railroad cities.",
+        "impactTag": "Standardize"
+      },
+      {
+        "step": 5,
+        "year": 1928,
+        "dateKey": "07-07",
+        "displayDate": "Jul 7",
+        "headline": "First automatic bread slicer debuts in Missouri",
+        "detail": "Otto Rohwedder's machine slices and wraps loaves in Chillicothe, sparking the phrase 'the greatest thing since sliced bread.'",
+        "impactTag": "Modern Life"
+      }
+    ]
+  },
+  {
+    "slug": "corn-maize",
+    "name": "Corn (Maize)",
+    "icon": "corn",
+    "theme": "Food & Spice",
+    "era": "7000 BCE – Modern",
+    "accentColor": "#ca8a04",
+    "tagline": "A wild Mexican grass re-engineered into the planet's most harvested grain.",
+    "summary": "Teosinte had barely a dozen hard kernels. Indigenous farmers bred it into towering maize, which now anchors food, livestock feed, fuel, and packaging worldwide.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 7000,
+        "dateKey": "09-12",
+        "displayDate": "Sep 12",
+        "headline": "Balsas Valley farmers domesticate wild teosinte",
+        "detail": "Over millennia of careful seed selection in southern Mexico (c. 7000 BCE), a tiny wild grass transforms into sturdy, multi-row maize cobs.",
+        "impactTag": "Breeding"
+      },
+      {
+        "step": 2,
+        "year": 1493,
+        "dateKey": "03-15",
+        "displayDate": "Mar 15",
+        "headline": "Maize sails across the Atlantic to Spain",
+        "detail": "Columbus returns with yellow and red ears of corn; within a century, farmers grow it from Portugal to the Ottoman Empire and coastal Africa.",
+        "impactTag": "Exchange"
+      },
+      {
+        "step": 3,
+        "year": 1862,
+        "dateKey": "05-20",
+        "displayDate": "May 20",
+        "headline": "Homestead Act opens the American Corn Belt",
+        "detail": "Deep prairie soils and rail spurs turn Iowa, Illinois, and Indiana into the highest-yielding grain belt in human history.",
+        "impactTag": "Expansion"
+      },
+      {
+        "step": 4,
+        "year": 1926,
+        "dateKey": "01-20",
+        "displayDate": "Jan 20",
+        "headline": "Henry A. Wallace founds hybrid corn company",
+        "detail": "Cross-bred hybrid maize triples yields per acre within decades while reshaping seed patents and industrial agriculture.",
+        "impactTag": "Genetics"
+      },
+      {
+        "step": 5,
+        "year": 1971,
+        "dateKey": "06-10",
+        "displayDate": "Jun 10",
+        "headline": "High-fructose corn syrup enters mass production",
+        "detail": "Enzymatic processing converts cheap corn starch into liquid sweetener, quietly spreading maize derivatives into thousands of supermarket items.",
+        "impactTag": "Industry"
+      }
+    ]
+  },
+  {
+    "slug": "steam-engine",
+    "name": "Steam Engine",
+    "icon": "steam",
+    "theme": "Trade & Travel",
+    "era": "1712 – Modern",
+    "accentColor": "#9a3412",
+    "tagline": "Coal and boiling water broke humanity free from muscle, wind, and rivers.",
+    "summary": "Born as a clunky mine pump, James Watt's improved steam engine powered factories, iron locomotives, ocean liners, and the entire Industrial Revolution.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1712,
+        "dateKey": "03-19",
+        "displayDate": "Mar 19",
+        "headline": "Newcomen installs a coal-fired water pump",
+        "detail": "An atmospheric engine in Staffordshire drains flooded coal shafts, allowing miners to dig deeper than horse pumps ever could.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": 1769,
+        "dateKey": "01-05",
+        "displayDate": "Jan 5",
+        "headline": "James Watt patents the separate condenser",
+        "detail": "By keeping the main cylinder hot, Watt slashes fuel use by two-thirds and makes rotary steam power practical inside city factories.",
+        "impactTag": "Efficiency"
+      },
+      {
+        "step": 3,
+        "year": 1807,
+        "dateKey": "08-17",
+        "displayDate": "Aug 17",
+        "headline": "Fulton's Clermont steams up the Hudson River",
+        "detail": "For the first time, commercial cargo vessels move reliably upstream against wind and current on a predictable timetable.",
+        "impactTag": "River Trade"
+      },
+      {
+        "step": 4,
+        "year": 1829,
+        "dateKey": "10-08",
+        "displayDate": "Oct 8",
+        "headline": "Stephenson's Rocket wins the Rainhill Trials",
+        "detail": "Hitting nearly 30 mph on iron rails, Rocket proves steam locomotives will replace stagecoaches and transform continental travel.",
+        "impactTag": "Rail Era"
+      },
+      {
+        "step": 5,
+        "year": 1884,
+        "dateKey": "04-23",
+        "displayDate": "Apr 23",
+        "headline": "Charles Parsons patents the steam turbine",
+        "detail": "Spinning blades replace chugging pistons—still turning the generators behind most of the world's nuclear and thermal electricity today.",
+        "impactTag": "Power Grid"
+      }
+    ]
+  },
+  {
+    "slug": "railway-gauge",
+    "name": "Standard Rail Gauge",
+    "icon": "railway",
+    "theme": "Trade & Travel",
+    "era": "1825 – Modern",
+    "accentColor": "#57534e",
+    "tagline": "How four feet eight-and-a-half inches between rails unified continents.",
+    "summary": "Early railroads used mismatched track widths until one pragmatic British measurement forced freight, troops, and high-speed trains to connect seamlessly.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1825,
+        "dateKey": "09-27",
+        "displayDate": "Sep 27",
+        "headline": "Stockton & Darlington Railway picks 4 ft 8.5 in",
+        "detail": "George Stephenson matches existing English colliery wagon-way ruts—just wide enough for a horse between shafts plus half an inch of wheel play.",
+        "impactTag": "Coal Rut"
+      },
+      {
+        "step": 2,
+        "year": 1846,
+        "dateKey": "08-18",
+        "displayDate": "Aug 18",
+        "headline": "Britain passes the Railway Gauge Act",
+        "detail": "Ending the costly 'Break of Gauge' war where cargo had to be hand-transferred between wide and narrow trains, Parliament mandates Stephenson's width.",
+        "impactTag": "Standard"
+      },
+      {
+        "step": 3,
+        "year": 1869,
+        "dateKey": "05-10",
+        "displayDate": "May 10",
+        "headline": "Golden Spike joins U.S. standard-gauge tracks",
+        "detail": "Linking coast to coast on one width shrinks a six-month wagon journey to less than a week and births a unified continental market.",
+        "impactTag": "Union"
+      },
+      {
+        "step": 4,
+        "year": 1886,
+        "dateKey": "06-01",
+        "displayDate": "Jun 1",
+        "headline": "11,500 miles of Southern rail narrow in 36 hours",
+        "detail": "Coordinated crews move one rail inward by three inches across the U.S. South in a single weekend, completing North American track compatibility.",
+        "impactTag": "Conversion"
+      },
+      {
+        "step": 5,
+        "year": 1964,
+        "dateKey": "10-01",
+        "displayDate": "Oct 1",
+        "headline": "Japan's Shinkansen bullet train adopts standard gauge",
+        "detail": "Even today's 200 mph high-speed lines across Europe, China, and Japan still run on Stephenson's 1825 coal-cart spacing.",
+        "impactTag": "Legacy"
+      }
+    ]
+  },
+  {
+    "slug": "postage-stamp",
+    "name": "Postage Stamp",
+    "icon": "stamp",
+    "theme": "Trade & Travel",
+    "era": "1840 – Modern",
+    "accentColor": "#1e3a8a",
+    "tagline": "A sticky penny square that ended unpaid letters and wired a mass public.",
+    "summary": "Before 1840, recipients paid confusing fees based on distance and sheets. Pre-paid adhesive stamps made correspondence cheap for ordinary citizens.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1837,
+        "dateKey": "02-22",
+        "displayDate": "Feb 22",
+        "headline": "Rowland Hill proposes a flat one-penny letter",
+        "detail": "Hill notices sorting and collecting cash from recipients wastes more money than hauling mail bags—a tiny prepaid label fixes everything.",
+        "impactTag": "Concept"
+      },
+      {
+        "step": 2,
+        "year": 1840,
+        "dateKey": "05-06",
+        "displayDate": "May 6",
+        "headline": "The Penny Black enters circulation in Britain",
+        "detail": "Mail volume doubles almost overnight as working families, businesses, and lovers affordably exchange millions of letters a year.",
+        "impactTag": "Launch"
+      },
+      {
+        "step": 3,
+        "year": 1847,
+        "dateKey": "07-01",
+        "displayDate": "Jul 1",
+        "headline": "United States issues its first adhesive stamps",
+        "detail": "Benjamin Franklin (5¢) and George Washington (10¢) standardize interstate mail across a rapidly expanding frontier.",
+        "impactTag": "Expansion"
+      },
+      {
+        "step": 4,
+        "year": 1874,
+        "dateKey": "10-09",
+        "displayDate": "Oct 9",
+        "headline": "Treaty of Bern forms the Universal Postal Union",
+        "detail": "Twenty-two nations agree to honor each other's postage stamps without double-charging—creating the world's first frictionless global network.",
+        "impactTag": "Network"
+      },
+      {
+        "step": 5,
+        "year": 1898,
+        "dateKey": "06-15",
+        "displayDate": "Jun 15",
+        "headline": "Stamp collecting turns miniature art global",
+        "detail": "Millions of collectors—from schoolchildren to monarchs—use stamps as pocket encyclopedias of geography, history, and sovereignty.",
+        "impactTag": "Culture"
+      }
+    ]
+  },
+  {
+    "slug": "lighthouse",
+    "name": "Fresnel Lighthouse",
+    "icon": "lighthouse",
+    "theme": "Trade & Travel",
+    "era": "280 BCE – Modern",
+    "accentColor": "#0f766e",
+    "tagline": "Stepped glass rings that turned flickering oil lamps into 20-mile ocean beacons.",
+    "summary": "A fragile French physicist stacked concentric prisms like a beehive, saving millions of sailors' lives and unlocking safe night-time maritime commerce.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 280,
+        "dateKey": "05-01",
+        "displayDate": "May 1",
+        "headline": "Pharos of Alexandria lights the Mediterranean",
+        "detail": "Using open wood fires and polished bronze mirrors atop a 100-meter tower, Egypt proves coastal beacons can guide fleets past deadly reefs.",
+        "impactTag": "Prototype"
+      },
+      {
+        "step": 2,
+        "year": 1759,
+        "dateKey": "10-16",
+        "displayDate": "Oct 16",
+        "headline": "Smeaton builds an interlocking stone sea tower",
+        "detail": "Eddystone Lighthouse withstands Atlantic gales off Plymouth using hydraulic mortar—re-inventing marine concrete in the process.",
+        "impactTag": "Engineering"
+      },
+      {
+        "step": 3,
+        "year": 1823,
+        "dateKey": "07-25",
+        "displayDate": "Jul 25",
+        "headline": "Cordouan Lighthouse fires the first Fresnel lens",
+        "detail": "Augustin-Jean Fresnel's stepped concentric glass rings bend 83% of a lamp's wasted light into a razor-flat beam visible over 20 miles away.",
+        "impactTag": "Optics"
+      },
+      {
+        "step": 4,
+        "year": 1852,
+        "dateKey": "10-09",
+        "displayDate": "Oct 9",
+        "headline": "U.S. Lighthouse Board standardizes coastal lenses",
+        "detail": "Thousands of Fresnel optics illuminate capes from Maine to California, slashing nighttime shipwreck losses and marine insurance rates.",
+        "impactTag": "Safety"
+      },
+      {
+        "step": 5,
+        "year": 1901,
+        "dateKey": "03-14",
+        "displayDate": "Mar 14",
+        "headline": "Fresnel optics shrink into car headlights and stage lights",
+        "detail": "The same wave-bending glass geometry still powers theater spotlights, traffic signals, film sets, and solar concentrators today.",
+        "impactTag": "Spin-off"
+      }
+    ]
+  },
+  {
+    "slug": "map-atlas",
+    "name": "Mercator Map Atlas",
+    "icon": "atlas",
+    "theme": "Trade & Travel",
+    "era": "1569 – Modern",
+    "accentColor": "#0369a1",
+    "tagline": "A clever cylindrical stretch that let sailors plot straight lines—and skewed our worldview.",
+    "summary": "To help navigators steer constant compass bearings, Gerardus Mercator stretched the poles. His chart shaped empires, classrooms, and even Google Maps.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1569,
+        "dateKey": "08-01",
+        "displayDate": "Aug 1",
+        "headline": "Mercator prints his 18-sheet world wall chart",
+        "detail": "By widening latitude spacing toward the poles, compass curves become straight lines (rhumb lines) for open-ocean captains.",
+        "impactTag": "Projection"
+      },
+      {
+        "step": 2,
+        "year": 1570,
+        "dateKey": "05-20",
+        "displayDate": "May 20",
+        "headline": "Ortelius binds the first modern world atlas",
+        "detail": "Theatrum Orbis Terrarum gathers uniform engraved maps into one portable book—turning cartography into a bestseller.",
+        "impactTag": "Format"
+      },
+      {
+        "step": 3,
+        "year": 1884,
+        "dateKey": "10-13",
+        "displayDate": "Oct 13",
+        "headline": "Greenwich becomes the Prime Meridian",
+        "detail": "Global delegates lock longitude zero onto London's observatory, synchronizing nautical charts, telegraphs, and world time zones.",
+        "impactTag": "Standard"
+      },
+      {
+        "step": 4,
+        "year": 1973,
+        "dateKey": "05-18",
+        "displayDate": "May 18",
+        "headline": "Gall-Peters sparks debate over map distortions",
+        "detail": "Critics highlight how Mercator makes Greenland appear Africa-sized, prompting schools and agencies to adopt equal-area projections.",
+        "impactTag": "Critique"
+      },
+      {
+        "step": 5,
+        "year": 2005,
+        "dateKey": "02-08",
+        "displayDate": "Feb 8",
+        "headline": "Google Maps launches with Web Mercator",
+        "detail": "Because Mercator preserves local right angles, street intersections look crisp at any zoom—quietly reviving the 1569 chart on billions of phones.",
+        "impactTag": "Digital"
+      }
+    ]
+  },
+  {
+    "slug": "stirrup",
+    "name": "Iron Stirrup",
+    "icon": "stirrup",
+    "theme": "Trade & Travel",
+    "era": "322 CE – Modern",
+    "accentColor": "#7c2d12",
+    "tagline": "A simple foot loop that locked riders to horses—and reshaped kingdoms.",
+    "summary": "Before stirrups, a heavy spear blow knocked riders backward off their saddles. Two hanging loops turned cavalry into human battering rams.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 322,
+        "dateKey": "06-05",
+        "displayDate": "Jun 5",
+        "headline": "First paired stirrups appear in a Jin dynasty tomb",
+        "detail": "Archaeologists in Nanjing uncovered bronze-gilded riding stirrups proving Chinese horsemen had stabilized mounting and riding by the 4th century.",
+        "impactTag": "Invention"
+      },
+      {
+        "step": 2,
+        "year": 580,
+        "dateKey": "04-14",
+        "displayDate": "Apr 14",
+        "headline": "Avar horsemen carry iron stirrups into Europe",
+        "detail": "Byzantine military manuals quickly instruct emperors to copy the steppe nomads' 'iron steps' for steady archery and shock lances.",
+        "impactTag": "Diffusion"
+      },
+      {
+        "step": 3,
+        "year": 732,
+        "dateKey": "10-10",
+        "displayDate": "Oct 10",
+        "headline": "Heavy cavalry rises across Frankish Europe",
+        "detail": "With stirrups locking riders into deep saddles, armored knights could couch heavy lances—fueling costly estates and feudal land grants.",
+        "impactTag": "Warfare"
+      },
+      {
+        "step": 4,
+        "year": 1206,
+        "dateKey": "05-12",
+        "displayDate": "May 12",
+        "headline": "Mongol archers master standing saddle shots",
+        "detail": "Standing upright in short stirrups lets steppe riders fire composite bows in any direction while galloping at full speed.",
+        "impactTag": "Empire"
+      },
+      {
+        "step": 5,
+        "year": 1916,
+        "dateKey": "07-01",
+        "displayDate": "Jul 1",
+        "headline": "Trench warfare finally retires the cavalry charge",
+        "detail": "Barbed wire and machine guns end 1,500 years of stirrup-borne shock warfare, though riders worldwide still rely on the exact same loop.",
+        "impactTag": "End of Era"
+      }
+    ]
+  },
+  {
+    "slug": "coinage",
+    "name": "Stamped Coins",
+    "icon": "coin",
+    "theme": "Trade & Travel",
+    "era": "630 BCE – Modern",
+    "accentColor": "#a16207",
+    "tagline": "Tiny metal discs stamped with trust that replaced weighing raw silver lumps.",
+    "summary": "Once Lydian kings guaranteed weight and purity with a lion seal, merchants stopped carrying balance scales—and markets scaled across empires.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 630,
+        "dateKey": "04-05",
+        "displayDate": "Apr 5",
+        "headline": "Lydia mints the first electrum lion coins",
+        "detail": "In modern-day Turkey (c. 630 BCE), kings stamp standardized nuggets of gold-silver alloy so soldiers and shopkeepers can trade at a glance.",
+        "impactTag": "Trust"
+      },
+      {
+        "step": 2,
+        "year": 440,
+        "dateKey": "07-20",
+        "displayDate": "Jul 20",
+        "headline": "Athenian silver 'owls' become global currency",
+        "detail": "Backed by rich Laurion silver mines and unchanging design, Athens's owl tetradrachm is accepted from Egypt to Italy for centuries.",
+        "impactTag": "Reserve"
+      },
+      {
+        "step": 3,
+        "year": 1545,
+        "dateKey": "04-01",
+        "displayDate": "Apr 1",
+        "headline": "Potosí silver fuels the Spanish piece of eight",
+        "detail": "Minted in the Andes and shipped to Manila, the 'Spanish dollar' links Europe, the Americas, and Ming China into one monetary web.",
+        "impactTag": "Global"
+      },
+      {
+        "step": 4,
+        "year": 1792,
+        "dateKey": "04-02",
+        "displayDate": "Apr 2",
+        "headline": "U.S. Coinage Act sets decimal dollars and cents",
+        "detail": "Inspired by the Spanish eight-real coin, Congress adopts base-10 coinage—simplifying everyday math, accounting, and banking.",
+        "impactTag": "Decimal"
+      },
+      {
+        "step": 5,
+        "year": 1971,
+        "dateKey": "08-15",
+        "displayDate": "Aug 15",
+        "headline": "Bretton Woods gold link ends for good",
+        "detail": "Modern money sheds physical metal backing altogether, leaving coins mostly as pocket change while digital ledgers carry global value.",
+        "impactTag": "Fiat Era"
+      }
+    ]
+  },
+  {
+    "slug": "eyeglasses",
+    "name": "Eyeglasses",
+    "icon": "eyeglasses",
+    "theme": "Tech & Tools",
+    "era": "1286 – Modern",
+    "accentColor": "#1d4ed8",
+    "tagline": "Two curved pieces of glass that doubled skilled artisans' working lives.",
+    "summary": "Before spectacles, farsightedness ended a scholar's or watchmaker's career around age 45. Lenses unlocked precision reading, printing, and science.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1286,
+        "dateKey": "02-23",
+        "displayDate": "Feb 23",
+        "headline": "Florentine friar praises newly invented spectacles",
+        "detail": "Dominican preacher Giordano da Pisa notes eyeglasses were invented barely twenty years earlier in northern Italy—riveted together from bone or horn.",
+        "impactTag": "Invention"
+      },
+      {
+        "step": 2,
+        "year": 1455,
+        "dateKey": "03-12",
+        "displayDate": "Mar 12",
+        "headline": "Printing boom skyrockets demand for reading glasses",
+        "detail": "Once Gutenberg puts cheap, tiny type in older readers' hands, lens-grinders proliferate from Venice to Nuremberg.",
+        "impactTag": "Demand"
+      },
+      {
+        "step": 3,
+        "year": 1608,
+        "dateKey": "10-02",
+        "displayDate": "Oct 2",
+        "headline": "Spectacle maker lines up two lenses into a telescope",
+        "detail": "Dutch lens-grinder Hans Lippershey stacks convex and concave glass inside a tube, handing Galileo the tool to remap the solar system.",
+        "impactTag": "Astronomy"
+      },
+      {
+        "step": 4,
+        "year": 1784,
+        "dateKey": "05-23",
+        "displayDate": "May 23",
+        "headline": "Benjamin Franklin describes split bifocals",
+        "detail": "Tired of swapping pairs while dining in Paris, Franklin halves both prescriptions inside a single frame so he can read menus and faces alike.",
+        "impactTag": "Design"
+      },
+      {
+        "step": 5,
+        "year": 1888,
+        "dateKey": "03-01",
+        "displayDate": "Mar 1",
+        "headline": "Adolf Fick fits the first glass contact lenses",
+        "detail": "Early blown-glass scleral lenses kick off a century of optical polymer science culminating in soft daily disposables and smart eyewear.",
+        "impactTag": "Evolution"
+      }
+    ]
+  },
+  {
+    "slug": "elevator",
+    "name": "Safety Elevator",
+    "icon": "elevator",
+    "theme": "Tech & Tools",
+    "era": "1853 – Modern",
+    "accentColor": "#334155",
+    "tagline": "A spring-loaded brake flipped skyscrapers upside down—making penthouses priceless.",
+    "summary": "Before Elisha Otis cut the rope onstage, nobody trusted lifting cages. His ratchet brake turned top floors from cheap servant lofts into skylines.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1853,
+        "dateKey": "05-16",
+        "displayDate": "May 16",
+        "headline": "Otis axes his own hoisting rope in New York",
+        "detail": "At the Crystal Palace Exhibition, Elisha Otis rides up in a freight lift, orders the cable cut, drops an inch, and yells: 'All safe, gentlemen!'",
+        "impactTag": "Demo"
+      },
+      {
+        "step": 2,
+        "year": 1857,
+        "dateKey": "03-23",
+        "displayDate": "Mar 23",
+        "headline": "First passenger safety elevator opens in SoHo",
+        "detail": "Shoppers ride five stories inside E.V. Haughwout's department store without climbing a single staircase, transforming urban retail.",
+        "impactTag": "Adoption"
+      },
+      {
+        "step": 3,
+        "year": 1870,
+        "dateKey": "05-01",
+        "displayDate": "May 1",
+        "headline": "Equitable Life Building breaks the 6-story ceiling",
+        "detail": "Designed around hydraulic elevators from day one, the Manhattan office tower proves cities can stack revenue straight into the sky.",
+        "impactTag": "Skyline"
+      },
+      {
+        "step": 4,
+        "year": 1931,
+        "dateKey": "05-01",
+        "displayDate": "May 1",
+        "headline": "Empire State Building installs 73 express lifts",
+        "detail": "High-speed electric traction cars whisk workers 102 stories in under a minute, setting the blueprint for dense modern megacities.",
+        "impactTag": "Megacity"
+      },
+      {
+        "step": 5,
+        "year": 1950,
+        "dateKey": "09-10",
+        "displayDate": "Sep 10",
+        "headline": "Automatic push-button lifts replace human operators",
+        "detail": "Following a 1945 operator strike, relay-controlled doors and safety beams turn vertical transit into self-service public infrastructure.",
+        "impactTag": "Automation"
+      }
+    ]
+  },
+  {
+    "slug": "battery",
+    "name": "Electric Battery",
+    "icon": "battery",
+    "theme": "Tech & Tools",
+    "era": "1800 – Modern",
+    "accentColor": "#047857",
+    "tagline": "Stacked zinc and copper discs that bottled steady lightning for the first time.",
+    "summary": "Volta's pile ended the era of fleeting sparks, enabling telegraphs, flashlights, pocket electronics, electric cars, and grid-scale renewable storage.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1800,
+        "dateKey": "03-20",
+        "displayDate": "Mar 20",
+        "headline": "Alessandro Volta announces the voltaic pile",
+        "detail": "Alternating zinc and copper discs soaked in brine deliver continuous electric current—immediately proving frogs' legs didn't invent electricity.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": 1859,
+        "dateKey": "06-08",
+        "displayDate": "Jun 8",
+        "headline": "Gaston Planté builds the rechargeable lead-acid cell",
+        "detail": "Reversible chemistry lets batteries store energy again and again, later starting billions of gasoline car engines with the turn of a key.",
+        "impactTag": "Recharge"
+      },
+      {
+        "step": 3,
+        "year": 1899,
+        "dateKey": "01-10",
+        "displayDate": "Jan 10",
+        "headline": "David Misell patents the portable flashlight",
+        "detail": "Pairing dry-cell batteries with a tiny filament bulb inside a paper tube turns dark closets, mines, and power outages bright on demand.",
+        "impactTag": "Portable"
+      },
+      {
+        "step": 4,
+        "year": 1991,
+        "dateKey": "06-12",
+        "displayDate": "Jun 12",
+        "headline": "Sony releases the first lithium-ion battery pack",
+        "detail": "Packing double the energy in half the weight, rechargeable lithium-ion unlocks lightweight laptops, smartphones, and drones.",
+        "impactTag": "Mobile Era"
+      },
+      {
+        "step": 5,
+        "year": 2019,
+        "dateKey": "10-09",
+        "displayDate": "Oct 9",
+        "headline": "Lithium-ion pioneers win the Nobel Prize",
+        "detail": "Goodenough, Whittingham, and Yoshino are honored as falling battery prices trigger global electric-vehicle and solar-grid adoption.",
+        "impactTag": "Energy Shift"
+      }
+    ]
+  },
+  {
+    "slug": "lightbulb",
+    "name": "Lightbulb",
+    "icon": "lightbulb",
+    "theme": "Tech & Tools",
+    "era": "1879 – Modern",
+    "accentColor": "#d97706",
+    "tagline": "A glowing thread inside a vacuum that broke humanity's ancient bedtime.",
+    "summary": "Extending daylight past sunset rewired factory shifts, reading habits, nightlife, and even human sleep rhythms—culminating in razor-efficient LEDs.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1879,
+        "dateKey": "10-21",
+        "displayDate": "Oct 21",
+        "headline": "Edison tests a carbonized cotton filament",
+        "detail": "Inside a vacuum bulb at Menlo Park, the fragile thread glows for 13.5 hours straight—proving practical indoor electric light is finally possible.",
+        "impactTag": "Breakthrough"
+      },
+      {
+        "step": 2,
+        "year": 1882,
+        "dateKey": "09-04",
+        "displayDate": "Sep 4",
+        "headline": "Pearl Street Station switches on lower Manhattan",
+        "detail": "Throwing a switch lights 400 lamps across 82 Wall Street customers, launching the world's first commercial central power grid.",
+        "impactTag": "Grid"
+      },
+      {
+        "step": 3,
+        "year": 1906,
+        "dateKey": "05-20",
+        "displayDate": "May 20",
+        "headline": "Tungsten filaments triple bulb brightness and life",
+        "detail": "With a melting point above 3,400 °C, drawn tungsten wire replaces brittle carbon and brings electric lighting into middle-class kitchens.",
+        "impactTag": "Material"
+      },
+      {
+        "step": 4,
+        "year": 1993,
+        "dateKey": "11-04",
+        "displayDate": "Nov 4",
+        "headline": "Shuji Nakamura achieves the bright blue LED",
+        "detail": "Adding blue to red and green completes white LEDs, slashing lighting electricity use by up to 80% worldwide and winning the 2014 Nobel Prize.",
+        "impactTag": "Efficiency"
+      },
+      {
+        "step": 5,
+        "year": 2023,
+        "dateKey": "08-01",
+        "displayDate": "Aug 1",
+        "headline": "Incandescent phase-out reshapes home lighting",
+        "detail": "U.S. efficiency rules retire most classic tungsten bulbs, closing a 140-year chapter on Thomas Edison's glowing vacuum wire.",
+        "impactTag": "Transition"
+      }
+    ]
+  },
+  {
+    "slug": "mirror",
+    "name": "Silvered Mirror",
+    "icon": "mirror",
+    "theme": "Culture & Ideas",
+    "era": "1507 – Modern",
+    "accentColor": "#475569",
+    "tagline": "Clear reflections that changed self-portraits, perspective art, and human ego.",
+    "summary": "Polished bronze showed a murky blur. When Venetian glassmakers backed flat crystal with mercury-tin amalgam, people finally saw themselves clearly.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1415,
+        "dateKey": "06-01",
+        "displayDate": "Jun 1",
+        "headline": "Brunelleschi uses a mirror to crack perspective",
+        "detail": "Holding a burnished mirror up to Florence's Baptistery lets the architect invent mathematical linear perspective, transforming Western painting.",
+        "impactTag": "Optics"
+      },
+      {
+        "step": 2,
+        "year": 1507,
+        "dateKey": "03-14",
+        "displayDate": "Mar 14",
+        "headline": "Murano brothers patent crystal-tin mirror backing",
+        "detail": "Guarded by Venice under threat of execution, flat sparkling mirrors become Europe's priciest status symbol—costing more than a small ship.",
+        "impactTag": "Secret"
+      },
+      {
+        "step": 3,
+        "year": 1665,
+        "dateKey": "10-28",
+        "displayDate": "Oct 28",
+        "headline": "France lures Venetian craftsmen to build Versailles",
+        "detail": "Louis XIV's glittering Hall of Mirrors breaks Venice's monopoly with 357 crisp panes that multiply candlelight across royal banquets.",
+        "impactTag": "Espionage"
+      },
+      {
+        "step": 4,
+        "year": 1835,
+        "dateKey": "09-12",
+        "displayDate": "Sep 12",
+        "headline": "Justus von Liebig invents safe silvered glass",
+        "detail": "Replacing toxic mercury vapors with a thin silver coating makes affordable wall mirrors standard fixtures inside everyday homes.",
+        "impactTag": "Chemistry"
+      },
+      {
+        "step": 5,
+        "year": 1990,
+        "dateKey": "04-24",
+        "displayDate": "Apr 24",
+        "headline": "Hubble Space Telescope launches a 2.4m mirror",
+        "detail": "Precision-coated glass mirrors no longer just reflect faces—they gather ancient starlight from galaxies formed over 13 billion years ago.",
+        "impactTag": "Cosmos"
+      }
+    ]
+  },
+  {
+    "slug": "pencil",
+    "name": "Graphite Pencil",
+    "icon": "pencil",
+    "theme": "Culture & Ideas",
+    "era": "1564 – Modern",
+    "accentColor": "#b45309",
+    "tagline": "A sheep-marking stone tucked inside cedar that became humanity's eraser-friendly draft tool.",
+    "summary": "No inkwells, no drying time, no spills—cheap pencils democratized sketching, math, journalism, and classroom literacy across every continent.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 1564,
+        "dateKey": "11-08",
+        "displayDate": "Nov 8",
+        "headline": "Storm uncovers pure graphite in Cumbria, England",
+        "detail": "Locals discover Borrowdale's dark, greasy deposit marks sheep wool and paper far more cleanly than lead—spawning the first wrapped sticks.",
+        "impactTag": "Deposit"
+      },
+      {
+        "step": 2,
+        "year": 1795,
+        "dateKey": "01-30",
+        "displayDate": "Jan 30",
+        "headline": "Conté bakes clay and graphite into graded leads",
+        "detail": "Cut off from English mines by war, Nicolas-Jacques Conté invents the kiln recipe behind today's H (hard) and B (soft) pencil scale.",
+        "impactTag": "Formula"
+      },
+      {
+        "step": 3,
+        "year": 1858,
+        "dateKey": "03-30",
+        "displayDate": "Mar 30",
+        "headline": "Hyman Lipman attaches an eraser to a pencil",
+        "detail": "Gluing rubber directly into the wooden end fuses drafting and fixing into one iconic tool—sold today in the billions.",
+        "impactTag": "Design"
+      },
+      {
+        "step": 4,
+        "year": 1890,
+        "dateKey": "08-25",
+        "displayDate": "Aug 25",
+        "headline": "Yellow paint signals imperial Chinese graphite",
+        "detail": "Koh-i-Noor coats its top-grade pencil in bright yellow lacquer, launching the unmistakable classroom color still dominant worldwide.",
+        "impactTag": "Branding"
+      },
+      {
+        "step": 5,
+        "year": 1938,
+        "dateKey": "07-04",
+        "displayDate": "Jul 4",
+        "headline": "Automated bubble-sheet tests adopt the No. 2 pencil",
+        "detail": "IBM's optical scanner detects graphite marks by conductivity, locking the #2/HB pencil into standardized exams for generations.",
+        "impactTag": "Education"
+      }
+    ]
+  },
+  {
+    "slug": "porcelain",
+    "name": "Porcelain",
+    "icon": "porcelain",
+    "theme": "Culture & Ideas",
+    "era": "620 CE – Modern",
+    "accentColor": "#1e3a8a",
+    "tagline": "'White gold' so thin light passed through it—driving trade secrets and chemistry.",
+    "summary": "European alchemists tried for centuries to reverse-engineer Chinese kaolin clay kilns, accidentally catalyzing industrial ceramics, dentistry, and labware.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 620,
+        "dateKey": "04-10",
+        "displayDate": "Apr 10",
+        "headline": "Tang artisans fire translucent white porcelain",
+        "detail": "Combining fine kaolin clay and petuntse stone at 1,300 °C creates rock-hard, ringing vessels immune to boiling tea and stains.",
+        "impactTag": "Kiln Craft"
+      },
+      {
+        "step": 2,
+        "year": 1351,
+        "dateKey": "09-18",
+        "displayDate": "Sep 18",
+        "headline": "Blue-and-white David Vases define global taste",
+        "detail": "Cobalt pigment imported from Persia meets Jingdezhen clay, producing the most copied decorative aesthetic across Asia, the Middle East, and Europe.",
+        "impactTag": "Fusion"
+      },
+      {
+        "step": 3,
+        "year": 1708,
+        "dateKey": "01-15",
+        "displayDate": "Jan 15",
+        "headline": "Böttger cracks Europe's porcelain formula in Saxony",
+        "detail": "Held under virtual house arrest trying to make gold, Johann Friedrich Böttger discovers true hard-paste porcelain and founds Meissen.",
+        "impactTag": "Breakthrough"
+      },
+      {
+        "step": 4,
+        "year": 1769,
+        "dateKey": "06-22",
+        "displayDate": "Jun 22",
+        "headline": "Josiah Wedgwood opens the Etruria factory",
+        "detail": "Division of labor, showroom marketing, and crisp ceramic glazes turn Wedgwood into a textbook pioneer of the Industrial Revolution.",
+        "impactTag": "Marketing"
+      },
+      {
+        "step": 5,
+        "year": 1906,
+        "dateKey": "11-12",
+        "displayDate": "Nov 12",
+        "headline": "Glazed porcelain insulates high-voltage power lines",
+        "detail": "Non-conductive, weatherproof ceramics still suspend electrical cables on towers—and form spark plugs, crowns, and laboratory crucibles.",
+        "impactTag": "Infrastructure"
+      }
+    ]
+  },
+  {
+    "slug": "chess",
+    "name": "Chess",
+    "icon": "chess",
+    "theme": "Culture & Ideas",
+    "era": "600 CE – Modern",
+    "accentColor": "#141413",
+    "tagline": "An ancient 64-square strategy game that evolved into AI's proving ground.",
+    "summary": "Born as chaturanga in northern India, chess traveled via Persia to Europe—where a supercharged queen changed the rules and inspired computing legends.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 600,
+        "dateKey": "03-22",
+        "displayDate": "Mar 22",
+        "headline": "Chaturanga models Gupta armies on 64 squares",
+        "detail": "Infantry, cavalry, elephants, and chariots battle on an ashtapada board—carrying the roots of modern pawn, knight, bishop, and rook.",
+        "impactTag": "Origin"
+      },
+      {
+        "step": 2,
+        "year": 1475,
+        "dateKey": "05-15",
+        "displayDate": "May 15",
+        "headline": "The Queen becomes chess's deadliest piece",
+        "detail": "In Renaissance Spain, writers replace the weak advisor piece with an unstoppable Queen, accelerating games and spawning modern chess theory.",
+        "impactTag": "Rule Shift"
+      },
+      {
+        "step": 3,
+        "year": 1851,
+        "dateKey": "05-26",
+        "displayDate": "May 26",
+        "headline": "London hosts the first international tournament",
+        "detail": "Standardized Staunton pieces and timed matches turn coffeehouse rivalries into an organized worldwide competitive sport.",
+        "impactTag": "Global Sport"
+      },
+      {
+        "step": 4,
+        "year": 1972,
+        "dateKey": "07-11",
+        "displayDate": "Jul 11",
+        "headline": "Fischer vs. Spassky captures Cold War TV",
+        "detail": "From Reykjavík, one quiet board becomes front-page geopolitics—sending chess club memberships soaring across the globe.",
+        "impactTag": "Broadcast"
+      },
+      {
+        "step": 5,
+        "year": 1997,
+        "dateKey": "05-11",
+        "displayDate": "May 11",
+        "headline": "IBM's Deep Blue defeats Garry Kasparov",
+        "detail": "A computer bests a reigning world champion under tournament rules, marking an iconic milestone on the road to modern artificial intelligence.",
+        "impactTag": "AI Milestone"
+      }
+    ]
+  },
+  {
+    "slug": "playing-cards",
+    "name": "Playing Cards",
+    "icon": "cards",
+    "theme": "Culture & Ideas",
+    "era": "868 CE – Modern",
+    "accentColor": "#991b1b",
+    "tagline": "Thin painted paper slips that taught Europe to print books, tax vice, and model probability.",
+    "summary": "Deck-making fueled woodblock printing, inspired mathematicians to invent probability theory, and survived unchanged in pockets from trenches to space.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 868,
+        "dateKey": "05-11",
+        "displayDate": "May 11",
+        "headline": "Tang China prints 'leaf game' paper slips",
+        "detail": "Early woodblock-printed decks evolved alongside paper currency—sharing the same four-suited cash-game symbolism.",
+        "impactTag": "Paper Era"
+      },
+      {
+        "step": 2,
+        "year": 1377,
+        "dateKey": "07-23",
+        "displayDate": "Jul 23",
+        "headline": "Europe bans—and spreads—the painted card craze",
+        "detail": "Cities from Florence to Paris pass edicts against 'devil's picture books,' accidentally proving decks were already wildly popular.",
+        "impactTag": "Diffusion"
+      },
+      {
+        "step": 3,
+        "year": 1480,
+        "dateKey": "04-18",
+        "displayDate": "Apr 18",
+        "headline": "French printers invent cheap spade-heart-diamond-club",
+        "detail": "Simple two-color stencils slash printing costs, turning luxury hand-painted decks into everyday tavern entertainment.",
+        "impactTag": "Mass Print"
+      },
+      {
+        "step": 4,
+        "year": 1654,
+        "dateKey": "07-29",
+        "displayDate": "Jul 29",
+        "headline": "Pascal and Fermat crack odds using card & dice puzzles",
+        "detail": "Debating how to split an interrupted gambling pot births mathematical probability—now foundational to insurance, weather, and computing.",
+        "impactTag": "Math"
+      },
+      {
+        "step": 5,
+        "year": 1765,
+        "dateKey": "03-22",
+        "displayDate": "Mar 22",
+        "headline": "British Stamp Act taxes playing cards in America",
+        "detail": "Alongside newspapers and legal deeds, taxing every deck helps spark colonial protests and the road to American independence.",
+        "impactTag": "Politics"
+      }
+    ]
+  },
+  {
+    "slug": "gregorian-calendar",
+    "name": "Gregorian Calendar",
+    "icon": "calendar",
+    "theme": "Culture & Ideas",
+    "era": "1582 – Modern",
+    "accentColor": "#7e22ce",
+    "tagline": "Ten vanished days in October 1582 that aligned Earth's orbit with your phone.",
+    "summary": "Julius Caesar's calendar drifted off by 11 minutes a year until Easter slipped out of spring. Pope Gregory's leap-year tweak synchronized global commerce.",
+    "dominoes": [
+      {
+        "step": 1,
+        "year": 45,
+        "dateKey": "01-01",
+        "displayDate": "Jan 1",
+        "headline": "Julius Caesar launches the 365.25-day solar year",
+        "detail": "Guided by astronomer Sosigenes (45 BCE), Rome adds a leap day every four years—cutting out tangled lunar months at last.",
+        "impactTag": "Baseline"
+      },
+      {
+        "step": 2,
+        "year": 1582,
+        "dateKey": "10-04",
+        "displayDate": "Oct 4",
+        "headline": "Ten calendar days simply disappear overnight",
+        "detail": "Thursday Oct 4 is immediately followed by Friday Oct 15 in Catholic Europe, snapping the equinox back to March 21 and trimming century leap years.",
+        "impactTag": "Reset"
+      },
+      {
+        "step": 3,
+        "year": 1752,
+        "dateKey": "09-02",
+        "displayDate": "Sep 2",
+        "headline": "Britain and its colonies skip eleven days",
+        "detail": "George Washington's birthday jumps from Feb 11 to Feb 22 as the British Empire finally adopts the Gregorian count and January New Year.",
+        "impactTag": "Sync"
+      },
+      {
+        "step": 4,
+        "year": 1918,
+        "dateKey": "01-31",
+        "displayDate": "Jan 31",
+        "headline": "Russia switches—making 'October Revolution' fall in Nov",
+        "detail": "Skipping thirteen days brings Soviet Russia onto the world's shared date grid, explaining why historical dates sometimes differ across sources.",
+        "impactTag": "Unify"
+      },
+      {
+        "step": 5,
+        "year": 1988,
+        "dateKey": "06-01",
+        "displayDate": "Jun 1",
+        "headline": "ISO 8601 standardizes YYYY-MM-DD for computers",
+        "detail": "Digital flights, banking ledgers, and databases still rely on Gregory's 1582 leap-year exception—keeping 2000 a leap year while skipping 1900.",
+        "impactTag": "Digital"
+      }
+    ]
   }
 ]

@@ -4744,5 +4744,3554 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "largest-forests-nations",
+    "title": "Largest Forest Areas by Country",
+    "subtitle": "Million hectares of forest cover, from Soviet taiga expansion to Amazon conservation shifts.",
+    "category": "World",
+    "unit": "million hectares",
+    "unitShort": "M ha",
+    "startYear": 1990,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "03-21",
+      "04-22",
+      "06-05"
+    ],
+    "sourceCredit": "FAO Global Forest Resources Assessment (public estimates)",
+    "frames": [
+      {
+        "year": 1990,
+        "label": "1990",
+        "entries": [
+          {
+            "id": "ru",
+            "label": "Russia",
+            "value": 809,
+            "color": "#0f766e",
+            "note": "Boreal taiga stretches across eleven time zones—over 20% of Earth's trees."
+          },
+          {
+            "id": "br",
+            "label": "Brazil",
+            "value": 589,
+            "color": "#15803d",
+            "note": "Amazon rainforest holds roughly a third of global tropical biodiversity."
+          },
+          {
+            "id": "ca",
+            "label": "Canada",
+            "value": 348,
+            "color": "#1e3a8a",
+            "note": "Vast northern spruce and pine belts anchor freshwater watersheds."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 302,
+            "color": "#b45309",
+            "note": "Regrowth across eastern farms offsets western wildfire losses."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "ru",
+            "label": "Russia",
+            "value": 809,
+            "color": "#0f766e",
+            "note": "Northern permafrost locks billions of tons of soil carbon."
+          },
+          {
+            "id": "br",
+            "label": "Brazil",
+            "value": 551,
+            "color": "#15803d",
+            "note": "Agricultural frontier clearing trimmed 38 million hectares in a decade."
+          },
+          {
+            "id": "ca",
+            "label": "Canada",
+            "value": 348,
+            "color": "#1e3a8a",
+            "note": "Managed timber harvests maintain near-constant total canopy."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 304,
+            "color": "#b45309",
+            "note": "National forests stabilize around one-third of U.S. land area."
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "label": "2010",
+        "entries": [
+          {
+            "id": "ru",
+            "label": "Russia",
+            "value": 815,
+            "color": "#0f766e",
+            "note": "Abandoned post-Soviet farmland slowly reverts to young birch and pine."
+          },
+          {
+            "id": "br",
+            "label": "Brazil",
+            "value": 512,
+            "color": "#15803d",
+            "note": "Satellite monitoring briefly slows Amazon deforestation rates."
+          },
+          {
+            "id": "ca",
+            "label": "Canada",
+            "value": 347,
+            "color": "#1e3a8a",
+            "note": "Pine-beetle outbreaks stress British Columbia interior stands."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 309,
+            "color": "#b45309",
+            "note": "Tree-planting campaigns nudge total American canopy upward."
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "label": "2020",
+        "entries": [
+          {
+            "id": "ru",
+            "label": "Russia",
+            "value": 815,
+            "color": "#0f766e",
+            "note": "Still holds nearly twice as much forest area as second-place Brazil."
+          },
+          {
+            "id": "br",
+            "label": "Brazil",
+            "value": 497,
+            "color": "#15803d",
+            "note": "Amazon conservation becomes central to global climate pledges."
+          },
+          {
+            "id": "ca",
+            "label": "Canada",
+            "value": 347,
+            "color": "#1e3a8a",
+            "note": "Boreal fires grow more intense during warmer summer droughts."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 220,
+            "color": "#991b1b",
+            "note": "Massive afforestation drives push China ahead of Australia into 5th place."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "ru",
+            "label": "Russia",
+            "value": 815,
+            "color": "#0f766e",
+            "note": "One-fifth of the planet's forest area lies within Russian borders."
+          },
+          {
+            "id": "br",
+            "label": "Brazil",
+            "value": 494,
+            "color": "#15803d",
+            "note": "Expanded enforcement aims to halt net Amazon canopy loss."
+          },
+          {
+            "id": "ca",
+            "label": "Canada",
+            "value": 346,
+            "color": "#1e3a8a",
+            "note": "Satellite fire-tracking maps recovery across burned boreal zones."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 310,
+            "color": "#b45309",
+            "note": "Private woodlots supply over half of North American timber."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "most-visited-countries",
+    "title": "Most Visited Countries (International Arrivals)",
+    "subtitle": "How cheap jetliners, Eurail passes, and heritage landmarks turned travel into a global boom.",
+    "category": "World",
+    "unit": "million arrivals",
+    "unitShort": "M",
+    "startYear": 1995,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "09-27",
+      "07-14",
+      "05-01"
+    ],
+    "sourceCredit": "UN Tourism (UNWTO) historical estimates",
+    "frames": [
+      {
+        "year": 1995,
+        "label": "1995",
+        "entries": [
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 60,
+            "color": "#1e3a8a",
+            "note": "Paris, Riviera beaches, and cross-border highways keep France #1."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 43,
+            "color": "#b45309",
+            "note": "Theme parks and national parks draw long-haul flyers globally."
+          },
+          {
+            "id": "es",
+            "label": "Spain",
+            "value": 35,
+            "color": "#991b1b",
+            "note": "Budget Mediterranean resorts surge across coastal Spain."
+          },
+          {
+            "id": "it",
+            "label": "Italy",
+            "value": 31,
+            "color": "#0f766e",
+            "note": "Rome, Venice, and Florence anchor European cultural travel."
+          }
+        ]
+      },
+      {
+        "year": 2005,
+        "label": "2005",
+        "entries": [
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 75,
+            "color": "#1e3a8a",
+            "note": "Low-cost airlines flood regional French airports."
+          },
+          {
+            "id": "es",
+            "label": "Spain",
+            "value": 56,
+            "color": "#991b1b",
+            "note": "Ryanair and easyJet double weekend beach traffic."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 49,
+            "color": "#b45309",
+            "note": "Tourism rebounds past pre-2001 levels."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 47,
+            "color": "#7c2d12",
+            "note": "Fast-growing Asian business travel lifts China into the top four."
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "label": "2015",
+        "entries": [
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 85,
+            "color": "#1e3a8a",
+            "note": "Record visits to the Louvre and Eiffel Tower solidify the crown."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 78,
+            "color": "#b45309",
+            "note": "Strong global flights push America into a tight race for #1."
+          },
+          {
+            "id": "es",
+            "label": "Spain",
+            "value": 68,
+            "color": "#991b1b",
+            "note": "Barcelona and Mallorca face early overtourism debates."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 57,
+            "color": "#7c2d12",
+            "note": "High-speed rail opens historic sites across the interior."
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "label": "2019",
+        "entries": [
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 90,
+            "color": "#1e3a8a",
+            "note": "Pre-pandemic peak crosses 90 million international arrivals."
+          },
+          {
+            "id": "es",
+            "label": "Spain",
+            "value": 84,
+            "color": "#991b1b",
+            "note": "Tourism accounts for over 12% of Spain's entire economy."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 79,
+            "color": "#b45309",
+            "note": "International visitors spend over $230 billion annually."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 66,
+            "color": "#7c2d12",
+            "note": "Visa-free transit windows boost major hub cities."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 100,
+            "color": "#1e3a8a",
+            "note": "Post-Olympics Paris lifts France near the 100M visitor mark."
+          },
+          {
+            "id": "es",
+            "label": "Spain",
+            "value": 94,
+            "color": "#991b1b",
+            "note": "Warm shoulder seasons keep resorts busy nearly year-round."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 74,
+            "color": "#b45309",
+            "note": "Long-haul international recovery trails Europe slightly."
+          },
+          {
+            "id": "it",
+            "label": "Italy",
+            "value": 65,
+            "color": "#0f766e",
+            "note": "Timed museum entries help balance crowds in historic centers."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-merchant-fleets",
+    "title": "Largest Merchant Shipping Fleets",
+    "subtitle": "Flag-state deadweight tonnage (million DWT) hauling 80% of world merchandise by sea.",
+    "category": "World",
+    "unit": "million DWT",
+    "unitShort": "M",
+    "startYear": 1970,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "04-26",
+      "11-17",
+      "08-15"
+    ],
+    "sourceCredit": "UNCTAD Review of Maritime Transport (rounded)",
+    "frames": [
+      {
+        "year": 1970,
+        "label": "1970",
+        "entries": [
+          {
+            "id": "lr",
+            "label": "Liberia",
+            "value": 59,
+            "color": "#1e3a8a",
+            "note": "Open-registry shipping rules make Monrovia the world's top maritime flag."
+          },
+          {
+            "id": "jp",
+            "label": "Japan",
+            "value": 41,
+            "color": "#991b1b",
+            "note": "Supertankers and car carriers power Japan's export miracle."
+          },
+          {
+            "id": "gb",
+            "label": "United Kingdom",
+            "value": 39,
+            "color": "#0f766e",
+            "note": "Century-old British liner firms still command major routes."
+          },
+          {
+            "id": "no",
+            "label": "Norway",
+            "value": 31,
+            "color": "#b45309",
+            "note": "Oslo shipowners dominate modern chemical and bulk tankers."
+          }
+        ]
+      },
+      {
+        "year": 1985,
+        "label": "1985",
+        "entries": [
+          {
+            "id": "lr",
+            "label": "Liberia",
+            "value": 113,
+            "color": "#1e3a8a",
+            "note": "Global oil-tanker fleets favor flexible international registries."
+          },
+          {
+            "id": "pa",
+            "label": "Panama",
+            "value": 67,
+            "color": "#991b1b",
+            "note": "Canal links and low taxes vault Panama into second place."
+          },
+          {
+            "id": "jp",
+            "label": "Japan",
+            "value": 63,
+            "color": "#0f766e",
+            "note": "Container ships transform trans-Pacific electronics trade."
+          },
+          {
+            "id": "gr",
+            "label": "Greece",
+            "value": 55,
+            "color": "#475569",
+            "note": "Greek family fleets carry massive shares of dry bulk grain and ore."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "pa",
+            "label": "Panama",
+            "value": 173,
+            "color": "#991b1b",
+            "note": "Panama takes the global crown as mega-containerships boom."
+          },
+          {
+            "id": "lr",
+            "label": "Liberia",
+            "value": 77,
+            "color": "#1e3a8a",
+            "note": "Maintains strong bulk carrier and tanker registrations."
+          },
+          {
+            "id": "mt",
+            "label": "Malta",
+            "value": 45,
+            "color": "#b45309",
+            "note": "EU-adjacent maritime hub climbs rapidly in European shipping."
+          },
+          {
+            "id": "gr",
+            "label": "Greece",
+            "value": 43,
+            "color": "#475569",
+            "note": "Greek owners operate even larger fleets under foreign flags."
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "label": "2015",
+        "entries": [
+          {
+            "id": "pa",
+            "label": "Panama",
+            "value": 342,
+            "color": "#991b1b",
+            "note": "Nearly one in six merchant ships flies the Panamanian flag."
+          },
+          {
+            "id": "lr",
+            "label": "Liberia",
+            "value": 206,
+            "color": "#1e3a8a",
+            "note": "Strong safety scores keep global liners registering with Liberia."
+          },
+          {
+            "id": "mh",
+            "label": "Marshall Islands",
+            "value": 202,
+            "color": "#0f766e",
+            "note": "Fast digital ship registries propel the Pacific nation into the top three."
+          },
+          {
+            "id": "hk",
+            "label": "Hong Kong",
+            "value": 156,
+            "color": "#7c2d12",
+            "note": "Gateway port feeds booming Chinese manufacturing exports."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "lr",
+            "label": "Liberia",
+            "value": 412,
+            "color": "#1e3a8a",
+            "note": "Reclaims #1 flag by tonnage ahead of longtime leader Panama."
+          },
+          {
+            "id": "pa",
+            "label": "Panama",
+            "value": 378,
+            "color": "#991b1b",
+            "note": "Over 8,500 ocean vessels remain registered under Panama."
+          },
+          {
+            "id": "mh",
+            "label": "Marshall Islands",
+            "value": 318,
+            "color": "#0f766e",
+            "note": "Major hub for LNG tankers and modern eco-bulk carriers."
+          },
+          {
+            "id": "hk",
+            "label": "Hong Kong",
+            "value": 208,
+            "color": "#7c2d12",
+            "note": "Deep-water container hubs stay vital to East Asian supply chains."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "oldest-universities-timeline",
+    "title": "Age of the World's Oldest Continuous Universities",
+    "subtitle": "Years operating continuously since founding—proving scholarship outlasts empires.",
+    "category": "People",
+    "unit": "years old",
+    "unitShort": " yrs",
+    "startYear": 1300,
+    "endYear": 2026,
+    "relatedDateKeys": [
+      "09-12",
+      "10-01",
+      "05-15"
+    ],
+    "sourceCredit": "Historical university charters (approximate founding years)",
+    "frames": [
+      {
+        "year": 1300,
+        "label": "1300",
+        "entries": [
+          {
+            "id": "alqar",
+            "label": "Al-Qarawiyyin (Fez)",
+            "value": 441,
+            "color": "#0f766e",
+            "note": "Founded 859 CE by Fatima al-Fihri in Morocco as a mosque and madrasa."
+          },
+          {
+            "id": "alaz",
+            "label": "Al-Azhar (Cairo)",
+            "value": 330,
+            "color": "#b45309",
+            "note": "Major Islamic center of law, astronomy, and grammar since 970 CE."
+          },
+          {
+            "id": "bol",
+            "label": "Bologna",
+            "value": 212,
+            "color": "#1e3a8a",
+            "note": "Student-run legal guild formed in 1088—coining the word 'universitas.'"
+          },
+          {
+            "id": "oxf",
+            "label": "Oxford",
+            "value": 204,
+            "color": "#7c2d12",
+            "note": "Teaching recorded in England by 1096; surged after Paris scholars arrived."
+          }
+        ]
+      },
+      {
+        "year": 1600,
+        "label": "1600",
+        "entries": [
+          {
+            "id": "alqar",
+            "label": "Al-Qarawiyyin (Fez)",
+            "value": 741,
+            "color": "#0f766e",
+            "note": "Houses some of the oldest surviving Arabic manuscripts on Earth."
+          },
+          {
+            "id": "alaz",
+            "label": "Al-Azhar (Cairo)",
+            "value": 630,
+            "color": "#b45309",
+            "note": "Scholars travel from West Africa to Indonesia to study in Cairo."
+          },
+          {
+            "id": "bol",
+            "label": "Bologna",
+            "value": 512,
+            "color": "#1e3a8a",
+            "note": "Copernicus studied canon law and stargazed here in the 1490s."
+          },
+          {
+            "id": "oxf",
+            "label": "Oxford",
+            "value": 504,
+            "color": "#7c2d12",
+            "note": "Bodleian Library opens its doors in 1602."
+          }
+        ]
+      },
+      {
+        "year": 1800,
+        "label": "1800",
+        "entries": [
+          {
+            "id": "alqar",
+            "label": "Al-Qarawiyyin (Fez)",
+            "value": 941,
+            "color": "#0f766e",
+            "note": "Approaching a full millennium of uninterrupted lessons."
+          },
+          {
+            "id": "alaz",
+            "label": "Al-Azhar (Cairo)",
+            "value": 830,
+            "color": "#b45309",
+            "note": "Endures through Ottoman rule and Napoleon's Egyptian expedition."
+          },
+          {
+            "id": "bol",
+            "label": "Bologna",
+            "value": 712,
+            "color": "#1e3a8a",
+            "note": "Laura Bassi becomes Europe's first salaried female physics professor here."
+          },
+          {
+            "id": "cam",
+            "label": "Cambridge",
+            "value": 591,
+            "color": "#1e3a8a",
+            "note": "Isaac Newton laid out gravity and calculus within these courts."
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "label": "2026",
+        "entries": [
+          {
+            "id": "alqar",
+            "label": "Al-Qarawiyyin (Fez)",
+            "value": 1167,
+            "color": "#0f766e",
+            "note": "Over 11.6 centuries old—still awarding degrees in modern Morocco."
+          },
+          {
+            "id": "alaz",
+            "label": "Al-Azhar (Cairo)",
+            "value": 1056,
+            "color": "#b45309",
+            "note": "Now teaches medicine, engineering, and science alongside classical theology."
+          },
+          {
+            "id": "bol",
+            "label": "Bologna",
+            "value": 938,
+            "color": "#1e3a8a",
+            "note": "Anchored Europe's modern unified degree framework (Bologna Process)."
+          },
+          {
+            "id": "oxf",
+            "label": "Oxford",
+            "value": 930,
+            "color": "#7c2d12",
+            "note": "Nearly a millennium old and still among the world's top research hubs."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "highest-urbanization-nations",
+    "title": "Share of Humanity Living in Cities",
+    "subtitle": "Percent of population living in urban areas across major world regions (1800–2025).",
+    "category": "People",
+    "unit": "percent urban",
+    "unitShort": "%",
+    "startYear": 1800,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "05-23",
+      "07-11",
+      "11-15"
+    ],
+    "sourceCredit": "UN World Urbanization Prospects & Our World in Data",
+    "frames": [
+      {
+        "year": 1800,
+        "label": "1800",
+        "entries": [
+          {
+            "id": "gb",
+            "label": "United Kingdom",
+            "value": 21,
+            "color": "#1e3a8a",
+            "note": "Steam mills pull farmworkers toward Manchester, Birmingham, and London."
+          },
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 12,
+            "color": "#b45309",
+            "note": "Still overwhelmingly rural agrarian villages outside Paris."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 6,
+            "color": "#0f766e",
+            "note": "Over 90% of early Americans live on family farms."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 6,
+            "color": "#991b1b",
+            "note": "Imperial trade centers dot coastlines amid vast farming plains."
+          }
+        ]
+      },
+      {
+        "year": 1900,
+        "label": "1900",
+        "entries": [
+          {
+            "id": "gb",
+            "label": "United Kingdom",
+            "value": 67,
+            "color": "#1e3a8a",
+            "note": "Becomes history's first predominantly urban industrial nation."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 40,
+            "color": "#0f766e",
+            "note": "Skyscrapers, trolleys, and factories redraw East Coast and Midwest cities."
+          },
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 41,
+            "color": "#b45309",
+            "note": "Railways shrink rural distance to Paris and Lyon."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 9,
+            "color": "#991b1b",
+            "note": "Port cities grow while interior remains largely agricultural."
+          }
+        ]
+      },
+      {
+        "year": 1960,
+        "label": "1960",
+        "entries": [
+          {
+            "id": "gb",
+            "label": "United Kingdom",
+            "value": 78,
+            "color": "#1e3a8a",
+            "note": "Post-war suburbs ring historic industrial cores."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 70,
+            "color": "#0f766e",
+            "note": "Interstate highways reshape metro regions coast to coast."
+          },
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 62,
+            "color": "#b45309",
+            "note": "Rapid post-war modernization accelerates rural-to-urban moves."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 16,
+            "color": "#991b1b",
+            "note": "Early industrial push begins gradual city expansion."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "gb",
+            "label": "United Kingdom",
+            "value": 79,
+            "color": "#1e3a8a",
+            "note": "Finance and services dominate urban employment."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 79,
+            "color": "#0f766e",
+            "note": "Sun Belt metros surge across Texas, Florida, and Arizona."
+          },
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 76,
+            "color": "#b45309",
+            "note": "High-speed TGV trains link regional cities directly to Paris."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 36,
+            "color": "#991b1b",
+            "note": "Largest internal human migration in history kicks into overdrive."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "gb",
+            "label": "United Kingdom",
+            "value": 85,
+            "color": "#1e3a8a",
+            "note": "Over four in five Britons reside in urban areas."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 83,
+            "color": "#0f766e",
+            "note": "Suburban-urban corridors anchor global tech and research."
+          },
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 82,
+            "color": "#b45309",
+            "note": "Transit-oriented planning reshapes Paris into a '15-minute city.'"
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 66,
+            "color": "#991b1b",
+            "note": "More than 900 million people now live in Chinese cities."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "olympic-winter-gold-leaders",
+    "title": "All-Time Winter Olympics Gold Medals",
+    "subtitle": "Cumulative gold medals won across a century of ice, snow, and alpine speed.",
+    "category": "People",
+    "unit": "gold medals",
+    "unitShort": "",
+    "startYear": 1924,
+    "endYear": 2022,
+    "relatedDateKeys": [
+      "01-25",
+      "02-04",
+      "02-22"
+    ],
+    "sourceCredit": "IOC Historical Winter Games Medal Tables",
+    "frames": [
+      {
+        "year": 1924,
+        "label": "1924",
+        "entries": [
+          {
+            "id": "no",
+            "label": "Norway",
+            "value": 4,
+            "color": "#1e3a8a",
+            "note": "Sweeps cross-country skiing and speed skating at the first Games in Chamonix."
+          },
+          {
+            "id": "fi",
+            "label": "Finland",
+            "value": 4,
+            "color": "#0f766e",
+            "note": "Clas Thunberg grabs three speed-skating golds in icy France."
+          },
+          {
+            "id": "at",
+            "label": "Austria",
+            "value": 2,
+            "color": "#991b1b",
+            "note": "Figure skaters launch Austria's winter pedigree."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 1,
+            "color": "#b45309",
+            "note": "Charles Jewtraw wins the very first Winter Olympic gold ever awarded."
+          }
+        ]
+      },
+      {
+        "year": 1960,
+        "label": "1960",
+        "entries": [
+          {
+            "id": "no",
+            "label": "Norway",
+            "value": 28,
+            "color": "#1e3a8a",
+            "note": "Holds steady atop the winter table through post-war decades."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 18,
+            "color": "#b45309",
+            "note": "Squaw Valley ice-hockey stunner boosts American tally."
+          },
+          {
+            "id": "fi",
+            "label": "Finland",
+            "value": 17,
+            "color": "#0f766e",
+            "note": "Distance skiers dominate Nordic endurance events."
+          },
+          {
+            "id": "su",
+            "label": "Soviet Union",
+            "value": 14,
+            "color": "#991b1b",
+            "note": "Debuted only in 1956—yet instantly became a winter juggernaut."
+          }
+        ]
+      },
+      {
+        "year": 1988,
+        "label": "1988",
+        "entries": [
+          {
+            "id": "su",
+            "label": "Soviet Union",
+            "value": 78,
+            "color": "#991b1b",
+            "note": "Dominated hockey, pairs skating, and biathlon across Calgary."
+          },
+          {
+            "id": "no",
+            "label": "Norway",
+            "value": 56,
+            "color": "#1e3a8a",
+            "note": "Zero golds in Calgary spurs a famous national youth-sports overhaul."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 40,
+            "color": "#b45309",
+            "note": "Consistent alpine and speed-skating medal haul."
+          },
+          {
+            "id": "fi",
+            "label": "Finland",
+            "value": 34,
+            "color": "#0f766e",
+            "note": "Ski-jumping legend Matti Nykänen wins three golds in 1988 alone."
+          }
+        ]
+      },
+      {
+        "year": 2006,
+        "label": "2006",
+        "entries": [
+          {
+            "id": "no",
+            "label": "Norway",
+            "value": 98,
+            "color": "#1e3a8a",
+            "note": "Roars back into first place after revitalizing grassroots winter clubs."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 78,
+            "color": "#b45309",
+            "note": "Snowboarding and freestyle skiing fuel an American gold wave."
+          },
+          {
+            "id": "de",
+            "label": "Germany",
+            "value": 67,
+            "color": "#44403c",
+            "note": "Bobsled, luge, and biathlon powerhouse after reunification."
+          },
+          {
+            "id": "ca",
+            "label": "Canada",
+            "value": 40,
+            "color": "#b91c1c",
+            "note": "Prepares to host Vancouver 2010 with record funding."
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "label": "2022",
+        "entries": [
+          {
+            "id": "no",
+            "label": "Norway",
+            "value": 148,
+            "color": "#1e3a8a",
+            "note": "A nation of just 5.5 million dominates with 16 golds in Beijing alone."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 113,
+            "color": "#b45309",
+            "note": "Broad medal strength across snowparks, skating ovals, and ice."
+          },
+          {
+            "id": "de",
+            "label": "Germany",
+            "value": 104,
+            "color": "#44403c",
+            "note": "Virtual monopoly on sliding-track engineering pays off."
+          },
+          {
+            "id": "ca",
+            "label": "Canada",
+            "value": 77,
+            "color": "#b91c1c",
+            "note": "Curling, hockey, and freestyle moguls keep Canada near the top."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-gold-reserves",
+    "title": "Largest Central Bank Gold Reserves",
+    "subtitle": "Metric tons held in underground vaults—from Bretton Woods peaks to modern diversification.",
+    "category": "Economy",
+    "unit": "metric tons",
+    "unitShort": "t",
+    "startYear": 1950,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "08-15",
+      "01-24",
+      "07-01"
+    ],
+    "sourceCredit": "World Gold Council & IMF Historical Reserves",
+    "frames": [
+      {
+        "year": 1950,
+        "label": "1950",
+        "entries": [
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 20279,
+            "color": "#b45309",
+            "note": "Post-war Fort Knox holds over two-thirds of the entire world's official gold."
+          },
+          {
+            "id": "gb",
+            "label": "United Kingdom",
+            "value": 2543,
+            "color": "#1e3a8a",
+            "note": "Rebuilding reserves following World War II lend-lease outlays."
+          },
+          {
+            "id": "ch",
+            "label": "Switzerland",
+            "value": 1309,
+            "color": "#991b1b",
+            "note": "Neutral banking sanctuary holds enormous per-capita bullion."
+          },
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 580,
+            "color": "#0f766e",
+            "note": "Quietly begins converting dollar surpluses back toward bullion."
+          }
+        ]
+      },
+      {
+        "year": 1971,
+        "label": "1971",
+        "entries": [
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 9070,
+            "color": "#b45309",
+            "note": "Redemptions halved U.S. holdings—triggering Nixon to end gold convertibility."
+          },
+          {
+            "id": "de",
+            "label": "West Germany",
+            "value": 3625,
+            "color": "#44403c",
+            "note": "Export boom builds Europe's largest bullion buffer."
+          },
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 3133,
+            "color": "#0f766e",
+            "note": "De Gaulle favored gold vaults over U.S. dollar dependency."
+          },
+          {
+            "id": "ch",
+            "label": "Switzerland",
+            "value": 2585,
+            "color": "#991b1b",
+            "note": "Swiss franc stayed partially gold-backed until 2000."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 8133,
+            "color": "#b45309",
+            "note": "Stabilizes at the exact tonnage still held in Fort Knox and NY Fed today."
+          },
+          {
+            "id": "de",
+            "label": "Germany",
+            "value": 3469,
+            "color": "#44403c",
+            "note": "Second largest vault hoard globally, partly stored in New York & London."
+          },
+          {
+            "id": "it",
+            "label": "Italy",
+            "value": 2452,
+            "color": "#0f766e",
+            "note": "Steady reserve anchor backing European monetary stability."
+          },
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 3025,
+            "color": "#1e3a8a",
+            "note": "Begins modest planned sales under European central-bank pact."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 8133,
+            "color": "#b45309",
+            "note": "Still exceeds Germany, Italy, and France combined? Nearly—a staggering anchor."
+          },
+          {
+            "id": "de",
+            "label": "Germany",
+            "value": 3352,
+            "color": "#44403c",
+            "note": "Holds half its bullion inside Frankfurt after a 2017 repatriation drive."
+          },
+          {
+            "id": "it",
+            "label": "Italy",
+            "value": 2452,
+            "color": "#0f766e",
+            "note": "Maintains the world's third-largest sovereign gold stash."
+          },
+          {
+            "id": "cn",
+            "label": "China",
+            "value": 2279,
+            "color": "#991b1b",
+            "note": "Rapid multi-year accumulation lifts China right behind France and Russia."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "top-oil-producing-nations",
+    "title": "Top Oil-Producing Countries",
+    "subtitle": "Million barrels per day—tracing Texas wildcatters, Gulf supergiants, and the shale revolution.",
+    "category": "Economy",
+    "unit": "million barrels/day",
+    "unitShort": "M bbl",
+    "startYear": 1965,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "01-10",
+      "03-03",
+      "10-17"
+    ],
+    "sourceCredit": "Energy Institute Statistical Review of World Energy",
+    "frames": [
+      {
+        "year": 1965,
+        "label": "1965",
+        "entries": [
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 9.0,
+            "color": "#1e3a8a",
+            "note": "Texas and California fields power booming post-war interstate highways."
+          },
+          {
+            "id": "su",
+            "label": "Soviet Union",
+            "value": 4.9,
+            "color": "#991b1b",
+            "note": "Volga-Urals fields fuel heavy industry across the Eastern Bloc."
+          },
+          {
+            "id": "ve",
+            "label": "Venezuela",
+            "value": 3.5,
+            "color": "#b45309",
+            "note": "Lake Maracaibo derricks make Venezuela a top global exporter."
+          },
+          {
+            "id": "sa",
+            "label": "Saudi Arabia",
+            "value": 2.2,
+            "color": "#0f766e",
+            "note": "Massive Ghawar reservoir is only beginning to ramp up."
+          }
+        ]
+      },
+      {
+        "year": 1980,
+        "label": "1980",
+        "entries": [
+          {
+            "id": "su",
+            "label": "Soviet Union",
+            "value": 12.1,
+            "color": "#991b1b",
+            "note": "Siberian discoveries catapult the USSR into #1 globally."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 10.2,
+            "color": "#1e3a8a",
+            "note": "Alaskan Prudhoe Bay oil offsets declining lower-48 wells."
+          },
+          {
+            "id": "sa",
+            "label": "Saudi Arabia",
+            "value": 10.0,
+            "color": "#0f766e",
+            "note": "OPEC swing producer shapes global energy prices overnight."
+          },
+          {
+            "id": "mx",
+            "label": "Mexico",
+            "value": 2.1,
+            "color": "#44403c",
+            "note": "Offshore Cantarell field transforms Mexican exports."
+          }
+        ]
+      },
+      {
+        "year": 2005,
+        "label": "2005",
+        "entries": [
+          {
+            "id": "sa",
+            "label": "Saudi Arabia",
+            "value": 11.1,
+            "color": "#0f766e",
+            "note": "Reclaims top crude exporter mantle amid surging Asian demand."
+          },
+          {
+            "id": "ru",
+            "label": "Russia",
+            "value": 9.6,
+            "color": "#991b1b",
+            "note": "Rebounds rapidly as oil prices climb past $60/barrel."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 6.9,
+            "color": "#1e3a8a",
+            "note": "Hits a multi-decade trough before horizontal fracking unlocks shale."
+          },
+          {
+            "id": "ir",
+            "label": "Iran",
+            "value": 4.2,
+            "color": "#b45309",
+            "note": "Historic Persian Gulf reservoirs sustain steady exports."
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "label": "2015",
+        "entries": [
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 12.8,
+            "color": "#1e3a8a",
+            "note": "Permian and Bakken shale boom rewrites global geopolitics."
+          },
+          {
+            "id": "sa",
+            "label": "Saudi Arabia",
+            "value": 12.0,
+            "color": "#0f766e",
+            "note": "Pumps hard to defend market share during falling prices."
+          },
+          {
+            "id": "ru",
+            "label": "Russia",
+            "value": 10.8,
+            "color": "#991b1b",
+            "note": "Maintains strong output through Arctic and Siberian pipelines."
+          },
+          {
+            "id": "ca",
+            "label": "Canada",
+            "value": 4.4,
+            "color": "#7c2d12",
+            "note": "Alberta oil sands lift Canada into the top four."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 19.4,
+            "color": "#1e3a8a",
+            "note": "Highest oil output ever recorded by a single nation in history (incl. NGLs)."
+          },
+          {
+            "id": "sa",
+            "label": "Saudi Arabia",
+            "value": 10.9,
+            "color": "#0f766e",
+            "note": "Holds massive spare capacity to stabilize global supply shocks."
+          },
+          {
+            "id": "ru",
+            "label": "Russia",
+            "value": 10.5,
+            "color": "#991b1b",
+            "note": "Redirects crude cargoes eastward to China and India."
+          },
+          {
+            "id": "ca",
+            "label": "Canada",
+            "value": 5.9,
+            "color": "#7c2d12",
+            "note": "Trans Mountain expansion opens Pacific export lanes."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-stock-exchanges",
+    "title": "Largest Stock Exchanges by Market Cap",
+    "subtitle": "Trillions of dollars in listed company value—from Tokyo's 1989 bubble to Big Tech's surge.",
+    "category": "Economy",
+    "unit": "trillion USD",
+    "unitShort": "T",
+    "startYear": 1980,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "05-17",
+      "02-08",
+      "10-29"
+    ],
+    "sourceCredit": "World Federation of Exchanges (rounded USD trillions)",
+    "frames": [
+      {
+        "year": 1980,
+        "label": "1980",
+        "entries": [
+          {
+            "id": "nyse",
+            "label": "NYSE (New York)",
+            "value": 1.2,
+            "color": "#1e3a8a",
+            "note": "Blue-chip industrials dominate Wall Street equity trading."
+          },
+          {
+            "id": "tse",
+            "label": "Tokyo Stock Exchange",
+            "value": 0.4,
+            "color": "#991b1b",
+            "note": "Japan's manufacturing surge accelerates rapidly."
+          },
+          {
+            "id": "lse",
+            "label": "London Stock Exchange",
+            "value": 0.2,
+            "color": "#0f766e",
+            "note": "Historic global finance center ahead of its 1986 'Big Bang.'"
+          },
+          {
+            "id": "nas",
+            "label": "Nasdaq",
+            "value": 0.1,
+            "color": "#b45309",
+            "note": "Still a young electronic quote board for tech upstarts."
+          }
+        ]
+      },
+      {
+        "year": 1989,
+        "label": "1989",
+        "entries": [
+          {
+            "id": "tse",
+            "label": "Tokyo Stock Exchange",
+            "value": 4.3,
+            "color": "#991b1b",
+            "note": "Briefly eclipses New York—real estate beneath Tokyo's palace rivals California!"
+          },
+          {
+            "id": "nyse",
+            "label": "NYSE (New York)",
+            "value": 2.9,
+            "color": "#1e3a8a",
+            "note": "Recovers steadily after the 1987 Black Monday crash."
+          },
+          {
+            "id": "lse",
+            "label": "London Stock Exchange",
+            "value": 0.8,
+            "color": "#0f766e",
+            "note": "Deregulation turns London into Europe's trading magnet."
+          },
+          {
+            "id": "nas",
+            "label": "Nasdaq",
+            "value": 0.4,
+            "color": "#b45309",
+            "note": "Early PC software stars lift electronic exchange volume."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "nyse",
+            "label": "NYSE (New York)",
+            "value": 11.4,
+            "color": "#1e3a8a",
+            "note": "Reclaims commanding lead as American equities double in the 1990s."
+          },
+          {
+            "id": "nas",
+            "label": "Nasdaq",
+            "value": 3.6,
+            "color": "#b45309",
+            "note": "Dot-com frenzy briefly catapults Nasdaq past Tokyo and London."
+          },
+          {
+            "id": "tse",
+            "label": "Tokyo Stock Exchange",
+            "value": 3.2,
+            "color": "#991b1b",
+            "note": "Still digesting the unwind of Japan's 1980s asset bubble."
+          },
+          {
+            "id": "lse",
+            "label": "London Stock Exchange",
+            "value": 2.6,
+            "color": "#0f766e",
+            "note": "Hosts multinational mining and banking giants."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "nyse",
+            "label": "NYSE (New York)",
+            "value": 29.0,
+            "color": "#1e3a8a",
+            "note": "Anchors global blue-chip finance, energy, and healthcare."
+          },
+          {
+            "id": "nas",
+            "label": "Nasdaq",
+            "value": 27.5,
+            "color": "#b45309",
+            "note": "AI and cloud giants push Nasdaq neck-and-neck with the NYSE."
+          },
+          {
+            "id": "sse",
+            "label": "Shanghai Stock Exchange",
+            "value": 7.1,
+            "color": "#991b1b",
+            "note": "Becomes Asia's largest domestic equity market."
+          },
+          {
+            "id": "tse",
+            "label": "Tokyo Stock Exchange",
+            "value": 6.5,
+            "color": "#0f766e",
+            "note": "Finally surpasses its 1989 Nikkei price peak after 34 years."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-passenger-ships",
+    "title": "Largest Passenger Ships Ever Built",
+    "subtitle": "Gross tonnage from Brunel's iron giant to modern floating resort cities.",
+    "category": "Engineering",
+    "unit": "thousand gross tons",
+    "unitShort": "k GT",
+    "startYear": 1912,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "04-14",
+      "05-27",
+      "01-27"
+    ],
+    "sourceCredit": "Lloyd's Register & naval records (approximate GT)",
+    "frames": [
+      {
+        "year": 1912,
+        "label": "1912",
+        "entries": [
+          {
+            "id": "tit",
+            "label": "RMS Titanic",
+            "value": 46,
+            "color": "#1e3a8a",
+            "note": "Largest moving object ever built in April 1912—882 feet long."
+          },
+          {
+            "id": "oly",
+            "label": "RMS Olympic",
+            "value": 45,
+            "color": "#475569",
+            "note": "Titanic's nearly identical sister ship served safely for 24 years."
+          },
+          {
+            "id": "mau",
+            "label": "RMS Mauretania",
+            "value": 32,
+            "color": "#991b1b",
+            "note": "Held the transatlantic speed Blue Riband for 22 years."
+          },
+          {
+            "id": "lus",
+            "label": "RMS Lusitania",
+            "value": 31,
+            "color": "#b45309",
+            "note": "Quadruple-screw turbine liner built for four-day crossings."
+          }
+        ]
+      },
+      {
+        "year": 1940,
+        "label": "1940",
+        "entries": [
+          {
+            "id": "qe",
+            "label": "RMS Queen Elizabeth",
+            "value": 84,
+            "color": "#991b1b",
+            "note": "Launched straight into WWII troopship duty—carried 15,000 soldiers per trip."
+          },
+          {
+            "id": "qm",
+            "label": "RMS Queen Mary",
+            "value": 81,
+            "color": "#1e3a8a",
+            "note": "Now permanently moored in Long Beach, California."
+          },
+          {
+            "id": "nor",
+            "label": "SS Normandie",
+            "value": 83,
+            "color": "#b45309",
+            "note": "Art Deco French floating palace admired as the peak of ocean design."
+          },
+          {
+            "id": "eur",
+            "label": "SS Europa",
+            "value": 50,
+            "color": "#475569",
+            "note": "German express liner set speed records in the 1930s."
+          }
+        ]
+      },
+      {
+        "year": 2004,
+        "label": "2004",
+        "entries": [
+          {
+            "id": "qm2",
+            "label": "Queen Mary 2",
+            "value": 149,
+            "color": "#1e3a8a",
+            "note": "Still the world's only true transatlantic ocean liner in regular service."
+          },
+          {
+            "id": "voy",
+            "label": "Voyager of the Seas",
+            "value": 138,
+            "color": "#0f766e",
+            "note": "Introduced ice-skating rinks and multi-story promenades at sea."
+          },
+          {
+            "id": "exp",
+            "label": "Explorer of the Seas",
+            "value": 138,
+            "color": "#b45309",
+            "note": "Helped kick off the 21st-century mega-cruise boom."
+          },
+          {
+            "id": "mar",
+            "label": "Mariner of the Seas",
+            "value": 138,
+            "color": "#475569",
+            "note": "Marks shift from speed crossings to vacation destinations."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "icon",
+            "label": "Icon of the Seas",
+            "value": 249,
+            "color": "#0f766e",
+            "note": "Over five times larger by volume than Titanic—carries up to 7,600 guests."
+          },
+          {
+            "id": "wond",
+            "label": "Wonder of the Seas",
+            "value": 236,
+            "color": "#1e3a8a",
+            "note": "20 decks high with a real-tree Central Park aboard."
+          },
+          {
+            "id": "sym",
+            "label": "Symphony of the Seas",
+            "value": 228,
+            "color": "#b45309",
+            "note": "Powered by sprawling solar-supplemented shipboard microgrids."
+          },
+          {
+            "id": "qm2",
+            "label": "Queen Mary 2",
+            "value": 149,
+            "color": "#475569",
+            "note": "Smaller than modern cruisers yet built far tougher for North Atlantic storms."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tallest-statues-world",
+    "title": "Tallest Statues on Earth",
+    "subtitle": "Statue height in meters (excluding pedestal), from ancient Rhodes to modern monuments.",
+    "category": "Engineering",
+    "unit": "meters",
+    "unitShort": " m",
+    "startYear": 1886,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "10-28",
+      "10-31",
+      "10-12"
+    ],
+    "sourceCredit": "Engineering & monument records (statue height only)",
+    "frames": [
+      {
+        "year": 1886,
+        "label": "1886",
+        "entries": [
+          {
+            "id": "sol",
+            "label": "Statue of Liberty (USA)",
+            "value": 46,
+            "color": "#0f766e",
+            "note": "Copper-clad iron frame by Bartholdi & Eiffel stood unchallenged for decades."
+          },
+          {
+            "id": "bav",
+            "label": "Bavaria Statue (Germany)",
+            "value": 19,
+            "color": "#b45309",
+            "note": "Hollow cast-bronze giant overlooking Munich's Oktoberfest grounds."
+          },
+          {
+            "id": "her",
+            "label": "Hermannsdenkmal (Germany)",
+            "value": 27,
+            "color": "#475569",
+            "note": "Sword-raising monument commemorates Teutoburg Forest."
+          },
+          {
+            "id": "bor",
+            "label": "San Carlone (Italy)",
+            "value": 23,
+            "color": "#991b1b",
+            "note": "Early 17th-century hollow copper figure near Lake Maggiore."
+          }
+        ]
+      },
+      {
+        "year": 1967,
+        "label": "1967",
+        "entries": [
+          {
+            "id": "mc",
+            "label": "The Motherland Calls (Russia)",
+            "value": 85,
+            "color": "#991b1b",
+            "note": "Pre-stressed concrete masterpiece standing free with a 33-meter sword."
+          },
+          {
+            "id": "sol",
+            "label": "Statue of Liberty (USA)",
+            "value": 46,
+            "color": "#0f766e",
+            "note": "Remains the Western Hemisphere's iconic harbor beacon."
+          },
+          {
+            "id": "cry",
+            "label": "Christ the Redeemer (Brazil)",
+            "value": 30,
+            "color": "#1e3a8a",
+            "note": "Art Deco soapstone figure perched atop Corcovado above Rio."
+          },
+          {
+            "id": "tak",
+            "label": "Takasaki Kannon (Japan)",
+            "value": 42,
+            "color": "#b45309",
+            "note": "Early 1936 concrete statue overlooking Gunma Prefecture."
+          }
+        ]
+      },
+      {
+        "year": 2008,
+        "label": "2008",
+        "entries": [
+          {
+            "id": "stb",
+            "label": "Spring Temple Buddha (China)",
+            "value": 128,
+            "color": "#b45309",
+            "note": "Built from 1,100 copper pieces—more than 2.7× taller than Lady Liberty."
+          },
+          {
+            "id": "lay",
+            "label": "Laykyun Sekkya (Myanmar)",
+            "value": 116,
+            "color": "#991b1b",
+            "note": "Towering golden Buddha completed on Po Khaung Hill."
+          },
+          {
+            "id": "ush",
+            "label": "Ushiku Daibutsu (Japan)",
+            "value": 100,
+            "color": "#0f766e",
+            "note": "Bronze figure held the record for fifteen years."
+          },
+          {
+            "id": "mc",
+            "label": "The Motherland Calls (Russia)",
+            "value": 85,
+            "color": "#475569",
+            "note": "Still Europe's tallest freestanding sculpture."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "sou",
+            "label": "Statue of Unity (India)",
+            "value": 182,
+            "color": "#b45309",
+            "note": "Honors Sardar Patel in Gujarat—almost twice as tall as Lady Liberty's pedestal."
+          },
+          {
+            "id": "stb",
+            "label": "Spring Temple Buddha (China)",
+            "value": 128,
+            "color": "#991b1b",
+            "note": "Remains second tallest statue anywhere on Earth."
+          },
+          {
+            "id": "lay",
+            "label": "Laykyun Sekkya (Myanmar)",
+            "value": 116,
+            "color": "#0f766e",
+            "note": "Contains 27 interior viewing floors climbed via staircase."
+          },
+          {
+            "id": "vis",
+            "label": "Vishwas Swaroopam (India)",
+            "value": 106,
+            "color": "#1e3a8a",
+            "note": "Shiva sculpture in Rajasthan designed to withstand 155 mph winds."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "busiest-airports-passengers",
+    "title": "World's Busiest Airports by Passengers",
+    "subtitle": "Annual millions of travelers—showing how hub-and-spoke aviation reshaped cities.",
+    "category": "Engineering",
+    "unit": "million passengers",
+    "unitShort": "M",
+    "startYear": 1970,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "12-17",
+      "05-21",
+      "01-21"
+    ],
+    "sourceCredit": "Airports Council International (ACI) historical data",
+    "frames": [
+      {
+        "year": 1970,
+        "label": "1970",
+        "entries": [
+          {
+            "id": "ord",
+            "label": "Chicago O'Hare (ORD)",
+            "value": 30,
+            "color": "#1e3a8a",
+            "note": "Midwest crossroads crowns America's jet-age boom."
+          },
+          {
+            "id": "lax",
+            "label": "Los Angeles (LAX)",
+            "value": 21,
+            "color": "#b45309",
+            "note": "Gateway to Hollywood and growing Pacific routes."
+          },
+          {
+            "id": "jfk",
+            "label": "New York JFK (JFK)",
+            "value": 20,
+            "color": "#0f766e",
+            "note": "Iconic Boeing 747 arrivals launch mass transatlantic flying."
+          },
+          {
+            "id": "atl",
+            "label": "Atlanta (ATL)",
+            "value": 17,
+            "color": "#991b1b",
+            "note": "Delta Air Lines begins turning Atlanta into the South's mega-hub."
+          }
+        ]
+      },
+      {
+        "year": 1998,
+        "label": "1998",
+        "entries": [
+          {
+            "id": "atl",
+            "label": "Atlanta (ATL)",
+            "value": 73,
+            "color": "#991b1b",
+            "note": "Captures the #1 crown—80% of U.S. population lives within a 2-hour flight!"
+          },
+          {
+            "id": "ord",
+            "label": "Chicago O'Hare (ORD)",
+            "value": 72,
+            "color": "#1e3a8a",
+            "note": "Virtual dead heat across Midwest hub operations."
+          },
+          {
+            "id": "lax",
+            "label": "Los Angeles (LAX)",
+            "value": 61,
+            "color": "#b45309",
+            "note": "Primary U.S. springboard to Asia-Pacific."
+          },
+          {
+            "id": "lhr",
+            "label": "London Heathrow (LHR)",
+            "value": 61,
+            "color": "#0f766e",
+            "note": "Europe's premier intercontinental slot-limited gateway."
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "label": "2019",
+        "entries": [
+          {
+            "id": "atl",
+            "label": "Atlanta (ATL)",
+            "value": 111,
+            "color": "#991b1b",
+            "note": "First airport to smash past 110 million passengers in a single year."
+          },
+          {
+            "id": "pek",
+            "label": "Beijing Capital (PEK)",
+            "value": 100,
+            "color": "#b45309",
+            "note": "China's explosive middle class drives record aviation growth."
+          },
+          {
+            "id": "lax",
+            "label": "Los Angeles (LAX)",
+            "value": 88,
+            "color": "#1e3a8a",
+            "note": "Massive Tom Bradley terminal expansion welcomes A380s."
+          },
+          {
+            "id": "dxb",
+            "label": "Dubai (DXB)",
+            "value": 86,
+            "color": "#0f766e",
+            "note": "Geographic crossroads links East and West on nonstop ultra-long-haul flights."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "atl",
+            "label": "Atlanta (ATL)",
+            "value": 108,
+            "color": "#991b1b",
+            "note": "Held #1 almost continuously for a quarter century."
+          },
+          {
+            "id": "dxb",
+            "label": "Dubai (DXB)",
+            "value": 92,
+            "color": "#0f766e",
+            "note": "Now handles more international flyers than any airport on Earth."
+          },
+          {
+            "id": "dfw",
+            "label": "Dallas/Fort Worth (DFW)",
+            "value": 88,
+            "color": "#1e3a8a",
+            "note": "Surges into the global top three amid Sun Belt growth."
+          },
+          {
+            "id": "hnd",
+            "label": "Tokyo Haneda (HND)",
+            "value": 86,
+            "color": "#b45309",
+            "note": "Rebounds rapidly as Japan breaks all-time tourism records."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fastest-trains-history",
+    "title": "Fastest Commercial & Record Trains",
+    "subtitle": "Top speed (km/h) from Stephenson's Rocket to bullet trains and floating maglevs.",
+    "category": "Engineering",
+    "unit": "km/h",
+    "unitShort": " km/h",
+    "startYear": 1829,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "10-01",
+      "04-03",
+      "09-27"
+    ],
+    "sourceCredit": "UIC & railway world speed records",
+    "frames": [
+      {
+        "year": 1829,
+        "label": "1829",
+        "entries": [
+          {
+            "id": "rock",
+            "label": "Stephenson's Rocket (UK)",
+            "value": 48,
+            "color": "#9a3412",
+            "note": "Faster than any galloping horse—stunned spectators at Rainhill."
+          },
+          {
+            "id": "nova",
+            "label": "Novelty (UK)",
+            "value": 45,
+            "color": "#475569",
+            "note": "Sleek early contender felled by boiler leaks."
+          },
+          {
+            "id": "sams",
+            "label": "Sans Pareil (UK)",
+            "value": 28,
+            "color": "#b45309",
+            "note": "Proved iron rails beat muddy coach roads decisively."
+          }
+        ]
+      },
+      {
+        "year": 1938,
+        "label": "1938",
+        "entries": [
+          {
+            "id": "mall",
+            "label": "LNER Mallard (UK)",
+            "value": 203,
+            "color": "#1e3a8a",
+            "note": "Still holds the all-time world speed record for a steam locomotive."
+          },
+          {
+            "id": "svt",
+            "label": "Flying Hamburger (Germany)",
+            "value": 160,
+            "color": "#44403c",
+            "note": "Streamlined diesel railcar pioneered fast intercity schedules."
+          },
+          {
+            "id": "twen",
+            "label": "20th Century Limited (USA)",
+            "value": 145,
+            "color": "#991b1b",
+            "note": "Art Deco express cut NYC-to-Chicago down to 16 hours."
+          }
+        ]
+      },
+      {
+        "year": 1964,
+        "label": "1964",
+        "entries": [
+          {
+            "id": "shin",
+            "label": "Shinkansen 0-Series (Japan)",
+            "value": 210,
+            "color": "#0f766e",
+            "note": "World's first high-speed passenger line—zero fatal crashes in 60 years."
+          },
+          {
+            "id": "mist",
+            "label": "Le Mistral (France)",
+            "value": 160,
+            "color": "#1e3a8a",
+            "note": "Electric express linked Paris to the Mediterranean."
+          },
+          {
+            "id": "metr",
+            "label": "Metroliner (USA)",
+            "value": 160,
+            "color": "#b45309",
+            "note": "Test bed along America's Northeast Corridor."
+          }
+        ]
+      },
+      {
+        "year": 2007,
+        "label": "2007",
+        "entries": [
+          {
+            "id": "tgv",
+            "label": "French TGV V150 (Test)",
+            "value": 575,
+            "color": "#1e3a8a",
+            "note": "All-time conventional steel-wheel rail speed record."
+          },
+          {
+            "id": "mag",
+            "label": "Shanghai Maglev (Service)",
+            "value": 431,
+            "color": "#0f766e",
+            "note": "Magnetic levitation floats smoothly without touching rails."
+          },
+          {
+            "id": "ice",
+            "label": "German ICE 3 (Service)",
+            "value": 320,
+            "color": "#44403c",
+            "note": "Connects Frankfurt, Paris, and Brussels on high-speed lines."
+          },
+          {
+            "id": "shin",
+            "label": "Shinkansen N700 (Service)",
+            "value": 300,
+            "color": "#b45309",
+            "note": "Runs every few minutes across Tokyo–Osaka."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "l0",
+            "label": "Japan SCMaglev L0 (Test)",
+            "value": 603,
+            "color": "#0f766e",
+            "note": "Superconducting magnets levitate past 374 mph on Yamanashi test track."
+          },
+          {
+            "id": "cr",
+            "label": "China CR450 Prototype",
+            "value": 450,
+            "color": "#991b1b",
+            "note": "Targets 400 km/h commercial service across China's 45,000 km grid."
+          },
+          {
+            "id": "tgv",
+            "label": "TGV M / Europe",
+            "value": 320,
+            "color": "#1e3a8a",
+            "note": "Next-generation double-decker electric trains slash energy use 20%."
+          },
+          {
+            "id": "br",
+            "label": "Brightline / Acela NextGen",
+            "value": 257,
+            "color": "#b45309",
+            "note": "Tilting trains speed up curves along the U.S. Northeast Corridor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "popular-programming-languages",
+    "title": "Programming Language Mindshare",
+    "subtitle": "Approximate share of developer usage/interest from punch-card Fortran to Python & AI.",
+    "category": "Tech",
+    "unit": "percent share",
+    "unitShort": "%",
+    "startYear": 1965,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "02-20",
+      "05-23",
+      "12-04"
+    ],
+    "sourceCredit": "Historical TIOBE / IEEE / Stack Overflow trends (estimated share)",
+    "frames": [
+      {
+        "year": 1965,
+        "label": "1965",
+        "entries": [
+          {
+            "id": "for",
+            "label": "Fortran",
+            "value": 40,
+            "color": "#1e3a8a",
+            "note": "IBM's math compiler powered physics, weather, and Apollo trajectory code."
+          },
+          {
+            "id": "cob",
+            "label": "COBOL",
+            "value": 34,
+            "color": "#475569",
+            "note": "Grace Hopper's readable business code ran banks and payrolls."
+          },
+          {
+            "id": "alg",
+            "label": "ALGOL",
+            "value": 12,
+            "color": "#0f766e",
+            "note": "Introduced structured code blocks copied by almost every language since."
+          },
+          {
+            "id": "asm",
+            "label": "Assembly",
+            "value": 14,
+            "color": "#9a3412",
+            "note": "Hand-tuned instructions squeezed speed from kilobyte memories."
+          }
+        ]
+      },
+      {
+        "year": 1985,
+        "label": "1985",
+        "entries": [
+          {
+            "id": "c",
+            "label": "C",
+            "value": 28,
+            "color": "#1e3a8a",
+            "note": "Built Unix, embedded chips, and PC operating systems."
+          },
+          {
+            "id": "cob",
+            "label": "COBOL",
+            "value": 24,
+            "color": "#475569",
+            "note": "Quietly processed trillions in global banking transactions."
+          },
+          {
+            "id": "bas",
+            "label": "BASIC",
+            "value": 22,
+            "color": "#b45309",
+            "note": "Shipped on nearly every home computer from Commodore 64 to Apple II."
+          },
+          {
+            "id": "pas",
+            "label": "Pascal",
+            "value": 15,
+            "color": "#0f766e",
+            "note": "Dominated university computer-science classrooms worldwide."
+          }
+        ]
+      },
+      {
+        "year": 2005,
+        "label": "2005",
+        "entries": [
+          {
+            "id": "java",
+            "label": "Java",
+            "value": 23,
+            "color": "#991b1b",
+            "note": "'Write once, run anywhere' swept enterprise servers and web apps."
+          },
+          {
+            "id": "c",
+            "label": "C / C++",
+            "value": 28,
+            "color": "#1e3a8a",
+            "note": "Still unmatched for browsers, engines, and AAA video games."
+          },
+          {
+            "id": "php",
+            "label": "PHP",
+            "value": 12,
+            "color": "#475569",
+            "note": "Powered early Wikipedia, WordPress, and Facebook."
+          },
+          {
+            "id": "js",
+            "label": "JavaScript",
+            "value": 9,
+            "color": "#ca8a04",
+            "note": "About to explode with Ajax interactive web applications."
+          }
+        ]
+      },
+      {
+        "year": 2016,
+        "label": "2016",
+        "entries": [
+          {
+            "id": "java",
+            "label": "Java",
+            "value": 19,
+            "color": "#991b1b",
+            "note": "Android apps and cloud backends kept Java near #1."
+          },
+          {
+            "id": "c",
+            "label": "C / C++",
+            "value": 17,
+            "color": "#1e3a8a",
+            "note": "Core systems software remained rock solid."
+          },
+          {
+            "id": "py",
+            "label": "Python",
+            "value": 15,
+            "color": "#0f766e",
+            "note": "Data science and machine-learning libraries fueled vertical growth."
+          },
+          {
+            "id": "js",
+            "label": "JavaScript",
+            "value": 16,
+            "color": "#ca8a04",
+            "note": "Node.js and React pushed JS onto both browser and server."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "py",
+            "label": "Python",
+            "value": 26,
+            "color": "#0f766e",
+            "note": "The universal language of AI research, automation, and education."
+          },
+          {
+            "id": "js",
+            "label": "JavaScript / TS",
+            "value": 21,
+            "color": "#ca8a04",
+            "note": "TypeScript cemented web apps across desktop and mobile."
+          },
+          {
+            "id": "c",
+            "label": "C / C++ / Rust",
+            "value": 18,
+            "color": "#1e3a8a",
+            "note": "Memory-safe Rust rises beside veteran C++ for systems code."
+          },
+          {
+            "id": "java",
+            "label": "Java",
+            "value": 11,
+            "color": "#991b1b",
+            "note": "Enduring backbone of finance and enterprise infrastructure."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "global-smartphone-leaders",
+    "title": "Global Smartphone Market Share",
+    "subtitle": "How Nokia and BlackBerry fell—and Apple, Samsung, and Android makers took over.",
+    "category": "Tech",
+    "unit": "percent market share",
+    "unitShort": "%",
+    "startYear": 2007,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "01-09",
+      "06-29",
+      "09-23"
+    ],
+    "sourceCredit": "IDC / Gartner / Counterpoint annual estimates",
+    "frames": [
+      {
+        "year": 2007,
+        "label": "2007",
+        "entries": [
+          {
+            "id": "nok",
+            "label": "Nokia (Symbian)",
+            "value": 50,
+            "color": "#1e3a8a",
+            "note": "Half of all smartphones sold worldwide carried Finland's blue logo."
+          },
+          {
+            "id": "bb",
+            "label": "BlackBerry (RIM)",
+            "value": 11,
+            "color": "#44403c",
+            "note": "Physical thumb keyboards owned Wall Street and government."
+          },
+          {
+            "id": "mot",
+            "label": "Motorola / Windows",
+            "value": 15,
+            "color": "#0f766e",
+            "note": "Flip phones and enterprise styluses still seemed unstoppable."
+          },
+          {
+            "id": "app",
+            "label": "Apple (iPhone)",
+            "value": 3,
+            "color": "#b45309",
+            "note": "Steve Jobs unveiled one capacitive-glass slab that changed everything."
+          }
+        ]
+      },
+      {
+        "year": 2011,
+        "label": "2011",
+        "entries": [
+          {
+            "id": "sam",
+            "label": "Samsung",
+            "value": 20,
+            "color": "#1e3a8a",
+            "note": "Galaxy Android lineup rockets past legacy leaders."
+          },
+          {
+            "id": "app",
+            "label": "Apple",
+            "value": 19,
+            "color": "#141413",
+            "note": "iPhone 4S & App Store ecosystem capture record profits."
+          },
+          {
+            "id": "nok",
+            "label": "Nokia",
+            "value": 15,
+            "color": "#475569",
+            "note": "Plunging sharply despite millions of loyal global users."
+          },
+          {
+            "id": "bb",
+            "label": "BlackBerry",
+            "value": 10,
+            "color": "#991b1b",
+            "note": "Consumers flock to full touchscreens and rich mobile apps."
+          }
+        ]
+      },
+      {
+        "year": 2016,
+        "label": "2016",
+        "entries": [
+          {
+            "id": "sam",
+            "label": "Samsung",
+            "value": 21,
+            "color": "#1e3a8a",
+            "note": "Broad lineup across budget to flagship keeps Samsung #1."
+          },
+          {
+            "id": "app",
+            "label": "Apple",
+            "value": 15,
+            "color": "#141413",
+            "note": "Claims over 75% of industry profits with smaller unit share."
+          },
+          {
+            "id": "hua",
+            "label": "Huawei",
+            "value": 10,
+            "color": "#991b1b",
+            "note": "Rapid engineering push powers Chinese global expansion."
+          },
+          {
+            "id": "opp",
+            "label": "Oppo / Xiaomi",
+            "value": 11,
+            "color": "#0f766e",
+            "note": "Fast-charging, high-value devices sweep Asia and Europe."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "app",
+            "label": "Apple",
+            "value": 19,
+            "color": "#141413",
+            "note": "Alternates quarterly with Samsung for the global unit-shipment lead."
+          },
+          {
+            "id": "sam",
+            "label": "Samsung",
+            "value": 19,
+            "color": "#1e3a8a",
+            "note": "Foldables and AI cameras defend flagship Android territory."
+          },
+          {
+            "id": "xia",
+            "label": "Xiaomi",
+            "value": 14,
+            "color": "#b45309",
+            "note": "Top budget and mid-range contender across Europe, India, and LatAm."
+          },
+          {
+            "id": "opp",
+            "label": "Oppo / vivo / Transsion",
+            "value": 25,
+            "color": "#0f766e",
+            "note": "Fast-rising brands expand smartphone access across Africa and South Asia."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "microchip-transistor-counts",
+    "title": "Microchip Transistor Explosion (Log Milestones)",
+    "subtitle": "Million transistors on flagship processors—Moore's Law reshaping civilization.",
+    "category": "Tech",
+    "unit": "million transistors",
+    "unitShort": "M",
+    "startYear": 1971,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "11-15",
+      "12-16",
+      "04-19"
+    ],
+    "sourceCredit": "Semiconductor datasheets & Our World in Data",
+    "frames": [
+      {
+        "year": 1971,
+        "label": "1971",
+        "entries": [
+          {
+            "id": "4004",
+            "label": "Intel 4004",
+            "value": 0.0023,
+            "color": "#1e3a8a",
+            "note": "Just 2,300 transistors—less than a tiny icon on your screen today."
+          },
+          {
+            "id": "tms",
+            "label": "TI Calculator Chip",
+            "value": 0.005,
+            "color": "#b45309",
+            "note": "Shrank desktop calculators straight into students' pockets."
+          }
+        ]
+      },
+      {
+        "year": 1993,
+        "label": "1993",
+        "entries": [
+          {
+            "id": "pent",
+            "label": "Intel Pentium",
+            "value": 3.1,
+            "color": "#1e3a8a",
+            "note": "First chip to cross 3 million transistors—powered early multimedia PCs."
+          },
+          {
+            "id": "ppc",
+            "label": "PowerPC 601",
+            "value": 2.8,
+            "color": "#0f766e",
+            "note": "Alliance of Apple, IBM, and Motorola reshaped Macintosh hardware."
+          },
+          {
+            "id": "486",
+            "label": "Intel 486",
+            "value": 1.2,
+            "color": "#475569",
+            "note": "Brought Windows 3.1 into millions of offices and homes."
+          }
+        ]
+      },
+      {
+        "year": 2012,
+        "label": "2012",
+        "entries": [
+          {
+            "id": "k10",
+            "label": "AMD / Nvidia Kepler GPU",
+            "value": 7100,
+            "color": "#0f766e",
+            "note": "Parallel graphics chips quietly trained early modern deep-learning breakthroughs."
+          },
+          {
+            "id": "i7",
+            "label": "Intel Ivy Bridge",
+            "value": 1400,
+            "color": "#1e3a8a",
+            "note": "3D FinFET gates kept shrinking past 22 nanometers."
+          },
+          {
+            "id": "a6",
+            "label": "Apple A6 (Phone)",
+            "value": 200,
+            "color": "#141413",
+            "note": "Pocket smartphones outran 1990s supercomputers."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "b200",
+            "label": "Nvidia Blackwell B200",
+            "value": 208000,
+            "color": "#0f766e",
+            "note": "208 BILLION transistors—90 million times denser than the 1971 Intel 4004!"
+          },
+          {
+            "id": "m3u",
+            "label": "Apple M3 Ultra / M4 Max",
+            "value": 184000,
+            "color": "#141413",
+            "note": "Dual-die unified memory brings workstation AI straight to laptops."
+          },
+          {
+            "id": "mi300",
+            "label": "AMD Instinct MI300X",
+            "value": 153000,
+            "color": "#991b1b",
+            "note": "Stacked 3D chiplets redefine modern datacenter supercomputing."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "best-selling-music-artists",
+    "title": "Best-Selling Music Artists (Certified Units)",
+    "subtitle": "Million certified album-equivalent units from vinyl mania to global streaming.",
+    "category": "Culture",
+    "unit": "million units",
+    "unitShort": "M",
+    "startYear": 1970,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "02-09",
+      "08-16",
+      "12-13"
+    ],
+    "sourceCredit": "RIAA / BPI / global certified-unit tallies (rounded)",
+    "frames": [
+      {
+        "year": 1970,
+        "label": "1970",
+        "entries": [
+          {
+            "id": "bea",
+            "label": "The Beatles",
+            "value": 160,
+            "color": "#1e3a8a",
+            "note": "Six years after Ed Sullivan, Liverpool's quartet rewrote global pop sales."
+          },
+          {
+            "id": "elv",
+            "label": "Elvis Presley",
+            "value": 110,
+            "color": "#b45309",
+            "note": "Sun Records rockabilly and Vegas eras span generations."
+          },
+          {
+            "id": "sin",
+            "label": "Frank Sinatra",
+            "value": 60,
+            "color": "#475569",
+            "note": "Pioneered the modern concept LP album."
+          },
+          {
+            "id": "sto",
+            "label": "Rolling Stones",
+            "value": 45,
+            "color": "#991b1b",
+            "note": "Rival blues-rock juggernaut fills arenas worldwide."
+          }
+        ]
+      },
+      {
+        "year": 1990,
+        "label": "1990",
+        "entries": [
+          {
+            "id": "bea",
+            "label": "The Beatles",
+            "value": 230,
+            "color": "#1e3a8a",
+            "note": "Compact disc reissues ignite a whole new wave of sales."
+          },
+          {
+            "id": "elv",
+            "label": "Elvis Presley",
+            "value": 190,
+            "color": "#b45309",
+            "note": "Catalog hits stay perennial bestsellers globally."
+          },
+          {
+            "id": "mj",
+            "label": "Michael Jackson",
+            "value": 130,
+            "color": "#991b1b",
+            "note": "Thriller alone reshapes MTV, radio, and global pop production."
+          },
+          {
+            "id": "que",
+            "label": "Queen",
+            "value": 95,
+            "color": "#0f766e",
+            "note": "Live Aid 1985 turns stadium anthems into evergreen classics."
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "label": "2015",
+        "entries": [
+          {
+            "id": "bea",
+            "label": "The Beatles",
+            "value": 290,
+            "color": "#1e3a8a",
+            "note": "Still #1 half a century after Abbey Road."
+          },
+          {
+            "id": "mj",
+            "label": "Michael Jackson",
+            "value": 230,
+            "color": "#991b1b",
+            "note": "Posthumous catalog rediscovery pushes totals sky-high."
+          },
+          {
+            "id": "elv",
+            "label": "Elvis Presley",
+            "value": 220,
+            "color": "#b45309",
+            "note": "Holds dozens of RIAA multi-platinum certifications."
+          },
+          {
+            "id": "mad",
+            "label": "Madonna",
+            "value": 180,
+            "color": "#7e22ce",
+            "note": "Three decades of reinvention crown her top female seller."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "bea",
+            "label": "The Beatles",
+            "value": 300,
+            "color": "#1e3a8a",
+            "note": "Remastered editions and streaming introduce Fab Four to Gen Alpha."
+          },
+          {
+            "id": "mj",
+            "label": "Michael Jackson",
+            "value": 280,
+            "color": "#991b1b",
+            "note": "Global streaming spans every continent effortlessly."
+          },
+          {
+            "id": "elv",
+            "label": "Elvis Presley",
+            "value": 240,
+            "color": "#b45309",
+            "note": "Enduring pioneer of recorded rock-and-roll."
+          },
+          {
+            "id": "ts",
+            "label": "Taylor Swift",
+            "value": 235,
+            "color": "#0f766e",
+            "note": "Unprecedented stadium eras and re-recordings surge past legacy legends."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "most-translated-authors",
+    "title": "Most Translated Individual Authors",
+    "subtitle": "Total recorded translations indexed globally across languages and decades.",
+    "category": "Culture",
+    "unit": "translations",
+    "unitShort": "",
+    "startYear": 1980,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "04-23",
+      "01-12",
+      "02-08"
+    ],
+    "sourceCredit": "UNESCO Index Translationum historical counts",
+    "frames": [
+      {
+        "year": 1980,
+        "label": "1980",
+        "entries": [
+          {
+            "id": "ver",
+            "label": "Jules Verne",
+            "value": 2700,
+            "color": "#0f766e",
+            "note": "19th-century sci-fi voyages captivated young readers in 140+ languages."
+          },
+          {
+            "id": "chr",
+            "label": "Agatha Christie",
+            "value": 2400,
+            "color": "#991b1b",
+            "note": "Poirot and Miss Marple mysteries crossed borders effortlessly."
+          },
+          {
+            "id": "sha",
+            "label": "William Shakespeare",
+            "value": 2200,
+            "color": "#1e3a8a",
+            "note": "Plays adapted for stages from Tokyo to Accra."
+          },
+          {
+            "id": "bly",
+            "label": "Enid Blyton",
+            "value": 1900,
+            "color": "#b45309",
+            "note": "Children's adventure series topped European library charts."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "label": "2000",
+        "entries": [
+          {
+            "id": "chr",
+            "label": "Agatha Christie",
+            "value": 5200,
+            "color": "#991b1b",
+            "note": "Surpasses Verne to become history's most translated fiction writer."
+          },
+          {
+            "id": "ver",
+            "label": "Jules Verne",
+            "value": 3800,
+            "color": "#0f766e",
+            "note": "Submarines and moon shots stay staples of youth literature."
+          },
+          {
+            "id": "sha",
+            "label": "William Shakespeare",
+            "value": 3300,
+            "color": "#1e3a8a",
+            "note": "Global cinema keeps Elizabethan plots timeless."
+          },
+          {
+            "id": "bly",
+            "label": "Enid Blyton",
+            "value": 2900,
+            "color": "#b45309",
+            "note": "Classic Famous Five translations remain family favorites."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "chr",
+            "label": "Agatha Christie",
+            "value": 7236,
+            "color": "#991b1b",
+            "note": "Over 2 billion copies sold—trailing only Shakespeare and religious texts."
+          },
+          {
+            "id": "ver",
+            "label": "Jules Verne",
+            "value": 4751,
+            "color": "#0f766e",
+            "note": "Still #2 individual author anywhere on the UNESCO index."
+          },
+          {
+            "id": "sha",
+            "label": "William Shakespeare",
+            "value": 4296,
+            "color": "#1e3a8a",
+            "note": "Performed live somewhere on Earth every single evening."
+          },
+          {
+            "id": "bly",
+            "label": "Enid Blyton",
+            "value": 3924,
+            "color": "#b45309",
+            "note": "Outpaces Stephen King, Tolstoy, and Andersen in total recorded editions."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "most-visited-museums",
+    "title": "World's Most Visited Art Museums",
+    "subtitle": "Million annual visitors—from Paris's pyramid expansion to Vatican masterpieces.",
+    "category": "Culture",
+    "unit": "million visitors",
+    "unitShort": "M",
+    "startYear": 1995,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "08-10",
+      "03-04",
+      "05-18"
+    ],
+    "sourceCredit": "The Art Newspaper Annual Visitor Figures",
+    "frames": [
+      {
+        "year": 1995,
+        "label": "1995",
+        "entries": [
+          {
+            "id": "lou",
+            "label": "The Louvre (Paris)",
+            "value": 5.1,
+            "color": "#1e3a8a",
+            "note": "I.M. Pei's glass pyramid unlocks room for millions more guests."
+          },
+          {
+            "id": "met",
+            "label": "The Met (New York)",
+            "value": 4.8,
+            "color": "#b45309",
+            "note": "Encyclopedic Fifth Avenue galleries draw tourists globally."
+          },
+          {
+            "id": "bm",
+            "label": "British Museum (London)",
+            "value": 5.0,
+            "color": "#0f766e",
+            "note": "Free admission packs Rosetta Stone halls year-round."
+          },
+          {
+            "id": "vat",
+            "label": "Vatican Museums (Rome)",
+            "value": 2.8,
+            "color": "#991b1b",
+            "note": "Restored Sistine Chapel ceiling sparks a tourism wave."
+          }
+        ]
+      },
+      {
+        "year": 2012,
+        "label": "2012",
+        "entries": [
+          {
+            "id": "lou",
+            "label": "The Louvre (Paris)",
+            "value": 9.7,
+            "color": "#1e3a8a",
+            "note": "Nearly doubles attendance in less than two decades."
+          },
+          {
+            "id": "met",
+            "label": "The Met (New York)",
+            "value": 6.1,
+            "color": "#b45309",
+            "note": "Blockbuster fashion and antiquity exhibitions break records."
+          },
+          {
+            "id": "bm",
+            "label": "British Museum (London)",
+            "value": 5.6,
+            "color": "#0f766e",
+            "note": "Olympics summer showcases London's free cultural jewels."
+          },
+          {
+            "id": "vat",
+            "label": "Vatican Museums (Rome)",
+            "value": 5.1,
+            "color": "#991b1b",
+            "note": "Online timed slots open early morning Raphael Rooms."
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "label": "2019",
+        "entries": [
+          {
+            "id": "lou",
+            "label": "The Louvre (Paris)",
+            "value": 9.6,
+            "color": "#1e3a8a",
+            "note": "Da Vinci 500th-anniversary show caps a decade near 10 million."
+          },
+          {
+            "id": "vat",
+            "label": "Vatican Museums (Rome)",
+            "value": 6.9,
+            "color": "#991b1b",
+            "note": "Climbs into #2 art museum worldwide."
+          },
+          {
+            "id": "met",
+            "label": "The Met (New York)",
+            "value": 6.5,
+            "color": "#b45309",
+            "note": "One of New York City's top cultural magnets."
+          },
+          {
+            "id": "bm",
+            "label": "British Museum (London)",
+            "value": 6.2,
+            "color": "#0f766e",
+            "note": "Continues drawing millions with zero entry ticket."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "lou",
+            "label": "The Louvre (Paris)",
+            "value": 8.7,
+            "color": "#1e3a8a",
+            "note": "Caps daily tickets at 30,000 so visitors can breathe near the Mona Lisa."
+          },
+          {
+            "id": "vat",
+            "label": "Vatican Museums (Rome)",
+            "value": 6.8,
+            "color": "#991b1b",
+            "note": "Jubilee Year pilgrims push Vatican galleries to capacity."
+          },
+          {
+            "id": "bm",
+            "label": "British Museum (London)",
+            "value": 6.5,
+            "color": "#0f766e",
+            "note": "Strong rebound across international visitors."
+          },
+          {
+            "id": "met",
+            "label": "The Met (New York)",
+            "value": 5.7,
+            "color": "#b45309",
+            "note": "Major Wing renovations refresh modern & ancient halls."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nobel-prizes-by-country",
+    "title": "Cumulative Nobel Prizes by Country",
+    "subtitle": "Total laureates affiliated with nations—tracking scientific migration across the 20th century.",
+    "category": "Science",
+    "unit": "laureates",
+    "unitShort": "",
+    "startYear": 1920,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "12-10",
+      "10-09",
+      "11-27"
+    ],
+    "sourceCredit": "Nobel Prize Foundation archives (rounded by affiliation)",
+    "frames": [
+      {
+        "year": 1920,
+        "label": "1920",
+        "entries": [
+          {
+            "id": "de",
+            "label": "Germany",
+            "value": 23,
+            "color": "#44403c",
+            "note": "Planck, Röntgen, and Einstein anchor Europe's physics golden age."
+          },
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 20,
+            "color": "#1e3a8a",
+            "note": "Marie Curie wins two Nobels across physics and chemistry."
+          },
+          {
+            "id": "gb",
+            "label": "United Kingdom",
+            "value": 11,
+            "color": "#0f766e",
+            "note": "Cavendish Lab pioneers atomic discovery."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 6,
+            "color": "#b45309",
+            "note": "Still a young research power catching up to Europe."
+          }
+        ]
+      },
+      {
+        "year": 1950,
+        "label": "1950",
+        "entries": [
+          {
+            "id": "de",
+            "label": "Germany",
+            "value": 48,
+            "color": "#44403c",
+            "note": "Pre-war momentum still high even after wartime brain drain."
+          },
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 46,
+            "color": "#b45309",
+            "note": "Refugee scholars and GI-era universities close the gap fast."
+          },
+          {
+            "id": "gb",
+            "label": "United Kingdom",
+            "value": 34,
+            "color": "#0f766e",
+            "note": "Penicillin and radar breakthroughs pile up honors."
+          },
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 28,
+            "color": "#1e3a8a",
+            "note": "Strong heritage across literature, peace, and radioactivity."
+          }
+        ]
+      },
+      {
+        "year": 1985,
+        "label": "1985",
+        "entries": [
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 179,
+            "color": "#b45309",
+            "note": "Pulls far ahead thanks to NSF, Bell Labs, and NIH funding."
+          },
+          {
+            "id": "gb",
+            "label": "United Kingdom",
+            "value": 85,
+            "color": "#0f766e",
+            "note": "DNA double helix and astrophysics keep Cambridge & Oxford surging."
+          },
+          {
+            "id": "de",
+            "label": "Germany",
+            "value": 70,
+            "color": "#44403c",
+            "note": "Post-war Max Planck Institutes rebuild German leadership."
+          },
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 44,
+            "color": "#1e3a8a",
+            "note": "Steady contributions in particle physics and medicine."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 420,
+            "color": "#b45309",
+            "note": "Over a third of U.S. science laureates were born abroad and immigrated!"
+          },
+          {
+            "id": "gb",
+            "label": "United Kingdom",
+            "value": 142,
+            "color": "#0f766e",
+            "note": "Extraordinary output per capita across eight centuries of universities."
+          },
+          {
+            "id": "de",
+            "label": "Germany",
+            "value": 115,
+            "color": "#44403c",
+            "note": "Strong chemistry, physics, and biology tradition endures."
+          },
+          {
+            "id": "fr",
+            "label": "France",
+            "value": 76,
+            "color": "#1e3a8a",
+            "note": "Optical physics and literature honors sustain top-four rank."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "largest-optical-telescopes",
+    "title": "Largest Optical Telescopes by Mirror Diameter",
+    "subtitle": "Primary mirror width (meters)—from Galileo's palm-sized lens to mountain-top giants.",
+    "category": "Science",
+    "unit": "meters",
+    "unitShort": " m",
+    "startYear": 1917,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "04-24",
+      "12-25",
+      "01-07"
+    ],
+    "sourceCredit": "Observatory records (primary aperture equivalent)",
+    "frames": [
+      {
+        "year": 1917,
+        "label": "1917",
+        "entries": [
+          {
+            "id": "mw",
+            "label": "Hooker 100-inch (Mt. Wilson)",
+            "value": 2.5,
+            "color": "#1e3a8a",
+            "note": "Edwin Hubble used it to prove the Milky Way isn't the only galaxy!"
+          },
+          {
+            "id": "mw60",
+            "label": "Hale 60-inch (Mt. Wilson)",
+            "value": 1.5,
+            "color": "#475569",
+            "note": "Pioneered giant silvered-glass reflecting mirrors."
+          },
+          {
+            "id": "levi",
+            "label": "Leviathan of Parsonstown",
+            "value": 1.8,
+            "color": "#b45309",
+            "note": "1845 Irish speculum-metal tube first spotted spiral galaxies."
+          }
+        ]
+      },
+      {
+        "year": 1948,
+        "label": "1948",
+        "entries": [
+          {
+            "id": "pal",
+            "label": "Hale 200-inch (Palomar)",
+            "value": 5.1,
+            "color": "#1e3a8a",
+            "note": "Held the world crown for 27 years—weighed 14.5 tons of Pyrex glass."
+          },
+          {
+            "id": "mw",
+            "label": "Hooker 100-inch",
+            "value": 2.5,
+            "color": "#475569",
+            "note": "Still revealed faint distant supernovae above Los Angeles."
+          },
+          {
+            "id": "mcd",
+            "label": "Otto Struve (Texas)",
+            "value": 2.1,
+            "color": "#0f766e",
+            "note": "Boosted deep-sky spectroscopy across North America."
+          }
+        ]
+      },
+      {
+        "year": 1993,
+        "label": "1993",
+        "entries": [
+          {
+            "id": "keck",
+            "label": "Keck I (Hawaii)",
+            "value": 10.0,
+            "color": "#0f766e",
+            "note": "36 hexagonal mirrors locked together by computers broke the monolith barrier!"
+          },
+          {
+            "id": "bta",
+            "label": "BTA-6 (Russia)",
+            "value": 6.0,
+            "color": "#991b1b",
+            "note": "Largest single-piece mirror failed to hold crisp thermal focus."
+          },
+          {
+            "id": "pal",
+            "label": "Hale 200-inch",
+            "value": 5.1,
+            "color": "#1e3a8a",
+            "note": "Inspired adaptive optics to cancel twinkling air."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "gtc",
+            "label": "Gran Telescopio Canarias",
+            "value": 10.4,
+            "color": "#b45309",
+            "note": "Current largest single-aperture optical eye perched above clouds in Spain."
+          },
+          {
+            "id": "keck",
+            "label": "Keck I & II (Hawaii)",
+            "value": 10.0,
+            "color": "#0f766e",
+            "note": "Twin mirrors revealed the giant black hole at our galaxy's core."
+          },
+          {
+            "id": "het",
+            "label": "Hobby-Eberly (Texas)",
+            "value": 10.0,
+            "color": "#1e3a8a",
+            "note": "Cost-effective segmented tracker hunting exoplanets and dark energy."
+          },
+          {
+            "id": "jwst",
+            "label": "James Webb (Space)",
+            "value": 6.5,
+            "color": "#7e22ce",
+            "note": "Smaller than ground giants—yet orbiting without air lets it see cosmic dawn!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "farthest-space-probes",
+    "title": "Farthest Human-Made Objects from Earth",
+    "subtitle": "Astronomical Units (AU = Earth–Sun distance, ~93M miles) out into interstellar space.",
+    "category": "Science",
+    "unit": "AU from Sun",
+    "unitShort": " AU",
+    "startYear": 1979,
+    "endYear": 2025,
+    "relatedDateKeys": [
+      "09-05",
+      "08-25",
+      "02-14"
+    ],
+    "sourceCredit": "NASA JPL Heavens-Above / Deep Space Network ephemeris",
+    "frames": [
+      {
+        "year": 1979,
+        "label": "1979",
+        "entries": [
+          {
+            "id": "p10",
+            "label": "Pioneer 10",
+            "value": 20,
+            "color": "#b45309",
+            "note": "First probe past the asteroid belt and Jupiter; carrying a golden plaque."
+          },
+          {
+            "id": "p11",
+            "label": "Pioneer 11",
+            "value": 9,
+            "color": "#475569",
+            "note": "First spacecraft to skim Saturn's iconic ice rings."
+          },
+          {
+            "id": "v1",
+            "label": "Voyager 1",
+            "value": 6,
+            "color": "#1e3a8a",
+            "note": "Just sweeping past Jupiter's volcanic moon Io."
+          },
+          {
+            "id": "v2",
+            "label": "Voyager 2",
+            "value": 5,
+            "color": "#0f766e",
+            "note": "Trails closely behind on the rare 176-year Grand Tour trajectory."
+          }
+        ]
+      },
+      {
+        "year": 1998,
+        "label": "1998",
+        "entries": [
+          {
+            "id": "v1",
+            "label": "Voyager 1",
+            "value": 70,
+            "color": "#1e3a8a",
+            "note": "Overtakes Pioneer 10 in Feb 1998 to become humanity's farthest emissary!"
+          },
+          {
+            "id": "p10",
+            "label": "Pioneer 10",
+            "value": 69,
+            "color": "#b45309",
+            "note": "Radio signal finally goes silent in 2003 at 82 AU."
+          },
+          {
+            "id": "v2",
+            "label": "Voyager 2",
+            "value": 55,
+            "color": "#0f766e",
+            "note": "Only probe to visit both Uranus and Neptune."
+          },
+          {
+            "id": "p11",
+            "label": "Pioneer 11",
+            "value": 50,
+            "color": "#475569",
+            "note": "Coasting silently toward the constellation Aquila."
+          }
+        ]
+      },
+      {
+        "year": 2012,
+        "label": "2012",
+        "entries": [
+          {
+            "id": "v1",
+            "label": "Voyager 1",
+            "value": 122,
+            "color": "#1e3a8a",
+            "note": "Crosses the heliopause in Aug 2012—entering true interstellar space!"
+          },
+          {
+            "id": "p10",
+            "label": "Pioneer 10 (silent)",
+            "value": 107,
+            "color": "#b45309",
+            "note": "Drifts silently in deep cosmic darkness."
+          },
+          {
+            "id": "v2",
+            "label": "Voyager 2",
+            "value": 100,
+            "color": "#0f766e",
+            "note": "Crosses 100× Earth's distance from the Sun."
+          },
+          {
+            "id": "nh",
+            "label": "New Horizons",
+            "value": 24,
+            "color": "#7e22ce",
+            "note": "Speeding furiously toward its historic 2015 Pluto flyby."
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "label": "2025",
+        "entries": [
+          {
+            "id": "v1",
+            "label": "Voyager 1",
+            "value": 167,
+            "color": "#1e3a8a",
+            "note": "Over 15.5 billion miles away—a radio message takes 23+ hours one way!"
+          },
+          {
+            "id": "v2",
+            "label": "Voyager 2",
+            "value": 140,
+            "color": "#0f766e",
+            "note": "Joined Voyager 1 in interstellar space in 2018; still texting NASA."
+          },
+          {
+            "id": "p10",
+            "label": "Pioneer 10 (silent)",
+            "value": 138,
+            "color": "#b45309",
+            "note": "Will drift past Aldebaran in roughly two million years."
+          },
+          {
+            "id": "nh",
+            "label": "New Horizons",
+            "value": 61,
+            "color": "#7e22ce",
+            "note": "Exploring the icy Kuiper Belt beyond Pluto."
+          }
+        ]
+      }
+    ]
   }
 ]
