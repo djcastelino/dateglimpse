@@ -200,6 +200,68 @@ pages.push({
   bodyHtml: `<main><h1>DateGlimpse — On This Day in History Videos &amp; Interactive Timelines</h1><p>Ad-free daily stories in under 60 seconds across all 366 calendar days (including Feb 29), plus four interactive rooms with 400 deep-dive experiences.</p><nav><ul><li><a href="/objects">How Everyday Objects Changed History (100 Timelines)</a></li><li><a href="/dispatches">Primary-Source History Transcripts (100 Archives)</a></li><li><a href="/races">Interactive Historical Data Races (100 Charts)</a></li><li><a href="/blunders">Famous Engineering Disasters &amp; Blunders (100 Cases)</a></li><li><a href="/daily">Daily 60-Second History Quiz</a></li></ul></nav><section><h2>Browse the 366-Day Calendar</h2><ul>${monthJumpLinks}</ul></section></main>`,
 });
 
+// /capsule + 5 featured landmark deep-links
+const CAPSULE_FEATURED = [
+  {iso: '1969-07-20', label: 'Apollo 11 Moon Landing'},
+  {iso: '1989-11-09', label: 'Fall of the Berlin Wall'},
+  {iso: '1991-08-06', label: 'First Website Goes Live'},
+  {iso: '1928-09-28', label: 'Penicillin Discovered'},
+  {iso: '2007-06-29', label: 'First iPhone Released'},
+];
+
+pages.push({
+  routePath: '/capsule',
+  title: 'Date Time Capsule — Moon Phase, Weather, History & Books for Any Date | DateGlimpse',
+  description:
+    'Enter any birthday, wedding, or historic date since 1800 to unlock its day of week, moon phase, historic headlines, NASA satellite weather, notable books, and public-domain era audio.',
+  ogType: 'website',
+  jsonLd: [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebApplication',
+      name: 'DateGlimpse Date Time Capsule',
+      url: `${SITE}/capsule`,
+      applicationCategory: 'EducationalApplication',
+      operatingSystem: 'Any',
+      offers: {'@type': 'Offer', price: '0', priceCurrency: 'USD'},
+      description:
+        'Generate a free magazine-style Time Capsule for any date from 1800 to today with moon phase, history, NASA weather, books, and public-domain audio.',
+    },
+    breadcrumbLd([
+      {name: 'Home', path: '/'},
+      {name: 'Date Time Capsule', path: '/capsule'},
+    ]),
+  ],
+  bodyHtml: `<main><article><h1>Date Time Capsule</h1><p>Enter any date from 1800 to today for an instant magazine-style snapshot: day of week, astronomical moon phase, historic headlines, NASA POWER weather, books published that year, and iconic era audio.</p><h2>Featured Time Capsules</h2><ul>${CAPSULE_FEATURED.map(
+    (f) => `<li><a href="/capsule/${f.iso}">${escapeHtml(f.iso)} — ${escapeHtml(f.label)}</a></li>`
+  ).join('')}</ul></article></main>`,
+});
+
+for (const feat of CAPSULE_FEATURED) {
+  pages.push({
+    routePath: `/capsule/${feat.iso}`,
+    title: `Date Time Capsule: ${feat.iso} (${feat.label}) | DateGlimpse`,
+    description: `Explore the ${feat.iso} Time Capsule (${feat.label}): day of week, exact moon phase, historic headlines, books published that year, and public-domain era audio.`,
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: `Date Time Capsule: ${feat.iso} — ${feat.label}`,
+        description: `Complete historical snapshot for ${feat.iso} (${feat.label}).`,
+        url: `${SITE}/capsule/${feat.iso}`,
+        image: OG_IMAGE,
+        publisher: {'@type': 'Organization', name: 'DateGlimpse', url: SITE},
+      },
+      breadcrumbLd([
+        {name: 'Home', path: '/'},
+        {name: 'Date Time Capsule', path: '/capsule'},
+        {name: `${feat.iso} · ${feat.label}`, path: `/capsule/${feat.iso}`},
+      ]),
+    ],
+    bodyHtml: `<main><article><h1>Date Time Capsule: ${escapeHtml(feat.iso)} — ${escapeHtml(feat.label)}</h1><p>Open the full interactive capsule for ${escapeHtml(feat.iso)} including astronomical moon phase, days elapsed, historic events, books published that year, and decade audio.</p><p><a href="/capsule">Create your own Date Time Capsule</a></p></article></main>`,
+  });
+}
+
 // /daily
 pages.push({
   routePath: '/daily',

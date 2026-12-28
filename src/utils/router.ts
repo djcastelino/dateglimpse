@@ -19,6 +19,7 @@ export function parseLocation(pathname: string, search: string): AppRoute {
     const dk = slugToDateKey(slug);
     if (dk) return {room: 'today', slug: dk, search};
   }
+  if (head === 'capsule') return {room: 'capsule', slug, search};
   if (head === 'objects') return {room: 'objects', slug, search};
   if (head === 'dispatches') return {room: 'dispatches', slug, search};
   if (head === 'races') return {room: 'races', slug, search};

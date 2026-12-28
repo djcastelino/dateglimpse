@@ -6,6 +6,7 @@ import {loadDailyRecord} from '../utils/dailyStreak';
 
 const NAV_ITEMS: {id: RoomId; label: string; href: string}[] = [
   {id: 'today', label: 'Today', href: '/'},
+  {id: 'capsule', label: 'Time Capsule', href: '/capsule'},
   {id: 'objects', label: 'Objects', href: '/objects'},
   {id: 'dispatches', label: 'Dispatches', href: '/dispatches'},
   {id: 'races', label: 'Races', href: '/races'},

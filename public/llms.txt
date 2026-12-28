@@ -6,6 +6,7 @@
 - [Today & 366-Day Calendar](https://dateglimpse.com/): Daily under-60-second vertical story videos and curated Wikipedia historical events for every date of the year.
 - [Live Video Catalog JSON](https://videos.dateglimpse.com/catalog.json): Structured metadata for 365 daily vertical MP4 stories (+ handcrafted Dec 19).
 - [Daily 60-Second Challenge](https://dateglimpse.com/daily): Rotating Mon-Sun quiz across all four interactive rooms with local streak tracking.
+- [Date Time Capsule](https://dateglimpse.com/capsule): Enter any date since 1800 to unlock day of week, moon phase, historic headlines, NASA POWER weather, books published that year, and curated public-domain era audio.
 
 ## On This Day 366-Day Video Archive
 - [January 1: NASA (2019)](https://dateglimpse.com/on-this-day/january-1)

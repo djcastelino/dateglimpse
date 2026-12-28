@@ -63,6 +63,9 @@ const BlundersPage = lazy(() =>
 const DailyChallengePage = lazy(() =>
   import('./pages/DailyChallengePage').then((m) => ({default: m.DailyChallengePage}))
 );
+const CapsulePage = lazy(() =>
+  import('./pages/CapsulePage').then((m) => ({default: m.CapsulePage}))
+);
 
 const BIRTHDAY_STORAGE_KEY = 'dateglimpse.birthday.v1';
 const SAVED_DATES_STORAGE_KEY = 'dateglimpse.savedDates.v1';
@@ -365,6 +368,7 @@ export default function App() {
             </div>
           }
         >
+          {route.room === 'capsule' && <CapsulePage slug={route.slug} />}
           {route.room === 'objects' && <ObjectsPage slug={route.slug} />}
           {route.room === 'dispatches' && <DispatchesPage slug={route.slug} />}
           {route.room === 'races' && <RacesPage slug={route.slug} />}

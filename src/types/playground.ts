@@ -1,4 +1,4 @@
-export type RoomId = 'today' | 'objects' | 'dispatches' | 'races' | 'blunders' | 'daily';
+export type RoomId = 'today' | 'capsule' | 'objects' | 'dispatches' | 'races' | 'blunders' | 'daily';
 
 export interface AppRoute {
   room: RoomId;

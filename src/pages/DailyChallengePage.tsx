@@ -43,7 +43,7 @@ interface ChallengeQuestion {
   sourceLabel: string;
 }
 
-type ChallengeRoom = Exclude<RoomId, 'today' | 'daily'>;
+type ChallengeRoom = Exclude<RoomId, 'today' | 'daily' | 'capsule'>;
 
 const ROOM_META: Record<ChallengeRoom, {label: string; title: string; emoji: string}> = {
   objects: {label: 'Object Dominoes', title: 'Fix the Domino Chain', emoji: '🁢'},

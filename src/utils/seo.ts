@@ -10,6 +10,21 @@ export interface SeoMeta {
 }
 
 export function resolveRouteSeo(route: AppRoute): SeoMeta {
+  if (route.room === 'capsule') {
+    if (route.slug && /^\d{4}-\d{2}-\d{2}$/.test(route.slug)) {
+      return {
+        title: `Date Time Capsule: ${route.slug} — History, Moon Phase, Weather & Era Audio | DateGlimpse`,
+        description: `Open a free magazine-style Time Capsule for ${route.slug}: day of the week, astronomical moon phase, historic headlines, NASA satellite weather, books published that year, and era audio.`,
+        canonical: `${SITE}/capsule/${route.slug}`,
+      };
+    }
+    return {
+      title: 'Date Time Capsule — Moon Phase, Weather, History & Books for Any Date | DateGlimpse',
+      description: 'Enter any birthday, wedding, or historic date since 1800 to unlock its day of week, moon phase, historic headlines, satellite weather, notable books, and public-domain era audio.',
+      canonical: `${SITE}/capsule`,
+    };
+  }
+
   if (route.room === 'objects') {
     if (route.slug) {
       return {

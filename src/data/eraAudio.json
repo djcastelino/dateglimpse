@@ -1,0 +1,226 @@
+{
+  "pre-1920s": [
+    {
+      "id": "edison-1888",
+      "decade": "pre-1920s",
+      "title": "Edison Phonograph Promotional Message",
+      "year": 1888,
+      "context": "One of the earliest surviving promotional recordings made on Thomas Edison's wax cylinder phonograph.",
+      "sourceCredit": "Internet Archive · Greatest Speeches of the 20th Century",
+      "sourceUrl": "https://archive.org/details/Greatest_Speeches_of_the_20th_Century",
+      "audioUrl": "https://archive.org/download/Greatest_Speeches_of_the_20th_Century/FirstRecordedPromotionalMessageontheEdisonPhonograph_64kb.mp3"
+    },
+    {
+      "id": "edison-march-1910",
+      "decade": "pre-1920s",
+      "title": "Kaiser Frederick March (Edison Cylinder)",
+      "year": 1910,
+      "context": "Digitized brass band performance preserved by the UCSB Cylinder Audio Archive.",
+      "sourceCredit": "Internet Archive · Edison Collection",
+      "sourceUrl": "https://archive.org/details/EDIS-SRP-0194-06",
+      "audioUrl": "https://archive.org/download/EDIS-SRP-0194-06/EDIS-SRP-0194-06.mp3"
+    }
+  ],
+  "1920s": [
+    {
+      "id": "fdr-americanism-1920",
+      "decade": "1920s",
+      "title": "Franklin D. Roosevelt — 'Americanism' (Nation's Forum)",
+      "year": 1920,
+      "context": "A young Franklin D. Roosevelt recorded on 78 rpm disc during the 1920 campaign, over a decade before his presidency.",
+      "sourceCredit": "Internet Archive · Nation's Forum Series (1920)",
+      "sourceUrl": "https://archive.org/details/1920-americanism-fdr-nations-forum-series",
+      "audioUrl": "https://archive.org/download/1920-americanism-fdr-nations-forum-series/1920%20AMERICANISM%20-%20FDR%20Nations%20Forum%20Series.mp3"
+    }
+  ],
+  "1930s": [
+    {
+      "id": "fdr-inaugural-1933",
+      "decade": "1930s",
+      "title": "FDR First Inaugural: 'Only Thing We Have to Fear'",
+      "year": 1933,
+      "context": "Broadcast across Depression-era living rooms on March 4, 1933 as millions listened beside wooden console radios.",
+      "sourceCredit": "Internet Archive · Greatest Speeches of the 20th Century",
+      "sourceUrl": "https://archive.org/details/Greatest_Speeches_of_the_20th_Century",
+      "audioUrl": "https://archive.org/download/Greatest_Speeches_of_the_20th_Century/InauguralAddress-1933_64kb.mp3"
+    },
+    {
+      "id": "lou-gehrig-1939",
+      "decade": "1930s",
+      "title": "Lou Gehrig Farewell to Baseball",
+      "year": 1939,
+      "context": "At Yankee Stadium on July 4, 1939, Lou Gehrig delivered the iconic 'luckiest man on the face of the earth' speech.",
+      "sourceCredit": "Internet Archive · Greatest Speeches of the 20th Century",
+      "sourceUrl": "https://archive.org/details/Greatest_Speeches_of_the_20th_Century",
+      "audioUrl": "https://archive.org/download/Greatest_Speeches_of_the_20th_Century/FarewelltoBaseball-1939_64kb.mp3"
+    }
+  ],
+  "1940s": [
+    {
+      "id": "churchill-1940",
+      "decade": "1940s",
+      "title": "Winston Churchill — 'We Shall Never Surrender'",
+      "year": 1940,
+      "context": "Historic BBC broadcast from June 4, 1940 following the miraculous Dunkirk evacuation.",
+      "sourceCredit": "Internet Archive · Winston Churchill BBC Collection",
+      "sourceUrl": "https://archive.org/details/Winston_Churchill",
+      "audioUrl": "https://archive.org/download/Winston_Churchill/1940-06-04_BBC_Winston_Churchill_We_Shall_Never_Surrender.mp3"
+    },
+    {
+      "id": "fdr-infamy-1941",
+      "decade": "1940s",
+      "title": "FDR 'Day of Infamy' Declaration of War",
+      "year": 1941,
+      "context": "Delivered to Congress on December 8, 1941—the largest radio audience in American history up to that date.",
+      "sourceCredit": "Internet Archive · Greatest Speeches of the 20th Century",
+      "sourceUrl": "https://archive.org/details/Greatest_Speeches_of_the_20th_Century",
+      "audioUrl": "https://archive.org/download/Greatest_Speeches_of_the_20th_Century/DeclarationofWarAgainstJapan_64kb.mp3"
+    }
+  ],
+  "1950s": [
+    {
+      "id": "sputnik-beep-1957",
+      "decade": "1950s",
+      "title": "Sputnik 1 Orbital Radio Beacon",
+      "year": 1957,
+      "context": "The unmistakable pulsing radio beep transmitted from Earth's first artificial satellite in October 1957.",
+      "sourceCredit": "Internet Archive · Public Domain Space Audio",
+      "sourceUrl": "https://archive.org/details/sputnik1",
+      "audioUrl": "https://archive.org/download/sputnik1/sputnik1.mp3"
+    },
+    {
+      "id": "kitchen-debate-1959",
+      "decade": "1950s",
+      "title": "The Kitchen Debate (Nixon & Khrushchev)",
+      "year": 1959,
+      "context": "Impromptu Cold War exchange over appliances and progress inside a model American home in Moscow.",
+      "sourceCredit": "Internet Archive · Greatest Speeches of the 20th Century",
+      "sourceUrl": "https://archive.org/details/Greatest_Speeches_of_the_20th_Century",
+      "audioUrl": "https://archive.org/download/Greatest_Speeches_of_the_20th_Century/TheKitchenDebate_64kb.mp3"
+    }
+  ],
+  "1960s": [
+    {
+      "id": "apollo-11-1969",
+      "decade": "1960s",
+      "title": "Apollo 11 Moon Landing Broadcast",
+      "year": 1969,
+      "context": "Iconic audio from July 20, 1969 as humanity set foot on the Sea of Tranquility.",
+      "sourceCredit": "Internet Archive · Greatest Speeches of the 20th Century",
+      "sourceUrl": "https://archive.org/details/Greatest_Speeches_of_the_20th_Century",
+      "audioUrl": "https://archive.org/download/Greatest_Speeches_of_the_20th_Century/TheMoonLanding_64kb.mp3"
+    },
+    {
+      "id": "apollo-8-1968",
+      "decade": "1960s",
+      "title": "Apollo 8 Christmas Eve Greeting from Lunar Orbit",
+      "year": 1968,
+      "context": "Broadcast live from around the Moon on December 24, 1968 to roughly a billion people on Earth.",
+      "sourceCredit": "Internet Archive · Greatest Speeches of the 20th Century",
+      "sourceUrl": "https://archive.org/details/Greatest_Speeches_of_the_20th_Century",
+      "audioUrl": "https://archive.org/download/Greatest_Speeches_of_the_20th_Century/ChristmasGreetingfromSpace_64kb.mp3"
+    }
+  ],
+  "1970s": [
+    {
+      "id": "ford-1974",
+      "decade": "1970s",
+      "title": "Gerald Ford Address to Congress",
+      "year": 1974,
+      "context": "Opening a new chapter in Washington in August 1974 following the Watergate crisis.",
+      "sourceCredit": "Internet Archive · Greatest Speeches of the 20th Century",
+      "sourceUrl": "https://archive.org/details/Greatest_Speeches_of_the_20th_Century",
+      "audioUrl": "https://archive.org/download/Greatest_Speeches_of_the_20th_Century/AddresstoCongress-1974_64kb.mp3"
+    },
+    {
+      "id": "nixon-resignation-1974",
+      "decade": "1970s",
+      "title": "Richard Nixon Resignation Address",
+      "year": 1974,
+      "context": "Televised Oval Office broadcast on August 8, 1974 watched by over 110 million viewers.",
+      "sourceCredit": "Internet Archive · Greatest Speeches of the 20th Century",
+      "sourceUrl": "https://archive.org/details/Greatest_Speeches_of_the_20th_Century",
+      "audioUrl": "https://archive.org/download/Greatest_Speeches_of_the_20th_Century/ResignationAddress-1974_64kb.mp3"
+    }
+  ],
+  "1980s": [
+    {
+      "id": "reagan-berlin-wall-1987",
+      "decade": "1980s",
+      "title": "Berlin Wall Address — 'Tear Down This Wall'",
+      "year": 1987,
+      "context": "Delivered at the Brandenburg Gate near the dividing wall of Cold War Berlin.",
+      "sourceCredit": "Internet Archive · Greatest Speeches of the 20th Century",
+      "sourceUrl": "https://archive.org/details/Greatest_Speeches_of_the_20th_Century",
+      "audioUrl": "https://archive.org/download/Greatest_Speeches_of_the_20th_Century/AddresstotheNationontheBerlinWall_64kb.mp3"
+    },
+    {
+      "id": "reagan-inaugural-1981",
+      "decade": "1980s",
+      "title": "1981 Presidential Inaugural Address",
+      "year": 1981,
+      "context": "Delivered January 20, 1981 on the West Front of the U.S. Capitol for the first time.",
+      "sourceCredit": "Internet Archive · Greatest Speeches of the 20th Century",
+      "sourceUrl": "https://archive.org/details/Greatest_Speeches_of_the_20th_Century",
+      "audioUrl": "https://archive.org/download/Greatest_Speeches_of_the_20th_Century/InauguralAddress-1981_64kb.mp3"
+    }
+  ],
+  "1990s": [
+    {
+      "id": "carl-sagan-1990",
+      "decade": "1990s",
+      "title": "Carl Sagan 1990 Commencement Address",
+      "year": 1990,
+      "context": "Iconic astrophysicist and science communicator speaking on curiosity and Earth's place in the cosmos.",
+      "sourceCredit": "Internet Archive · Carl Sagan Archive",
+      "sourceUrl": "https://archive.org/details/CarlSagan",
+      "audioUrl": "https://archive.org/download/CarlSagan/CarlSagan.mp3"
+    }
+  ],
+  "2000s": [
+    {
+      "id": "obama-inaugural-2009",
+      "decade": "2000s",
+      "title": "2009 Inaugural Address (National Mall)",
+      "year": 2009,
+      "context": "Historic January 20, 2009 address delivered before an estimated 1.8 million people in Washington, D.C.",
+      "sourceCredit": "Internet Archive · U.S. Government Public Domain",
+      "sourceUrl": "https://archive.org/details/Obama-InauguralSpeech2009-01-20",
+      "audioUrl": "https://archive.org/download/Obama-InauguralSpeech2009-01-20/InauguralSpeech_64kb.mp3"
+    }
+  ],
+  "2010s": [
+    {
+      "id": "voyager-golden-2017",
+      "decade": "2010s",
+      "title": "Voyager Golden Record — Encoded Audio Data",
+      "year": 2017,
+      "context": "NASA's 40th-anniversary digital release of the interstellar time capsule traveling billions of miles from Earth.",
+      "sourceCredit": "Internet Archive · NASA Public Domain Audio",
+      "sourceUrl": "https://archive.org/details/soundcloud-340960194",
+      "audioUrl": "https://archive.org/download/soundcloud-340960194/340960194.mp3"
+    }
+  ],
+  "2020s": [
+    {
+      "id": "perseverance-mars-2021",
+      "decade": "2020s",
+      "title": "Sounds From Mars — Perseverance Rover",
+      "year": 2021,
+      "context": "Real microphone audio recorded on the surface of Jezero Crater, Mars—rover self-noise filtered out by NASA JPL.",
+      "sourceCredit": "Internet Archive · NASA JPL Public Domain Audio",
+      "sourceUrl": "https://archive.org/details/soundcloud-990395395",
+      "audioUrl": "https://archive.org/download/soundcloud-990395395/990395395.mp3"
+    },
+    {
+      "id": "perseverance-driving-2021",
+      "decade": "2020s",
+      "title": "Perseverance Rover Driving on Mars (Sol 16)",
+      "year": 2021,
+      "context": "Crunching aluminum wheels rolling across ancient Martian rock and dust.",
+      "sourceCredit": "Internet Archive · NASA JPL Public Domain Audio",
+      "sourceUrl": "https://archive.org/details/soundcloud-1009995931",
+      "audioUrl": "https://archive.org/download/soundcloud-1009995931/1009995931.mp3"
+    }
+  ]
+}

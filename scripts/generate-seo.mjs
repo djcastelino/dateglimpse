@@ -173,8 +173,22 @@ fs.writeFileSync(
 );
 
 // 2. Sitemap (772 URLs: 6 hubs + 400 room pages + 366 /on-this-day pages)
+const CAPSULE_FEATURED_DATES = [
+  '1969-07-20',
+  '1989-11-09',
+  '1991-08-06',
+  '1928-09-28',
+  '2007-06-29',
+];
+
 const staticRoutes = [
   { loc: '/', priority: '1.0', changefreq: 'daily' },
+  { loc: '/capsule', priority: '0.95', changefreq: 'weekly' },
+  ...CAPSULE_FEATURED_DATES.map((iso) => ({
+    loc: `/capsule/${iso}`,
+    priority: '0.85',
+    changefreq: 'monthly',
+  })),
   { loc: '/daily', priority: '0.9', changefreq: 'daily' },
   { loc: '/objects', priority: '0.9', changefreq: 'weekly' },
   { loc: '/dispatches', priority: '0.9', changefreq: 'weekly' },
@@ -230,6 +244,7 @@ const llmsTxt = `# DateGlimpse
 - [Today & 366-Day Calendar](${SITE}/): Daily under-60-second vertical story videos and curated Wikipedia historical events for every date of the year.
 - [Live Video Catalog JSON](https://videos.dateglimpse.com/catalog.json): Structured metadata for 365 daily vertical MP4 stories (+ handcrafted Dec 19).
 - [Daily 60-Second Challenge](${SITE}/daily): Rotating Mon-Sun quiz across all four interactive rooms with local streak tracking.
+- [Date Time Capsule](${SITE}/capsule): Enter any date since 1800 to unlock day of week, moon phase, historic headlines, NASA POWER weather, books published that year, and curated public-domain era audio.
 
 ## On This Day 366-Day Video Archive
 ${onThisDayLines.join('\n')}
