@@ -96,6 +96,7 @@ export function SandRevealCard({
 
   const [tilt, setTilt] = useState({rx: 0, ry: 0, gx: 50, gy: 50, hovering: false});
   const [disableSandCanvas, setDisableSandCanvas] = useState(false);
+  const [imgFailed, setImgFailed] = useState(false);
 
   useEffect(() => {
     const reduced =
@@ -314,12 +315,16 @@ export function SandRevealCard({
     >
       {/* Top interactive sand-reveal museum artwork frame */}
       <div className="relative h-44 w-full overflow-hidden bg-[#ede6d8]">
-        <img
-          src={`/museum/${roomKey}.jpg`}
-          alt={`${title} archival museum artwork`}
-          loading="lazy"
-          className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
-        />
+        {!imgFailed && (
+          <img
+            src={`/museum/${roomKey}.jpg`}
+            alt={`${title} archival museum artwork`}
+            loading="eager"
+            decoding="async"
+            onError={() => setImgFailed(true)}
+            className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+          />
+        )}
 
         {disableSandCanvas ? (
           <div

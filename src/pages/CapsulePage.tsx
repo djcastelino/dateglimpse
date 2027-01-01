@@ -184,7 +184,8 @@ function BookCard({book}: {book: BookItem}) {
           <img
             src={book.coverUrl!}
             alt={`Cover of ${book.title}`}
-            loading="lazy"
+            loading="eager"
+            decoding="async"
             onError={() => setImgFailed(true)}
             className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
           />

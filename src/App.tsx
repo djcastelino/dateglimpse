@@ -913,7 +913,8 @@ export default function App() {
                           <img
                             src={item.thumbnailUrl}
                             alt={item.title}
-                            loading="lazy"
+                            loading="eager"
+                            decoding="async"
                             referrerPolicy="no-referrer"
                             onError={() =>
                               setFailedThumbIds((prev) => ({
